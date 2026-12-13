@@ -1601,6 +1601,81 @@
         "SKILL.md": "1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1"
       },
       "notes": "Pilot candidate. Host activation and independent evaluation pending."
+    },
+    {
+      "id": "prompt-optimizer",
+      "name": "Prompt Optimizer",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Causal prompt optimization and evaluations.",
+      "path": "skills/prompt-optimizer",
+      "version": null,
+      "license": "Apache-2.0",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 2.md; https://github.com/getsentry/skills/blob/main/skills/prompt-optimizer/SKILL.md (blob b8132d287dbb6b3eac120514e9b5728dd431f7fc)",
+        "retrieved": "2026-12-13",
+        "sha256": "b5ba1525d7964004d8664fea9d5028972cca599f346ff4662152479b94e25cb3",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "b5ba1525d7964004d8664fea9d5028972cca599f346ff4662152479b94e25cb3",
+        "LICENSE": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. "
+    },
+    {
+      "id": "requirements-analysis",
+      "name": "Requirements Analysis",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Requirements prioritization, traceability and conflict resolution.",
+      "path": "skills/requirements-analysis",
+      "version": null,
+      "license": "MIT",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 3.md; https://github.com/Emmraan/agent-skills/blob/main/skills/agent-meta/requirements-analysis/SKILL.md (blob 44fa11ddd8995227c7226eaa1b269a80b7bc5b81)",
+        "retrieved": "2026-12-13",
+        "sha256": "babb8e63e057d13a1f7fbfe54820536f64f4e201eb183c8b500bc561d5c8a989",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "babb8e63e057d13a1f7fbfe54820536f64f4e201eb183c8b500bc561d5c8a989",
+        "LICENSE": "c6ca3c905d7531a98a70be493939f4878fe5c7c0c535f61a1758aeff1722712a"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. "
+    },
+    {
+      "id": "conflict-patterns",
+      "name": "Conflict Patterns",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Identify rule conflicts.",
+      "path": "skills/conflict-patterns",
+      "version": null,
+      "license": "MIT",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 6.md; https://github.com/KnowledgeXLab/skill-git/blob/main/skills/conflict-patterns/SKILL.md (blob 6b57b73e64bf66c1dc4ddd804f07750245ba1b0d)",
+        "retrieved": "2026-12-13",
+        "sha256": "b15c915c89618441724368f655ba80f502b54650e863a82474f2a9c77f05b2ba",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "2ebb9650cfa9b95114e6a0c09c57978398e29d54ff76474f34514c152fa21c04",
+        "LICENSE": "5d952b9c9d0a671a35e686f05b67023478bda5a3ad9f562f6ed7058f1b061f6a"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. Only frontmatter name normalized; original source retained at upstream blob and in founder upload."
     }
   ]
 }
