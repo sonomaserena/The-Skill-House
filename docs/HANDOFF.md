@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-13 — Skill packaging rule
+
+- Founder authorized a shared naming and packaging standard for The Skill House and Master Skill Factory. `AGENTS.md` now requires a case-sensitive `SKILL.md` per standalone skill, matching directory/frontmatter name, descriptive supporting filenames, and preservation of upstream originals. Policy commit on `main`: `bc349e082361aa4cb57d5638d2e854829b1e0035`.
+- Verified the saved policy by re-reading it on `main` through GitHub. Documentation only; no skill packages, inventory pins or validator code changed. Local validator and tests were not executed in this connector session.
+- Next action: apply the standard during the next authorized skill intake or build; retain the previously recorded next actions below. Do not retroactively rename upstream packages.
+
 ## Where things stand
 
 - **Date:** 2026-12-13
