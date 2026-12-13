@@ -2,6 +2,14 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Collection
+
+- Merged the foundation to `main`, and made merging validated work to `main` standing protocol (D-014).
+- Collected fifteen founder-supplied plugins whole into `plugins/` (D-013): constraint-architect, everett-ransom-sloane, integration-guide-bea, kepler, master-constraint-generator, pandoc-gold-standard-converter, plia, prompt-foundry-nexus, research-architect, serena-o, software-foundry, brainstorming-system-chatgpt, the-collaboration-charter, the-fiction-workshop and the-image-workshop.
+- Taught the validator to check whole plugins, and added five tests.
+- Reconciled all 26 held packages byte-for-byte against their sources.
+- Wrote the Phase 2 gap report.
+
 ## 2026-12-13: Foundation
 
 - Set up the repository: layout, shared instructions, registry and research-register schemas, validator, hash pinning, tests and CI.

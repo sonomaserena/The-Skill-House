@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-09",
+  "profiles": [
+    {
+      "id": "generic",
+      "label": "Portable / unknown",
+      "interface": "manual",
+      "guidance": "Use neutral prompt; no assumed tools, channels or limits.",
+      "sources": [],
+      "evidence": "design_guidance",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "interface": "manual",
+      "guidance": "Copy-ready user prompt; explicit supplied sources and actual tools only. Do not represent chat text as installed developer instructions.",
+      "sources": [
+        "https://developers.openai.com/api/reference/resources/responses/methods/create"
+      ],
+      "evidence": "design_guidance",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "claude",
+      "label": "Claude chat",
+      "interface": "manual",
+      "guidance": "Copy-ready prompt; actual attachments and project context only; do not imply API system fields in chat.",
+      "sources": [
+        "https://platform.claude.com/docs/en/api/messages/create"
+      ],
+      "evidence": "design_guidance",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "interface": "manual",
+      "guidance": "Respect CLAUDE.md and applicable repository instructions if present; declared permission boundaries, verification and scoped edits.",
+      "sources": [
+        "https://code.claude.com/docs/en/how-claude-code-works",
+        "https://code.claude.com/docs/en/settings"
+      ],
+      "evidence": "documented_interface",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "codex",
+      "label": "Codex",
+      "interface": "manual",
+      "guidance": "Respect AGENTS.md where present, sandbox and approval boundaries, exact change scope and observed test results.",
+      "sources": [
+        "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
+        "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex"
+      ],
+      "evidence": "documented_interface",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini chat",
+      "interface": "manual",
+      "guidance": "Copy-ready prompt; verify source access and tools independently of product name.",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs"
+      ],
+      "evidence": "design_guidance",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "openai-api",
+      "label": "OpenAI Responses API",
+      "interface": "api",
+      "guidance": "Map authored instructions to instructions, task input to input, model to explicit identifier, output cap to max_output_tokens. No tools.",
+      "sources": [
+        "https://developers.openai.com/api/reference/resources/responses/methods/create"
+      ],
+      "evidence": "documented_interface",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "anthropic-api",
+      "label": "Anthropic Messages API",
+      "interface": "api",
+      "guidance": "Map authored instructions to top-level system and input to a user message. Explicit model/max_tokens; no tools.",
+      "sources": [
+        "https://platform.claude.com/docs/en/api/messages/create"
+      ],
+      "evidence": "documented_interface",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    },
+    {
+      "id": "gemini-api",
+      "label": "Gemini generateContent API",
+      "interface": "api",
+      "guidance": "Map authored instructions to systemInstruction and input to user contents; maxOutputTokens in generationConfig. Model in endpoint path; no tools.",
+      "sources": [
+        "https://aistudio.google.com/api-reference/generate-content"
+      ],
+      "evidence": "documented_interface",
+      "live_verified": false,
+      "capabilities_default": "unknown"
+    }
+  ]
+}

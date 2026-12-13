@@ -1,0 +1,45 @@
+{
+  "source_archive": "plia.zip",
+  "files": [
+    {
+      "original_path": "dev/plia_dev_v1.1.1_spec.md",
+      "sha256": "fb61847ba1b0d6142ac4841c9bc39868d50715a05012fb9547e27434fff68d75",
+      "bytes": 8983
+    },
+    {
+      "original_path": "supporting/PLIA_LibrariesPack_v1_0.md",
+      "sha256": "d998e89e881e9d10dba6f76d145848b0f7477229ccd495e802835c406b401e4c",
+      "bytes": 2800
+    },
+    {
+      "original_path": "supporting/plia_integrity_loop_v1_spec.md",
+      "sha256": "4c6d654cd0e7b0b5cf22173929e1bac05ba89ffa74bb679827445389977336b5",
+      "bytes": 8252
+    },
+    {
+      "original_path": "supporting/plia_preflight_v1_prompt.md",
+      "sha256": "9f5faccfcd174bb02e58ebec5e3759e884dcb5183681747ce0a7ef215e054ec3",
+      "bytes": 8819
+    },
+    {
+      "original_path": "supporting/PLIA_OrchestrationPack_v1_0.md",
+      "sha256": "0f4ce69d6ce12ca90e9c9efdb6e3a4465183d2a2c7f93ac78df305e000fc56b7",
+      "bytes": 2884
+    },
+    {
+      "original_path": "supporting/PLIA_OpsPack_v1_0.md",
+      "sha256": "4b82383da03506cdf3ed9714471aa0b8e074f41b70fa466945bc5ebddbd4ffd1",
+      "bytes": 3149
+    },
+    {
+      "original_path": "supporting/plia_naming_architect_v1_agent.docx",
+      "sha256": "a25ee8cc2ea3b98036490da030e33e9741cac4a65341e5ebac7bf1be672bc12f",
+      "bytes": 11150
+    },
+    {
+      "original_path": "core/plia_core_v5.1.1_spec.md",
+      "sha256": "2deb4317f0db4e7792062c8fb367c5abb01fdb86e9ebe8d64602d85bdb1ca20a",
+      "bytes": 47408
+    }
+  ]
+}

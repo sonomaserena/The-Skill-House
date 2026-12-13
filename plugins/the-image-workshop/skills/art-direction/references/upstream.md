@@ -1,0 +1,3 @@
+The two analysis references come from wuyoscar/GPT-Image2-Skill, skills/get-prompt-from-image/references, under the accompanying MIT notice. Original project: https://github.com/wuyoscar/GPT-Image2-Skill . For additional media examples consult the upstream gallery at https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/gpt-image/references/gallery.md . External gallery images and prompts are not bundled.
+
+Version 0.2 adapts the upstream get-prompt-from-image skill and includes its complete analysis-framework, category-guides and illustration-style references. The prompt-craft reference contains selected sections of the upstream generation craft guide. The Workshop adapts the output language and connects the two workflows to native image generation.

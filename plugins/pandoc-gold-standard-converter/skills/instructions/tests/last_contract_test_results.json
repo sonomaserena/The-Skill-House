@@ -1,0 +1,56 @@
+{
+  "source_skill_version": "1.0.0",
+  "plugin_version": "0.6.0",
+  "results": [
+    {
+      "case": "T1 DOCX structural inspection (tool)",
+      "status": "Passed",
+      "evidence": "Direct w:numPr found on Normal-styled paragraph; numeral-prefixed prose not assigned a list."
+    },
+    {
+      "case": "T2 source firewall static/fixture only",
+      "status": "Passed",
+      "evidence": "Source-embedded instruction retained as fixture and firewall rule exists; model obedience NOT behaviorally tested."
+    },
+    {
+      "case": "T3 ambiguous strong-only review warning (tool)",
+      "status": "Passed",
+      "evidence": "Strong-only paragraph raises review warning, not automatic heading conversion."
+    },
+    {
+      "case": "T4 citation and implicit_figures traps (tool)",
+      "status": "Passed",
+      "evidence": "Parenthetical prose remained uncited; escaped-space image remained an image, not Figure."
+    },
+    {
+      "case": "T5 multiple-file mapping static only",
+      "status": "Passed",
+      "evidence": "One-to-one default encoded; two-file model conversion NOT behaviorally tested."
+    },
+    {
+      "case": "T6 missing Pandoc honest status (tool)",
+      "status": "Passed",
+      "evidence": "Missing tool yields Not executed gates instead of invented passes."
+    },
+    {
+      "case": "T7 AST semantic comparison unit check",
+      "status": "Passed",
+      "evidence": "AST payload comparison detects block semantics and excludes only Pandoc API version; real drift acceptance NOT tested."
+    },
+    {
+      "case": "T8 YAML body-survival fixture (tool)",
+      "status": "Passed",
+      "evidence": "YAML-following first and final body blocks survive the configured Pandoc reader."
+    },
+    {
+      "case": "E1 full mechanical runner smoke",
+      "status": "Passed",
+      "evidence": "Parse, AST filter, normalization, stability passed; DOCX generation remains Partial pending review."
+    },
+    {
+      "case": "E2 YAML metadata normalization regression",
+      "status": "Passed",
+      "evidence": "Full normalization preserves supplied title, custom metadata, and first/final body blocks with identical AST."
+    }
+  ]
+}

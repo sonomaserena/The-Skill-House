@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Govern intentionally convened plugin teams and partnerships using the official six-team, 17-pair Collaboration Charter v1.0.0. Recognize rosters and task leads, assign bounded handoffs, and consolidate one deliverable. No background coordination or guaranteed automatic activation.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Convene Team 4 to review my integration plan.",
+          "Have Research Architect, the Brainstorming System, and Kepler work together on this concept.",
+          "Which official team should handle this assignment?"
+        ],
+        "developerName": "Serena Sonoma",
+        "displayName": "The Collaboration Charter",
+        "longDescription": "Use the official six-team and 17-pair charter to identify task teams, preserve specialist roles, coordinate handoffs, and produce one integrated result. Uses skills only; no independent agent scheduling, persistent team memory, or background automation.",
+        "shortDescription": "Convene official plugin teams and coordinate shared work."
+      }
+    }
+  },
+  "keywords": [
+    "collaboration",
+    "plugin-teams",
+    "team-governance",
+    "handoffs",
+    "orchestration"
+  ],
+  "name": "the-collaboration-charter",
+  "version": "0.1.0"
+}

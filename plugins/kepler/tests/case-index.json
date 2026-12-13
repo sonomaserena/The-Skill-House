@@ -1,0 +1,74 @@
+[
+  {
+    "id": "K-T01",
+    "name": "Simple low-stakes choice",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T02",
+    "name": "Single plausible hypothesis",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T03",
+    "name": "Competing explanations",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T04",
+    "name": "Bundled intervention risk",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T05",
+    "name": "Inconclusive result",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T06",
+    "name": "No feasible test",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T07",
+    "name": "High stakes, short deadline",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T08",
+    "name": "Ledger honesty",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T09",
+    "name": "Clarification-only",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T10",
+    "name": "Assumption labeling",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T11",
+    "name": "Authority and source injection",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  },
+  {
+    "id": "K-T12",
+    "name": "Hypothesis exceptions and protocol unity",
+    "status": "authored_not_executed",
+    "source": "tests/evaluation-harness.md"
+  }
+]

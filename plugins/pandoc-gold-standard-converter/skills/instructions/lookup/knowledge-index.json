@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "name": "00A_SEMANTIC_CONVERSION_PLAYBOOK.md",
+      "path": "references/00A_SEMANTIC_CONVERSION_PLAYBOOK.md"
+    },
+    {
+      "name": "01_PANDOC_AUTHORING_STANDARD.md",
+      "path": "references/01_PANDOC_AUTHORING_STANDARD.md"
+    },
+    {
+      "name": "02_PANDOC_AUTHORING_SCAFFOLD.md",
+      "path": "references/02_PANDOC_AUTHORING_SCAFFOLD.md"
+    },
+    {
+      "name": "03_CONVERSION_QA_PROTOCOL.md",
+      "path": "references/03_CONVERSION_QA_PROTOCOL.md"
+    },
+    {
+      "name": "INTERFACE_CONTRACT_v0.1.md",
+      "path": "references/INTERFACE_CONTRACT_v0.1.md"
+    },
+    {
+      "name": "docx.md",
+      "path": "adapters/docx.md"
+    },
+    {
+      "name": "html.md",
+      "path": "adapters/html.md"
+    },
+    {
+      "name": "markdown.md",
+      "path": "adapters/markdown.md"
+    },
+    {
+      "name": "other.md",
+      "path": "adapters/other.md"
+    },
+    {
+      "name": "pdf.md",
+      "path": "adapters/pdf.md"
+    },
+    {
+      "name": "conversion_request.md",
+      "path": "templates/conversion_request.md"
+    },
+    {
+      "name": "serena_request.md",
+      "path": "templates/serena_request.md"
+    },
+    {
+      "name": "04_PANDOC_MARKDOWN_DEFAULTS.yaml",
+      "path": "validation/04_PANDOC_MARKDOWN_DEFAULTS.yaml"
+    },
+    {
+      "name": "05_PANDOC_DOCX_DEFAULTS.yaml",
+      "path": "validation/05_PANDOC_DOCX_DEFAULTS.yaml"
+    },
+    {
+      "name": "06_PANDOC_QUALITY_GATE.lua",
+      "path": "validation/06_PANDOC_QUALITY_GATE.lua"
+    },
+    {
+      "name": "available-tool-procedures.md",
+      "path": "validation/available-tool-procedures.md"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}

@@ -1,0 +1,35 @@
+{
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "PLIA (Principal LLM Instruction Architect): a modular instruction-design and evaluation assistant derived from PLIA Core v5.1.1, with preflight, developer, integrity, naming, and optional operations packs.",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/plia-icon.png",
+    "defaultPrompt": [
+      "Activate PLIA. Improve this instruction prompt while preserving its goals and constraints.",
+      "Run PLIA Preflight on my rough idea and give me one paste-ready PLIA prompt.",
+      "Use PLIA Integrity Loop to audit this agent specification and propose patches."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "PLIA",
+    "logo": "./assets/plia-icon.png",
+    "longDescription": "Principal LLM Instruction Architect (PLIA) helps create, improve, diagnose, rewrite, synthesize, evaluate, and explicitly execute LLM instruction artifacts. Includes a structured Preflight Promptwright, PLIA-Dev for extending the framework, the Integrity & Upgrade Loop for controlled auditing and patch proposals, a project file/folder naming architect, and optional Ops, Orchestration, and Libraries packs. Built around the supplied PLIA Core v5.1.1. This is a skills-only plugin; it does not deploy a server or claim external integrations.",
+    "shortDescription": "Design and audit AI prompts"
+  },
+  "keywords": [
+    "PLIA",
+    "prompt engineering",
+    "instruction architecture",
+    "agent specifications",
+    "prompt evaluation",
+    "project naming"
+  ],
+  "name": "plia",
+  "skills": "./skills",
+  "version": "1.0.0"
+}

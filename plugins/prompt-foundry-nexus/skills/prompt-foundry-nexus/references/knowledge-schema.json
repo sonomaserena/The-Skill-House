@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PFN knowledge record v0.3.0",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "trigger",
+    "mechanism",
+    "exclusion",
+    "provenance",
+    "version",
+    "limitations",
+    "regression",
+    "owner",
+    "domains",
+    "evidence_grade",
+    "status",
+    "approval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exclusion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "regression": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "enum": [
+        "PFS",
+        "MCG",
+        "CA",
+        "PLIA",
+        "PFN"
+      ]
+    },
+    "domains": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "all",
+          "fiction",
+          "software",
+          "research",
+          "visual",
+          "agent",
+          "editorial",
+          "game"
+        ]
+      }
+    },
+    "evidence_grade": {
+      "enum": [
+        "source_derived",
+        "hypothesis",
+        "observed_single",
+        "replicated",
+        "independent"
+      ]
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "active",
+        "retired",
+        "contradicted"
+      ]
+    },
+    "approval": {
+      "enum": [
+        "seed_release",
+        "user_approved",
+        "pending",
+        "rejected"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "supersedes": {
+      "type": "string"
+    },
+    "retirement_reason": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "active"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approval": {
+            "enum": [
+              "seed_release",
+              "user_approved"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_grade": {
+            "enum": [
+              "observed_single",
+              "replicated",
+              "independent"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "evidence_refs"
+        ],
+        "properties": {
+          "evidence_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "retired",
+              "contradicted"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "retirement_reason"
+        ]
+      }
+    }
+  ]
+}

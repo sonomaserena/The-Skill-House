@@ -1,0 +1,81 @@
+{
+  "files": [
+    {
+      "name": "01_The_Architecture_of_a_Perfect_Constraint.md",
+      "path": "references/01_The_Architecture_of_a_Perfect_Constraint.md"
+    },
+    {
+      "name": "02_MCG_Constraint_Generator_Runtime_Model.md",
+      "path": "references/02_MCG_Constraint_Generator_Runtime_Model.md"
+    },
+    {
+      "name": "03_The_Constraint_Architecture_Bible.md",
+      "path": "references/03_The_Constraint_Architecture_Bible.md"
+    },
+    {
+      "name": "04_Constraints_Examples.md",
+      "path": "references/04_Constraints_Examples.md"
+    },
+    {
+      "name": "05_8_Prompts_Constraints.md",
+      "path": "references/05_8_Prompts_Constraints.md"
+    },
+    {
+      "name": "MCG_Gold_Standard_Annotations_Exemplars.md",
+      "path": "references/MCG_Gold_Standard_Annotations_Exemplars.md"
+    },
+    {
+      "name": "MCG_Source_Manifest.md",
+      "path": "references/MCG_Source_Manifest.md"
+    },
+    {
+      "name": "mcg_authority_boundary_v1.md",
+      "path": "references/mcg_authority_boundary_v1.md"
+    },
+    {
+      "name": "mcg_bundle_index_v1.1.md",
+      "path": "references/mcg_bundle_index_v1.1.md"
+    },
+    {
+      "name": "mcg_evaluation_v1_checklist.md",
+      "path": "references/mcg_evaluation_v1_checklist.md"
+    },
+    {
+      "name": "mcg_gold_patterns_v1.1_matrix.md",
+      "path": "references/mcg_gold_patterns_v1.1_matrix.md"
+    },
+    {
+      "name": "mcg_internal_loop_router_v1_engine.md",
+      "path": "references/mcg_internal_loop_router_v1_engine.md"
+    },
+    {
+      "name": "mcg_one_lever_intervention_map_v1.md",
+      "path": "references/mcg_one_lever_intervention_map_v1.md"
+    },
+    {
+      "name": "mcg_operating_persona_v1.md",
+      "path": "references/mcg_operating_persona_v1.md"
+    },
+    {
+      "name": "mcg_project_router_v1_engine.md",
+      "path": "references/mcg_project_router_v1_engine.md"
+    },
+    {
+      "name": "mcg_prompt_compiler_v1_engine.md",
+      "path": "references/mcg_prompt_compiler_v1_engine.md"
+    },
+    {
+      "name": "mcg_prompt_refinement_v1_engine.md",
+      "path": "references/mcg_prompt_refinement_v1_engine.md"
+    },
+    {
+      "name": "mcg_quick_intake_v1_template.md",
+      "path": "references/mcg_quick_intake_v1_template.md"
+    },
+    {
+      "name": "mcg_runtime_orchestrator_v1_engine.md",
+      "path": "references/mcg_runtime_orchestrator_v1_engine.md"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": {
+    "portable_manifest": true,
+    "package_name": true,
+    "semantic_version": true,
+    "short_description_under_30": true,
+    "skill_frontmatter": true,
+    "agent_yaml": true,
+    "expected_references_exist": true,
+    "source_unmodified": true,
+    "twelve_scenarios_preserved": true,
+    "no_mcp_or_external_server": true,
+    "seven_section_contract": true,
+    "normal_card_present": true,
+    "four_test_types": true,
+    "terminal_path": true,
+    "source_injection_boundary": true,
+    "scope_no_tooling": true,
+    "icon_png": true
+  },
+  "static_checks_passed": 17,
+  "behavioral_cases_authored": 12,
+  "behavioral_cases_executed": 0,
+  "measured_performance": "not measured",
+  "source_sha256": "33669e37cd631c21d8e43f3705b46d21ad4d1e846f5ae227785fdbf74e4d624b",
+  "note": "Static packaging checks are not runtime behavior verification."
+}

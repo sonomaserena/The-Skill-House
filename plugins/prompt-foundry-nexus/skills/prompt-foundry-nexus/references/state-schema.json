@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PFN task-local handoff v0.5.0",
+  "type": "object",
+  "required": [
+    "original_request",
+    "mode",
+    "tier",
+    "protected_controls",
+    "risks",
+    "mechanisms",
+    "deltas",
+    "gate"
+  ],
+  "properties": {
+    "original_request": {
+      "type": "string"
+    },
+    "original_artifact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "forge",
+        "forge-light",
+        "forge-full",
+        "audit",
+        "repair",
+        "test",
+        "synthesize",
+        "diagnose-failure",
+        "compare",
+        "execute",
+        "benchmark",
+        "regression",
+        "adapt",
+        "cross-model"
+      ]
+    },
+    "tier": {
+      "enum": [
+        "light",
+        "standard",
+        "advanced",
+        "architectural"
+      ]
+    },
+    "target_runtime": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tools_available": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "protected_controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "signal",
+          "severity"
+        ],
+        "properties": {
+          "signal": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        }
+      }
+    },
+    "mechanisms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "owner",
+          "name",
+          "trigger",
+          "status"
+        ],
+        "properties": {
+          "owner": {
+            "enum": [
+              "PFS",
+              "MCG",
+              "CA",
+              "PLIA",
+              "PFN"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "selected",
+              "skipped",
+              "blocked",
+              "completed"
+            ]
+          }
+        }
+      }
+    },
+    "deltas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "target",
+          "action",
+          "rationale",
+          "preservation_check",
+          "status"
+        ],
+        "properties": {
+          "target": {
+            "type": "string"
+          },
+          "action": {
+            "enum": [
+              "add",
+              "retain",
+              "replace",
+              "remove"
+            ]
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "preservation_check": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "accepted",
+              "rejected",
+              "blocked"
+            ]
+          }
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "gate": {
+      "type": "object",
+      "required": [
+        "hard_failures",
+        "evidence_status"
+      ],
+      "properties": {
+        "hard_failures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_status": {
+          "enum": [
+            "static_review",
+            "proposed_test",
+            "in_session_trial",
+            "independent_run",
+            "host_observed",
+            "blocked"
+          ]
+        }
+      }
+    },
+    "knowledge_selection": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "risk",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "risk": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "selected",
+              "skipped",
+              "blocked"
+            ]
+          }
+        }
+      }
+    },
+    "runtime_selection": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "capabilities"
+      ],
+      "properties": {
+        "profile_id": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "status",
+              "evidence",
+              "scope"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "available",
+                  "unavailable",
+                  "unknown"
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

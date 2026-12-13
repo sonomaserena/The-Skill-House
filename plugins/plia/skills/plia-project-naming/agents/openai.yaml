@@ -1,0 +1,6 @@
+interface:
+  display_name: "PLIA Naming Architect"
+  short_description: "Structure projects and file names"
+  default_prompt: "Design a folder tree and naming convention for my project using PLIA Naming Architect."
+policy:
+  allow_implicit_invocation: true

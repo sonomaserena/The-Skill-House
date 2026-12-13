@@ -1,0 +1,5 @@
+interface:
+  default_prompt: /constrain — Rebuild this prompt into a stronger constraint-based
+    prompt.
+  display_name: Master Constraint Generator
+  short_description: Turns rough, partial, or existing prompts into precise constrain

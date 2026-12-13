@@ -1,0 +1,6 @@
+# Packaged baseline; preserve structure, no arbitrary reflow.
+from: markdown+yaml_metadata_block+fenced_divs+bracketed_spans+definition_lists+footnotes+pipe_tables+table_captions+implicit_figures+link_attributes+header_attributes+fenced_code_attributes+citations
+to: markdown
+wrap: none
+markdown-headings: atx
+standalone: true

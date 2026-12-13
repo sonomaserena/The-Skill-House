@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "GPT Creator"
+  },
+  "description": "Turns rough, partial, or existing prompts into precise constraint-based prompts designed for stronger, more reliable outputs.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Other",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "/constrain — Rebuild this prompt into a stronger constraint-based prompt.",
+          "/constrain-light — Tighten this prompt without overhauling what already works.",
+          "/constrain-audit — Diagnose the weaknesses in this prompt without rewriting it."
+        ],
+        "developerName": "GPT Creator",
+        "displayName": "Master Constraint Generator",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "Turns rough, partial, or existing prompts into precise constraint-based prompts designed for stronger, more reliable outputs.",
+        "shortDescription": "Turns rough, partial, or existing prompts into precise constraint-based prompts designed for stronger, more reliable outputs."
+      }
+    }
+  },
+  "name": "gpt-375f389ba86dd14592314e422ed86293",
+  "version": "0.2.1+bundle.9ba6aa880ca2eebce729e821b9fc8ad7"
+}

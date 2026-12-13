@@ -1,0 +1,6 @@
+interface:
+  display_name: "PLIA Integrity"
+  short_description: "Audit and patch instruction specs"
+  default_prompt: "PIUL/SCAN: audit this agent specification for reliability and contract defects."
+policy:
+  allow_implicit_invocation: true

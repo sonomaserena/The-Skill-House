@@ -1,0 +1,33 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Help me choose the simplest connection for my plugin.",
+      "Bea, help me diagnose this integration error.",
+      "Resume this integration from my setup checkpoint."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "Integration Guide with Bea",
+    "longDescription": "Bea guides MCP and API integration setup with a reusable handbook, clear stage checks, authentication troubleshooting, and portable setup records. Includes workflows for choosing a connection, configuring and verifying access, diagnosing failures, and resuming unfinished work. Skills and reference files only; no custom server or account connection is required to use the guidance. External actions and persistent record edits depend on the tools and permissions available in the current conversation.",
+    "shortDescription": "Connect, troubleshoot, resume",
+    "logo": "./assets/bea-icon.jpeg",
+    "composerIcon": "./assets/bea-icon.jpeg"
+  },
+  "name": "integration-guide-with-bea",
+  "version": "1.0.1",
+  "description": "A skills-only integration assistant for choosing MCP or API connections, configuring authentication, diagnosing failures, and resuming setups with evidence and nonsecret records.",
+  "author": {
+    "name": "Serena Sonoma",
+    "email": "sonomaserena@gmail.com"
+  },
+  "keywords": [
+    "mcp",
+    "api",
+    "oauth",
+    "integration",
+    "troubleshooting",
+    "bea"
+  ],
+  "skills": "./skills"
+}

@@ -1,0 +1,38 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Repository-first software discovery, procurement, troubleshooting, architecture comparison and engineering knowledge capture through the private Software Foundry repository and GitHub.",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/foundry.svg",
+    "defaultPrompt": [
+      "Consult Software Foundry for my current development task.",
+      "Find and compare resources for an approved feature.",
+      "Retrieve previous solutions and identify a minimal implementation approach."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "Software Foundry",
+    "logo": "./assets/foundry.svg",
+    "longDescription": "Consult the live Software Foundry catalog and evidence, compare implementation approaches against actual project constraints, discover missing capabilities, and preserve authorized engineering outcomes. Uses the existing GitHub connection; the repository remains authoritative.",
+    "shortDescription": "Software resource intelligence"
+  },
+  "keywords": [
+    "software",
+    "github",
+    "engineering",
+    "procurement",
+    "troubleshooting",
+    "architecture",
+    "resource discovery"
+  ],
+  "name": "software-foundry",
+  "repository": "https://github.com/sonomaserena/software-foundry",
+  "skills": "./skills",
+  "version": "1.0.0"
+}

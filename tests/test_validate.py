@@ -184,6 +184,46 @@ class HouseTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("inventory: entries/0/status", out)
 
+    # --- whole plugins ----------------------------------------------------
+
+    def add_plugin(self, contains=("inner-skill",)) -> None:
+        plugin = self.tmp / "plugins/demo-plugin"
+        (plugin / "skills/inner-skill").mkdir(parents=True)
+        (plugin / "plugin.json").write_text('{"name": "demo-plugin"}')
+        (plugin / "skills/inner-skill/SKILL.md").write_text(
+            "---\nname: inner-skill\ndescription: Inside a plugin.\n---\n\n# Inner\n")
+        data = self.inventory()
+        data["entries"].append(self.entry(
+            id="demo-plugin", kind="plugin", path="plugins/demo-plugin", contains=list(contains)))
+        self.write_inventory(data["entries"])
+        self.quiet(pin.main, ["demo-plugin"])
+
+    def test_clean_plugin_passes(self):
+        self.add_plugin()
+        code, out = self.run_validator()
+        self.assertEqual(code, 0, out)
+
+    def test_plugin_contents_must_match_contains(self):
+        self.add_plugin(contains=("other-skill",))
+        self.assertIn("'contains' lists", self.run_validator()[1])
+
+    def test_skill_inside_plugin_gets_frontmatter_rules(self):
+        self.add_plugin()
+        skill = self.tmp / "plugins/demo-plugin/skills/inner-skill/SKILL.md"
+        skill.write_text(skill.read_text().replace("name: inner-skill", "name: Inner_Skill"))
+        self.quiet(pin.main, ["demo-plugin"])
+        self.assertIn("demo-plugin/inner-skill: name 'Inner_Skill'", self.run_validator()[1])
+
+    def test_plugin_kind_must_live_in_plugins(self):
+        data = self.inventory()
+        data["entries"][0]["kind"] = "plugin"
+        self.write_inventory(data["entries"])
+        self.assertIn("does not belong in skills/demo-skill", self.run_validator()[1])
+
+    def test_unregistered_plugin_folder_is_caught(self):
+        (self.tmp / "plugins/stray").mkdir(parents=True)
+        self.assertIn("plugins/stray has no registry entry", self.run_validator()[1])
+
     # --- secrets and agents ------------------------------------------------
 
     def test_credential_pattern_is_caught(self):

@@ -1,0 +1,6 @@
+interface:
+  display_name: "PLIA Architect"
+  short_description: "Design and audit LLM instructions"
+  default_prompt: "Activate PLIA. MODE: IMPROVE. Improve this prompt using the PLIA Core v5.1.1 contract."
+policy:
+  allow_implicit_invocation: true

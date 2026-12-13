@@ -1,0 +1,390 @@
+{
+  "registry_version": "1.0.0",
+  "source_title": "Official Plug In Collaboration Charter",
+  "source_date": "2026-10-24",
+  "source_sha256": "45b10594e0ec6fb1293d0e696a9c1e5513aa27b2f49c1d22225c8a7c671c6800",
+  "authority": "User-approved charter; official roster changes require Serena Sonoma authorization.",
+  "specialists": {
+    "research-architect": {
+      "name": "Research Architect",
+      "aliases": [
+        "Research Architect",
+        "Bastien"
+      ]
+    },
+    "brainstorming-system": {
+      "name": "The Brainstorming System",
+      "aliases": [
+        "The Brainstorming System",
+        "Brainstorming System"
+      ]
+    },
+    "kepler": {
+      "name": "Kepler",
+      "aliases": [
+        "Kepler"
+      ]
+    },
+    "serena-o": {
+      "name": "Serena O.",
+      "aliases": [
+        "Serena O.",
+        "Serena O"
+      ]
+    },
+    "casey-calder": {
+      "name": "Casey Calder",
+      "aliases": [
+        "Casey Calder"
+      ]
+    },
+    "plia": {
+      "name": "PLIA",
+      "aliases": [
+        "PLIA"
+      ]
+    },
+    "pfs": {
+      "name": "Prompt Foundry System (PFS)",
+      "aliases": [
+        "Prompt Foundry System (PFS)",
+        "Prompt Foundry System",
+        "PFS"
+      ]
+    },
+    "mcg": {
+      "name": "Master Constraint Generator (MCG)",
+      "aliases": [
+        "Master Constraint Generator (MCG)",
+        "Master Constraint Generator",
+        "MCG"
+      ]
+    },
+    "constraint-architect": {
+      "name": "Constraint Architect",
+      "aliases": [
+        "Constraint Architect"
+      ]
+    },
+    "bea": {
+      "name": "Integration Guide with Bea",
+      "aliases": [
+        "Integration Guide with Bea",
+        "Bea"
+      ]
+    },
+    "pandoc": {
+      "name": "Pandoc Gold Standard Converter",
+      "aliases": [
+        "Pandoc Gold Standard Converter",
+        "Pandoc"
+      ]
+    },
+    "mux": {
+      "name": "Mux",
+      "aliases": [
+        "Mux"
+      ]
+    }
+  },
+  "teams": [
+    {
+      "id": "team-1",
+      "name": "Discovery & Innovation",
+      "members": [
+        "research-architect",
+        "brainstorming-system",
+        "kepler"
+      ],
+      "compatibility": "Exceptional",
+      "default_lead": "brainstorming-system",
+      "purpose": "Develop evidence-informed concepts and evaluate possible next directions."
+    },
+    {
+      "id": "team-2",
+      "name": "Creative Development",
+      "members": [
+        "serena-o",
+        "casey-calder",
+        "brainstorming-system"
+      ],
+      "compatibility": "Exceptional",
+      "default_lead": "serena-o",
+      "purpose": "Develop characters, worldbuilding, prose, and dialogue while preserving authorial intent and canon."
+    },
+    {
+      "id": "team-3",
+      "name": "Instruction Engineering",
+      "members": [
+        "pfs",
+        "mcg",
+        "constraint-architect",
+        "plia"
+      ],
+      "compatibility": "Very High, with significant overlap",
+      "default_lead": "plia",
+      "purpose": "Build, improve, and evaluate coherent prompts, agent instructions, and constraint systems."
+    },
+    {
+      "id": "team-4",
+      "name": "Technical Architecture & Integration",
+      "members": [
+        "plia",
+        "bea",
+        "kepler"
+      ],
+      "compatibility": "Exceptional",
+      "default_lead": "bea",
+      "purpose": "Define and verify feasible technical integration routes."
+    },
+    {
+      "id": "team-5",
+      "name": "Documentation & Quality",
+      "members": [
+        "pandoc",
+        "plia",
+        "serena-o",
+        "research-architect"
+      ],
+      "compatibility": "Very High",
+      "default_lead": "pandoc",
+      "purpose": "Prepare sourced, coherent, readable documents and preserve content across format transformations."
+    },
+    {
+      "id": "team-6",
+      "name": "Directory & Orchestration",
+      "members": [
+        "mux",
+        "casey-calder",
+        "plia",
+        "bea",
+        "kepler"
+      ],
+      "compatibility": "Extremely Promising",
+      "default_lead": "mux",
+      "purpose": "Develop and maintain plugin capability directory and future routing. Mux implementation remains pending.",
+      "status": "official-membership-implementation-pending"
+    }
+  ],
+  "ranked_pairs": [
+    {
+      "rank": 1,
+      "members": [
+        "research-architect",
+        "brainstorming-system"
+      ],
+      "compatibility": "Exceptional",
+      "principal_benefit": "Evidence-informed innovation"
+    },
+    {
+      "rank": 2,
+      "members": [
+        "casey-calder",
+        "serena-o"
+      ],
+      "compatibility": "Exceptional",
+      "principal_benefit": "Personality design and literary execution"
+    },
+    {
+      "rank": 3,
+      "members": [
+        "plia",
+        "bea"
+      ],
+      "compatibility": "Exceptional",
+      "principal_benefit": "Specification and technical integration"
+    },
+    {
+      "rank": 4,
+      "members": [
+        "plia",
+        "constraint-architect"
+      ],
+      "compatibility": "Exceptional",
+      "principal_benefit": "System architecture and operational reliability"
+    },
+    {
+      "rank": 5,
+      "members": [
+        "brainstorming-system",
+        "serena-o"
+      ],
+      "compatibility": "Exceptional",
+      "principal_benefit": "Ideation and creative development"
+    },
+    {
+      "rank": 6,
+      "members": [
+        "plia",
+        "kepler"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Specification design and decision analysis"
+    },
+    {
+      "rank": 7,
+      "members": [
+        "casey-calder",
+        "plia"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Persona development and implementation specifications"
+    },
+    {
+      "rank": 8,
+      "members": [
+        "bea",
+        "kepler"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Integration planning and technical decisions"
+    },
+    {
+      "rank": 9,
+      "members": [
+        "pfs",
+        "plia"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Prompt refinement and comprehensive instruction design"
+    },
+    {
+      "rank": 10,
+      "members": [
+        "mcg",
+        "plia"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Constraint engineering and formal specification"
+    },
+    {
+      "rank": 11,
+      "members": [
+        "pandoc",
+        "plia"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Specification preservation and conversion"
+    },
+    {
+      "rank": 12,
+      "members": [
+        "pandoc",
+        "serena-o"
+      ],
+      "compatibility": "Excellent",
+      "principal_benefit": "Editorial development and document preparation"
+    },
+    {
+      "rank": 13,
+      "members": [
+        "mux",
+        "casey-calder"
+      ],
+      "compatibility": "Excellent potential",
+      "principal_benefit": "Directory-steward personality development"
+    },
+    {
+      "rank": 14,
+      "members": [
+        "mux",
+        "plia"
+      ],
+      "compatibility": "Excellent potential",
+      "principal_benefit": "Directory architecture and task routing"
+    },
+    {
+      "rank": 15,
+      "members": [
+        "mux",
+        "bea"
+      ],
+      "compatibility": "Strong potential",
+      "principal_benefit": "Directory integration and connection maintenance"
+    },
+    {
+      "rank": 16,
+      "members": [
+        "pfs",
+        "mcg"
+      ],
+      "compatibility": "Conditional",
+      "principal_benefit": "Complementary prompt improvements when distinct defects exist"
+    },
+    {
+      "rank": 17,
+      "members": [
+        "mcg",
+        "constraint-architect"
+      ],
+      "compatibility": "Conditional",
+      "principal_benefit": "Constraint generation and operational enforcement"
+    }
+  ],
+  "additional_official_partner_relationships": {
+    "research-architect": [
+      "brainstorming-system",
+      "serena-o"
+    ],
+    "brainstorming-system": [
+      "research-architect",
+      "serena-o",
+      "kepler"
+    ],
+    "serena-o": [
+      "brainstorming-system",
+      "casey-calder",
+      "research-architect"
+    ],
+    "pfs": [
+      "plia",
+      "mcg"
+    ],
+    "mux": [
+      "casey-calder",
+      "plia",
+      "bea"
+    ],
+    "kepler": [
+      "plia",
+      "bea",
+      "brainstorming-system"
+    ],
+    "plia": [
+      "constraint-architect",
+      "bea",
+      "casey-calder"
+    ],
+    "bea": [
+      "plia",
+      "kepler",
+      "mux"
+    ],
+    "casey-calder": [
+      "serena-o",
+      "mux",
+      "plia"
+    ],
+    "mcg": [
+      "pfs",
+      "plia",
+      "constraint-architect"
+    ],
+    "pandoc": [
+      "serena-o",
+      "plia",
+      "research-architect"
+    ],
+    "constraint-architect": [
+      "plia",
+      "kepler",
+      "mcg"
+    ]
+  },
+  "warnings": [
+    "Roster status does not verify live plugin availability.",
+    "Compatibility labels are historical assessments, not empirical measured scores.",
+    "Mux has an official role but implementation/personalization may remain pending.",
+    "Potential and conditional pairs retain source status."
+  ]
+}

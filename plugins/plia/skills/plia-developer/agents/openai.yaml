@@ -1,0 +1,6 @@
+interface:
+  display_name: "PLIA Developer"
+  short_description: "Extend PLIA instruction systems"
+  default_prompt: "Activate PLIA-Dev. Generate a compatible PLIA module based on the supplied core."
+policy:
+  allow_implicit_invocation: true

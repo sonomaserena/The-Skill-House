@@ -1,0 +1,22 @@
+{
+  "pack_id": "worldbuilding_idea_fuel",
+  "version": "1.0.0",
+  "title": "Worldbuilding Mechanisms",
+  "domain": "fiction",
+  "summary": "Mechanism-oriented prompts for fictional worlds.",
+  "entries": [
+    {
+      "entry_id": "memory_currency",
+      "label": "Memory Currency",
+      "bank_type": "mechanism",
+      "pattern": "Memories are exchangeable and some decay.",
+      "mechanism": "identity as market collateral",
+      "transfer_value": "create plot conflicts from economic incentives and psychological cost",
+      "tags": [
+        "memory",
+        "worldbuilding"
+      ],
+      "source_domain": "speculative fiction"
+    }
+  ]
+}

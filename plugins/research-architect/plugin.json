@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Unified scholarly research gateway providing authenticated access to OpenAlex, Crossref, and Europe PMC for academic discovery, citation verification, and scientific literature research.",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "capabilities": [],
+        "category": "Other",
+        "defaultPrompt": null,
+        "developerName": "App developer",
+        "displayName": "Research Architect",
+        "longDescription": "Unified scholarly research gateway providing authenticated access to OpenAlex, Crossref, and Europe PMC for academic discovery, citation verification, and scientific literature research.",
+        "shortDescription": "Unified scholarly research gateway providing authenticated access to OpenAlex, Crossref, and Europe PMC for academic discovery, citation verification, and scientific literature research."
+      }
+    }
+  },
+  "name": "dev-6adaa381e43c8191bf663cb386125386",
+  "version": "1.2.0"
+}

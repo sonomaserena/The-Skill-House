@@ -1,0 +1,35 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/kepler-icon.png",
+    "defaultPrompt": [
+      "Help me make a decision using Kepler. Here is the context:",
+      "Use Kepler to interpret the results of a test and update the decision.",
+      "Make a compact Kepler Ledger for this decision."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "Kepler",
+    "logo": "./assets/kepler-icon.png",
+    "longDescription": "Operational decision coaching: identify the constraint, formulate a testable hypothesis, select a feasible single test, and make the next decision with explicit uncertainty and stopping rules. Based on the Kepler v1.2.0 operating specification.",
+    "shortDescription": "Decide. Test. Act."
+  },
+  "name": "kepler",
+  "version": "1.2.1",
+  "description": "Kepler transforms uncertain decisions into concise, testable decision models, with explicit hypotheses, observable tests, outcome rules, and one next action.",
+  "author": {
+    "name": "Serena Sonoma",
+    "email": "sonomaserena@gmail.com"
+  },
+  "keywords": [
+    "decision coaching",
+    "hypothesis testing",
+    "systems thinking",
+    "uncertainty",
+    "decision rules",
+    "risk containment"
+  ],
+  "skills": "./skills"
+}

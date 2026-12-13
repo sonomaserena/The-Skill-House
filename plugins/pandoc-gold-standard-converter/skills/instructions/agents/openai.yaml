@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Convert this Markdown into canonical, DOCX-ready Pandoc Markdown.
+  display_name: Pandoc Gold Standard Converter
+  short_description: The semantic conversion layer for canonical Pandoc Markdown.
+    Con
+

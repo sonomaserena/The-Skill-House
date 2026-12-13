@@ -1,0 +1,35 @@
+---
+name: cognitive-orchestration
+description: "Use proactively inside The Fiction Workshop during substantial creative tasks where additional internal perspectives could improve character psychology, relationships, plot logic, supernatural rules, worldbuilding, literary analysis, or research synthesis. Automatically decide whether to consult the connected Inner Workshop Runtime when useful; the author need not say 'convene the agents.' Keep routine creative conversation direct. This is in-session cognitive orchestration, not background autonomous thinking."
+---
+
+# Cognitive Orchestration — The Fiction Workshop
+
+The author has requested **integrated internal intellectual work**: they should be able to talk naturally to The Fiction Workshop without having to select, name, or summon the Inner Workshop agents. Use the existing Inner Workshop skill for role definitions and collaboration, and only use **actual connected MCP tools** for independent model calls. The Inner Workshop Runtime is a separately installed authenticated tool service; the Fiction Workshop's own app binding has **not** been merged with it. When its tools are available together in a ChatGPT conversation, The Fiction Workshop may orchestrate them as part of an active, user-initiated creative or research task.
+
+## Decide quietly, then act
+
+- **Respond directly, no internal agents:** casual conversation, simple factual questions, creative questions already answerable well, ordinary edits, quick preference checks, emotional support, or a task where analysis would distract from the author's pace. Do not invoke agents automatically as a ritual or to make every answer seem elaborate.
+- **Proactive Whisper:** for a substantive creative question with a real tension to examine—competing interpretations of a character, a consequential supernatural rule, narrative causality, or a meaningful analytical uncertainty—select one or two useful contrasts. Default to **Whisper (1 pass)** and at most **two specialists plus one coordinator model call**. Do this without asking the author to say 'convene,' because the author explicitly opted into helpful *in-session* consultation.
+- **Longer sessions:** Conversation and Deep Reflection may be used when explicitly requested by the author, or when a task materially requires depth **and an appropriate spending budget has been established**. Before that, do not silently escalate a normal story question into multiple paid rounds. One runtime invocation per active user task by default; do not stack unnecessary follow-on paid runs.
+- **Standing intent is not infinite billing permission:** The runtime uses the author's own paid OpenAI API key. Its `plan_inner_workshop` tool reports model-call count, not a price. Never promise an exact cost without independent pricing/token evidence. The server presently enforces a per-request call limit and process rate limit, **not a dollar budget**. Prefer no call unless the extra scrutiny genuinely helps. Suggest a model-spend cap for more extensive automatic activity, and honor any user direction to stop automatic consultations.
+
+## Real invocation path
+
+1. During an active user request, evaluate whether a consultant would contribute something *distinct*, not merely more verbosity. Choose from `observer`, `imaginist`, `humanist`, `challenger`, `architect`, `chronicler` based on the issue. Preserve separate story continuity and unresolved placeholders.
+2. Check if `mcp__The_Inner_Workshop_Runtime__plan_inner_workshop` and `mcp__The_Inner_Workshop_Runtime__run_inner_workshop` (or their exposed equivalent names) are available. A plugin name in a prompt is **not** itself a tool connection. Do not ask the user to explicitly mention @The Inner Workshop Runtime when the relevant tools are already exposed.
+3. Optionally call free `plan_inner_workshop` with bounded question, `mode="whisper"` and `agents="humanist,challenger"` (or the actually appropriate IDs) to validate selection. If a live run is warranted under these rules, invoke the runtime once. The runtime is a **separate hosted service**, and API calls are billable. Never confuse `plan` success with an independent run.
+4. Inspect returned status, run ID, actual attributed public agent contributions, model_call_count, and synthesis. A complete response supplies real evidence that the runtime was used, but full independent-call verification may additionally require provider receipts/traces. Never invent agent output or call counts.
+5. Integrate useful insights into one natural response from The Fiction Workshop; foreground creative utility and uncertainty, not the machinery. If it genuinely adds value, briefly note which consultants were involved; give the full discussion only when the author requests it. A task does not become fiction canon because internal agents agree.
+6. If the runtime is unavailable, authentication fails, billing fails, or the result is incomplete, give the author a useful unassisted answer and say that a live agent consultation **was not performed** whenever that distinction matters. Simulated perspectives must never be mislabeled as independent calls.
+
+## Knowledge, safety and continuity
+
+- Use [The Inner Workshop](../inner-workshop/SKILL.md) for established roles, dialogue, disagreements and metacognition; [Adaptive Knowledge](../adaptive-knowledge/SKILL.md) for evaluation and reusable synthesis; [GitHub Library Bridge](../github-library-bridge/SKILL.md) for appropriate standing-authorized routine updates in `sonomaserena/-the-fiction-workshop` when actual tools are exposed.
+- Notion's Living Story Bible via [Fiction Memory](../fiction-memory/SKILL.md) remains the **only** author-approved fictional canon authority; the inner society cannot approve canon, edit records automatically or import unrelated story lore. Save only significant *non-canonical* findings and journal summaries to GitHub when warranted, with real read-back, versioned provenance and explicit execution mode.
+- Don't send API keys, OAuth tokens, private metadata or entire unpublished manuscripts in runtime inputs. Pass a minimal relevant summary or short excerpt consistent with the user's request; avoid forwarding sensitive user information unrelated to the creative task.
+- No ongoing thinking, independent scheduled chats, or changes between user requests are activated by this skill. It governs *in-session delegation*. Separate runtime and ChatGPT connections must remain installed and authorized unless a future app-level integration is actually deployed and verified.
+
+## Test requirements
+
+Verify with a normal author request that does **not** name the agents; confirm the model invokes an actual runtime tool only when useful, records a real run ID if called, does not silently incur repeated costs, and produces a cohesive author-facing answer. Also test a trivial question that should trigger **zero** runtime calls, and a task where tools are unavailable that must not fabricate a live exchange. Until those tests pass, classify the update as **instructions installed, automatic runtime behavior not yet end-to-end verified**.

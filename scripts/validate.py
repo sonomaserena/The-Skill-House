@@ -122,69 +122,104 @@ def check_relative_links(md_path: Path, base: Path, report: Report, label: str,
                 f"{label}: link '{target}' leaves its package")
 
 
-def check_skill(entry: dict, report: Report) -> None:
+def check_pins(entry: dict, directory: Path, report: Report) -> None:
     ident = entry["id"]
-    strict = entry["status"] in STRICT_STATUSES
-    flag = report.error if strict else report.advise
-    directory = ROOT / entry["path"]
-    if not directory.is_dir():
-        report.error(f"{ident}: path {entry['path']} does not exist")
-        return
-    skill_md = directory / "SKILL.md"
-    if not skill_md.is_file():
-        report.error(f"{ident}: SKILL.md missing")
-        return
-
     files = package_files(directory)
     for rel, path in files.items():
         if path.is_symlink():
             report.error(f"{ident}: symlink not allowed ({rel})")
-
     pinned = entry.get("files")
     actual = {rel: sha256(p) for rel, p in files.items() if not p.is_symlink()}
     if not isinstance(pinned, dict):
         report.error(f"{ident}: no pinned file hashes; run scripts/pin.py {ident}")
-    else:
-        for rel in sorted(set(pinned) - set(actual)):
-            report.error(f"{ident}: pinned file missing: {rel}")
-        for rel in sorted(set(actual) - set(pinned)):
-            report.error(f"{ident}: unpinned file present: {rel}")
-        for rel in sorted(set(actual) & set(pinned)):
-            if actual[rel] != pinned[rel]:
-                report.error(f"{ident}: {rel} changed since it was pinned; "
-                             f"record the change, then run scripts/pin.py {ident}")
+        return
+    for rel in sorted(set(pinned) - set(actual)):
+        report.error(f"{ident}: pinned file missing: {rel}")
+    for rel in sorted(set(actual) - set(pinned)):
+        report.error(f"{ident}: unpinned file present: {rel}")
+    for rel in sorted(set(actual) & set(pinned)):
+        if actual[rel] != pinned[rel]:
+            report.error(f"{ident}: {rel} changed since it was pinned; "
+                         f"record the change, then run scripts/pin.py {ident}")
 
+
+def check_skill_md(label: str, directory: Path, base: Path, report: Report,
+                   strict: bool) -> None:
+    """Agent Skills rules for one skill folder; links may not leave `base`."""
+    flag = report.error if strict else report.advise
+    skill_md = directory / "SKILL.md"
+    if not skill_md.is_file():
+        report.error(f"{label}: SKILL.md missing")
+        return
     text = skill_md.read_text(encoding="utf-8", errors="replace")
     meta, problem = parse_frontmatter(text)
     if meta is None:
-        report.error(f"{ident}: {problem}")
+        report.error(f"{label}: {problem}")
         return
     name, desc = meta.get("name"), meta.get("description")
     if not isinstance(name, str) or not name.strip():
-        report.error(f"{ident}: frontmatter name is missing")
+        report.error(f"{label}: frontmatter name is missing")
     else:
         if name != directory.name:
-            report.error(f"{ident}: name '{name}' does not match folder '{directory.name}'")
+            report.error(f"{label}: name '{name}' does not match folder '{directory.name}'")
         if len(name) > NAME_MAX or not NAME_RE.match(name):
-            report.error(f"{ident}: name '{name}' breaks the Agent Skills naming rule")
+            report.error(f"{label}: name '{name}' breaks the Agent Skills naming rule")
     if not isinstance(desc, str) or not desc.strip():
-        report.error(f"{ident}: frontmatter description is missing")
+        report.error(f"{label}: frontmatter description is missing")
     elif len(desc) > DESC_MAX:
-        report.error(f"{ident}: description is {len(desc)} characters (max {DESC_MAX})")
+        report.error(f"{label}: description is {len(desc)} characters (max {DESC_MAX})")
     compat = meta.get("compatibility")
     if compat is not None and (not isinstance(compat, str) or not 0 < len(compat) <= COMPAT_MAX):
-        report.error(f"{ident}: compatibility must be 1-{COMPAT_MAX} characters")
+        report.error(f"{label}: compatibility must be 1-{COMPAT_MAX} characters")
     md_meta = meta.get("metadata")
     if md_meta is not None and not (isinstance(md_meta, dict) and all(
             isinstance(k, str) and isinstance(v, str) for k, v in md_meta.items())):
-        report.error(f"{ident}: metadata must map strings to strings")
+        report.error(f"{label}: metadata must map strings to strings")
 
     lines = text.count("\n") + 1
     if lines > SKILL_LINES_ADVISORY:
-        flag(f"{ident}: SKILL.md is {lines} lines (spec recommends under "
+        flag(f"{label}: SKILL.md is {lines} lines (spec recommends under "
              f"{SKILL_LINES_ADVISORY}; move detail into references/)")
-    for md in [p for r, p in files.items() if r.endswith(".md")]:
-        check_relative_links(md, directory, report, ident, as_error=strict)
+    for md in sorted(directory.rglob("*.md")):
+        check_relative_links(md, base, report, label, as_error=strict)
+
+
+def check_skill(entry: dict, report: Report) -> None:
+    directory = ROOT / entry["path"]
+    if not directory.is_dir():
+        report.error(f"{entry['id']}: path {entry['path']} does not exist")
+        return
+    check_pins(entry, directory, report)
+    check_skill_md(entry["id"], directory, directory, report,
+                   entry["status"] in STRICT_STATUSES)
+
+
+PLUGIN_MANIFESTS = ("plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json")
+
+
+def check_plugin(entry: dict, report: Report) -> None:
+    ident = entry["id"]
+    directory = ROOT / entry["path"]
+    if not directory.is_dir():
+        report.error(f"{ident}: path {entry['path']} does not exist")
+        return
+    check_pins(entry, directory, report)
+    manifests = [directory / m for m in PLUGIN_MANIFESTS if (directory / m).is_file()]
+    if not manifests:
+        report.error(f"{ident}: no plugin manifest ({', '.join(PLUGIN_MANIFESTS)})")
+    for manifest in manifests:
+        try:
+            json.loads(manifest.read_text(encoding="utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            report.error(f"{ident}: {manifest.relative_to(directory)} is not valid JSON")
+    skills_dir = directory / "skills"
+    found = sorted(d.name for d in skills_dir.iterdir() if d.is_dir()) if skills_dir.is_dir() else []
+    if sorted(entry.get("contains", [])) != found:
+        report.error(f"{ident}: 'contains' lists {sorted(entry.get('contains', []))} "
+                     f"but skills/ holds {found}")
+    strict = entry["status"] in STRICT_STATUSES
+    for name in found:
+        check_skill_md(f"{ident}/{name}", skills_dir / name, directory, report, strict)
 
 
 def check_inventory(report: Report) -> dict:
@@ -207,15 +242,23 @@ def check_inventory(report: Report) -> dict:
         for dep in entry.get("depends_on", []):
             if dep not in known:
                 report.error(f"{entry['id']}: depends on unknown id {dep}")
-        if entry.get("path"):
-            held_paths.add(entry["path"])
-            check_skill(entry, report)
+        path = entry.get("path")
+        if path:
+            held_paths.add(path)
+            if path.startswith("plugins/") != (entry["kind"] == "plugin"):
+                report.error(f"{entry['id']}: kind {entry['kind']} does not belong in {path}")
+            elif entry["kind"] == "plugin":
+                check_plugin(entry, report)
+            else:
+                check_skill(entry, report)
         elif entry["status"] not in {"discovered", "deprecated"}:
-            report.error(f"{entry['id']}: status {entry['status']} needs files in skills/")
+            report.error(f"{entry['id']}: status {entry['status']} needs held files")
 
-    for directory in sorted((ROOT / "skills").iterdir()):
-        if directory.is_dir() and f"skills/{directory.name}" not in held_paths:
-            report.error(f"skills/{directory.name} has no registry entry")
+    for top in ("skills", "plugins"):
+        folder = ROOT / top
+        for directory in sorted(folder.iterdir()) if folder.is_dir() else []:
+            if directory.is_dir() and f"{top}/{directory.name}" not in held_paths:
+                report.error(f"{top}/{directory.name} has no registry entry")
 
     return data
 

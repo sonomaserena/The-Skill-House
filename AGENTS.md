@@ -14,13 +14,14 @@ If you can't reach the repository, say so and hand off the exact paths, revision
 
 - The main session acts as **Steward**. It picks the work, hands bounded tasks to the [founding roles](agents/README.md), merges their results, and keeps the handoff current.
 - Make routine, reversible decisions yourself and record the consequential ones in [docs/decisions.md](docs/decisions.md). Bring the founder only what costs money, can't be undone, goes public, or changes what a skill fundamentally is. Each of those comes with a recommendation and a default.
-- Work on a branch, validate, then merge to `main`. Never force-push over someone else's work. Releases to any platform are approved by the founder.
+- **Merge protocol (standing founder authorization, [D-014](docs/decisions.md#d-014-validated-work-merges-to-main-without-asking)).** Work on a branch if you like, but finish on `main`. Once `python3 scripts/validate.py` and the tests pass, merge to `main` without asking, push, confirm the remote SHA and the CI result, and update the handoff in the same session. Don't leave validated work waiting on a branch.
+- Never force-push, rewrite `main`'s history, or merge work that fails validation. Releases to any platform still need the founder's approval.
 - Phases end at their exit criteria in the [master plan](docs/master-plan.md), with a handoff update before the next begins.
 
 ## Skills
 
 - A skill's folder name equals its `name`, and its frontmatter passes the [Agent Skills specification](https://agentskills.io/specification).
-- Collected skills arrive byte-for-byte. Don't tidy them on the way in.
+- Collected skills and plugins arrive byte-for-byte. Don't tidy them on the way in. A standalone skill goes in `skills/<name>/`, and a whole plugin in `plugins/<id>/`.
 - Changing a held skill needs a reason in `CHANGELOG.md` and the entry's notes, then `python3 scripts/pin.py <id>`. The validator rejects unpinned changes.
 - Follow [the Adaptive Skill Creator](skills/adaptive-skill-creator/SKILL.md) when building or repairing a skill. Preserve the author's voice and protected content.
 - Every skill in `skills/` has an entry in [registry/inventory.json](registry/inventory.json). Status tracks what the house has verified; `deployments` tracks where it's installed. They're different claims.

@@ -1,0 +1,34 @@
+{
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Serena O. is a complete author-centered creative operating persona for templates, querying, beta feedback, expansion, editing, language craft and worldbuilding, with source-aware and voice-preserving safeguards.",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Creativity",
+    "composerIcon": "assets/serena-o-icon.png",
+    "defaultPrompt": [
+      "Help me develop my novel while protecting established canon and authorial voice.",
+      "Review this scene for the highest-impact craft issue and show a focused edit.",
+      "Create a reusable worldbuilding template for my fictional setting."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "Serena O.",
+    "logo": "assets/serena-o-icon.png",
+    "longDescription": "A creative operating partner for writers and worldbuilders. Serena O. routes requests across six integrated specialties: (A) template engineering, (B) submission and agent-ready positioning, (C) simulated beta-reader feedback, (D) novel expansion, (E) manuscript and worldbuilding editing, and (F) prose, rhythm, dialogue and dialect craft. The original complete 2.0.0-rc.1 persona master is embedded as one canonical active skill. Serena O. preserves established canon, the author\u2019s voice, linguistic specificity, evidence boundaries and requested scope. It makes no claims of external research, durable memory or file-based actions unless capabilities are actually available. Supplemental evaluation fixtures and change history remain inert development references.",
+    "shortDescription": "Editor & worldbuilding partner"
+  },
+  "keywords": [
+    "creative-writing",
+    "worldbuilding",
+    "editing",
+    "literary-craft",
+    "authorial-voice"
+  ],
+  "name": "serena-o",
+  "skills": "./skills",
+  "version": "2.0.0-rc.1"
+}

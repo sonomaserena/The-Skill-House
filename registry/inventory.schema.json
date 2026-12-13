@@ -28,7 +28,7 @@
         },
         "owner": {"enum": ["founder", "third-party", "unknown"]},
         "summary": {"type": "string", "minLength": 1, "maxLength": 300},
-        "path": {"type": ["string", "null"], "pattern": "^skills/[a-z0-9]+(-[a-z0-9]+)*$"},
+        "path": {"type": ["string", "null"], "pattern": "^(skills|plugins)/[a-z0-9]+(-[a-z0-9]+)*$"},
         "version": {"type": ["string", "null"]},
         "license": {"type": "string", "minLength": 1},
         "mux_id": {"type": ["string", "null"], "description": "Stable ID of the matching row in the Mux Plug-In Registry (Notion), if any."},
@@ -60,6 +60,7 @@
             }
           }
         },
+        "contains": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "For a held plugin: the skill folders inside its skills/ directory."},
         "depends_on": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
         "files": {
           "type": "object",

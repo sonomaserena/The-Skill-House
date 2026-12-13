@@ -49,3 +49,15 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 ## D-012: Research register corrections
 
 **2026-12-13.** The plan's `repomix/repomix` does not resolve; the project is `yamadashy/repomix`. All 32 candidates are pinned to the default-branch commit found on 2026-12-13, with the license as read from the root license file. `anthropics/skills` and `openai/skills` have no root license file, so their contents must be checked skill by skill before any reuse.
+
+## D-013: Whole plugins are held intact in `plugins/`
+
+**2026-12-13.** Most of the founder's ChatGPT-side plug-ins are multi-skill packages with files at the plugin level: manifests, app links, assets, development notes, tests, shared references and knowledge packs. Splitting them into `skills/` would break byte-for-byte custody. It would also collide on names, since two of them each contain a skill called `instructions`. Each plugin is therefore held whole in `plugins/<id>/`, with a registry entry of kind `plugin` whose `contains` lists its skill folders. The validator pins every file, parses the manifests, and applies the Agent Skills rules to each skill inside. A skill can be promoted into `skills/` as a canonical package later, once it has been assessed and the plugin is treated as a distribution of it.
+
+## D-014: Validated work merges to `main` without asking
+
+**2026-12-13. Founder instruction.** The founder pre-authorized merging to `main` and asked that this be standing protocol. Any contributor or agent whose work passes `scripts/validate.py` and the tests merges it to `main`, pushes, confirms the remote SHA and the CI result, and updates the handoff, all in the same session. Branches are for work in progress, not for waiting on approval. This doesn't cover force-pushing, rewriting `main`'s history, or releasing to a platform, which still needs the founder. The protocol lives in [AGENTS.md](../AGENTS.md#how-work-moves).
+
+## D-015: Editions of the same plug-in are separate entries
+
+**2026-12-13.** When the house holds two different sets of files for one plug-in, such as the Claude and ChatGPT editions of the Brainstorming System, each gets its own entry, linked through the shared `mux_id` and cross-referenced in `notes`. One entry describing two different file sets couldn't pin either.

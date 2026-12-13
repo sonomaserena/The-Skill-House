@@ -1,0 +1,6 @@
+interface:
+  display_name: Kepler Decision Spine
+  short_description: Evidence-aware decisions and one feasible test
+  default_prompt: "Help me decide using Kepler: map the decision, design one feasible test, and set a decision rule."
+policy:
+  allow_implicit_invocation: true

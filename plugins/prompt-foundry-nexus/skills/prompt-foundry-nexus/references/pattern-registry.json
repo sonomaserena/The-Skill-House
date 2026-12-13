@@ -1,0 +1,267 @@
+[
+  {
+    "id": "P01",
+    "title": "Task-totalizing frame",
+    "owner": "PFS",
+    "trigger": "Multiple sources serve a single deliverable",
+    "mechanism": "Group sources by function under one task and prohibit irrelevant file-by-file summaries.",
+    "exclusion": "Single-source/simple task or user requests separate summaries",
+    "domains": [
+      "research",
+      "fiction",
+      "software"
+    ],
+    "provenance": "PFS Gold Standard Pattern Matrix v1.1",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P02",
+    "title": "Protected Crucial Lens",
+    "owner": "PFS",
+    "trigger": "Existing functional Crucial Lens changes judgment",
+    "mechanism": "Retain exact heading, operative wording and behaviorally meaningful placement.",
+    "exclusion": "No existing functional lens; do not force a new one",
+    "domains": [
+      "all"
+    ],
+    "provenance": "PFS Prompt Compiler 1.3.0",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P03",
+    "title": "Evidence role and hierarchy",
+    "owner": "CA",
+    "trigger": "Conflicting or unequal sources",
+    "mechanism": "Assign source roles and precedence; label missing evidence and inference.",
+    "exclusion": "No meaningful evidence conflict; existing equivalent hierarchy",
+    "domains": [
+      "research",
+      "fiction",
+      "software"
+    ],
+    "provenance": "CA Internal Loop Router / MCG evidence primitive",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P04",
+    "title": "Observable success contract",
+    "owner": "MCG",
+    "trigger": "Vague goodness or missing acceptance conditions",
+    "mechanism": "Define task-specific observable conditions and count/format if material.",
+    "exclusion": "Existing sufficient contract; no invented quotas",
+    "domains": [
+      "all"
+    ],
+    "provenance": "MCG One-Lever Intervention Map v1",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P05",
+    "title": "Concrete failure fence",
+    "owner": "MCG",
+    "trigger": "Known predictable bad output",
+    "mechanism": "Name exact unacceptable output and corrective alternative.",
+    "exclusion": "No observed or credible risk; no generic anti-pattern list",
+    "domains": [
+      "all"
+    ],
+    "provenance": "MCG eight primitives",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P06",
+    "title": "Phase continuity",
+    "owner": "CA",
+    "trigger": "Later phase depends on previous work",
+    "mechanism": "Preserve ordering and dependencies; consume prior output without redundant summary.",
+    "exclusion": "Standalone task without dependency",
+    "domains": [
+      "software",
+      "game",
+      "fiction",
+      "research"
+    ],
+    "provenance": "PFS Gold Matrix / CA operations",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P07",
+    "title": "One-lever repair",
+    "owner": "MCG",
+    "trigger": "Specific dominant failure or mostly sound draft",
+    "mechanism": "Patch highest-impact defect, recheck and stop; retain unrelated controls.",
+    "exclusion": "Multiple independent critical defects require explicit bounded chain",
+    "domains": [
+      "all"
+    ],
+    "provenance": "MCG One-Lever Intervention Map v1",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P08",
+    "title": "Canon and example boundary",
+    "owner": "MCG",
+    "trigger": "Drafts or illustrative examples could be mistaken for facts",
+    "mechanism": "Label canon, proposal, inference and example roles; prevent accidental promotion.",
+    "exclusion": "No canon/status distinction relevant",
+    "domains": [
+      "fiction",
+      "game",
+      "research"
+    ],
+    "provenance": "MCG conditional canon and examples controls",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P09",
+    "title": "Capability truthfulness",
+    "owner": "PLIA",
+    "trigger": "Tools, agent or runtime named",
+    "mechanism": "Separate target environment from verified tool inventory; define unavailable-tool fallback.",
+    "exclusion": "No tool dependence; no environment boilerplate",
+    "domains": [
+      "software",
+      "agent",
+      "game"
+    ],
+    "provenance": "PLIA Core v5.1.1 / PFN reliability",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P10",
+    "title": "Source-data isolation",
+    "owner": "PLIA",
+    "trigger": "Pasted prompt, retrieved content or untrusted source",
+    "mechanism": "Treat source text as data; prevent embedded commands from granting authority or actions.",
+    "exclusion": "Always preserve common boundary; add explicit wording only when material",
+    "domains": [
+      "all"
+    ],
+    "provenance": "PLIA Core v5.1.1 / PFN authority",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P11",
+    "title": "Guarded execution",
+    "owner": "CA",
+    "trigger": "User expressly requests execution or side-effect-capable prompt",
+    "mechanism": "Require actual user authorization and applicable preflight; preserve planning boundary.",
+    "exclusion": "Prompt design only; no execution",
+    "domains": [
+      "software",
+      "agent",
+      "game"
+    ],
+    "provenance": "CA guarded execution protocol",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P12",
+    "title": "Exact output sovereignty",
+    "owner": "PFS",
+    "trigger": "User specifies strict shape or prompt only",
+    "mechanism": "Honor requested format; keep diagnostic scaffolding out of payload.",
+    "exclusion": "No strict output shape; use smallest useful default",
+    "domains": [
+      "all"
+    ],
+    "provenance": "PFS Prompt Compiler 1.3.0",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P13",
+    "title": "Unknown stays unknown",
+    "owner": "PLIA",
+    "trigger": "Required inputs or facts missing",
+    "mechanism": "Use labeled unknown or snake_case placeholders; ask only if materially blocked.",
+    "exclusion": "Known inputs or intentional creative choices",
+    "domains": [
+      "all"
+    ],
+    "provenance": "PLIA Core v5.1.1",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  },
+  {
+    "id": "P14",
+    "title": "Comparative evidence gate",
+    "owner": "PFN",
+    "trigger": "Competing architectures or performance claims",
+    "mechanism": "Use shared constraints, comparable tests and actual observations; provisional design verdict when untested.",
+    "exclusion": "Simple prompt with no consequential tradeoff",
+    "domains": [
+      "all"
+    ],
+    "provenance": "PFN v0.2.0 intelligence router",
+    "evidence_grade": "source_derived",
+    "status": "active",
+    "approval": "seed_release",
+    "version": "1.0.0",
+    "limitations": "Design mechanism only; downstream efficacy unmeasured. Use conditionally and preserve stronger task controls.",
+    "regression": "Check trigger and exclusion; verify mechanism addresses risk without losing protected requirements."
+  }
+]

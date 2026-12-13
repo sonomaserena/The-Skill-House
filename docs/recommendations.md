@@ -2,6 +2,8 @@
 
 *Review of the Skill House Master Plan v1.1, with the URESE specification, the Adaptive Skill Creator and The Inner Workshop. December 13, 2026.*
 
+> **Since this review:** the founder supplied fifteen of the plug-in archives the same day, and they are now collected. The [gap report](../registry/gap-report.md) carries the findings from that collection, and the [handoff](HANDOFF.md) has the current state.
+
 ## What I looked at
 
 Four things arrived with the assignment: the [master plan](master-plan.md), the [URESE specification](sources/URESE_Reverse_Engineering_Plugin_Specification.pdf), the Adaptive Skill Creator package, and a zip labeled The Inner Workshop Runtime. The zip held only a pointer to a Codex app, so I read the real Inner Workshop in The Fiction Workshop repository instead.

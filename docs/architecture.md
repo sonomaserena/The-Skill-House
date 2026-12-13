@@ -7,8 +7,10 @@ The repository is the house. Skills live in one place, the registry says what ea
 | Path | Holds |
 | --- | --- |
 | `skills/<id>/` | Skill packages in the [Agent Skills](https://agentskills.io/specification) format: `SKILL.md` plus optional `references/`, `scripts/`, `assets/`. One canonical copy each. |
+| `plugins/<id>/` | Whole plugin packages held exactly as supplied: manifests, assets, shared references and their skills ([D-013](decisions.md#d-013-whole-plugins-are-held-intact-in-plugins)). |
 | `registry/inventory.json` | Every skill, plugin and agent system the house knows about, held or not, with source, deployments, status and pinned file hashes. |
-| `registry/manifests/` | Plugin wrapper files collected alongside their skills, kept for reference. |
+| `registry/manifests/` | Manifests of the single-skill Claude plugins whose skills live in `skills/`. |
+| `registry/gap-report.md` | What's missing, conflicting or duplicated in the collection. |
 | `workshop/` | The research register, capability dossiers and candidate proposals. |
 | `evaluations/` | Plans, inputs, outputs, evidence records and reports, one folder per run. |
 | `agents/` | Portable role specifications for the four founding roles. |
@@ -39,6 +41,6 @@ A skill can be installed and in daily use while still `collected`. Where it runs
 
 ## Checks
 
-`scripts/validate.py` runs locally and in CI. It checks that the required files exist, that the registry and research register match their schemas, that every held package matches its pinned hashes, has valid Agent Skills frontmatter and no symlinks or broken links, that every folder in `skills/` has a registry entry, that the generated agents match their sources, that evaluation records pass the Adaptive Skill Creator's checker, and that nothing looks like a credential.
+`scripts/validate.py` runs locally and in CI. It checks that the required files exist, that the registry and research register match their schemas, that every held package matches its pinned hashes and has no symlinks, that every skill, standalone or inside a plugin, has valid Agent Skills frontmatter and no broken links, that every plugin's manifests parse and its `contains` list matches its skills, that every folder in `skills/` and `plugins/` has a registry entry, that the generated agents match their sources, that evaluation records pass the Adaptive Skill Creator's checker, and that nothing looks like a credential.
 
 Problems in a `collected` skill that the house hasn't yet assessed, such as an overlong `SKILL.md`, show as advisories. The same problems are errors once a skill is `approved` or `released`.

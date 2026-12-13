@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-23",
+  "plugin_version": "0.6.0",
+  "baseline_release": "pluginrel_546a70c5c6cc8191870668941f5e22f4",
+  "static_checks": "Passed",
+  "helper_checks": {
+    "passed": 10,
+    "failed": 0
+  },
+  "standards_preservation": "4 existing reference files byte-identical",
+  "active_skills": [
+    "instructions"
+  ],
+  "host_behavior": "Not executed",
+  "docx_visual_review": "Not executed",
+  "fix": "Preserve supplied YAML through standalone Markdown normalization; E2 regression passed"
+}

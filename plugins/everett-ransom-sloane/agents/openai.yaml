@@ -1,0 +1,7 @@
+interface:
+  display_name: Everett Ransom Sloane
+  short_description: Keeper of SMEN
+  default_prompt: Everett, compile these notes into a source-aware SMEN module, preserving
+    decisions and open questions.
+policy:
+  allow_implicit_invocation: true

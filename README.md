@@ -12,9 +12,9 @@ The Skill House is the private home for the founder's AI skills: the place they'
 - [docs/architecture.md](docs/architecture.md): the layout and the skill lifecycle.
 - [registry/inventory.json](registry/inventory.json): everything the house knows about.
 
-## The four rooms
+## The rooms
 
-- **[skills/](skills/)** holds the skills themselves, in the open [Agent Skills](https://agentskills.io/specification) format.
+- **[skills/](skills/)** and **[plugins/](plugins/)** hold the skills themselves, in the open [Agent Skills](https://agentskills.io/specification) format: standalone skills in one, whole plugins in the other.
 - **[registry/](registry/)** is the record of what exists, where it came from, and how far it has been tested.
 - **[workshop/](workshop/README.md)** is where sources get taken apart and new skills get proposed.
 - **[evaluations/](evaluations/README.md)** is the Laboratory, where a skill has to beat a baseline before anyone calls it good.
@@ -31,4 +31,4 @@ CI runs the same checks on every push and pull request.
 
 ## Status
 
-Phase 1 (Foundation) is complete. Phase 2 (Collection) is under way: eleven owned skills are collected and pinned, and fifteen more are inventoried and waiting for their files. See the handoff for details.
+Phase 1 (Foundation) is complete. Phase 2 (Collection) is nearly complete: 26 packages holding 37 skills are collected, pinned and reconciled with their sources. Five plug-ins known from Mux are still missing. See the [gap report](registry/gap-report.md) and the [handoff](docs/HANDOFF.md).

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dev-c7b5901085ac819191b49892fed12525",
+  "version": "1.5.0",
+  "description": "A creative partner with a source-grounded public-domain reading library.",
+  "author": {
+    "name": "App developer"
+  },
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "capabilities": [],
+        "category": "Other",
+        "defaultPrompt": null,
+        "developerName": "App developer",
+        "displayName": "The Fiction Workshop",
+        "longDescription": "A creative partner with a source-grounded public-domain reading library.",
+        "shortDescription": "A creative partner with a source-grounded public-domain reading library.",
+        "websiteURL": "https://the-fiction-workshop.fasthake132.chatgpt.site"
+      }
+    }
+  }
+}

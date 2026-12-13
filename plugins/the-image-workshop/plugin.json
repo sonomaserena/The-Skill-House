@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Analyze visual references, extract reusable prompts, develop concepts, generate images and direct precise revisions.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Creativity",
+        "composerIcon": "./assets/image-workshop-icon.png",
+        "defaultPrompt": [
+          "Develop an image concept from my brief. Wait before rendering.",
+          "Generate the image from the approved concept.",
+          "Revise this image using my correction notes."
+        ],
+        "developerName": "Serena Sonoma",
+        "displayName": "The Image Workshop",
+        "logo": "./assets/image-workshop-icon.png",
+        "longDescription": "Analyze visual references, extract reusable prompts, develop concepts, generate images and direct precise revisions.",
+        "shortDescription": "Art direction for ChatGPT"
+      }
+    }
+  },
+  "name": "the-image-workshop",
+  "version": "0.3.0"
+}

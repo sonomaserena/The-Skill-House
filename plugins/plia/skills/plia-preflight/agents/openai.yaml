@@ -1,0 +1,6 @@
+interface:
+  display_name: "PLIA Preflight"
+  short_description: "Turn messy ideas into PLIA prompts"
+  default_prompt: "Run PLIA Preflight and write one copy-paste-ready PLIA prompt from my idea."
+policy:
+  allow_implicit_invocation: true

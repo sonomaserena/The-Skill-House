@@ -1,0 +1,19 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Creative knowledge packs and approved Notion idea saving.",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "The Brainstorming System",
+    "longDescription": "Creative knowledge packs and approved Notion idea saving.",
+    "shortDescription": "Creative knowledge packs and approved Notion idea saving."
+  },
+  "name": "dev-6adc2ea22948819192308f70c99d1502",
+  "skills": "./skills",
+  "version": "1.0.1"
+}

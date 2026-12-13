@@ -1,0 +1,52 @@
+{
+  "pack_id": "social_app_creative_fuel",
+  "version": "1.0.0",
+  "title": "Social App Creative Fuel",
+  "domain": "social innovation",
+  "summary": "Curated inspiration and mechanisms; hypothetical examples, not verified market research.",
+  "entries": [
+    {
+      "entry_id": "guild",
+      "label": "Expiring Guilds",
+      "bank_type": "mechanism",
+      "pattern": "Small groups form around time-limited quests.",
+      "mechanism": "time-bounded collective commitment",
+      "transfer_value": "generate social products focused on offline contribution instead of engagement feeds",
+      "tags": [
+        "social",
+        "offline",
+        "guild",
+        "quest"
+      ],
+      "source_domain": "games"
+    },
+    {
+      "entry_id": "stamp_rally",
+      "label": "Distributed Ritual Stamps",
+      "bank_type": "analogy",
+      "pattern": "People collect evidence of visiting places.",
+      "mechanism": "geographic progress through real-world events",
+      "transfer_value": "turn neighborhoods into playful discovery and collective storytelling",
+      "tags": [
+        "place",
+        "ritual",
+        "social"
+      ],
+      "source_domain": "events"
+    },
+    {
+      "entry_id": "feed_fail",
+      "label": "Posting-Volume Trap",
+      "bank_type": "failure",
+      "pattern": "Rewards for frequent posting can incentivize noise.",
+      "mechanism": "misaligned metrics and attention incentives",
+      "transfer_value": "reward witnessed action, long-term impact or peer recognition instead",
+      "tags": [
+        "social",
+        "status",
+        "failure"
+      ],
+      "source_domain": "online communities"
+    }
+  ]
+}

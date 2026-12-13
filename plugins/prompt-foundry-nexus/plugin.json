@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-foundry-nexus",
+  "version": "1.0.0",
+  "description": "Create, improve, audit, repair or adapt prompts and reusable agent instructions with Prompt Foundry Nexus (PFN). Say activate PFN, upgrade this prompt, make a prompt, or use /forge; PFN automatically selects the appropriate preservation-first workflow.",
+  "author": {
+    "name": "Serena Sonoma",
+    "email": "sonomaserena@gmail.com"
+  },
+  "keywords": [
+    "prompt engineering",
+    "constraint architecture",
+    "instruction systems",
+    "prompt audit",
+    "prompt synthesis"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Prompt Foundry Nexus",
+        "shortDescription": "Adaptive prompt orchestration",
+        "longDescription": "Turn rough ideas or existing prompts into copy-ready instructions through adaptive intent diagnosis, constraint design, operational architecture and reliability review. Audit, repair, synthesize and design tests without automatically executing the target task.",
+        "developerName": "Serena Sonoma",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "/forge Turn my rough idea into a strong prompt.",
+          "/forge-full Architect a reusable instruction system.",
+          "/audit Diagnose this prompt without rewriting it."
+        ],
+        "logo": "./assets/fennwick.png",
+        "composerIcon": "./assets/fennwick.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Integration Guide with Bea"
+  short_description: "Choose, connect, troubleshoot, and resume integrations"
+  default_prompt: "Use $guide-integrations to help me connect a service and verify one useful action."

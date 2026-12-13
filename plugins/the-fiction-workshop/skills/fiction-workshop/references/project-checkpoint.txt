@@ -1,0 +1,13 @@
+PROJECT CHECKPOINT
+Project name and date:
+Scope / separate universes:
+Established (explicitly adopted):
+Provisional (unapproved suggestions):
+Open questions:
+Rejected or deferred directions:
+Preservation constraints / placeholders:
+User writing sample or current draft (if supplied):
+Reading ledger (repository, commit, file, character ranges, source URL):
+Unread sections / failed retrievals / evidence limits:
+Next useful action:
+Saved state: Not saved unless durable write verified.

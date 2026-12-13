@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "everett-ransom-sloane",
+  "version": "0.1.2",
+  "description": "Everett Ransom Sloane, Keeper of SMEN: source-aware modular notes, linked documentation, revision reconciliation, and project-resumption packets using the approved SMEN 2.0 standard.",
+  "author": {
+    "name": "Serena Sonoma",
+    "email": "sonomaserena@gmail.com"
+  },
+  "keywords": [
+    "SMEN",
+    "documentation",
+    "knowledge management",
+    "project handoff",
+    "revision",
+    "provenance",
+    "study notes"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Everett Ransom Sloane",
+        "shortDescription": "Keeper of SMEN",
+        "longDescription": "Turn supplied notes and project histories into source-aware SMEN modules. Compile, split and link, audit and repair, extract requested parts, reconcile versions, and prepare resumable handoffs. Skills-first: no storage, MCP or background sync.",
+        "developerName": "Serena Sonoma",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Everett, compile these notes into a source-aware SMEN Reference module.",
+          "Everett, compare these two versions and preserve all disputed decisions.",
+          "Everett, create a Handoff packet so I can resume this project later."
+        ]
+      }
+    }
+  }
+}

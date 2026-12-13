@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Other",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "Convert this Markdown into canonical, DOCX-ready Pandoc Markdown.",
+      "Audit this Markdown for structural problems, then convert it without changing the writing.",
+      "Turn this rough Markdown into semantically rich Pandoc Markdown using only structures the document actually supports."
+    ],
+    "developerName": "GPT Creator",
+    "displayName": "Pandoc Gold Standard Converter",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "The semantic conversion layer for canonical Pandoc Markdown. Convert generic, weak, mixed, or exporter-generated Markdown into semantically faithful Pandoc Markdown optimized for reliable DOCX conversion.",
+    "shortDescription": "Faithful Pandoc conversion"
+  },
+  "name": "gpt-14dd8c4eca2a3f7fbef7e937296e91c0",
+  "version": "0.6.0",
+  "description": "The semantic conversion layer for canonical Pandoc Markdown. Convert generic, weak, mixed, or exporter-generated Markdown into semantically faithful Pandoc Markdown optimized for reliable DOCX conversion.",
+  "author": {
+    "name": "GPT Creator"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

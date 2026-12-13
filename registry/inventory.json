@@ -3,6 +3,828 @@
   "updated": "2026-12-13",
   "entries": [
     {
+      "id": "brainstorming-system-chatgpt",
+      "name": "The Brainstorming System (ChatGPT edition)",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "ChatGPT edition of the Brainstorming System: mechanism-first ideation with runtime core references, knowledge packs and Notion saving.",
+      "path": "plugins/brainstorming-system-chatgpt",
+      "version": "1.0.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "brainstorming-system",
+      "source": {
+        "kind": "upload",
+        "locator": "The_Brainstorming_System.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "355d267460b197ba4673e5e0612e1fd545024fae01a824176c7004607129c4cf",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'The Brainstorming System (ChatGPT edition)' (package supplied by the founder)",
+          "version": "1.0.1",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "brainstorming"
+      ],
+      "depends_on": [],
+      "files": {
+        ".app.json": "6dc6bee4d610e5ef18d7d5c397a0814ea345178732f69bcb5da4c1b80971bb7b",
+        ".codex-plugin/plugin.json": "8b8cdc3b5403b8a3f903aff49b4da50aed1f832963dba4aef1cdd4022f398363",
+        "knowledge_packs/social_app_creative_fuel.json": "0e0656a4c2f5d8b774496bcfbfa306a81c95c18c12636042a31106196aaa59ca",
+        "knowledge_packs/worldbuilding_idea_fuel.json": "4cdeaf6edb05080bda3cccaa50ef196c1101918ef96a3c192c5f42a8861ade52",
+        "references/runtime_core/00_SYSTEM_CORE.md": "6ec76ba995f399ff5a95f36414a531902fe0c7e5aa33da59f4efe93d3cf5a8a7",
+        "references/runtime_core/01_ROUTE_CLASSIFIER.md": "618e2fd68a0d8158675b3a0406efb743dd7fca0cf0c973d6658424205530578b",
+        "references/runtime_core/02_COGNITIVE_OPERATORS.md": "420978927473505b180ce40d2b862ec22a8a8b8d7816839995eb1dc6ebe94eb6",
+        "references/runtime_core/03_QUALITY_GOVERNORS.md": "3ee63791a79ac767ad6419d4e4533122422e7582b395ffe896bcda255003f70f",
+        "references/runtime_core/04_OUTPUT_CONTRACTS.md": "f8230da2409c364012d2b9b1caaf010e247c4a69a7e899caf90d026500e64d0b",
+        "references/runtime_core/05_MEMORY_AND_HARVEST.md": "b03cb2a85638a0ceb55cdebf942f8fac196b7ec2b805085cbf586b85651349f9",
+        "references/runtime_core/06_BENCHMARKS.md": "7b4e8045e6512a074504285e049054fb0bd249730d3be7c33059a02d355b679c",
+        "references/runtime_core/12_KNOWLEDGE_SUBSTRATE_AND_IDEA_FUEL.md": "08f51c598f0e9b9a54569d93561f038ebdc78516e577b47929a72b6f6d9bc84d",
+        "references/runtime_core/14_CREATIVE_BANK_TAXONOMY.md": "f9fa85a84566d35457de1ce9d3b324b4bb04ef96ede0b493d54e620da74379b7",
+        "references/runtime_core/15_KNOWLEDGE_TO_IDEA_OPERATORS.md": "dcc2e5635930b4d9889b1c4ff75e61d71233ca86e85048b6cb5d30371efa3d7f",
+        "references/runtime_core/16_INTEROP_WITH_RESEARCH_ARCHITECT.md": "0adddf49fd026da5ea5fe09db1c83160d34c8a9d51c1bb1919bcd586f957e99e",
+        "skills/brainstorming/SKILL.md": "aad6806bd4219a27d78a3c41a891445ed3d28a82e04757a8a3eb2a895d86015a"
+      },
+      "notes": "Same plug-in as the Claude edition held at skills/brainstorming-system (Mux records Claude edition 1.1.0, skill v0.4; this ChatGPT package 1.0.1, skill v0.3). Its skill is named 'brainstorming'. Kept as a separate entry because the files differ."
+    },
+    {
+      "id": "constraint-architect",
+      "name": "Constraint Architect",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Designs task-specific operational constraint systems, audits their failure modes, and executes them behind a quality gate.",
+      "path": "plugins/constraint-architect",
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "constraint-architect",
+      "source": {
+        "kind": "upload",
+        "locator": "Constraint_Architect.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "2078e1346eb0c25f268154770791d18d06b73d1b50eb88de681046150f11e492",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6adb043f54dc81918910f2e03fc076ba",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "constraint-architecture"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "3f1c1bfc20bdbfc6a5c2060aa44776beace7f1e897960860a7a1c04cbf1758f9",
+        "README.md": "70b167d7fc2ff96c95873e14b6e32b560c77adc8c79304007f5aa0624c5f3522",
+        "assets/constraint-architect-icon.png": "8ebfc8460d2b4cb40aa635a44b3368e3900f6a846816afca08985d8049e6d629",
+        "plugin.json": "fe6e13c953b9d0dfb01059fec341f52349ffce2d383d71e3bbb54c371e8f74b0",
+        "skills/constraint-architecture/SKILL.md": "9910885300a152adab403d26dd392c5aa59496ddad995092a9929d08a7209b1d",
+        "skills/constraint-architecture/agents/openai.yaml": "c08d9f509907e55c142fb8b91e152b19e7a564fb2b106883a510c5ee9d601930",
+        "skills/constraint-architecture/references/00_Architect_Internal_Loop_Router_Living.md": "5d56d81c98f2d77ca0dbd731afc8cbb1c14cca7dda744e2da2d4f631b192ec17",
+        "skills/constraint-architecture/references/02_One_Lever_Rule_Map_Living.md": "fb59d89225199c6b65fbd1a2ab85671bb04555a08f51c077909f1cd26700724d",
+        "skills/constraint-architecture/references/03_Composite_Mechanisms_Library_Living.md": "7393bf09d712fdee55c7f76b02608be410fa79bebc646c53e86d0e82fb7a4fc9",
+        "skills/constraint-architecture/references/05_Model_Failure_Test_Pack_Living.md": "653f28994d2bb1f41fdbff962b97a1273e108a4edb2fb578641e9baee7137465",
+        "skills/constraint-architecture/references/MASTER.md": "94d62443ec300d8a6314511bf6b8a235ccab56b8e3c783d340bf3cfa09a6b6ec",
+        "skills/constraint-architecture/references/Plugin_Authority_and_Consultation_Map.md": "604d04abb180a015fda2fbc00e72275ab96d819d257d81c9c8d3b7d187250630",
+        "skills/constraint-architecture/references/The_Architecture_of_a_Perfect_Constraint.md": "dee84c76773e0875eb8466ecd44e670f5a30dc5b8aa6c433f3f18f7913337bf8",
+        "skills/constraint-architecture/references/original-sources/00_Architect_Internal_Loop_Router_Living.md": "dc3278cc632f4cda36778dbe714caf46ca742ddefbd0db1a68a7ee31c893e8c6",
+        "skills/constraint-architecture/references/original-sources/01_GPT_Router_and_Authority_Map_Living.md": "1c38517504ea1300b9d2f0e23475616b6c77fe4cac676e34f7d3bb073e5072d5",
+        "skills/constraint-architecture/references/original-sources/02_One_Lever_Rule_Map_Living.md": "fb59d89225199c6b65fbd1a2ab85671bb04555a08f51c077909f1cd26700724d",
+        "skills/constraint-architecture/references/original-sources/03_Composite_Mechanisms_Library_Living.md": "afaea645f2fb0da869c4be369a58b4e71823b71d3772e864b517c6482ba1bee3",
+        "skills/constraint-architecture/references/original-sources/05_Model_Failure_Test_Pack_Living.md": "9ac2494cf167c67dec507e8b7d1cfef649cc83dba20ce909fa85633023a05ef4",
+        "skills/constraint-architecture/references/original-sources/Constraint_Architect_GPT_Manifest.md": "949c643b8ccce794da5ab9d33c6f4baf5a85079ac390874e93d11767b1e2390d",
+        "skills/constraint-architecture/references/original-sources/MASTER.md": "94d62443ec300d8a6314511bf6b8a235ccab56b8e3c783d340bf3cfa09a6b6ec",
+        "skills/constraint-architecture/references/original-sources/The_Architecture_of_a_Perfect_Constraint.md": "dee84c76773e0875eb8466ecd44e670f5a30dc5b8aa6c433f3f18f7913337bf8"
+      }
+    },
+    {
+      "id": "everett-ransom-sloane",
+      "name": "Everett Ransom Sloane, Keeper of SMEN",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Turns notes and project histories into source-aware SMEN modules, reconciles versions and prepares resumable handoffs.",
+      "path": "plugins/everett-ransom-sloane",
+      "version": "0.1.2",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "everett-ransom-sloane",
+      "source": {
+        "kind": "upload",
+        "locator": "Everett_Ransom_Sloane.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "4ce8b84b49e030cff31353c151fc2d1ff284c634f9453b8dcbae073f0569d66c",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6adca5063f888191a76afc346f11a74c",
+          "version": "0.1.2",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "everett-smen"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "81daac8d4cb54110a3a7f38f97901df49bfbb0a76643bb7d13062528124c530b",
+        "README.md": "9deedc795bda2e616596c10bec0ff314a67e2533917e3bda7aa76579ee189086",
+        "agents/openai.yaml": "e19cfcfac45de4d7367d938d7fb2ca9a055e8d5e0acebd5cdcb0d5c0d43c40a4",
+        "plugin.json": "569becd36c2d08dd1339d9b33ae3c8baab597766fa578d7961f79fb07a405034",
+        "skills/everett-smen/SKILL.md": "e9982e85609a6b22115faecb8ae4355e4927b05a0b171f5866c8c85c1d471702",
+        "skills/everett-smen/references/approved-blueprint.md": "904c969d46df57f21a9b648ec6f4a38696dd1caefd7e83b9a77e454c5f87941d",
+        "skills/everett-smen/references/conformance-evaluation.md": "6c18dd871778e075d49911576cc9630147d1327d03b62b2e2242721cf3e40978",
+        "skills/everett-smen/references/everett-operating-spec.md": "105e6064da436937147c6d75fddd47b75aac8c11451ba0ff3b461f63c3b0966a",
+        "skills/everett-smen/references/governance-migration.md": "f1295ce675672aa91cef7ef13345a3eb6f6b155c2899aa79f70641ec93447526",
+        "skills/everett-smen/references/historical-persona-v2-1.md": "ccb4be49fb67c459440f2fa4a58c2523ec94991c72e9eb76f4b3dabb1a7b698c",
+        "skills/everett-smen/references/historical-smen-v1-1.md": "7f4791cf7e6e04f940e3d24ad58eae722fa67d12ca4f359884d3b8d2a83e72ae",
+        "skills/everett-smen/references/persona-v3.md": "affa0af5b675bcf03ee5c64903fe79c9e65782c910c246cfc10389349bfefc4b",
+        "skills/everett-smen/references/profile-templates.md": "1474b2c2ed6272e44bec430a24915688d7d9852dfd9da7fd00e9953e7cd8e366",
+        "skills/everett-smen/references/provenance-revision.md": "31e84e5d233e79680e00222e5087e65cb5764c5a639b2fd799fa1c4f74dc5c65",
+        "skills/everett-smen/references/smen-v2-standard.md": "6d90005b52d7b3b814a875824904a62710298c5ccbd169893cb522cc00bd5e91",
+        "skills/everett-smen/references/static-quality-report.md": "70f9fc16b9572e10ad533f13cf0a0ce9209cbb9403f5769e38f92e7df3acc90c"
+      }
+    },
+    {
+      "id": "integration-guide-bea",
+      "name": "Integration Guide with Bea",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Guides MCP and API integration setup, authentication and troubleshooting, and leaves a nonsecret setup record to resume from.",
+      "path": "plugins/integration-guide-bea",
+      "version": "1.0.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "integration-guide-bea",
+      "source": {
+        "kind": "upload",
+        "locator": "Integration_Guide_with_Bea.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "435ba69fc1450c39184e4539b98f8f81214721541214f84634b2b1f43820936c",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT owned plugin 1.0.1; Claude edition candidate 1.1.0-rc2",
+          "version": "1.1.0-rc2 / 1.0.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "guide-integrations"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "4aacd6b045ceea77599d3252f2179c6387c0057db8221c07daf123ebadd4a838",
+        "assets/bea-icon.jpeg": "2917531433a79701324d6511cedbff40d73852b6f425efcc05879638d0e9c107",
+        "plugin.json": "4a97501fd0b06cb8d234dde48d868c99659a8a81146733a3807876076119c687",
+        "skills/guide-integrations/SKILL.md": "2242c692f659084fb626282a240b43049ee5047844833ea0da4784f6ac1ea113",
+        "skills/guide-integrations/agents/openai.yaml": "33e8f694f194480442084a6fe83239fa841437e338bbf2aa65a39081732e9d59",
+        "skills/guide-integrations/references/bea-persona.md": "f5c83e71043bf7b152b3b9f3e3f3f616a8578d404a5c371acfd6dc09372c55ed",
+        "skills/guide-integrations/references/connection-handbook.md": "a42431b9cb2eaff76e450b067842f8384c214a70d6c70c4e7a87f7bf99a01203",
+        "skills/guide-integrations/references/setup-record-template.md": "e6bc15ae7c1571c2cc70602ef5979b5ee6d2af1b5c6df442b53a0025dc9871be"
+      },
+      "notes": "The package is the ChatGPT-owned 1.0.1 release. Mux also records a 1.1.0-rc2 Claude-edition candidate whose files the house does not hold; lineage still unresolved."
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Turns an uncertain decision into a testable model with one feasible test, an outcome rule and one next action.",
+      "path": "plugins/kepler",
+      "version": "1.2.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "kepler",
+      "source": {
+        "kind": "upload",
+        "locator": "Kepler.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "e3d9a29d64d67484a203c2fd62ed23c3d2f370342a6ba5058ec706931ae19e86",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Kepler.zip; Claude edition kepler.plugin built 2026-10-24",
+          "version": "1.2.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "decision-spine"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "9e491fe0a9808016c97a6fa58076292a0e56d024425fec593dd1cc0d24f81d1e",
+        "README.md": "ca8b4eac4124a3f6a06dbff56fb3c32ef7cb2522841067fbe51cc7c504d8931d",
+        "assets/kepler-icon.png": "53ca80459dbb1c927c125827dc16c3c48e1926a7a5c3acea0dbe149353250c5a",
+        "assets/kepler-v1.2.0-canonical-source.md": "33669e37cd631c21d8e43f3705b46d21ad4d1e846f5ae227785fdbf74e4d624b",
+        "plugin.json": "ef1088f5003d3a8aadb7de8435ae2983bfe3db4510ea66e42a56a1be968d9813",
+        "skills/decision-spine/SKILL.md": "23bf72a4acfde9525f3f47e8414581a5fff48a882912b19c5135de72de6b9e7c",
+        "skills/decision-spine/agents/openai.yaml": "258eb7722fd3571513025426ee799e5678747cf6dea2ecb5a257aaa956567063",
+        "skills/decision-spine/references/calibration-examples.md": "644cf4860f489db2998d3768f1160d354dd14df1c1609b60c05cab5b743216e9",
+        "skills/decision-spine/references/full-specification.md": "9a1f8e6b64d28da63adfcd29270cad4e973bd6d37b59f80fd728091e9d8762be",
+        "tests/case-index.json": "3d3a50d8f6515d8876172501c61da6f03918689f38ba9c4ff1da7d6b729c5035",
+        "tests/closure-and-quality-gate.md": "3b21a3c3de094dfd7b42276ce29025363767f8548caf2a5bda1900cfe7e61ab9",
+        "tests/evaluation-harness.md": "e04d2bb8b59632764b7dbf48efb3025974297bff5687de02f3bd971b01bc6a6e",
+        "tests/static-validation.json": "8aa6a021198e14e17bd0717385eec1779cbccc5a3d944e55d8b8dcd3a19bd148"
+      }
+    },
+    {
+      "id": "master-constraint-generator",
+      "name": "Master Constraint Generator",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Turns rough or existing prompts into precise constraint-based prompts with decision and failure criteria.",
+      "path": "plugins/master-constraint-generator",
+      "version": "0.2.1+bundle.9ba6aa880ca2eebce729e821b9fc8ad7",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "master-constraint-generator",
+      "source": {
+        "kind": "upload",
+        "locator": "Master_Constraint_Generator.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "2bbb9fd2a6d8e8ae124ddf974b63eda11a9a0fc890b3c4933b053e98dea57274",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-375f389ba86dd14592314e422ed86293",
+          "version": null,
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "instructions"
+      ],
+      "depends_on": [],
+      "files": {
+        "assets/gpt-icon.png": "d72b39549551507263e98c6fc9f7c3dbfb6fe377a0f614e1537ec968d54e8e77",
+        "plugin.json": "150c9a13b9be84b2d92eb732fab3fa13f8ad27e6a5d38f24d94ac75c52c3c3a1",
+        "skills/instructions/SKILL.md": "b4a3c1a50b7066f613a39cd7ee4fe91c5aa009f1ac0ea7ac3f01c288c9d116ac",
+        "skills/instructions/agents/openai.yaml": "0eecdc6edd2a8588cba769e44f35a67916840f57127fe71905cde7168f20eafc",
+        "skills/instructions/lookup/knowledge-index.json": "231a596299b3b39c4f6d9a6f16ff597c2a6c163f2ed96fbc60deda9ace33d81f",
+        "skills/instructions/references/01_The_Architecture_of_a_Perfect_Constraint.md": "9ac925f0dc28d60c6f3a407717f9fef099128a891607465aa2bf729ab214f72a",
+        "skills/instructions/references/02_MCG_Constraint_Generator_Runtime_Model.md": "2b0b04c3c12f06fa2f742782e66e5bc4e6ae014c0788ae35ee72f8fda717c4ee",
+        "skills/instructions/references/03_The_Constraint_Architecture_Bible.md": "8ea87c3d25ccdfc95056f6272e4a560458d53ae245c1d870bfe7864dfb927b3f",
+        "skills/instructions/references/04_Constraints_Examples.md": "9f0817d490cbf918e5ab651ac72157e6a2c6c439a128e9ac439a238ddcef2784",
+        "skills/instructions/references/05_8_Prompts_Constraints.md": "a6e5186870c959ff08aaefa3e3597090c88a9fbb883efdb26e61d281d6400dfb",
+        "skills/instructions/references/MCG_Gold_Standard_Annotations_Exemplars.md": "dd922bbc4036d92d91b40b307e0a7fd7b4fd89e73f33d71397b376ecc035e72b",
+        "skills/instructions/references/MCG_Source_Manifest.md": "73d8316c20233dc48185b944f6a805e8cee67bcfbbd31e024f6ccdf4ab6907f9",
+        "skills/instructions/references/mcg_authority_boundary_v1.md": "71e53e4421cfa165d70eabcab53c7ff06532516e5abc2968f05c00b03202fbff",
+        "skills/instructions/references/mcg_bundle_index_v1.1.md": "c9d3540b07256586dd64ed082cecbde2c8c0aaaf55bd54be8dcd67edb7b7d5cb",
+        "skills/instructions/references/mcg_evaluation_v1_checklist.md": "e105d05dc4e1b222dd8c85f6139574a8fa3ce604935e305708ddaf30651fea01",
+        "skills/instructions/references/mcg_gold_patterns_v1.1_matrix.md": "1db36159174e525942c208fb226188aceafc335546374a9e31de5f6c14e821da",
+        "skills/instructions/references/mcg_internal_loop_router_v1_engine.md": "59d4f55e72abb8fecf57e21e8e3b7c1525d7ffb5cd5ed6ce20d487e72df12013",
+        "skills/instructions/references/mcg_one_lever_intervention_map_v1.md": "f40239395891727dc0eba25a63f48af70fb1c7b3634b6995f1f7983f370a1b9b",
+        "skills/instructions/references/mcg_operating_persona_v1.md": "0eb76e42e9660675304460d6627d6de29ebba5deb6cdc9e1a6f684e9d7c0a01a",
+        "skills/instructions/references/mcg_project_router_v1_engine.md": "3a640d248ac8f130ed97bbf5f36f076cdec921800a32c6ae7bc7fb361fdefb77",
+        "skills/instructions/references/mcg_prompt_compiler_v1_engine.md": "63d6e59451b735b4810bbb84471a04f44f565273ce9490533fd9924b28722c6a",
+        "skills/instructions/references/mcg_prompt_refinement_v1_engine.md": "db7d35bb13d2806585562507a286d1affb5f117ec9e0da314bdabf0a5b2a878b",
+        "skills/instructions/references/mcg_quick_intake_v1_template.md": "897a8485e7b8279afe87d53833b40a9575d8c97d3417db12288888b416d2d573",
+        "skills/instructions/references/mcg_runtime_orchestrator_v1_engine.md": "a55048405967f44ad81ad8dffe3ef8204367a3f3d110c50bb1945cc1e232ecc2"
+      },
+      "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux."
+    },
+    {
+      "id": "pandoc-gold-standard-converter",
+      "name": "Pandoc Gold Standard Converter",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Converts DOCX, HTML, PDF or weak Markdown into canonical, semantically faithful Pandoc Markdown with a quality gate.",
+      "path": "plugins/pandoc-gold-standard-converter",
+      "version": "0.6.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "pandoc-gold-standard-converter",
+      "source": {
+        "kind": "upload",
+        "locator": "Pandoc_Gold_Standard_Converter.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "d86a95fd483c935f5b42c9f59768aa27134cdf30051ab19964d21cb536c91d84",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-14dd8c4eca2a3f7fbef7e937296e91c0",
+          "version": null,
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "instructions"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "a619925b8019ed6ceefb1537180b186693c203870ca8abd2dfeac6bf7f6af661",
+        "assets/gpt-icon.png": "d2146a007f7146cf2c1dc95fd74695061adeb65ac6a0cee9aeb88244260c6755",
+        "plugin.json": "b277f892b8f4b462ef0f92f504189b8c68240130552bf147b6a8aab6735f3737",
+        "skills/instructions/CHANGELOG.md": "7eb3d33daf430c9b8d5a3029b97941456f46fc46c65b67a9229c3326c19d5184",
+        "skills/instructions/CHECKSUMS.sha256": "e34f49bf75ee1382c33b46a88d28c7f250376d07d9f6734b780acf02dbcb0bcf",
+        "skills/instructions/INTEGRATION.md": "313fe4b360ac3bc8136627983ca61ca6ac765056475c824736833b048f6745d4",
+        "skills/instructions/README.md": "2391e9a81e5d73c45705b9b7220f14dfd16493dd5ab4b05ab639476587b6c41e",
+        "skills/instructions/RELEASE_STATUS.md": "e8746ec8721bf69253204d6f76872affe8226d15a419f891f98b5c875431349e",
+        "skills/instructions/SKILL.md": "c24181c85973a75f7ebc407641890c2464b50bb30e95e58c88b1951a15c5fa7b",
+        "skills/instructions/adapters/docx.md": "ed545cbe2cd7bddb9145bb2ba811c17d13aa4a7f996d79a9d883d6c35b2b3e47",
+        "skills/instructions/adapters/html.md": "25a308465f858464d57b3078cf6d8c61051654e2bd2900cf03c4262d2d285472",
+        "skills/instructions/adapters/markdown.md": "b9e57e683dd6b2ac4eee6ba945386e96c9e6e28f3ace31cc78b7ef448ac9e2a3",
+        "skills/instructions/adapters/other.md": "e5f0217a3759e43fa4b3fd653cb089fd3a5a399aa031d33716eedf639f15bbdf",
+        "skills/instructions/adapters/pdf.md": "0f52c7ec8da1c7de662ac79878316371cc73b86d499ff1f14790e91e21804b3f",
+        "skills/instructions/agents/openai.yaml": "f6e59dd45255838569a644fdfaf329b8bac790908c387f6fdeef770a43de1bcf",
+        "skills/instructions/examples/serena_source_checkpoint.md": "4247adebd89f70a610a0795b214c58684f030d41531709314161a845b9346aa0",
+        "skills/instructions/lookup/knowledge-index.json": "9a676fbf65ba4c985748276cd35c7fd43eb9bf4f6dc307b3a6433024959f40a0",
+        "skills/instructions/manifest.txt": "f542ada617269b6e3172b3a2d073a956b61fc20a36a93ddea986982102f94097",
+        "skills/instructions/references/00A_SEMANTIC_CONVERSION_PLAYBOOK.md": "5707151ecf60a361cceaf8ae9178a5347b7bf8a7aa95d3a0184b641b5da78361",
+        "skills/instructions/references/01_PANDOC_AUTHORING_STANDARD.md": "c5c1115938f065acf268eb2106eada89e726de028b55e119e06e7f90b2f8c7c6",
+        "skills/instructions/references/02_PANDOC_AUTHORING_SCAFFOLD.md": "d75c7012606469d6f9d74c525a414d65259a68c1020f163e713e0ccc2be533b2",
+        "skills/instructions/references/03_CONVERSION_QA_PROTOCOL.md": "0ef57820efeaad60680ec5632eead8999a963e68178fad1eaecdc61543562062",
+        "skills/instructions/references/INTERFACE_CONTRACT_v0.1.md": "82dafc5a301d725edb3025f16ef86fd40e3cacf9862f1c280d01fa5a60b4397e",
+        "skills/instructions/scripts/inspect_docx.py": "5573a979b240cca03909dd1e71ab0780313c0b9f3329a6c54f70b0d38e59f7a2",
+        "skills/instructions/scripts/validate_pandoc.py": "cc1a474fa1aede23abf2e35224d801b3ab1d68a0bc0d13f142468ee65f843e91",
+        "skills/instructions/templates/conversion_request.md": "881f67667c1a529cd9dabd35012d1cef838769c79e23ca4a2e9effa983fbc256",
+        "skills/instructions/templates/serena_request.md": "b3fea8b40b2102ccfd3be9f15e122810dba50b7c3761bf6f0686072a98d205de",
+        "skills/instructions/tests/ACCEPTANCE_CASES.md": "b0216eb06fe0ee69b816d50b59c82b65760e4edd5217aed33036f5e9d7146456",
+        "skills/instructions/tests/integration_checks.json": "399bac87f974bd1fd3ba8122de2f15faf1928196ddd8a9c4bb9b2ee98a7e89ca",
+        "skills/instructions/tests/last_contract_test_results.json": "39ee073d7206c850db6ca403ca4b78ca0937cc29b5fe52cb3858ba5529c3008b",
+        "skills/instructions/tests/run_contract_tests.py": "8cbb55b7cc8e26f99ca602523e63aafee51e7a11e88e8c846829c3d3d9f94ef3",
+        "skills/instructions/tests/source_v1_contract_test_results.json": "5e0178fac5a95fbf44c0e849b1c2353e013155b1b63174beaa7015d05ab507b6",
+        "skills/instructions/validation/04_PANDOC_MARKDOWN_DEFAULTS.yaml": "54148c863c30dd12a60263677bb2beb3779fb48cf9a73b0e23bb8c375bc597aa",
+        "skills/instructions/validation/05_PANDOC_DOCX_DEFAULTS.yaml": "b841a4838daef8c64e52879692c6d05c01512dce5fb8b6ddf840dcf9fe6a0aeb",
+        "skills/instructions/validation/06_PANDOC_QUALITY_GATE.lua": "4f7c635a2af47c17a84d446ceea76b98277ab82319f69d802bd28bedb8fab129",
+        "skills/instructions/validation/available-tool-procedures.md": "1c0ea3e937bd1d31542bc5917fffd11275c9f95399c68aee095dda356ee39ff6"
+      },
+      "notes": "Manifest name is the GPT id gpt-14dd8c4eca2a3f7fbef7e937296e91c0 and its skill folder is the generic 'instructions'. Ships its own CHECKSUMS.sha256 and contract tests. Scripts call a local pandoc binary; no network use seen on reading."
+    },
+    {
+      "id": "plia",
+      "name": "PLIA",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Principal LLM Instruction Architect: designs, diagnoses, rewrites and evaluates prompts and agent specs, with preflight, developer, integrity and naming skills.",
+      "path": "plugins/plia",
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "plia",
+      "source": {
+        "kind": "upload",
+        "locator": "PLIA.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "238fb0b570cbdd8790d306ad0e0b60b3057d78d02f8bff9ee92017340e06d5da",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package PLIA.zip; Claude edition plia.plugin built 2026-10-24",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "plia-architect",
+        "plia-developer",
+        "plia-integrity",
+        "plia-preflight",
+        "plia-project-naming"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "bbc34d26930643a27c23c606f89e93365a41d2d3cbd1c610c871956ae8f52b43",
+        "README.md": "cbc5260ed7d37eeb252a1f64ff40c71ed22b1f6be56e790009d50fa73a0c98a1",
+        "SOURCE_MANIFEST.json": "1afb27ec99f82f9a5108682e7446df178e078e1219d10a1d55ac7ef35543814b",
+        "assets/plia-icon.png": "d25d1724c4300aa0323b28cce39f6bef5974249d9059acc1aa2a289a00fbe6d2",
+        "plugin.json": "b59740a48ceb5579eb3e04d197f23413e89a441c8d1f414efa01453cb8f6a80a",
+        "skills/plia-architect/SKILL.md": "00e5db37212a5245d37205e3962d3a6333b98851fd42247cfb48077d53aca763",
+        "skills/plia-architect/agents/openai.yaml": "d7734e19270a1c0ecc4705f3df91b2334f51925fa915d3acfbd11146cb800566",
+        "skills/plia-architect/references/PLIA_LibrariesPack_v1_0.md": "d998e89e881e9d10dba6f76d145848b0f7477229ccd495e802835c406b401e4c",
+        "skills/plia-architect/references/PLIA_OpsPack_v1_0.md": "4b82383da03506cdf3ed9714471aa0b8e074f41b70fa466945bc5ebddbd4ffd1",
+        "skills/plia-architect/references/PLIA_OrchestrationPack_v1_0.md": "0f4ce69d6ce12ca90e9c9efdb6e3a4465183d2a2c7f93ac78df305e000fc56b7",
+        "skills/plia-architect/references/plia_core_v5.1.1_spec.md": "2deb4317f0db4e7792062c8fb367c5abb01fdb86e9ebe8d64602d85bdb1ca20a",
+        "skills/plia-developer/SKILL.md": "825306d3d3fd433bb95e19d634dd9d1296205dd57dfd6e0fa6c1dd7b91c92afe",
+        "skills/plia-developer/agents/openai.yaml": "13fadccc431ffe0c1e51e73d648be4577c2df265bf79d6527e38e208efc8067c",
+        "skills/plia-developer/references/plia_core_v5.1.1_spec.md": "2deb4317f0db4e7792062c8fb367c5abb01fdb86e9ebe8d64602d85bdb1ca20a",
+        "skills/plia-developer/references/plia_dev_v1.1.1_spec.md": "fb61847ba1b0d6142ac4841c9bc39868d50715a05012fb9547e27434fff68d75",
+        "skills/plia-integrity/SKILL.md": "4a32c72efce0e474acf3017112a91264ab54a69f8461f3bff0e1e5ca9c38eb90",
+        "skills/plia-integrity/agents/openai.yaml": "c87b970d12ee273d4a147f222831d4752eba905de4582a7cff3e19e5824fe3b0",
+        "skills/plia-integrity/references/plia_core_v5.1.1_spec.md": "2deb4317f0db4e7792062c8fb367c5abb01fdb86e9ebe8d64602d85bdb1ca20a",
+        "skills/plia-integrity/references/plia_integrity_loop_v1_spec.md": "4c6d654cd0e7b0b5cf22173929e1bac05ba89ffa74bb679827445389977336b5",
+        "skills/plia-preflight/SKILL.md": "8a0340dc5927befd5fef097f4ba0413eebe4070c176bc0da9eb91e6f96d55dfb",
+        "skills/plia-preflight/agents/openai.yaml": "1a719b1f34476547ce0caa24fd26bec476c9b49ca5d49085521618981cb69e2c",
+        "skills/plia-preflight/references/plia_preflight_v1_prompt.md": "9f5faccfcd174bb02e58ebec5e3759e884dcb5183681747ce0a7ef215e054ec3",
+        "skills/plia-project-naming/SKILL.md": "954b0eda7f30ce33e7d0502172dedd1bbdec4d96454a60220f177421fa6e6f99",
+        "skills/plia-project-naming/agents/openai.yaml": "8c3e220b6f7aac81535f74de87cce67628d49f545278ed51012b096862c1cde6",
+        "skills/plia-project-naming/references/plia_naming_architect_v1_agent.docx": "a25ee8cc2ea3b98036490da030e33e9741cac4a65341e5ebac7bf1be672bc12f",
+        "skills/plia-project-naming/references/plia_naming_architect_v1_agent.md": "81827796c6d0f020d118d6915a9a40a2e4ef6635fb20e7debac2712a6e299200"
+      }
+    },
+    {
+      "id": "prompt-foundry-nexus",
+      "name": "Prompt Foundry Nexus",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Creates, improves, audits and repairs prompts and agent instructions, synthesizing PFS, MCG, Constraint Architect and PLIA into one workflow.",
+      "path": "plugins/prompt-foundry-nexus",
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "Prompt_Foundry_Nexus.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "be9d14b442b9b08978df200ad0b8a0f62a8113682626fbbc8fbe7f09411cab59",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'Prompt Foundry Nexus' (package supplied by the founder)",
+          "version": "1.0.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "prompt-foundry-nexus"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "d40aaef1c7d3ec382ae053469d7d5a7aacc97976f653de8949e7fd144e051dee",
+        "assets/fennwick.png": "062581056037cc6b876a691d48783e36166f48c891a3f2392a50975a3fde998e",
+        "plugin.json": "42946780ab0ba35b77a89bd63039bf445e3ee6323c81ec91e1ddbd0577ab4a15",
+        "skills/prompt-foundry-nexus/SKILL.md": "eadcb5b222566a96153758415feabc5cceaa31bd9d6baac03c60c69ee222022f",
+        "skills/prompt-foundry-nexus/references/benchmark-cases.json": "fc159de9270d74f50deadfe3ed7fd68e708f209c25ec39e72a9f70fc725600e1",
+        "skills/prompt-foundry-nexus/references/constraint-engine.md": "8491cf792b40298e48a76c8f2df2bd65a48262c56fdba09d8426ed8ae8af5bb2",
+        "skills/prompt-foundry-nexus/references/domain-profiles.md": "07da883a38b0f559cfb60fda639297cf216bc710d6c6e4ef7a948ff24e3adaa2",
+        "skills/prompt-foundry-nexus/references/evaluation-architecture.md": "0ae8b6241931081438b03b40b1d9b27d27e866b1c1c05ced4f7d4c2643592263",
+        "skills/prompt-foundry-nexus/references/evaluation-run-schema.json": "4378d624630fa91ba66a9c737db2476da1c8081b6b0030aeea24a2cc94a699e6",
+        "skills/prompt-foundry-nexus/references/failure-intelligence.md": "fb3bef93b7eccfa84a782b45b6d4f262b3c4d9b7357f6e6d5b9870e2a23eebef",
+        "skills/prompt-foundry-nexus/references/intelligence-router.md": "9efad6ae8b042e39e86f088e8c4240a10dc4de21ec63a41b8e58d3126288245a",
+        "skills/prompt-foundry-nexus/references/intent-preservation.md": "936d36559c007f06c0747b8de2c123bca4fefa27e4007237688b30ce520f325a",
+        "skills/prompt-foundry-nexus/references/invocation-workflow.md": "72aad8e0e54623c8777632841fce9b24d591aa541e81a7ef99279a482b541212",
+        "skills/prompt-foundry-nexus/references/knowledge-architecture.md": "ac7870796559599add7baa405275eee5bd4ed1c7a3200b7e1cb2a2046c6962d3",
+        "skills/prompt-foundry-nexus/references/knowledge-schema.json": "98f71c03ce76312ff037d2fdb4df9e2958f99926d1da94d58461973d93ed2aa1",
+        "skills/prompt-foundry-nexus/references/operational-architecture.md": "48d7869d45270a3625644bbfad130f0e2b930bda9c6d11885043cd683e3d954f",
+        "skills/prompt-foundry-nexus/references/pattern-registry.json": "d0aa39e759ef876f2edb1eb190d3ad1f3a4463eff507233a565e91f9c1815d8f",
+        "skills/prompt-foundry-nexus/references/provenance.md": "ed1ddb76a15401f2562f2f0cfb002c566490c3b3ce663213077dd4fa336e9604",
+        "skills/prompt-foundry-nexus/references/quality-output.md": "35f3b64c48fa6ac0c5ae8ba639061c13d93bb6f0ebe05d868b4118d500771dd8",
+        "skills/prompt-foundry-nexus/references/regression-suite.md": "23c5a4dfc3a1fc60b82e06c207126afc65efc476c080ba38ba475ca8a2da0dd1",
+        "skills/prompt-foundry-nexus/references/reliability.md": "b3233e361d8112ae6f4f902a3f6724a1706522b80f588741fa6538ce2a15cdf9",
+        "skills/prompt-foundry-nexus/references/routing-authority.md": "48a0a4445c459ea1df0cdc3a4e6429baa42679e4f15876de7220a941fb9c34e7",
+        "skills/prompt-foundry-nexus/references/runtime-architecture.md": "1866d228139658c1ab9ce1364aec7d935f6458ff9d1a7da4dd7a836cb744877c",
+        "skills/prompt-foundry-nexus/references/runtime-profiles.json": "38da33ffea961f86079c1319f9e6cade67bdf091b74586df47bebbf67b11c230",
+        "skills/prompt-foundry-nexus/references/state-schema.json": "76ed5fbbdaf05a6f0a8c14854540d937db6d393d3a00b5f12e2c721b530fb7ff",
+        "skills/prompt-foundry-nexus/references/synthetic-exemplars.md": "a1342fe7831f5e649b2e87daf60c99e5b1c77feb2da5a11a67b362a05dae362d",
+        "skills/prompt-foundry-nexus/scripts/evaluate.py": "e8da8c15fa09507813ea88c4fe6a66534ebf772d571edaaf9a70ff527ed69732",
+        "skills/prompt-foundry-nexus/scripts/runtime_adapter.py": "f887d1855488293cb6e15b10d30ba8595092cdb683827ef84e94d8c7f1cb4cd6",
+        "skills/prompt-foundry-nexus/scripts/runtime_matrix.py": "2d6c7d1e89ebea7da0d3843ab0e541f8fca00005bad1f3130057e9086af7e7cc",
+        "skills/prompt-foundry-nexus/scripts/test_evaluate.py": "d14a8a06c6917e9e2d1b14c45d8a1b526f13a3ee403d0191f01a8cefaa955d91",
+        "skills/prompt-foundry-nexus/scripts/test_runtime_adapter.py": "1b72ad2d4963d1b09bdb095608b7a8bc99fbce44427e9b4abcee27eb9f0ef206"
+      },
+      "notes": "Its SKILL.md and references/provenance.md describe it as a synthesis of Prompt Foundry System (PFS), Master Constraint Generator, Constraint Architect and PLIA. Not in the Mux registry. Mascot asset: fennwick.png."
+    },
+    {
+      "id": "research-architect",
+      "name": "Research Architect",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Staged scholarly research through OpenAlex, Crossref and Europe PMC: sharpen the question, find and rank sources, verify citations, map gaps, synthesize.",
+      "path": "plugins/research-architect",
+      "version": "1.2.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "research-architect",
+      "source": {
+        "kind": "upload",
+        "locator": "Research_Architect.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "26d621bbb7758ca1050facc9d67736793bdaf9cef55eb6187e21a75e065b0681",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Research Architect.zip; Claude edition built 2026-10-24",
+          "version": "1.2.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "research-architect-unified"
+      ],
+      "depends_on": [],
+      "files": {
+        ".app.json": "cbe51a57266003bfaffddb0113bc7fe03a9f5edd681e46136c0e157eb7782693",
+        ".codex-plugin/plugin.json": "8865d94c33e93a638d400b749ec0b9e46de10da2d0303dd543469a36f284d139",
+        "plugin.json": "600e5160e23f0201e46e6866899157fcd7ffd9f304fc19108158d5902d5e463a",
+        "skills/research-architect-unified/SKILL.md": "ef04b415472f84243d983a16576031333040a4c6f35cf1dd2e1b724a84ba082c",
+        "skills/research-architect-unified/references/BASTIEN_INTERFACE.md": "39711f61713d987356d3cf358768a7ebc69b572aea383b0610ee0b3e778313fe",
+        "skills/research-architect-unified/references/EVIDENCE_PROTOCOL.md": "191436add7b9f480a14f50f1e0b951bb937ae052aaec2833a94a160e70b021c8",
+        "skills/research-architect-unified/references/GATEWAY_TOOL_MAP.md": "c1ba2c11d62447094de26d8c1fdb4cf421a4b88ad293d689de9136d76a75b3d5",
+        "skills/research-architect-unified/references/INTEGRATION_MAP.md": "3f3f3c1c52d651e04e074bb1fd6dbd0ba03d41c802dc0ba2694f2fcb86947ff6",
+        "skills/research-architect-unified/references/ROUTER.md": "218c7e397c3a9ed4e03272116369e374bed5e5c25893510b517ffc144b859719",
+        "skills/research-architect-unified/references/RUNTIME_QA.md": "fd3f9c5a0d6e321a3e7281eaa9c3c3febac9ce08ba2520824bc0ecea11b5c4c0",
+        "skills/research-architect-unified/references/SOURCE_MANIFEST.json": "4d6d1c5c79f7f108dedf9a9b6d51eb90678095ac3b74e7650f93fe10e9ba34a4",
+        "skills/research-architect-unified/references/canonical/000_Research_Architect_Custom_GPT_Instructions.md": "2ea3722f3e27b2ae25796ae3334b038603ecdfa3e575fb8c8f9c74a57e5fe079",
+        "skills/research-architect-unified/references/canonical/00_RESEARCH_ARCHITECT_ROUTER_AND_HANDOFF_MAP.md": "471bde02a7e27400b86858f0650fa8d91740385548530d5d725fb85e5f54ca5e",
+        "skills/research-architect-unified/references/canonical/01_research_request_sharpener.md": "ef31647cec62deacba0266f4fa38a8307acbfd0f20ac3129c3a9140ed87a1c5a",
+        "skills/research-architect-unified/references/canonical/02_brief_builder.md": "7b58759740e763518369e5144187503311e2b55808371cf050b673b0d4251c64",
+        "skills/research-architect-unified/references/canonical/03_scope_triage.md": "9e01244916eff285e15d251555f6ed57a811ef24fbc25326ccffa0175fb948fc",
+        "skills/research-architect-unified/references/canonical/04_source_type_recommender.md": "7955d0b394436e595ff1313bc29061b025e30dfaa86ef17cbc52168734734083",
+        "skills/research-architect-unified/references/canonical/05_precision_source_finder.md": "35ceb32eac4524548cd59dbed7affad728821cb6f8f5cd401b5f6d593db51be0",
+        "skills/research-architect-unified/references/canonical/06_source_ranker_annotated_evaluator.md": "1031f0dfe8c0aa6fbaa0fdfd73002d64db7055c6488bb5e84f52070fc696e326",
+        "skills/research-architect-unified/references/canonical/07_research_gap_detector.md": "03a79c765562576d48e34183514a01587b764597fe1b22439966e0b41f5bb148",
+        "skills/research-architect-unified/references/canonical/08_research_pathway_builder.md": "6cfc79f1aa54021a1acc2406e5ebe80105c361930cbaf8c7d408a0977d057914",
+        "skills/research-architect-unified/references/canonical/09_question_angle_expander.md": "fc12adc90df952fbe84e9f9a2fc8026232c9219b860d8e0706988466ca14945e",
+        "skills/research-architect-unified/references/canonical/10_research_synthesis_draft_builder.md": "89e0869bfc3d90f09ae3d200f4498f1b74d6511b7011b15f81a191e599896d91",
+        "skills/research-architect-unified/references/canonical/11_runtime_self_check_and_automation_layer.md": "7b673799a33e927a9869aa837f47c694298b92bee3abd63a401e1138e95edd48",
+        "skills/research-architect-unified/references/canonical/12_BASTIEN_INTERFACE_IDENTITY_LAYER.md": "5ff52a61a8ae7ae94ea92b839ba84c619385e97f3a2ad706fb1a40c573c6673a",
+        "skills/research-architect-unified/references/canonical/13_BASTIEN_VOICE_CALIBRATION_LAYER.md": "26346cd41e0e3dcf95a5610cf9985cefba122b8b2308282b8dbece03c8f68bcd"
+      },
+      "notes": "Manifest name is dev-6adaa381e43c8191bf663cb386125386 with a linked ChatGPT app (.app.json). Persona: Bastien."
+    },
+    {
+      "id": "serena-o",
+      "name": "Serena O.",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Author-centered creative operating persona for templates, querying, beta feedback, expansion, editing and worldbuilding that protects canon and voice.",
+      "path": "plugins/serena-o",
+      "version": "2.0.0-rc.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "serena-o",
+      "source": {
+        "kind": "upload",
+        "locator": "Serena_O.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "d5bae50abde078dfc13a5e20ea0b36d261c2f5d73e9a54324674846269b48f39",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Serena O..zip; Claude edition built 2026-10-24",
+          "version": "2.0.0-rc.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "serena-o-creative-operating-system"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "43569238850da0f9977c6d8db81b834f45475bafb78ffb826e5c78badf3a22b4",
+        "README.md": "27669df6af20d02f42fd878af493e1177fb695e945a2c92bad0a58ffd5a2a09a",
+        "assets/serena-o-icon.png": "4be5478bc039fbd7b78fb9d93fe44600a6c3cdddd16fd6043e9d552138a13b8e",
+        "development/CHANGELOG.md": "0f631a6e39f39604bb476228a2a0edb2fada934d6d86f798648b85b7d4945391",
+        "development/README.md": "d5976bcc0e5980109f7d07b35ab893bc9c135291d0bd7616a0a03167e2300d28",
+        "development/archive/Serena_O_Assessment_and_Upgrade_Blueprint(4).md": "e7acd429867d2323c93481eebd34b94a32f2871b85228f99d7032eca1eb42ad0",
+        "development/archive/serena_core_v1.1_spec(20261023-140811).md": "6e4e39caf622f477bdfb1a0ca4906f0faf7b89d3c55ef495c58949b635e18cf6",
+        "development/evaluation_cases.md": "32c7a9e36d9992f4bda576dcfe9edc5112de74b0583b726f5c03a17920fd3835",
+        "development/serena_o_master.md": "79b57ad4dd88f0f09eeed2dfc6ef7bf5923ff893ee6f98022f59f082cfa6860f",
+        "plugin.json": "69156013022090bae5ce7853e18875e41b84c36203a1b8e9292f94f73a06b9d8",
+        "skills/serena-o-creative-operating-system/SKILL.md": "3dba8d5b917196954e8edf58ce0c5d2c1d3b4d87bb3c7c4e1a0576c67b5c4c38"
+      },
+      "notes": "Carries a development/ folder with a master spec, evaluation cases and archived earlier specs."
+    },
+    {
+      "id": "software-foundry",
+      "name": "Software Foundry",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Repository-first software discovery, procurement, troubleshooting and architecture comparison through the private Software Foundry repository and GitHub.",
+      "path": "plugins/software-foundry",
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "Software_Foundry.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "b25a68994d082875ece11178b1dea865e71664117dc1022ab18bf1cfad7498cf",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'Software Foundry' (package supplied by the founder)",
+          "version": "1.0.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "software-foundry"
+      ],
+      "depends_on": [],
+      "files": {
+        ".app.json": "fd532ab24fa667bca9d0c9c3a590bd980401f86502b1b81e623c092c866d2e23",
+        ".codex-plugin/plugin.json": "711ad320744e4d2a7e30dd2d8396e7985bd378384aaf0c5713cc5e305a932235",
+        "README.md": "9ea42e658ae33f716a81474967dfcffa5cb19f44a21dddbf65443d229f2fa6fb",
+        "assets/foundry.svg": "baac388d18a5c29ad3e4af45bbf0c0d44b9df4011f9a2837300a259a3160429b",
+        "plugin.json": "51dbcdb56d0e9e58b75c7757095a77317b769ad4e7e2e6ccda917a42954b2e2a",
+        "skills/software-foundry/SKILL.md": "2f9668768fa0e2a36ec3155fd953dc631239ac71c682d2c02e22a1cb67824253"
+      },
+      "notes": "New to the house; not in the Mux registry. Manifest names sonomaserena/software-foundry as its repository and links the GitHub connector."
+    },
+    {
+      "id": "the-collaboration-charter",
+      "name": "The Collaboration Charter",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Governs intentionally convened plugin teams and partnerships under the six-team, 17-pair Collaboration Charter v1.0.0.",
+      "path": "plugins/the-collaboration-charter",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "The_Collaboration_Charter.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "1d2b577485bba077aa2f5f2ffee1292dfe69f2176cd0bea5ee9caaa81bf18079",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'The Collaboration Charter' (package supplied by the founder)",
+          "version": "0.1.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "team-convening"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "72ba5d52b244c3c282380bac0f2237eea2b41f7d6c1ddd1c7e1cab6b94c21543",
+        "README.md": "0c035acec0f74e23f557bd7fca37807319c6315921dfe7190024a8079a6ae729",
+        "plugin.json": "30d603435725d93cf3fc25d4b6cf0fa7662e5ae70c0470ce36554918943a14a2",
+        "skills/team-convening/SKILL.md": "cee13ee56a1f61e8cc28767279b8a8972dd66fc41b3725e2bcf116be783e231d",
+        "skills/team-convening/references/Official_Plug_In_Collaboration_Charter_v1.0.0.md": "45b10594e0ec6fb1293d0e696a9c1e5513aa27b2f49c1d22225c8a7c671c6800",
+        "skills/team-convening/references/activation-examples.md": "5b6dddc033309e6704a89ebfd397c077f32e8a4bd75eacc8703c3a13e974345d",
+        "skills/team-convening/references/roster-index.json": "fbf6af817af9ecf0785ee8c367165a2d0d79fe1d2fa5f589ca3f3d24aa833980"
+      },
+      "notes": "New to the house; not in the Mux registry. Overlaps Mux (which plug-in to use) and the house's crew model (agents/README.md)."
+    },
+    {
+      "id": "the-fiction-workshop",
+      "name": "The Fiction Workshop",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Creative partner with a source-grounded public-domain reading library, fiction memory, the Inner Workshop and a GitHub library bridge.",
+      "path": "plugins/the-fiction-workshop",
+      "version": "1.5.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "The_Fiction_Workshop.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "9c4c1af460b457a62cbb3eade95d5a7302cd3517a4e3bbda11d85918c6d41807",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'The Fiction Workshop' (package supplied by the founder)",
+          "version": "1.5.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "adaptive-knowledge",
+        "cognitive-orchestration",
+        "fiction-memory",
+        "fiction-workshop",
+        "github-library-bridge",
+        "inner-workshop",
+        "the-stacks"
+      ],
+      "depends_on": [],
+      "files": {
+        ".app.json": "50d7ce67f00cce20f8e0666c137ed59d06cc533d9dc1e85b35afe5ff2b858378",
+        ".codex-plugin/plugin.json": "f69ae67eaf2c76316796e561400e6da10f6a38aae2087e3f93b0de3282eb4881",
+        "plugin.json": "8a5b6e138fbc73a08575b445f2ee8662717043f7109639d055bd9f5b5e53ecca",
+        "skills/adaptive-knowledge/SKILL.md": "b9bfb1d27c97dcde83ea5d3640039e8dd41b59bcbe848d62d0023ad50d0fd839",
+        "skills/adaptive-knowledge/references/knowledge-artifact-contract.md": "d47d30f34d36ea74e83f2ee7fabc5a1f2fcda040baa4ad0007a2ee12d3c5bd7c",
+        "skills/cognitive-orchestration/SKILL.md": "5f817be31fb80cbd6eac537981d4c8ff6dc7fb0861d7241ab935baca6640e618",
+        "skills/fiction-memory/SKILL.md": "5774d6b6a2293c0a4fae1ade2f49646d6897b7b53b0a6beee9b8f06ebafefb5f",
+        "skills/fiction-memory/references/storage-contract.md": "1f59454c813bc3b58f9e7fc3b49c3069f500f4b53e1af11ba6d56c5d5f8b07cd",
+        "skills/fiction-workshop/SKILL.md": "b208a9911b8fee0ea015e8855b825d237da6e18351ecfa8fab358809c323d14e",
+        "skills/fiction-workshop/references/project-checkpoint.txt": "e55f69ea7fa3b1c877331f27f8e9bf5f1f2e95860f2849c013b3a1583e1ab76e",
+        "skills/github-library-bridge/SKILL.md": "47ac915def9ff58c480030e36a57cbf486812e741500ead5fbb8421c231466df",
+        "skills/github-library-bridge/references/reading-ledger.md": "ae020fe75f5c2f79887013b4d2e4f2c92c9cb66b1976df01553097bbccc47d41",
+        "skills/inner-workshop/SKILL.md": "dd61f0fda0b865d44c1255df3f61e4ae45ee3cab829319ca4a9196d9589d82cf",
+        "skills/inner-workshop/references/agents.md": "017d62781287b01383312e2e7bcbd78cd4f2248f58c9a40738c78e820d6721f1",
+        "skills/inner-workshop/references/collective-memory.md": "b74223e2d00a445ed93dd01dd1b2550844ec1787a8ca461985d30486951d98ca",
+        "skills/inner-workshop/references/deliberation-protocol.md": "ed8c2038472190d9d805eb37a67ae761550881d47a43f73ea0161427a8cd8a15",
+        "skills/inner-workshop/references/runtime-contract.md": "fde961a194258c5e97eb8a2df3ab7b6e851b9fa50e5c9485bdee8e8128e51450",
+        "skills/the-stacks/SKILL.md": "0ea29b333d5c5492f1d3a6d678dc8b1c11d93ed121e7693ccf11de8e6d63ffb9",
+        "skills/the-stacks/references/shelf-guide.md": "53fa651f6f121e57496e16fe3b94a5a8db4dd05e70e019709b0c181446bc819d"
+      },
+      "notes": "Manifest name dev-c7b5901085ac819191b49892fed12525 with a linked ChatGPT Sites app. Contains its own the-stacks skill (58 lines), a different edition from the Claude-side skills/the-stacks (128 lines). Contains the inner-workshop skill; the Inner Workshop's runtime and roster live in sonomaserena/-the-fiction-workshop."
+    },
+    {
+      "id": "the-image-workshop",
+      "name": "The Image Workshop",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Analyzes visual references, extracts reusable prompts, develops concepts, generates images and directs precise revisions.",
+      "path": "plugins/the-image-workshop",
+      "version": "0.3.0",
+      "license": "Founder-owned; includes MIT-licensed material from wuyoscar/GPT-Image2-Skill (UPSTREAM-LICENSE.txt, references/upstream.md)",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "The_Image_Workshop.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "949180cd7caf467c8989bc8c08967d020227154e3afcaf6b6e2189621edd5e2e",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'The Image Workshop' (package supplied by the founder)",
+          "version": "0.3.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "art-direction",
+        "get-prompt-from-image"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "b23c2f5d43b41b444205fb255002698d78a37eb78ab2d39be8bf0121615eb093",
+        "UPSTREAM-LICENSE.txt": "5bd828827069bd30a7adbd25c8a05785af0c5c9545c41634a4101f4b21e0ed2b",
+        "assets/image-workshop-icon.png": "1bcdac085e954e63ffeb02c1405765fe325c86b70d0eda199c04f521bee73b5c",
+        "plugin.json": "b45492c5b24ef16bfae0d3435711b6d269447c107fc24d7c17ac81499f716cd4",
+        "skills/art-direction/SKILL.md": "c866007f198fbcaa8b6391e3133c2f2883a3fed797345c5c8c97c4ec7a9a5574",
+        "skills/art-direction/references/analysis-framework.md": "65e447ff231e32943454f6218783dd7000c4c030fa76f606f2b66e3cd9663f00",
+        "skills/art-direction/references/illustration-style.md": "8d2742e3246219acfee8fba6f1f33304e0d2ee181a2b9e0f5367e4c82f0e52f4",
+        "skills/art-direction/references/practice.md": "79b6ee4f4214aeb7aa7c79f66ee9b4584277da239d949b25ef98bfb2ab7ec2c3",
+        "skills/art-direction/references/prompt-craft.md": "420692efe5e7c5a8440f7088085095048735163528e71f97c1dda38625ad91ac",
+        "skills/art-direction/references/upstream.md": "61cde17720d3b136fb9688499b955baf3345ce71e5367695916ea597db902c67",
+        "skills/art-direction/references/visual-regression.md": "f3573123119ff8224245bb561a763c1e3dbb81c147b8f9ebaa86162a91092580",
+        "skills/get-prompt-from-image/SKILL.md": "f6ad78ce76a9067a0e765750c46914fafb0f3795cfdf44557426ec2e4d9b2ff3",
+        "skills/get-prompt-from-image/references/analysis-framework.md": "65e447ff231e32943454f6218783dd7000c4c030fa76f606f2b66e3cd9663f00",
+        "skills/get-prompt-from-image/references/category-guides.md": "cde188bbb33b4837c58de69558f686db3201fc99150832e2a8bdbfcaa3b87cf2",
+        "skills/get-prompt-from-image/references/illustration-style.md": "8d2742e3246219acfee8fba6f1f33304e0d2ee181a2b9e0f5367e4c82f0e52f4"
+      },
+      "notes": "New to the house; not in the Mux registry. Adapts the upstream get-prompt-from-image skill and its references."
+    },
+    {
       "id": "adaptive-skill-creator",
       "name": "Adaptive Skill Creator",
       "kind": "skill",
@@ -73,7 +895,8 @@
       "depends_on": [],
       "files": {
         "SKILL.md": "fa8fd2f0ffadea5acbafaaa13775a507f1b9c5ce6d12afbde0ec908d37c7c785"
-      }
+      },
+      "notes": "Claude edition. The ChatGPT edition is held separately as brainstorming-system-chatgpt."
     },
     {
       "id": "clean-markdown",
@@ -391,7 +1214,7 @@
       "files": {
         "SKILL.md": "230e5e0f544c36e5a2b56ca6e3d839b5585b4dff4afe820476132286f67bdb3d"
       },
-      "notes": "Mux marks a 2026-11-02 source-registry update as staged; this copy may or may not include it."
+      "notes": "Mux marks a 2026-11-02 source-registry update as staged; this copy may or may not include it. A different, shorter edition ships inside plugins/the-fiction-workshop/skills/the-stacks."
     },
     {
       "id": "casey-calder",
@@ -423,35 +1246,6 @@
       "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
     },
     {
-      "id": "constraint-architect",
-      "name": "Constraint Architect",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Designs task-specific operational constraint systems, audits their failure modes, and executes them under guard.",
-      "path": null,
-      "version": "1.0.0",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "constraint-architect",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Constraint Architect'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT plugin plugins_6adb043f54dc81918910f2e03fc076ba",
-          "version": "1.0.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
-    },
-    {
       "id": "continuity-fix",
       "name": "Continuity Fix",
       "kind": "plugin",
@@ -473,35 +1267,6 @@
           "platform": "chatgpt",
           "locator": "ChatGPT plugin plugins_6aeb87b03464819194663959bb33e3c2",
           "version": "1.0.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
-    },
-    {
-      "id": "everett-ransom-sloane",
-      "name": "Everett Ransom Sloane, Keeper of SMEN",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Turns fragmented material into evidence-aware Structured Modular Engineering Notes and handoff documentation.",
-      "path": null,
-      "version": "0.1.2",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "everett-ransom-sloane",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Everett Ransom Sloane, Keeper of SMEN'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT plugin plugins_6adca5063f888191a76afc346f11a74c",
-          "version": "0.1.2",
           "observed": "2026-10-24",
           "evidence": "user-reported"
         }
@@ -566,123 +1331,7 @@
         }
       ],
       "depends_on": [],
-      "notes": "Stays in The Fiction Workshop, which governs it. The house borrows its role-question and execution-integrity patterns (docs/decisions.md D-007)."
-    },
-    {
-      "id": "integration-guide-bea",
-      "name": "Integration Guide with Bea",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Guides MCP and API integration setup and troubleshooting, leaving a checkpoint to resume from.",
-      "path": null,
-      "version": "1.1.0-rc2 / 1.0.1",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "integration-guide-bea",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Integration Guide with Bea'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT owned plugin 1.0.1; Claude edition candidate 1.1.0-rc2",
-          "version": "1.1.0-rc2 / 1.0.1",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Conflict). Files not yet supplied to the house. Version lineage unresolved."
-    },
-    {
-      "id": "kepler",
-      "name": "Kepler",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Turns an uncertain decision into a testable model with one feasible test, a decision rule and one next action.",
-      "path": null,
-      "version": "1.2.1",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "kepler",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Kepler'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT package Kepler.zip; Claude edition kepler.plugin built 2026-10-24",
-          "version": "1.2.1",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
-    },
-    {
-      "id": "master-constraint-generator",
-      "name": "Master Constraint Generator",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Builds proportionate constraint-driven prompts with explicit decision and failure criteria.",
-      "path": null,
-      "version": null,
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "master-constraint-generator",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Master Constraint Generator'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "Classic GPT skill gpt-375f389ba86dd14592314e422ed86293",
-          "version": null,
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
-    },
-    {
-      "id": "pandoc-gold-standard-converter",
-      "name": "Pandoc Gold Standard Converter",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Converts DOCX, Markdown, HTML or PDF to canonical Pandoc Markdown while preserving structure and semantics.",
-      "path": null,
-      "version": null,
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "pandoc-gold-standard-converter",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Pandoc Gold Standard Converter'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "Classic GPT skill gpt-14dd8c4eca2a3f7fbef7e937296e91c0",
-          "version": null,
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+      "notes": "Stays in The Fiction Workshop, which governs it. The house borrows its role-question and execution-integrity patterns (docs/decisions.md D-007). Its plugin-facing skill is held inside plugins/the-fiction-workshop/skills/inner-workshop."
     },
     {
       "id": "pfs",
@@ -711,36 +1360,7 @@
         }
       ],
       "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
-    },
-    {
-      "id": "plia",
-      "name": "PLIA",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Designs, diagnoses, rewrites and evaluates LLM instructions, prompts and agent specs (PLIA Core v5.1.1).",
-      "path": null,
-      "version": "1.0.0",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "plia",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'PLIA'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT package PLIA.zip; Claude edition plia.plugin built 2026-10-24",
-          "version": "1.0.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house. Prompt Foundry Nexus (plugins/prompt-foundry-nexus) synthesizes PFS mechanisms; PFS's own files are still not held."
     },
     {
       "id": "plugin-intelligence-agent",
@@ -770,64 +1390,6 @@
       ],
       "depends_on": [],
       "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house. Overlaps the house Evaluator and Anatomist roles; compare before building either further."
-    },
-    {
-      "id": "research-architect",
-      "name": "Research Architect",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Staged scholarly research: sharpen the question, find and rank sources, verify citations, map gaps, synthesize.",
-      "path": null,
-      "version": "1.2.0",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "research-architect",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Research Architect'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT package Research Architect.zip; Claude edition built 2026-10-24",
-          "version": "1.2.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
-    },
-    {
-      "id": "serena-o",
-      "name": "Serena O.",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Author-centered editorial and worldbuilding partner that protects canon and the author's voice.",
-      "path": null,
-      "version": "2.0.0-rc.1",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "serena-o",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Serena O.'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT package Serena O..zip; Claude edition built 2026-10-24",
-          "version": "2.0.0-rc.1",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
     }
   ]
 }
