@@ -22,7 +22,7 @@ The current state of the house and the exact next step. Update it before ending 
 - `python3 -m unittest discover -s tests`: 20 tests pass.
 - Source reconciliation, a one-off script run in the session: every pinned hash in the six new plug-ins equals the hash of the matching file in its archive.
 - clean-markdown's checker on the changed house Markdown: 0 errors.
-- GitHub Actions: see the CI line under "Verification" once the merge lands.
+- GitHub Actions: the Validate workflow passed on `60af97d` on `main` (run 49074119619) and the session branch (run 49074121412).
 - **Not checked:** no skill's behavior has been tested. Everything held is `collected`, not `assessed`.
 
 ## Known limits
@@ -42,7 +42,3 @@ The current state of the house and the exact next step. Update it before ending 
 ## Permissions and budget
 
 Merging validated work to `main` is pre-authorized (D-014). Paid services, model-driven evaluation runs, scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.
-
-## Verification
-
-- CI: pending for this session's merge.
