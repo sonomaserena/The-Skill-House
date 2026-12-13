@@ -95,3 +95,5 @@ The Evaluator freezes this as a plan before anything runs.
 ## Decision
 
 **Build.** Steward, 2026-12-13. This is the gap that most limits the house's ability to prove anything, and the structural half costs nothing. The Architect builds and the Librarian re-pins. The behavior tests wait for the founder's budget decision, and until then the upgraded creator stays at `collected`, whatever its unit tests say.
+
+**Built.** Steward acting as Architect, in-session, 2026-12-13, as Adaptive Skill Creator 1.1.0. See `CHANGELOG.md` for the change record. Structural checks pass: the house validator, 9 checker unit tests, and a byte-for-byte comparison of old and new checker output on records without the new fields. Behavior tests are pending the founder's budget decision. The skill stays `collected` until then.

@@ -26,7 +26,7 @@ Never run code from a source during discovery. Read it. Any later execution happ
 
 | Dossier | Source | Candidate it produced | Decision |
 | --- | --- | --- | --- |
-| [anthropics-skills](dossiers/anthropics-skills.md) | Anthropic's skill-creator, `c82f95b` | [Trigger tuning for the Adaptive Skill Creator](candidates/adaptive-skill-creator-trigger-tuning.md) | Build (Steward, 2026-12-13) |
+| [anthropics-skills](dossiers/anthropics-skills.md) | Anthropic's skill-creator, `c82f95b` | [Trigger tuning for the Adaptive Skill Creator](candidates/adaptive-skill-creator-trigger-tuning.md) | Built as Adaptive Skill Creator 1.1.0. Behavior tests pending budget |
 
 ## Depth
 

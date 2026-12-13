@@ -1138,7 +1138,7 @@
       "owner": "founder",
       "summary": "Creates, repairs and tests reusable skills from rough ideas, examples or failures, with preservation safeguards and honest evidence levels.",
       "path": "skills/adaptive-skill-creator",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "license": "Founder-owned; all rights reserved",
       "mux_id": "adaptive-skill-creator",
       "source": {
@@ -1160,16 +1160,16 @@
       ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "db1172496837a05289a333125c54facd85c72ad9a5f4bd05e7ec96082b2f29d2",
+        "SKILL.md": "c269c9da6b402ca89abf37c1ca1084ea388c1866dfc222cf3c1e3471ccdc3643",
         "agents/openai.yaml": "c33487f1391e22a9ed088b1b64d157f4d4b97463223e84b90944850ee2893fb3",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
-        "references/evaluation.md": "1af57b466b2fda4a5464853cbde8b9c2aae7698be83978efacd14f82264d0860",
+        "references/evaluation.md": "447d39523b60dffb9a22ab179432b48b5a0cdac87c25d28f3273edf0889aa470",
         "references/inference-and-preservation.md": "1d200a6f9230078811c3e7643c16f851d79c078057805e04096935da79a325f7",
         "references/platform-and-delivery.md": "2a783d9aa241e4c43a6e97a0456ec07705b10f924c4a325f85c956ccad8d5f3b",
         "references/voice-and-creative-fidelity.md": "041cdc61325a93e0d6c70fa8159a26317b1b8d52e28fb52105064325e227d643",
-        "scripts/check_evidence.py": "03faaac4b2324da8a7a18f6f4ad47a172cae3fd13b1644b52127fdadd1394af9"
+        "scripts/check_evidence.py": "35f53d421a266c0cfcf25af36cde4c575b7ab574f368790d900e9a53e6346f5f"
       },
-      "notes": "Its evidence-record format and scripts/check_evidence.py are adopted as the house evaluation record (see evaluations/README.md). agents/openai.yaml inside the package is a ChatGPT/Codex interface file; left in place to preserve the package."
+      "notes": "Its evidence-record format and scripts/check_evidence.py are adopted as the house evaluation record (see evaluations/README.md). agents/openai.yaml inside the package is a ChatGPT/Codex interface file; left in place to preserve the package. House upgrade to 1.1.0 on 2026-12-13, from the candidate workshop/candidates/adaptive-skill-creator-trigger-tuning.md: a Trigger tuning section and two repair rules in references/evaluation.md, a one-line pointer in SKILL.md step 5, a routing example in the record template, and optional runs, hits and split fields in scripts/check_evidence.py. Records without the new fields check exactly as before. Ideas credited to anthropics/skills@c82f95b (Apache 2.0); no text copied. The ChatGPT deployment is still 1.0.0. Behavior of the upgrade is untested pending a founder budget decision."
     },
     {
       "id": "brainstorming-system",

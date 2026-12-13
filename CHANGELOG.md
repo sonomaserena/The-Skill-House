@@ -2,6 +2,20 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Adaptive Skill Creator 1.1.0 (house edition)
+
+The Workshop's first build, from the [trigger-tuning candidate](workshop/candidates/adaptive-skill-creator-trigger-tuning.md).
+
+- **Why:** the creator says to keep tuned results apart from held-out ones but gave no way to do it, recorded each routing decision once, and never asked whether a check could tell a skill from no skill. Anthropic's skill-creator (`anthropics/skills@c82f95b`, Apache 2.0) showed working answers to all three. The ideas are credited here, and no text was copied.
+- **Changed:**
+  - `references/evaluation.md` gains a "Trigger tuning" section (repeated runs, a frozen tuning/selection/final split, final set run once) and two repair rules (check every test against the baseline, read transcripts for repeated work)
+  - `SKILL.md` gains one pointer line in step 5
+  - the record template shows a routing case
+  - `scripts/check_evidence.py` accepts optional `runs`, `hits` and `split` fields, rejects work listed after a final case, and totals each split
+- **Kept:** every other instruction and the founder's wording. Records without the new fields produce byte-identical checker output and exit codes, compared against the previous checker.
+- **House role:** the Evaluator gains the grading rules (burden of proof on the pass, checking an output's own claims, non-discriminating checks, keeping held-out sets away from the repairer).
+- **Tested:** 9 new unit tests for the checker. Behavior is not tested yet. That needs model runs and a founder budget decision.
+
 ## 2026-12-13: The Workshop opens
 
 - Restated the house's purpose: a workshop first, with the archive behind it (D-017). Rewrote the README to match.

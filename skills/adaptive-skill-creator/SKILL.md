@@ -55,6 +55,8 @@ If independent execution is unavailable, perform a clearly labeled in-session tr
 
 Capture the actual response/artifact, task, method, version, observations, and pass/fail basis. Run description-only selection with neighboring tasks and a none option. Call this a routing proxy; only observed selection in the intended host supports a host-activation claim.
 
+When tuning a description or claiming reliable routing, follow [Trigger tuning](references/evaluation.md#trigger-tuning): repeated runs, a frozen tuning/selection/final split, and a final set run once.
+
 Repair concrete failures, then rerun affected cases and protected behavior. Keep the initial result. After two local repair cycles without resolution, narrow the release claim and explain the remaining defect; do not weaken criteria to manufacture success. Avoid an unlimited improvement loop.
 
 ## 6. Release with honest evidence
