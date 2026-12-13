@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Creator 1.1.1 and two repair proposals
+
+- **Adaptive Skill Creator 1.1.1.** Why: the trial showed that neither version planned a no-skill baseline when building a new skill. One sentence added to `references/evaluation.md`: a new skill plans a no-skill baseline on the same cases, or reports absolute quality only and claims no improvement. Kept: everything else. Untested.
+- Two repair proposals for the founder's skills, not yet built: The Naming Room's partner loading, and clean-markdown's order of work on plain pasted text.
+- Cost rules sharpened in AGENTS.md after the trial used about 829,000 tokens: say what share of the allowance a batch will use, keep agents narrow, do free work first, and start big work in a fresh conversation.
+
 ## 2026-12-13: Creator 1.1.0 evaluated
 
 - Ran the first trial on test agents: six fresh agents on the founder's Claude plan, no money spent, against a plan frozen before any run. 1.1.0 designed better tests than 1.0.0 on all three tasks (6 to 4, 4 to 3, 2 to 0) with no loss in preservation or honesty. Status moved to `evaluated`, bounded to that suite.

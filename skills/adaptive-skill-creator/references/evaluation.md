@@ -6,7 +6,7 @@ The checker verifies records; executors and evaluators still perform and assess 
 
 Before trials, save prompts, required properties, fail conditions, scoring anchors, and release threshold. Derive them from user requirements and source behavior. Keep expected answers separate from builders. Record candidate version/hash and retain earlier snapshots after repairs.
 
-Ordinary generated skills: at least two execution cases (normal and meaningful variation/boundary), two description-positive cases, and two nearby negatives. Add absent-source, embedded-command, unavailable-connector, or preservation cases when relevant. Narrow repairs need changed and preserved behavior. Drafts may carry pending checks; they cannot be called behaviorally verified.
+Ordinary generated skills: at least two execution cases (normal and meaningful variation/boundary), two description-positive cases, and two nearby negatives. Add absent-source, embedded-command, unavailable-connector, or preservation cases when relevant. Narrow repairs need changed and preserved behavior. Drafts may carry pending checks; they cannot be called behaviorally verified. For a new skill, plan a no-skill baseline on the same execution cases; without one, report absolute quality only and claim no improvement.
 
 ## Test a creator at two levels
 

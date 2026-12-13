@@ -20,6 +20,7 @@ The current state of the house and the exact next step. Update it before ending 
 - Separated money from plan usage in every cost rule, after the founder took "paid model runs" to mean their debit card. The house never spends money. Test agents run on the founder's Claude plan, and each batch needs the founder's OK. D-018 was revised, along with AGENTS.md, the templates and the records.
 - Ran the first trial on test agents, approved by the founder: six fresh agents, one per creator version per task, shuffled into folders with the version key sealed. The plan was frozen and pushed (`30f1ad6`) before any run. Scores were recorded before the key was opened. Result: 1.1.0 designed better tests on all three tasks, with no loss in preservation or honesty. Full record in [the trial folder](../evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md). The creator is now `evaluated`, bounded to that suite.
 - Verified two defects the agents found in the founder's skills, and recorded them without fixing anything. See the report's last section.
+- Then, at the founder's go-ahead: creator 1.1.1 (the one-sentence baseline fix), repair proposals for both defects, and sharper cost rules in AGENTS.md. In-session, no agents.
 
 ## What was checked, and how
 
@@ -42,17 +43,16 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## Next actions
 
-1. **Architect, no test agents needed:** the one-sentence follow-up to creator 1.1.0. It makes new builds plan a no-skill baseline too. Record it, re-pin, and test it in the next agent batch.
-2. **Architect, scoped repairs to the founder's skills:**
-   - `the-naming-room`: make the partner skills load whichever way the host names them (try the bare name, then `anthropic-skills:`). The founder should confirm how claude.ai lists them.
-   - `clean-markdown`: tell the skill not to run `--fix` on plain pasted text until the headings and lists have been restored, or make the fixer leave short-line runs alone in plain text.
+Start these in a fresh conversation: this one grew long enough to make every step expensive.
 
-   Both change the founder's own skills, so each needs a candidate first, and the founder sees the change before it ships anywhere.
-3. **Founder, when convenient:** try creator 1.1.0 on a real skill of your own. Your judgment is the evidence this trial couldn't give.
-4. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent.
-5. **Evaluator:** the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names. Running it needs a new batch of test agents and the founder's OK.
-6. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
-7. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, and which edition of The Stacks is current.
+1. **Founder:** read the two repair proposals, [The Naming Room](../workshop/candidates/the-naming-room-partner-loading.md) and [clean-markdown](../workshop/candidates/clean-markdown-plain-text-fixer.md). If convenient, check in claude.ai whether The Naming Room loads The Stacks, which settles how claude.ai names the founder's skills. The default if nothing is said: build both in the house copies only.
+2. **Architect:** build both repairs (one sentence and one paragraph), record them, re-pin. No agents needed to build.
+3. **Evaluator, with the founder's OK for a small batch:** test creator 1.1.1's new sentence and the two repairs with narrow agents. About four, each reading little and answering briefly. Say the expected share of the allowance when asking.
+4. **Founder, when convenient:** try creator 1.1.x on a real skill of your own.
+5. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent.
+6. **Evaluator:** the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names.
+7. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
+8. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, and which edition of The Stacks is current.
 
 ## Permissions and costs
 

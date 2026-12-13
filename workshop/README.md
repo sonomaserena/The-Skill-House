@@ -28,6 +28,11 @@ Never run code from a source during discovery. Read it. Any later execution happ
 | --- | --- | --- | --- |
 | [anthropics-skills](dossiers/anthropics-skills.md) | Anthropic's skill-creator, `c82f95b` | [Trigger tuning for the Adaptive Skill Creator](candidates/adaptive-skill-creator-trigger-tuning.md) | Built as Adaptive Skill Creator 1.1.0 and [evaluated](../evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md): a gain on all three tasks |
 
+Repair candidates that came from testing rather than from a dossier:
+
+- [The Naming Room loads its partners by whatever name the host gives them](candidates/the-naming-room-partner-loading.md). Build after the founder reads it.
+- [clean-markdown restores structure before it fixes plain pasted text](candidates/clean-markdown-plain-text-fixer.md). Build after the founder reads it.
+
 ## Depth
 
 A dossier declares how deep it goes before it starts, using the six levels adapted from the URESE specification. Most studies should stop at level 3 or 4. Go deeper only when the answer would change what gets built.
