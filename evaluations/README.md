@@ -38,3 +38,5 @@ The house adds three fields to each case. The checker ignores extra fields, so t
 - Failed and inconclusive runs stay in the repository.
 - Claims stay at their level: structurally valid, behavior tested, routing tested by proxy, activation observed in the real host, installed. Passing one level doesn't imply the next.
 - Creative quality needs the founder's judgment. A model's favorable reading is not reader response.
+
+A run folder's `runs/` holds what test agents actually produced, kept exactly as they left it. Those files are evidence, so the house Markdown check skips them and nobody tidies them.
