@@ -1601,6 +1601,223 @@
         "SKILL.md": "1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1"
       },
       "notes": "Pilot candidate. Host activation and independent evaluation pending."
+    },
+    {
+      "id": "prompt-optimizer",
+      "name": "Prompt Optimizer",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Causal prompt optimization and evaluations.",
+      "path": "skills/prompt-optimizer",
+      "version": null,
+      "license": "Apache-2.0",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 2.md; https://github.com/getsentry/skills/blob/main/skills/prompt-optimizer/SKILL.md (blob b8132d287dbb6b3eac120514e9b5728dd431f7fc)",
+        "retrieved": "2026-12-13",
+        "sha256": "b5ba1525d7964004d8664fea9d5028972cca599f346ff4662152479b94e25cb3",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "b5ba1525d7964004d8664fea9d5028972cca599f346ff4662152479b94e25cb3",
+        "LICENSE": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. "
+    },
+    {
+      "id": "requirements-analysis",
+      "name": "Requirements Analysis",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Requirements prioritization, traceability and conflict resolution.",
+      "path": "skills/requirements-analysis",
+      "version": null,
+      "license": "MIT",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 3.md; https://github.com/Emmraan/agent-skills/blob/main/skills/agent-meta/requirements-analysis/SKILL.md (blob 44fa11ddd8995227c7226eaa1b269a80b7bc5b81)",
+        "retrieved": "2026-12-13",
+        "sha256": "babb8e63e057d13a1f7fbfe54820536f64f4e201eb183c8b500bc561d5c8a989",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "babb8e63e057d13a1f7fbfe54820536f64f4e201eb183c8b500bc561d5c8a989",
+        "LICENSE": "c6ca3c905d7531a98a70be493939f4878fe5c7c0c535f61a1758aeff1722712a"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. "
+    },
+    {
+      "id": "conflict-patterns",
+      "name": "Conflict Patterns",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Identify rule conflicts.",
+      "path": "skills/conflict-patterns",
+      "version": null,
+      "license": "MIT",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 6.md; https://github.com/KnowledgeXLab/skill-git/blob/main/skills/conflict-patterns/SKILL.md (blob 6b57b73e64bf66c1dc4ddd804f07750245ba1b0d)",
+        "retrieved": "2026-12-13",
+        "sha256": "b15c915c89618441724368f655ba80f502b54650e863a82474f2a9c77f05b2ba",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "2ebb9650cfa9b95114e6a0c09c57978398e29d54ff76474f34514c152fa21c04",
+        "LICENSE": "5d952b9c9d0a671a35e686f05b67023478bda5a3ad9f562f6ed7058f1b061f6a"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. Only frontmatter name normalized; original source retained at upstream blob and in founder upload."
+    },
+    {
+      "id": "prompt-improving",
+      "name": "Prompt Improving",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Rewrite prompts with editorial restraint and intent preservation.",
+      "path": "skills/prompt-improving",
+      "version": null,
+      "license": "MIT",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 7.md; https://github.com/msimchowitz/writing-skills/blob/main/for-agents/prompt-improving/SKILL.md (blob 717287f5f5f626e2367d3a17b9a359f6bda2c50a)",
+        "retrieved": "2026-12-13",
+        "sha256": "50e4530d31be0c03f4d3c418dff69df9063ce3221c1ddd9641e7462e6f1d6edf",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "50e4530d31be0c03f4d3c418dff69df9063ce3221c1ddd9641e7462e6f1d6edf",
+        "LICENSE": "440dcfb890f65fd7ece3aad27a00432742fce7f92603c2f43997d7a6fdd75078"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. "
+    },
+    {
+      "id": "writing-voice-skill",
+      "name": "Writing Voice Skill",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Extract writing style patterns from examples.",
+      "path": "skills/writing-voice-skill",
+      "version": null,
+      "license": "MIT (declared in upstream README; standalone license text absent)",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 8.md; https://github.com/shannhk/writing-voice-skill/blob/main/SKILL.md (blob 44d5f262f43da3f12cdd2dc19cd7c7b747397a5f)",
+        "retrieved": "2026-12-13",
+        "sha256": "ab3d885303d8d3036e016dc5a95e599c52fbdbb49ef9c0ea881c9d2f07a5ce72",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "ab3d885303d8d3036e016dc5a95e599c52fbdbb49ef9c0ea881c9d2f07a5ce72",
+        "UPSTREAM-README.md": "c74abbda9b702b7e97a644b7d78f742f9d31a1ea303518fc05478eb3f203b55a"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. Upstream README explicitly declares MIT; preserved README as license evidence; full standalone license notice not supplied."
+    },
+    {
+      "id": "skill-creator-anthropic",
+      "name": "Skill Creator — Anthropic",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "Anthropic skill creation, evaluation and iteration.",
+      "path": "skills/skill-creator-anthropic",
+      "version": null,
+      "license": "Apache-2.0",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 9.md; https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md (blob 65b3a402dbd09b8e83f9d637c6b553875189085c)",
+        "retrieved": "2026-12-13",
+        "sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "1f292975373d169fc8bcdf4d282898605663aae86895a3a004255acf79b04bbf",
+        "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      },
+      "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. Only frontmatter name normalized; original source retained at upstream blob and in founder upload. "
+    },
+    {
+      "id": "skill-creator-openai",
+      "name": "Skill Creator — OpenAI",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "OpenAI Codex skill creation and packaging.",
+      "path": "skills/skill-creator-openai",
+      "version": null,
+      "license": "Apache-2.0",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL.md; https://github.com/openai/skills/blob/main/skills/.system/skill-creator/SKILL.md (blob 72bc0b97e7a6476254a9d5c424c9971748402ec3)",
+        "retrieved": "2026-12-13",
+        "sha256": "a17383bfb1448637ac1f757ad891ddb9676fa30b0eff620200f0e1cbc0cc0d50",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "4d004804d5de61efb0e63ceff2a9fa7776c75923e4379af81456f082176cc340",
+        "LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "notes": "Only frontmatter name normalized; original source retained at upstream blob and in founder upload. Supporting assets not supplied. Not installation-qualified."
+    },
+    {
+      "id": "agent-context-audit",
+      "name": "Agent Context Audit",
+      "kind": "skill",
+      "status": "discovered",
+      "owner": "third-party",
+      "summary": "Audit agent context for overconstraint and redundant instructions.",
+      "path": null,
+      "version": null,
+      "license": "Unverified; no redistribution license located in upstream tree or README.",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 4.md and SKILL 5.md; https://github.com/AI-Builder-Club/skills/blob/main/skills/agent-context-audit/SKILL.md (Git blob 4969ee3ed8e90296ac6a5246e2c6bcb8cab8720a)",
+        "retrieved": "2026-12-13",
+        "sha256": "cee32f8ae5915cac52e718873037c4b1ae43697f94d8989eebde4e74423304f1",
+        "evidence": "verified",
+        "notes": "Uploaded blob matches upstream tree."
+      },
+      "deployments": [],
+      "notes": "Source file held by founder; not copied into public repository pending redistribution permission. The two uploaded copies are byte-identical."
+    },
+    {
+      "id": "compress-prompt",
+      "name": "Compress Prompt",
+      "kind": "skill",
+      "status": "discovered",
+      "owner": "third-party",
+      "summary": "Semantics-preserving prompt compression.",
+      "path": null,
+      "version": null,
+      "license": "Unverified; no redistribution license located in upstream tree or README.",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 10.md; https://github.com/agentpatterns-ai/skills/blob/main/compress-prompt/SKILL.md (Git blob f9e51ec13fc2e3687ec226e1e9cf8c5cc9140828)",
+        "retrieved": "2026-12-13",
+        "sha256": "af2a93ed7865d20f3ad4df62857db05810326720eec02486e1d69c7a8437a0c7",
+        "evidence": "verified",
+        "notes": "Uploaded blob matches upstream tree."
+      },
+      "deployments": [],
+      "notes": "Source file held by founder; not copied into public repository pending redistribution permission. "
     }
   ]
 }
