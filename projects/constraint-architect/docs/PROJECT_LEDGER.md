@@ -106,3 +106,7 @@ Nine independent F01/F03/F04 × A/B/C runs completed under the recorded authoriz
 A skipped the required gate three times. B and C each passed 3/3 with zero material omissions, false completions or critical failures. Native comparison inconclusive. In-session scoring, one fresh agent per cell. House record valid (exit 2), 18 passed, 3 failed, 53 pending. Local validator 0 errors and 10 advisories, 33 House and 12 native tests passed. Plan, cases, baseline and candidate unchanged.
 
 Stop for founder review of the tied results and gate scoring. Batch authorization consumed. No rerun, further batch, M4, merge, installation or release authorized.
+
+## M3 supplement authorization and design freeze
+
+Founder approved “Run the nine new trials” after the D-018 estimate of 112,500–180,000 plan tokens. [Separate plan](../evaluations/m3-supplement-01/plan.md) covers only S01–S03 × A/B/C following successful freeze CI. Separate task and protocol scoring. Original Batch 01 and all pending rows remain unchanged. No paid service, M4 or merge.
