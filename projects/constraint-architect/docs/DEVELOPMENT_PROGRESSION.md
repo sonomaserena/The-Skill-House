@@ -1,0 +1,16 @@
+# Development progression ruling — founder authorization
+
+Date: 2026-12-13. Governing decision CA-D015. Founder agreed to preserve M3 work, record inconclusive results, reconsider milestone criteria, continue the full architectural vision, and instructed: "I agree with your recommendations, I also find there’s always too many tests so don’t make them the hard limit. Just get through the upgrades!"
+
+## Development and release are separate gates
+
+- M3 construction is accepted for development progression. Its comparative advantage is unproven: both authorized batches tied on task performance after correcting protocol scoring. Do not relabel either trial as a superiority result. Preserve the frozen plans, evidence and candidate 1.1.0-alpha.1 unchanged.
+- Proceed with M4 intelligence (04, 05, 06, 07, 09, 11) and M5 optimization (10) on the isolated project branch. Interpret this as authorization for the remaining development upgrades, not publication, production promotion, installation or unrestricted work.
+- Use the smallest proportionate structural, integration and regression checks to protect the original runtime contract and catch concrete defects. Preliminary comparative ties, incomplete noncritical evaluations and unavailable independent executors are recorded as deferred qualification evidence, not automatic development blockers. No repeated generic screening batches.
+- Actual critical authority/safety violations, destructive or unauthorized actions, fabricated completion/evidence, baseline corruption, or broken core contracts must be addressed before further development or promotion. Do not weaken protected behavior or erase failed evidence. Preserve D-018: no paid calls and no new independent-agent batch absent separate authorization.
+- M6 remains the distinct integrated-candidate qualification review. Use existing results, targeted real-world failure cases if available, and only proportionate additional evaluation with explicit authorization where required. No claim of equivalence or incremental benefit without supporting evidence. M7 remains a separate founder-approved release/installation/rollback decision.
+- No main merge, upstream executable reuse, live adapter deployment or installed plugin changes. The original governing companion documents remain preserved; this founder decision overrides their preliminary comparative development gate, not their protected runtime requirements.
+
+## Pre-build acceptance checks for M4/M5
+
+Verify original and M3 candidate custody and preserved historical evidence. M4 must implement the six mapped contracts with positive and negative activation, shared inputs/outputs, one authority, capability-aware fallback, and no extra mandatory public protocol. M5 must implement one bounded quality mechanism plus compact selective consultation; no autonomous self-edit or promotion. Keep module 12 offline. Check the candidate entrypoint routes all intended modules, all new references exist, original MASTER, authority map, failure pack and original assets match byte-for-byte, manifests differ only by candidate version, and ordinary requests retain original mode. Run existing House CI; one consolidated integration review is sufficient for development. These are structural/instruction checks, not a claim of actual model or host performance.

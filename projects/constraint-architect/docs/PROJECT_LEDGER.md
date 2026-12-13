@@ -1,10 +1,10 @@
-# Project ledger — M3
+# Project ledger — M4/M5 development
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-M0–M2 approved within documented scope; M3 foundation engineering only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0–M2 approved within documented scope; M3 construction accepted for development progression; M4/M5 development authorized under CA-D015. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -33,15 +33,15 @@ M0–M2 approved within documented scope; M3 foundation engineering only. Preser
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
 | M1 Acquisition | Approved; 76 acquired, 539 verified files, final CI 49150726537 passed. |
 | M2 Mechanism engineering | Approved within documented scope; final CI 49151806471 passed. 76 dispositions, 12 targets and static inspection complete; direct upstream code remains uncleared. |
-| M3 Foundation | Five foundation modules built; 12/12 deterministic tests passed. Behavioral comparison gate not met; 62 evaluation records pending. Separate test-batch approval required. |
-| M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
-| M5 Optimization | Locked. 10, measurable benefit and cost. |
+| M3 Foundation | Construction accepted for progression under CA-D015. Two trial batches tied after corrected scoring; benefit unproven, qualification deferred. |
+| M4 Intelligence | Authorized: 04, 05, 06, 07, 09, 11; selective routing and capability checks. |
+| M5 Optimization | Authorized: 10 and selective consultation; benefit assessment deferred to integrated qualification. |
 | M6 Qualification | Locked. Matched A/B/C, holdouts, adversarial and host tests; release/no-release verdict. |
 | M7 Release | Locked. Separate approval, independent release repo, install verification and rollback. |
 
 ## Next authorization
 
-M3 behavioral qualification remains open. Founder has authorized the first nine-executor batch (F01/F03/F04 × A/B/C); execution blocked until an available independent runtime can run the frozen plan. This chat has no suitable independent-agent executor; use Claude Code or another approved runtime. Verify final M3 ledger CI first. No M4 authorization, installation, promotion, upstream execution or main merge.
+Develop M4 and M5 under CA-D015. No new independent-agent batches or release actions authorized. Stop after the integrated development candidate and proportionate structural validation; present M6 qualification and M7 release separately.
 
 ## M1 execution checkpoint
 
@@ -116,3 +116,7 @@ Founder approved “Run the nine new trials” after the D-018 estimate of 112,5
 [Supplement report](../evaluations/m3-supplement-01/report.md) — All nine authorized runs completed. A, B and C each scored 36/36 on task performance. B and C each scored 24/24 on protocol. A was excluded from protocol scoring. Zero omissions, critical failures and false completions in each condition. No incremental benefit demonstrated. Hold at founder review. Both authorizations consumed. No further trials or M4.
 
 Freeze `efae51811a5ef89a4fa5556b26ea9ce11cd20c3c` passed [CI 49158075293](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158075293) before execution. Evidence `580ba499acf244d55fc51860f1f18630b719f8d8` passed [CI 49158362645](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158362645). Supplement checker valid, 9 passed. Original record unchanged. Local validation returned 0 errors, 10 advisories, 33 House tests and 12 native tests passed.
+
+## CA-D015 — founder development progression ruling
+
+Final M3 supplement ledger CI [49158465228](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158465228) passed. Founder explicitly accepted preserving all work and continuing upgrades without hard-blocking development on excessive or inconclusive preliminary tests. M3 construction accepted; no comparative benefit claimed. M4 and M5 authorized for isolated development. See [DEVELOPMENT_PROGRESSION.md](DEVELOPMENT_PROGRESSION.md) for scope, protected conditions and frozen pre-build checks. Original sources, frozen evaluations and earlier candidate untouched. No independent batches, M6 agent tests, installation, release or main merge authorized.
