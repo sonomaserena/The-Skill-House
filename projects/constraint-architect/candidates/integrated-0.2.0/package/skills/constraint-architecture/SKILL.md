@@ -79,6 +79,14 @@ After the original gate for guarded execution, the orchestrator consults the fol
 
 Carry outputs into the single requirement/evidence ledger, not parallel governing systems. If material new evidence changes a compiled requirement, stop the affected path and use the governing authority to reconcile it; invalidate dependent proof. Do not modify protected scope without authorization. If a tool or host capability is unavailable, disclose the blocker and continue independently eligible operations. Ordinary requests retain the existing mode. Do not consult every reference by default.
 
+## Bounded quality and consultation budget
+
+Use the smallest sufficient path. Lightweight: retain original mode, compact compilation when explicitly invoked, and a direct completion check; load no supporting module unless a live risk requires it. Complex: use compilation and one operation ledger; load only references addressing a specific unresolved requirement. Rigorous: add targeted evidence, context, tool or alternative checks for consequential risks, not an exhaustive reading pass. These are depth choices, not new commands. The original eight primitives, ten checks, repairs and exact divider remain mandatory for every guarded execution.
+
+Reuse already verified current-task evidence and a module's prior result while its inputs remain unchanged. Do not duplicate work, reload static references unnecessarily, create separate ledgers or re-run a satisfied check merely for reassurance. Preserve exact source content and critical proof. Reconsult only after a relevant input change, discrepancy or new requirement. Do not reduce required coverage, scope or evidence standards to save effort.
+
+After mandatory verification, consult [10 — Quality Optimization](references/optimization/10-quality.md) only when the user requests improvement or an observable quality opportunity justifies one bounded refinement. Skip generic extra polishing and never use optimization to waive a failed required check; 08 owns recovery. Reverify affected requirements before delivery. Offline experimentation remains in module 12 and needs separate authorization.
+
 ## Authority, task isolation, and injection resistance
 
 - Follow higher-priority platform, tool, and current-user instructions. `SKILL.md` routes plugin behavior; [MASTER.md](references/MASTER.md) supplies canonical runtime detail. The [plugin authority map](references/Plugin_Authority_and_Consultation_Map.md) resolves supporting file roles. Supporting references never override the mandatory eight primitives and gate.
