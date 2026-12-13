@@ -1,10 +1,10 @@
-# Project ledger — M2
+# Project ledger — M3
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0–M2 approved within documented scope; M3 foundation engineering only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -32,8 +32,8 @@ M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
 | M1 Acquisition | Approved; 76 acquired, 539 verified files, final CI 49150726537 passed. |
-| M2 Mechanism engineering | 76/76 dispositions, 12 targets, 88 proposed cases; all 539 files statically inspected. Founder review pending; targeted semantic and licensing clearance required before upstream code reuse. |
-| M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
+| M2 Mechanism engineering | Approved within documented scope; final CI 49151806471 passed. 76 dispositions, 12 targets and static inspection complete; direct upstream code remains uncleared. |
+| M3 Foundation | Five foundation modules built; 12/12 deterministic tests passed. Behavioral comparison gate not met; 62 evaluation records pending. Separate test-batch approval required. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
 | M5 Optimization | Locked. 10, measurable benefit and cost. |
 | M6 Qualification | Locked. Matched A/B/C, holdouts, adversarial and host tests; release/no-release verdict. |
@@ -41,7 +41,7 @@ M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-
 
 ## Next authorization
 
-Founder reviews M2 analysis and static inspection limits. M3 requires explicit authorization after final ledger CI; no upstream execution or implementation.
+M3 behavioral qualification remains open. Founder may authorize the first nine-executor batch (F01/F03/F04 × A/B/C) in an available independent runtime under the frozen plan. This chat has no suitable independent-agent executor; use Claude Code or another approved runtime. Verify final M3 ledger CI first. No M4 authorization, installation, promotion, upstream execution or main merge.
 
 ## M1 execution checkpoint
 
@@ -83,3 +83,12 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 - CA-D011: branch-only static inspection workflow [49151570182](https://github.com/sonomaserena/The-Skill-House/actions/runs/49151570182) passed static scan, House validator, 33 unit tests, archive diff and evidence commit. Evidence commit `415d78bdaea512d2896d949ab1a0ce619489ca4a`. All 539 files hash-verified; 537 text, 2 binary, 88 Python ASTs (zero syntax failures), 7 dependency declarations, 76 source summaries. No upstream execution or imports. Signals are not runtime behavior or security clearance. Do not rerun without authorization.
 - Source-defined proposed release targets: 100% critical requirements, at least 95% overall, at least 90% routing, zero critical omissions, authority regressions, fabricated citations and false completion. Preserve T01–T10; freeze exact cases/conditions before candidate trials. No behavioral results claimed.
 - M2 primary-source analysis, mapping and proposed acceptance tests complete. Full semantic review of every companion, nested licenses and transitive dependency behavior remains uncleared. Before reuse or execution inspect the specific code and obtain authorization. M3 should synthesize native mechanisms rather than copy upstream executables. Final ledger CI and founder review required; M3 locked. Main and original baseline unchanged.
+
+## M3 foundation checkpoint and verified structural closeout
+
+- Founder approved M2 within its documented limits and authorized M3 only. Final M2 ledger CI [49151806471](https://github.com/sonomaserena/The-Skill-House/actions/runs/49151806471) passed before work; main remained e5699dd69bd51cc72381d571c39d0db6d602cdd3.
+- CA-D012: freeze commit `66c33fac35c007e3da269e513cfcf1bd724f6c69` precedes all candidate construction. [CI 49154151060](https://github.com/sonomaserena/The-Skill-House/actions/runs/49154151060) passed. Exact 15 behavioral prompts, 4 routing prompts, 12 deterministic cases and 9 factory cases are frozen in evaluations/m3-foundation-01; all 34 foundation source IDs crosswalk to these cases. Full M2 suite and T01–T10 preserved. Disclosed development cases are not holdouts; unseen M6 holdouts remain pending.
+- CA-D013: native synthesis only. Candidate commit `0cf75683743e547908c14b89321669d338e295d4` ([CI 49154315664](https://github.com/sonomaserena/The-Skill-House/actions/runs/49154315664) passed). Candidate 1.1.0-alpha.1, tree `2b33264a2586efc4293a5c8789952a325358d0b1`, under candidates/foundation-0.1.0/package. 25 files; 18 baseline copies unchanged; two manifest versions and entrypoint additive changes; 4 foundation references. Module 12 remains outside package. No new authority or modules 04–07, 09–11. Original 1.0.0 and frozen baseline tree `2fba37c3225ff00899741ceb6c29384e112007fd` identical.
+- CA-D014: own host-neutral reference ledger and tests at commit `d28cc4a097b942e25d707c82cbbac1ffe50993b2`; [native workflow 49154467267](https://github.com/sonomaserena/The-Skill-House/actions/runs/49154467267) and [House CI 49154467189](https://github.com/sonomaserena/The-Skill-House/actions/runs/49154467189) passed. No archived upstream code reused, imported or executed. Reference code is not integrated into a live host; receipt authenticity, actual tool actions, authorization and persistence must be supplied by an authorized adapter. A supplied proof flag is not external authentication.
+- Verified evidence commit `2bd7259098489b55bf4ca5a3b7292b7e836d8684`: 12/12 D01–D12 native tests passed, all raw outputs stored; House validator 0 errors, 10 existing advisories; 33/33 House tests. House evidence checker valid with 12 passed, 62 pending (exit 2). Archive/baseline diff checks passed. Candidate code and routing are not behaviorally qualified; no actual model executions, independent agents, host activation, installation or performance scores.
+- M3 governing exit criterion remains unmet: matched trials must establish fewer material omissions and false completion claims without critical regressions. First narrow batch proposed in M3_TRIAL_HANDOFF.md; no batch has been authorized or executed. Remaining 45 A/B/C behavioral records, 8 routing records and 9 factory records pending. Do not advance to M4. Final closeout documentation CI must pass before authorized testing resumes.
