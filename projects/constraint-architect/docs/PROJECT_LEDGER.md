@@ -31,7 +31,7 @@ M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part archi
 | Milestone | Status / gate |
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
-| M1 Acquisition | 76 acquired, 0 partial, 0 blocked after authorized remediation; final CI and founder approval pending. |
+| M1 Acquisition | 76 acquired, 0 partial, 0 blocked; remediation CI passed; founder approval pending. |
 | M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
@@ -61,4 +61,10 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 - Previous final M1 ledger CI 49149809249 verified successful before remediation.
 - CA-D008: restore only the three exact source blobs; public NIST references independently confirmed (DOIs 10.6028/NIST.AI.100-1 and 10.6028/NIST.AI.600-1). Exact paths, upstream pins, SHA-256 and match lines are in registry/m1-remediation.json. All original files retained, all prior exceptions retained as historical evidence.
 - CA-D009: branch-only narrowly scoped validator exception for the exact path, file digest, line and specific match within the verified URL; no change to the seven patterns and no blanket suppression. Tests prove original bytes pass, changed and relocated files fail, all seven original patterns still detect, and 539 archived file hashes match. This shared validator/test change is confined to the isolated branch, not approved for main or production.
-- M1 closure: 76 acquired, 539 original source files, zero current acquisition exceptions. CI and remote verification required before approval. M2 remains locked.
+- M1 closure: 76 acquired, 539 original source files, zero current acquisition exceptions. Remediation CI and remote custody verified; founder approval pending. M2 remains locked.
+
+## M1 remediation verified closeout
+
+- Remediation implementation commit: `7f860304bd2ea8155468b7baebbda037facdaaee`; [Validate run 49150649523](https://github.com/sonomaserena/The-Skill-House/actions/runs/49150649523) completed successfully. House validator: 0 errors, 10 existing advisories. All 33 unit tests passed, including all four new custody/security tests. House Markdown validation passed.
+- Independent remote tree reconciliation: 539/539 stored files matched pinned upstream Git blob hashes, 11,338,870 bytes. Original and frozen baseline tree SHA remains `2fba37c3225ff00899741ceb6c29384e112007fd`. Main remains `e5699dd69bd51cc72381d571c39d0db6d602cdd3`.
+- All three historical quarantine exceptions resolved. Branch-only validator change must not be promoted to main without separate authorization. No M2 work, external execution, production or release action. Founder may approve M1 and explicitly authorize M2 only after checking this documentation-only closeout commit CI.
