@@ -1233,7 +1233,7 @@
       ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "10146599da035de298793fd4e90bb9fd6eae7773716e9834cbcd5224540e1738",
+        "SKILL.md": "1e7292a05ff90ade6ac4d7d14df3ec5b7d7c375e40f66e0f5034c29ce078e134",
         "assets/markdownlint-cli2.jsonc": "d0c1631170a9a9e2a511a7db0696fda7c15825910900631758d6ef6488e5130c",
         "scripts/validate_md.py": "09630dec85b242e5656fc9a232d6fa6bd4d1a7fce085e6d6ceb96d9c2d8ac8c4",
         "tests/bad-encoding.md": "246f90834c03245f27803bc69a82fc24fe59c700242ea32547fd863cc969a283",
@@ -1242,7 +1242,7 @@
         "tests/good-frontmatter.md": "1edf5cc26f591201170eb8999726707e8edbebe71b87f5e1e15036cfe9036a26",
         "tests/good.md": "da22a246ebf1cef3d12cfa3234059fb8e4b2ef6e5aeac57dd52257e0761bb764"
       },
-      "notes": "SKILL.md is about 1,100 lines, over twice the spec's recommended ceiling. The house uses its validate_md.py on house documentation."
+      "notes": "SKILL.md is about 1,100 lines, over twice the spec's recommended ceiling. The house uses its validate_md.py on house documentation. House repair 2026-12-13 (workshop/candidates/clean-markdown-plain-text-fixer.md): one paragraph after the fixer description says to rebuild headings, lists and tables by hand before running --fix on plain pasted text. The script is unchanged. Untested. The claude.ai deployment is unchanged and now differs from this copy."
     },
     {
       "id": "linguistics-onomastics-expert",
@@ -1485,9 +1485,9 @@
         "linguistics-onomastics-expert"
       ],
       "files": {
-        "SKILL.md": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024"
+        "SKILL.md": "57e74bdc942c0760cb4ae9e2365a26252c99cc49bc3c8aa0ac1c780bf173bd35"
       },
-      "notes": "Composite skill. Calls scripts that live in linguistics-onomastics-expert; installs must include both dependencies."
+      "notes": "Composite skill. Calls scripts that live in linguistics-onomastics-expert; installs must include both dependencies. House repair 2026-12-13 (workshop/candidates/the-naming-room-partner-loading.md): the 'Before anything else' sentence no longer hard-codes anthropic-skills: identifiers. It loads both partners under whatever names the host lists and says so if either is missing. Untested. The claude.ai deployment is unchanged and now differs from this copy."
     },
     {
       "id": "the-stacks",

@@ -45,3 +45,5 @@ Low. One sentence in a founder-owned skill, recorded, re-pinned and reversible. 
 ## Decision
 
 **Build after the founder has read it.** Steward, 2026-12-13. The default if the founder says nothing is to build it in the house copy only, and change no installed copy.
+
+**Built 2026-12-13** at the founder's direction, in the house copy only (one sentence), recorded in `CHANGELOG.md` and the inventory notes, and re-pinned. The installed copy is unchanged. Not yet tested.

@@ -9,7 +9,7 @@ This skill joins two of Serena's skills for one job. The Stacks goes into the li
 
 ## Before anything else
 
-Load both skills with the Skill tool, `anthropic-skills:the-stacks` and `anthropic-skills:linguistics-onomastics-expert`, and follow them both for the rest of the task. Where they seem to pull in different directions, settle it this way. The Stacks decides the voice, the shelves and how things are delivered. The linguistics skill decides what can be claimed about a name, which includes its evidence labels, its red lines and its audits. Style never loosens an evidence rule.
+Load both skills with the Skill tool, The Stacks and the Linguistics & Onomastics Expert, under whatever names this host lists them (for example `the-stacks`, `the-stacks:the-stacks` or `anthropic-skills:the-stacks`), and follow them both for the rest of the task. If either can't be found, say so before going further rather than carrying on without it. Where they seem to pull in different directions, settle it this way. The Stacks decides the voice, the shelves and how things are delivered. The linguistics skill decides what can be claimed about a name, which includes its evidence labels, its red lines and its audits. Style never loosens an evidence rule.
 
 ## 1. Know what's being named
 

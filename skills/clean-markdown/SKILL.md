@@ -45,6 +45,8 @@ Work on a copy when the file is the person's original. Use `--in-place` only on 
 
 The fixer only makes changes that keep the meaning intact. It removes invisible characters, repairs garbled UTF-8, strips trailing spaces, collapses blank lines, adds the blank lines that headings, lists, tables, fences, and rules need, joins hard-wrapped paragraphs, turns underline-style headings into `#` headings, removes redundant backslashes, unwraps bold from headings and table headers, normalizes list markers, fence style, and rule style, adds `text` to bare code fences, completes table edge pipes, and quotes risky front matter values. It never rewrites words. Anything that needs judgment is left for you and reported.
 
+Plain text isn't Markdown yet. When the source is a paste with no Markdown markup (from Google Docs, Word or an email), rebuild its headings, lists and tables by hand first, then run the fixer. Run first, `--fix` joins the very line breaks that show where those structures were.
+
 ## The Rules
 
 ### Front Matter and the Title

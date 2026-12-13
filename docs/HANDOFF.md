@@ -5,11 +5,18 @@ The current state of the house and the exact next step. Update it before ending 
 ## Where things stand
 
 - **Date:** 2026-12-13
-- **Branch:** SR&D work starts at `b0f4d22` on `codex/skill-house-srd-pilot` and lands on `main` under D-014. Fetch current main before continuing.
+- **Branch:** this session worked on `claude/skill-house-repairs-costs-43rsmk` from `939ac47` and merged to `main` under D-014.
 - **Phase:** Phase 4 (Laboratory). D-019 closes Phase 3 on the creator 1.1.0 trial. D-011 still governs the naming pilot.
-- **Current result:** [SR&D](../evaluations/skill-research-development/pilot-01/report.md) and [Self-Correction](../evaluations/self-correction/pilot-01/report.md) are pinned 0.1.0 candidates. Plans frozen at `93ebb51`, [validation passed](https://github.com/sonomaserena/The-Skill-House/actions/runs/49083710791). Both walkthroughs tied their exposed baselines, 4/4 and 6/6. A single Codex session performed all roles. Independent comparison, host selection and release remain open.
-- **Checks:** 29 local unit tests, agent synchronization, package pins and both evidence records. GitHub Actions runs the full validator on each push. See the push result on the current revision for the complete tree.
-- **Next action:** Evaluator has a [frozen follow-up](../evaluations/self-correction/edition-check/plan.md) for an edition mismatch and a multi-step correction. Estimate the allowance for four narrow executors in the intended host and obtain batch approval before running. Keep these outputs out of the new cases. Follow D-018 before any agent batch. The [research queue](../workshop/research/README.md) records when to revisit specialist roles.
+- **This session:** built both carried-forward repairs in the house copies only. The Naming Room's "Before anything else" sentence now loads its partners under whatever names the host lists and warns if one is missing. clean-markdown gains one paragraph: rebuild structure by hand before running `--fix` on plain pasted text. Recorded in `CHANGELOG.md`, the inventory notes and both candidates, then re-pinned. The installed claude.ai plugins are untouched and now differ from the house copies. Both repairs are untested.
+- **Known limit of the clean-markdown repair:** workflow step 4 and "Run the fixer first" under Cleaning Converted Text still tell the model to run the fixer first on converter output. The new paragraph sits beside them. The test has to show whether a model notices it. If it doesn't, the next repair is a clause in step 4, not a script change.
+- **Earlier result:** [SR&D](../evaluations/skill-research-development/pilot-01/report.md) and [Self-Correction](../evaluations/self-correction/pilot-01/report.md) are pinned 0.1.0 candidates, both tied their exposed baselines. A single Codex session performed all roles.
+- **Checks this session:** `python3 scripts/validate.py` 0 errors, 10 advisories (unchanged), 35 entries, 34 packages held. The clean-markdown checker passes on every changed house Markdown file. `skills/the-naming-room/SKILL.md` reports one MD047 error (no final newline), present in the founder's original before this edit and left alone. No code changed, so the unit tests weren't rerun.
+- **Estimated plan usage, for the founder's decision.** Calibrated against the last batch, six broad agents at about 829,000 tokens (about 138,000 each). Most of a narrow agent's cost is the fixed overhead of starting fresh, not the reading.
+  - Self-Correction edition check, four executors with no tools, a 2,300-character skill, a 600-character case and a 120-word answer: about 50,000–80,000 tokens, roughly a tenth of the last batch.
+  - clean-markdown repair, two agents (repaired and unrepaired) reading only the prose half of the skill (12,900 characters, up to the embedded script) and cleaning the 437-character fixture `gd-02-harbor-paste.txt`: about 50,000–80,000 tokens.
+  - The Naming Room, one agent that loads the repaired skill and reports which partners it loaded: about 30,000–50,000 tokens, most of it the two partners' text (about 77,000 characters). The founder's free claude.ai check answers the more useful question.
+  - All three together: about 130,000–210,000 tokens, a quarter of the last batch or less.
+- **Next action:** the founder chooses which batch to approve. Before running any of them, freeze a plan for each repair test (the Self-Correction plan is already frozen). Keep these outputs out of new cases. Follow D-018.
 
 ## Earlier session record
 

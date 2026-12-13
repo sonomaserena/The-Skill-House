@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Two repairs to the founder's skills, house copies only
+
+- **The Naming Room.** Why: line 12 loaded its partners as `anthropic-skills:the-stacks` and `anthropic-skills:linguistics-onomastics-expert`, names this Claude Code environment doesn't use, so the relay could fail silently and fall back on invented names. Changed: that one sentence now names the partners and tells Claude to load them under whatever names the host lists, with examples, and to say so if either can't be found. Kept: the relay order, the rule for settling conflicts, every red line and the rest of the founder's wording. From [the candidate](workshop/candidates/the-naming-room-partner-loading.md). Untested.
+- **clean-markdown.** Why: the fixer joins short consecutive lines, which in plain pasted text are the only trace of headings and lists, and nothing warned against running it first. Changed: one paragraph after the fixer description: rebuild structure by hand before running the fixer on a paste with no Markdown markup. Kept: the rules, the checker, the script and the founder's wording. Workflow step 4 and "Run the fixer first" under Cleaning Converted Text still apply to converter output, so the new paragraph sits beside two fixer-first lines. Whether a model notices it is what the test must show. From [the candidate](workshop/candidates/clean-markdown-plain-text-fixer.md). Untested.
+- The installed claude.ai plugins are unchanged. Both house copies now differ from what the founder has deployed.
+
 ## 2026-12-13: Skill Research & Development pilot
 
 - Added Skill Research & Development 0.1.0 to connect research, method selection and testing. Assigned discovery to the Steward and synthesis to the Anatomist, and regenerated its Claude Code definition.
