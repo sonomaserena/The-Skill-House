@@ -5,9 +5,20 @@ The current state of the house and the exact next step. Update it before ending 
 ## Where things stand
 
 - **Date:** 2026-12-13
-- **Branch:** this session worked on `claude/skill-house-repairs-costs-43rsmk` from `939ac47` and merged to `main` under D-014.
-- **Phase:** Phase 4 (Laboratory). D-019 closes Phase 3 on the creator 1.1.0 trial. D-011 still governs the naming pilot.
-- **This session:** built both carried-forward repairs in the house copies only. The Naming Room's "Before anything else" sentence now loads its partners under whatever names the host lists and warns if one is missing. clean-markdown gains one paragraph: rebuild structure by hand before running `--fix` on plain pasted text. Recorded in `CHANGELOG.md`, the inventory notes and both candidates, then re-pinned. The installed claude.ai plugins are untouched and now differ from the house copies. Both repairs are untested.
+- **Branch:** this session worked on `main` from `e5699dd`.
+- **Phase:** Phase 4 (Laboratory). D-019 and D-011 still apply.
+- **This session:** the founder brought the Skill House blueprint (spec, PDF and dossier, written without access to this repository) and asked whether to audit and redo the house or start over. The Steward advised keeping the house and treating the blueprint as a research brief. The founder agreed, and asked the Anatomist to read Agent Skills Harness, the blueprint's proposed backbone. Done in-session, no agents: [the dossier](../workshop/dossiers/agent-skills-harness.md), a research-register entry (`adopt-method`) and [D-020](decisions.md#d-020-the-harness-lends-methods-not-the-lifecycle). Verdict: borrow its cheap methods, not its pipeline or loop.
+- **Founder's concern, user-reported:** the house mostly builds and spends tokens without producing much. D-020 points the next work at skills the founder uses.
+- **Checks this session:** `python3 scripts/validate.py` and the clean-markdown checker on changed Markdown. No code changed, so the unit tests weren't rerun.
+- **Next action:** the founder picks one, and the default is the first.
+  1. **Craft pass on the founder's most-used skills** (dossier candidate 2). The founder names the three to five skills used most. The Architect prunes them in-session with no change of meaning and checks whether each should be user-invoked. The founder reads before and after. No agents.
+  2. **Creator gains gold-standards intake and a craft pass** (candidate 1), first used on a real skill the founder wants built, with three or more examples of good output from the founder.
+- **Still waiting from the last session:** the founder's OK on the three small test batches below (Self-Correction, clean-markdown repair, Naming Room). None has run.
+
+## Previous session
+
+- **Branch:** that session worked on `claude/skill-house-repairs-costs-43rsmk` from `939ac47` and merged to `main` under D-014.
+- **What it did:** built both carried-forward repairs in the house copies only. The Naming Room's "Before anything else" sentence now loads its partners under whatever names the host lists and warns if one is missing. clean-markdown gains one paragraph: rebuild structure by hand before running `--fix` on plain pasted text. Recorded in `CHANGELOG.md`, the inventory notes and both candidates, then re-pinned. The installed claude.ai plugins are untouched and now differ from the house copies. Both repairs are untested.
 - **Known limit of the clean-markdown repair:** workflow step 4 and "Run the fixer first" under Cleaning Converted Text still tell the model to run the fixer first on converter output. The new paragraph sits beside them. The test has to show whether a model notices it. If it doesn't, the next repair is a clause in step 4, not a script change.
 - **Earlier result:** [SR&D](../evaluations/skill-research-development/pilot-01/report.md) and [Self-Correction](../evaluations/self-correction/pilot-01/report.md) are pinned 0.1.0 candidates, both tied their exposed baselines. A single Codex session performed all roles.
 - **Checks this session:** `python3 scripts/validate.py` 0 errors, 10 advisories (unchanged), 35 entries, 34 packages held. The clean-markdown checker passes on every changed house Markdown file. `skills/the-naming-room/SKILL.md` reports one MD047 error (no final newline), present in the founder's original before this edit and left alone. No code changed, so the unit tests weren't rerun.
@@ -16,7 +27,7 @@ The current state of the house and the exact next step. Update it before ending 
   - clean-markdown repair, two agents (repaired and unrepaired) reading only the prose half of the skill (12,900 characters, up to the embedded script) and cleaning the 437-character fixture `gd-02-harbor-paste.txt`: about 50,000–80,000 tokens.
   - The Naming Room, one agent that loads the repaired skill and reports which partners it loaded: about 30,000–50,000 tokens, most of it the two partners' text (about 77,000 characters). The founder's free claude.ai check answers the more useful question.
   - All three together: about 130,000–210,000 tokens, a quarter of the last batch or less.
-- **Next action:** the founder chooses which batch to approve. Before running any of them, freeze a plan for each repair test (the Self-Correction plan is already frozen). Keep these outputs out of new cases. Follow D-018.
+- **Its next action, still open:** the founder chooses which batch to approve. Before running any of them, freeze a plan for each repair test (the Self-Correction plan is already frozen). Keep these outputs out of new cases. Follow D-018.
 
 ## Earlier session record
 

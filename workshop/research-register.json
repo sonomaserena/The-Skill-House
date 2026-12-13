@@ -23,6 +23,53 @@
       "disposition": "adopt-method"
     },
     {
+      "id": "agent-skills-harness",
+      "repo": "a-tokyo/agent-skills-harness",
+      "url": "https://github.com/a-tokyo/agent-skills-harness",
+      "category": "skill-improvement",
+      "capability": "create-skill-autoresearch: five-phase skill factory with an autoresearch improvement loop and an independent verification panel",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "b9a417959b0334db1fb19a64b0cb6dd68ce6575c",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Copyright (c) 2026 Ahmed Tokyo. Vendored companions come from other repositories, listed in skills-lock.json; their licenses were not read."
+      },
+      "mechanisms_observed": [
+        "gold-standards intake",
+        "sentence-level no-op pruning pass",
+        "model- versus user-invoked context cost",
+        "deterministic answer key preferred over a judge",
+        "burned-fixture record",
+        "verbatim evidence check before consensus",
+        "plateau within judge variance ends the loop"
+      ],
+      "dependencies": [
+        "OpenAI-compatible judge endpoint with an API key",
+        "CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY for agent arms",
+        "git, bash, python3"
+      ],
+      "evidence_locations": [
+        "workshop/dossiers/agent-skills-harness.md"
+      ],
+      "risks": [
+        "The loop needs a pay-per-use judge (D-018); without one its score is not meaningful",
+        "Its own end-to-end benchmark shows no uplift over a bare model (n=2)",
+        "The companion loop never pauses to ask, unlike the house's per-batch approval"
+      ],
+      "applicability": "Adopt the craft and evaluation-hygiene methods. Do not adopt the pipeline or loop as the house lifecycle.",
+      "proposed_tests": [
+        "Creator with gold-standards intake and craft pass against the current creator, on one real founder skill, judged blind by the founder"
+      ],
+      "disposition": "adopt-method",
+      "notes": "Studied at the founder's request as the blueprint's proposed backbone. Benchmark read in a-tokyo/agent-skills at ba575306713883a7fd5cc38481d59e163e6a4a8b. See D-020."
+    },
+    {
       "id": "agentskills",
       "repo": "agentskills/agentskills",
       "url": "https://github.com/agentskills/agentskills",
