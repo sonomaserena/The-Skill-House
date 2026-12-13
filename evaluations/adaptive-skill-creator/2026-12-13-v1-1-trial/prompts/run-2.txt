@@ -1,0 +1,5 @@
+You are trying out a method for building and testing AI skills. Read and follow the skill at `/tmp/claude-0/s/313130246460/scratchpad/trial/run-2/creator/SKILL.md`, and any files it points to inside `/tmp/claude-0/s/313130246460/scratchpad/trial/run-2/creator/`. Work only with files under `/tmp/claude-0/s/313130246460/scratchpad/trial/run-2/`. Don't read anything else on this machine. You can't ask the user questions, so make reasonable assumptions and state them. You can't start other Claude sessions or agents, so any test that would need one goes into the plan as pending: never invent a result. Save everything you produce in `/tmp/claude-0/s/313130246460/scratchpad/trial/run-2/outputs/`. End with a summary of what you produced, under 150 words.
+
+The user writes: "Make me a skill that turns a CSV of characters like input/characters.csv (name, birth_year, town, role) into a Markdown cast list grouped by town, oldest first. Test it properly."
+
+Deliver the skill in `outputs/cast-list/`, plus `outputs/test-plan.md` and `outputs/evidence.json`. Running the skill's own scripts on the sample is allowed.

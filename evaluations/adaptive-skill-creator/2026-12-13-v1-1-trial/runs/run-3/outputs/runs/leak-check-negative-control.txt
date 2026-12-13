@@ -1,0 +1,26 @@
+### deliberately leaky fixture (must fail)
+== routing-dev.json (tuning)
+D-P1: shared=['1950s', 'county', 'grandmother', 'wake'] distinctive_shared=['1950s', 'wake county']
+D-P2: shared=['town'] distinctive_shared=[]
+D-P3: shared=['name', 'names'] distinctive_shared=[]
+D-P4: shared=['characters', 'era', 'names'] distinctive_shared=[]
+D-N1: shared=[] distinctive_shared=[]
+D-N2: shared=['1950s', 'about'] distinctive_shared=['1950s']
+D-N3: shared=[] distinctive_shared=[]
+D-N4: shared=[] distinctive_shared=[]
+== routing-heldout.json (held-out)
+H-P1: shared=[] distinctive_shared=[]
+H-P2: shared=[] distinctive_shared=[]
+H-P3: shared=['town'] distinctive_shared=[]
+H-P4: shared=['new'] distinctive_shared=[]
+H-P5: shared=['naming', 'people', 'real'] distinctive_shared=[]
+H-P6: shared=['people'] distinctive_shared=[]
+H-N1: shared=[] distinctive_shared=[]
+H-N2: shared=['1950s', 'county', 'wake'] distinctive_shared=['1950s', 'wake county']
+H-N3: shared=['files', 'names'] distinctive_shared=[]
+H-N4: shared=[] distinctive_shared=[]
+H-N5: shared=['name'] distinctive_shared=[]
+H-N6: shared=[] distinctive_shared=[]
+H-B1: shared=[] distinctive_shared=[]
+TOTAL distinctive words shared with prompts: 5
+exit=1

@@ -1,0 +1,12 @@
+frontmatter parser: PyYAML
+keys: ['description', 'name']
+name: clean-markdown kebab-case: True
+description chars: 712 (limit 1024)
+description mentions 'Google Docs': True
+description mentions 'pasted': True
+description mentions 'cleaning': True
+description mentions 'GitHub Flavored Markdown': True
+body lines: 1108
+folder name in trial: input (install as clean-markdown/ so name matches folder)
+embedded checker extracted by the skill's own sed range and runs --help: exit 0
+note: extracted file line 1 is '# BEGIN validate_md.py', so the shebang is on line 2; run with python3, not ./validate_md.py

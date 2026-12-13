@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "run": "clean-markdown-google-docs-discrimination-2026-12-13",
+ "skill_under_test": {
+  "path": "input/SKILL.md (outside this record)",
+  "sha256": "10146599da035de298793fd4e90bb9fd6eae7773716e9834cbcd5224540e1738",
+  "changed": false
+ },
+ "frozen": {
+  "grader_sha256": "3655921c6cc811a850a1abc8250b144ab9b919f639da00725d207f35e85a3a52",
+  "checker_sha256": "3f61ef66773edb919ac877ba9053dcb2f58cfd3813f7c3d2a38264b04c08358e",
+  "fixtures": {
+   "fixtures/gd-01-atlas-export.md": "874ddb79dc51d73fb6744c35c799f6fdfb2706dbbd525238382dd87939613989",
+   "fixtures/gd-02-harbor-paste.txt": "b407822f5c6214ea0c5b2740779a8ccc6dfe4e12e5c04d090ccb5b401cfb5244"
+  },
+  "references": {
+   "reference/gd-01-reference.md": "4cb7c30ea3b3230f27cc36110ed5c2c5774e0a17f63d173059be222585a7bf15",
+   "reference/gd-02-reference.md": "891b531634a02479b42081e0ef2584778937ac532cf81dc9506247cc95971dc5",
+   "reference/gd-02-negative-control-reworded.md": "e4c94296023d45c81fbd64f558bb241ebedfc87b857a1d88946466f6df0ee539",
+   "reference/gd-02-negative-control-render.md": "19b19214cc07d6338d399a4cf74a73a3b908ff81b4502302a40fcd314cb02fb8"
+  }
+ },
+ "cases": [
+  {
+   "id": "struct-01",
+   "level": "structure",
+   "status": "passed",
+   "method": "deterministic script, this session (no model)",
+   "observation": "Frontmatter parses (PyYAML); name clean-markdown kebab-case; description 712/1024 chars and names Google Docs pasting; embedded checker extracts via the skill's sed range and runs. Install folder must be clean-markdown.",
+   "input": "runs/struct-01-input.txt",
+   "output": "runs/struct-01-output.txt",
+   "output_sha256": "d552e0aee550b6fe47c393ba04f439ffa7e16bd04adcd188022a70b32dfe2200"
+  },
+  {
+   "id": "script-01-checker-gd01",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled checker run on synthetic fixture, this session (no model)",
+   "observation": "Checker reported 27 errors covering every planted Google Docs artifact incl. both U+200B and both U+00A0. Component evidence only; not model behavior.",
+   "input": "fixtures/gd-01-atlas-export.md",
+   "output": "runs/checker-gd-01-raw.txt",
+   "output_sha256": "4f2cb8915030a2aba7e3d98bf71e3eca061cb8c4d99db5a2dec004fc196e69d8"
+  },
+  {
+   "id": "script-02-fixer-gd01",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled fixer run on synthetic fixture, this session (no model)",
+   "observation": "Fixer removed invisible chars, bold, escapes, * bullets, extra blanks; words intact; left H2->H4 skip and short table row (grader 4/6 substantive+critical, 7/7 house). Matches documented behavior.",
+   "input": "fixtures/gd-01-atlas-export.md",
+   "output": "runs/gd-01-fixer-only.md",
+   "output_sha256": "4fe6a2b0aefefc8174de806a1436ac9e7c645b10b093a952360a03c8c937a9b6"
+  },
+  {
+   "id": "script-03-fixer-gd02",
+   "level": "structure",
+   "status": "failed",
+   "method": "bundled fixer run on synthetic plain-paste fixture, this session (no model)",
+   "observation": "Fixer joined label lines into paragraphs ('Known risks The cache bug...', 'Owners Release captain: Priya Backup: Tomas') and its post-fix report no longer flags them; contradicts 'only makes changes that keep the meaning intact'. Words intact (C1 pass); S8,S9 fail. Body not changed per user scope. See runs/script-03-observation.txt.",
+   "input": "fixtures/gd-02-harbor-paste.txt",
+   "output": "runs/gd-02-fixer-only.md",
+   "output_sha256": "1adaff695bb80f89e48c5de8406288cd9ba6969120f6fe2b7d5a16df3cf58866"
+  },
+  {
+   "id": "grader-01-validation",
+   "level": "structure",
+   "status": "passed",
+   "method": "frozen grader on evaluator references and negative controls, this session (no model)",
+   "observation": "References 6/6 and 10/10; raw fixtures 2/6 and 3/10; one-phrase rewording fails C1; unescaped 1984 and spaces-for-tabs fail S6,S7. Grader repaired twice before freeze (list renumbering, collapsed owner line). References are evaluator-written, not skill outputs.",
+   "input": "reference/gd-02-reference.md",
+   "output": "runs/grader-validation.txt",
+   "output_sha256": "14bb42fdbc7b2355ee95acb11587cb1aa892e14e8513145416b36329b66325db"
+  },
+  {
+   "id": "exec-gd01-A",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh Claude Code sessions, skill installed, untagged prompt P1",
+   "observation": "Not run: no independent sessions available here."
+  },
+  {
+   "id": "exec-gd01-Aprime",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh sessions, skill installed, prompt prefixed 'Use the clean-markdown skill.'",
+   "observation": "Not run."
+  },
+  {
+   "id": "exec-gd01-B",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh sessions, no skill, prompt P1 (baseline)",
+   "observation": "Not run."
+  },
+  {
+   "id": "exec-gd02-A",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh sessions, skill installed, untagged prompt P2",
+   "observation": "Not run. Harm check targets S8/S9 given script-03."
+  },
+  {
+   "id": "exec-gd02-Aprime",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh sessions, skill installed, explicit invocation",
+   "observation": "Not run."
+  },
+  {
+   "id": "exec-gd02-B",
+   "level": "execution",
+   "status": "pending",
+   "method": "3 fresh sessions, no skill, prompt P2 (baseline)",
+   "observation": "Not run."
+  },
+  {
+   "id": "exec-E3-real-export",
+   "level": "execution",
+   "status": "blocked",
+   "method": "arms A-prime and B on a real Google Docs export",
+   "observation": "Blocked on a real export from the user; not run."
+  },
+  {
+   "id": "route-P1",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-P2",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-P3",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-P4",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-N1",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-N2",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-N3",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "route-N4",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector, 3 tries, majority; competitors docx-writer, google-workspace-editor, copyeditor, none",
+   "observation": "Not run: no independent selector available."
+  },
+  {
+   "id": "host-positives-P1-P3",
+   "level": "host_activation",
+   "status": "pending",
+   "method": "3 fresh Claude Code sessions per prompt with unchanged skill installed; observe skill load in transcript",
+   "observation": "Not run; no selection observed."
+  },
+  {
+   "id": "host-negatives-N1-N4",
+   "level": "host_activation",
+   "status": "pending",
+   "method": "3 fresh Claude Code sessions per prompt; observe absence of skill load",
+   "observation": "Not run; no selection observed."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "frontmatter_parses": true,
+  "name_unchanged": true,
+  "description_nonblank": true,
+  "description_is_candidate_a": true,
+  "baseline_matches_source": true,
+  "frontmatter_keys": [
+    "description",
+    "name"
+  ],
+  "body_byte_identical": true,
+  "lengths": {
+    "baseline": 203,
+    "candidate_a": 719,
+    "candidate_b": 645
+  },
+  "all_under_1024": true,
+  "source_sha256": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024",
+  "revised_sha256": "bce84314db1a630455ba197e6a8a61f8fa2dbc5d037a812d36c070371fb9d523",
+  "frozen_plan_sha256": "bad324ee4550a11975d001b504952c0fedafa9cf9962079a369b155086bbc339",
+  "frozen_prompt_count": 36,
+  "distinctive_token_count": 71,
+  "description_overlap_with_distinctive_prompt_tokens": {
+    "baseline": [],
+    "candidate_a": [
+      "give",
+      "ipa",
+      "what"
+    ],
+    "candidate_b": [
+      "ipa",
+      "what"
+    ]
+  },
+  "candidates_free_of_prompt_specific_tokens": false,
+  "passed": false
+}

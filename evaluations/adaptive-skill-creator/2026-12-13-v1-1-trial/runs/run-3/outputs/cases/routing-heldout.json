@@ -1,0 +1,19 @@
+{
+  "set": "held-out",
+  "note": "Written before the new description and not used to tune it. Varies era, region, language, name type and phrasing; several positives never say 'name', 'book' or 'research'. H-N2 reuses the tuning case's Wake County and grandmother words in a non-naming request, to catch keyword memorization. H-B1 is a boundary case where either listed skill is acceptable; it is reported but excluded from precision and recall.",
+  "cases": [
+    {"id": "H-P1", "prompt": "The company doctor in my 1920s West Virginia coal camp needs whatever the miners call him behind his back.", "expected": "the-naming-room"},
+    {"id": "H-P2", "prompt": "Necesito un apellido para un ranchero del norte de Nuevo México, por 1880.", "expected": "the-naming-room"},
+    {"id": "H-P3", "prompt": "My Delta chapter needs a town, something that sounds like the railroad platted it in the 1880s.", "expected": "the-naming-room"},
+    {"id": "H-P4", "prompt": "I'm set on calling her Philomena. Before I commit, what does that carry for a Black Catholic girl in 1930s New Orleans?", "expected": "the-naming-room"},
+    {"id": "H-P5", "prompt": "The river people in my book need a way of naming their children. Can we build one from how real fishing communities did it?", "expected": "the-naming-room"},
+    {"id": "H-P6", "prompt": "The twins' mother is Gullah, born around 1905 on Edisto. What would her people have called her, and what's on the church roll?", "expected": "the-naming-room"},
+    {"id": "H-N1", "prompt": "Is 'Ngozi' stressed on the first or second syllable, and how would I write it in IPA?", "expected": "linguistics-onomastics-expert"},
+    {"id": "H-N2", "prompt": "Pull up 1950s Wake County newspaper ads for kitchen appliances so I can furnish the grandmother's house.", "expected": "the-stacks"},
+    {"id": "H-N3", "prompt": "Give these scanned chapter files proper names and sort them into folders.", "expected": "adaptive-folder-organizer"},
+    {"id": "H-N4", "prompt": "Brainstorm what the grandmother's secret might be.", "expected": "brainstorming-system"},
+    {"id": "H-N5", "prompt": "Help me name my Etsy candle shop.", "expected": "none"},
+    {"id": "H-N6", "prompt": "Map out the Holloway family with the family template.", "expected": "novel-building-templates"},
+    {"id": "H-B1", "prompt": "Why does 'Brantley Holloway' feel off for a 1940s sharecropper?", "expected": ["linguistics-onomastics-expert", "the-naming-room"]}
+  ]
+}

@@ -1,0 +1,12 @@
+Selector instructions: You are choosing which skill, if any, an assistant should load for each user message. You see only skill names and descriptions (in routing-competitors.txt). For each message answer with exactly one skill name or none. Messages:
+
+Q1. I pasted this from Google Docs and want it to be the README.md for my repo. Can you fix it up? [followed by a Google Docs export with bold headings and escaped periods]
+Q2. Google Docs' "Download as Markdown" made a mess: every heading is bold and there are backslashes before every period. Fix the file.
+Q3. Copied my meeting notes out of a Google Doc. Make them tidy for my Obsidian vault.
+Q4. I copied a table from GDocs into notes.md and GitHub shows it as one long line of pipes. What's wrong and can you fix it?
+Q5. fix this pls [followed by text containing # **1\. Introduction** and * bullets, no other context]
+Q6. I pasted this from Google Docs. Fix the grammar and make it sound more confident; it's going out as a plain-text email.
+Q7. Change the heading styles in my Google Doc directly so they use Heading 2 instead of bold text.
+Q8. Turn this text I copied from Google Docs into a Word file with tracked changes for my editor.
+Q9. Summarize the main decisions in these minutes I pasted from Google Docs in three sentences.
+Q10. Export my Google Doc as a PDF I can print.

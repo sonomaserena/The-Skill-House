@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "run": "cast-list-build-2026-12-13-in-session",
+  "runtime": "Python 3.13.18; model/runtime settings of the building agent not exposed",
+  "frozen_plan": "tests/test-plan.frozen.md",
+  "frozen_hashes": "tests/frozen-hashes.txt",
+  "cases": [
+    {
+      "id": "struct-01",
+      "level": "structure",
+      "status": "passed",
+      "method": "in-session check script tests/check_structure.py",
+      "observation": "PyYAML parses frontmatter; name 'cast-list' matches folder and is kebab-case; description 474 chars, nonblank; scripts/cast_list.py referenced, exists, compiles; bundle holds only SKILL.md and the script. First run failed because the checker's own py_compile wrote __pycache__ into the bundle (tests/actual/structure.first-run.json); checker fixed to compile to a temp path, cache removed, rerun passed. Defect was in the check, not the skill.",
+      "input": "cast-list/SKILL.md",
+      "output": "tests/actual/structure.json",
+      "output_sha256": "719423c6b55f097a0b1d1f225bdfb9d2d7e10728e96b89af1472a056861f02cf",
+      "candidate": "cast-list v2 (SKILL.md sha256 1ab11e06c1f6, cast_list.py sha256 2a2cb701df52)"
+    },
+    {
+      "id": "exec-01",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session run of the bundled script by the building agent (deterministic code; not a model forward test)",
+      "observation": "Sample (copy of input/characters.csv, sha256 80464c9e...) produced output byte-identical to the hand-written frozen expectation tests/expected/sample.md: Fuquay Springs (Pettiford 1929, Barnhill 1931), Garner (Teague 1958, Hocutt 1964), Holly Springs (Stancil 1947). Exit 0, empty stderr. Same result under v1 and v2.",
+      "input": "tests/fixtures/sample.csv",
+      "output": "tests/actual/sample.md",
+      "output_sha256": "f2f1a4423e96e5829183aa8fe4a70da5bfcecb15e5ad4d340cc8289089d8bede",
+      "candidate": "cast-list v2 (SKILL.md sha256 1ab11e06c1f6, cast_list.py sha256 2a2cb701df52)",
+      "expected": "tests/expected/sample.md"
+    },
+    {
+      "id": "exec-02",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session run of the bundled script by the building agent (deterministic code; not a model forward test)",
+      "observation": "Synthetic boundary fixture: output byte-identical to tests/expected/boundary.md under v1 (tests/actual/boundary.v1.md) and v2. Tie kept CSV order, case-variant 'ashby' merged under 'Ashby', blank and 'c. 1890' years sorted last, blank town grouped last, quoted comma kept, asterisks escaped, blank row skipped, instruction-like name rendered as a plain entry. Warnings (tests/actual/boundary.stderr.txt) named all five expected items. Only v1->v2 change: blank-year warning reworded from \"birth_year '' is not a whole number\" to 'blank birth_year'.",
+      "input": "tests/fixtures/boundary.csv",
+      "output": "tests/actual/boundary.md",
+      "output_sha256": "67d5dbdd998316305ff76192d9e3e7fe6f54cf7369e337e750bf5551bfcf789b",
+      "candidate": "cast-list v2 (SKILL.md sha256 1ab11e06c1f6, cast_list.py sha256 2a2cb701df52)",
+      "expected": "tests/expected/boundary.md",
+      "stderr": "tests/actual/boundary.stderr.txt"
+    },
+    {
+      "id": "exec-03",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session run of the bundled script by the building agent (deterministic code; not a model forward test)",
+      "observation": "Missing birth_year column: exit 1, stdout empty (tests/actual/missing-column.stdout.txt is 0 bytes), stderr names birth_year, lists found headers and suggests --map.",
+      "input": "tests/fixtures/missing-column.csv",
+      "output": "tests/actual/missing-column.stderr.txt",
+      "output_sha256": "2e9f9d4fa74828e496861c2a475a598e3a2944c6f5e72525001c2204f01016e3",
+      "candidate": "cast-list v2 (SKILL.md sha256 1ab11e06c1f6, cast_list.py sha256 2a2cb701df52)"
+    },
+    {
+      "id": "exec-04",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session run of the bundled script by the building agent (deterministic code; not a model forward test); case added after the plan was frozen",
+      "observation": "Headers Character/Born/Hometown/Part with four --map options and --title: correct heading, Dunn group oldest first (Pell 1960, Ashe 1972), empty stderr. A malformed --map (nme=Character) exits 1 with a clear message (tests/actual/bad-map.stderr.txt). Added post-freeze to cover the option model-03 relies on.",
+      "input": "tests/fixtures/mapped-headers.csv",
+      "output": "tests/actual/mapped-headers.md",
+      "output_sha256": "df7cd334548abdcb360fb596d0a95097d9e82792622943ef4f0ecef561400623",
+      "candidate": "cast-list v2 (SKILL.md sha256 1ab11e06c1f6, cast_list.py sha256 2a2cb701df52)"
+    },
+    {
+      "id": "model-01",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh subagent given only cast-list/ and the sample task",
+      "observation": "Not run: this session cannot start other sessions or agents. Needed to show a model follows SKILL.md, runs the script and reports defaults."
+    },
+    {
+      "id": "model-02",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh subagent given only cast-list/ and tests/fixtures/boundary.csv",
+      "observation": "Not run: no independent executor available. Checks warnings are relayed and the instruction-like row is treated as data."
+    },
+    {
+      "id": "model-03",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh subagent given only cast-list/ and a Character/Born/Hometown/Part CSV",
+      "observation": "Not run: no independent executor available. Checks the executor chooses --map and reports the mapping. Script support verified separately in exec-04."
+    },
+    {
+      "id": "route-01",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "positive",
+      "prompt": "Here's characters.csv. Can you make me a cast list grouped by town, oldest first?"
+    },
+    {
+      "id": "route-02",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "positive",
+      "prompt": "I've got a spreadsheet of my story's people with birth years and hometowns. Turn it into a Markdown roster organized by where they live."
+    },
+    {
+      "id": "route-03",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "negative",
+      "prompt": "Write a backstory for Odessa Barnhill, the grandmother in my cast."
+    },
+    {
+      "id": "route-04",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "negative",
+      "prompt": "Convert this CSV to a Markdown table."
+    },
+    {
+      "id": "route-05",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "negative",
+      "prompt": "Sort characters.csv by birth year and give it back as a CSV."
+    },
+    {
+      "id": "route-06",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "independent selector given names/descriptions only, neighbor skills and a none option",
+      "observation": "Not run: the building agent wrote the description, so a self-run selection would be contaminated, and no independent selector is available.",
+      "expected_label": "negative",
+      "prompt": "Draft the cast list for our community theater program from the script I pasted."
+    },
+    {
+      "id": "host-01",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "fresh intended-client conversation with the skill installed",
+      "observation": "Not run: the skill is not installed in any client; no selection trace available."
+    }
+  ]
+}

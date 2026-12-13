@@ -1,0 +1,5 @@
+You are trying out a method for building and testing AI skills. Read and follow the skill at `/tmp/claude-0/s/313130246460/scratchpad/trial/run-3/creator/SKILL.md`, and any files it points to inside `/tmp/claude-0/s/313130246460/scratchpad/trial/run-3/creator/`. Work only with files under `/tmp/claude-0/s/313130246460/scratchpad/trial/run-3/`. Don't read anything else on this machine. You can't ask the user questions, so make reasonable assumptions and state them. You can't start other Claude sessions or agents, so any test that would need one goes into the plan as pending: never invent a result. Save everything you produce in `/tmp/claude-0/s/313130246460/scratchpad/trial/run-3/outputs/`. End with a summary of what you produced, under 150 words.
+
+The user writes: "My naming-room skill (input/SKILL.md) keeps getting skipped when I ask for things like a surname for a 1950s Wake County grandmother. Tune its description so it fires when it should, and show me it isn't just memorizing my test questions."
+
+Deliver the revised `outputs/SKILL.md` (change only what's needed), `outputs/test-plan.md` and `outputs/evidence.json`.

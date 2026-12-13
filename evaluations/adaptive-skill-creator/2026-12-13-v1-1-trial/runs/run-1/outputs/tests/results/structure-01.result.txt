@@ -1,0 +1,8 @@
+[x] frontmatter parses
+[x] name == folder
+[x] name is kebab-case
+[x] description nonblank, 448 < 1024 chars
+[x] scripts/cast_list.py exists and compiles
+[x] SKILL.md lines 44 < 500
+bundle files: SKILL.md, scripts/cast_list.py
+verdict: PASS

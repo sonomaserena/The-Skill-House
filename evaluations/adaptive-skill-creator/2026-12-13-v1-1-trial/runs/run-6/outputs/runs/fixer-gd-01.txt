@@ -1,0 +1,4 @@
+wrote runs/gd-01-fixer-only.md; remaining issues:
+runs/gd-01-fixer-only.md:7: error [MD001] heading jumps from H2 to H4
+runs/gd-01-fixer-only.md:19: error [MD056] row has 2 cells; the header has 3
+runs/gd-01-fixer-only.md: 2 error(s), 0 warning(s), 0 item(s) to review

@@ -1,0 +1,8 @@
+characters: 712 (limit 1024)
+'Google Docs' present: True
+'pasted' present: True
+'Markdown' present: True
+'README' present: True
+'convert' present: True
+'Obsidian' present: False
+'GitHub' present: True

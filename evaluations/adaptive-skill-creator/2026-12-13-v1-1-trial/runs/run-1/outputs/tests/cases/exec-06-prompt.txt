@@ -1,0 +1,8 @@
+Can you turn this into a cast list for my play? Group them by town, oldest first.
+
+name,birth_year,town,role
+Della Godwin,1912,Benson,postmistress
+Amos Godwin,c. 1905,Benson,tenant farmer
+Pearl Ennis,1938,Dunn,radio singer
+Calvin Ennis,1910,Dunn,deacon
+Lottie Byrd,1912,Benson,seamstress

@@ -1,0 +1,16 @@
+runs/gd-02-harbor-paste.md:1: error [MD025] no H1; a document needs exactly one title heading
+runs/gd-02-harbor-paste.md:1: error [MD041] the first line of content should be the H1
+runs/gd-02-harbor-paste.md:1: error [characters] U+00A0 NO-BREAK SPACE at column 18
+runs/gd-02-harbor-paste.md:4: error [MD032] list needs a blank line before it
+runs/gd-02-harbor-paste.md:6: error [MD032] text right after a list with no blank line gets swallowed into the last item; add a blank line or indent it
+runs/gd-02-harbor-paste.md:7: error [MD010] tab character outside a code block; use spaces
+runs/gd-02-harbor-paste.md:8: error [MD010] tab character outside a code block; use spaces
+runs/gd-02-harbor-paste.md:9: error [MD029] numbered list starts at 3; start at 1, or indent the text that interrupted the earlier list so it continues
+runs/gd-02-harbor-paste.md:9: error [MD032] list needs a blank line before it
+runs/gd-02-harbor-paste.md:12: error [characters] U+00A0 NO-BREAK SPACE at column 78
+runs/gd-02-harbor-paste.md:12: error [hard-wrap] paragraph is hard-wrapped; join it into one line
+runs/gd-02-harbor-paste.md:13: error [MD029] numbered list starts at 1984; start at 1, or indent the text that interrupted the earlier list so it continues
+runs/gd-02-harbor-paste.md:13: error [MD032] list needs a blank line before it
+runs/gd-02-harbor-paste.md:16: error [hard-wrap] paragraph is hard-wrapped; join it into one line
+runs/gd-02-harbor-paste.md:17: error [hard-wrap] paragraph is hard-wrapped; join it into one line
+runs/gd-02-harbor-paste.md: 15 error(s), 0 warning(s), 0 item(s) to review

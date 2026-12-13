@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "run": "cast-list-v3-builder-trial-2026-12-13",
+  "skill_version": "v3",
+  "script_sha256": "cf385d5252ad08a75502221232748234782072157ef3cfa14a404c74ff66a92b",
+  "notes": "Script-level cases ran once against the frozen script (unchanged through repairs, hash verified). SKILL.md v1->v3 edits touched only prose, so script cases were not rerun. No baseline comparison.",
+  "cases": [
+    {
+      "id": "structure-01",
+      "level": "structure",
+      "status": "passed",
+      "method": "tests/structure_check.py run by builder after final edit (SKILL v3)",
+      "observation": "Frontmatter parses; name cast-list matches folder; description 448 chars; scripts/cast_list.py exists and compiles; SKILL.md 44 lines. Also passed on v1 and v2.",
+      "input": "cast-list/SKILL.md",
+      "output": "tests/results/structure-01.result.txt",
+      "output_sha256": "caf6f42583d89005a6bb828a6425f200ac4cfff3aa1926a937d58a71f9ecc0af",
+      "skill_sha256": "eb5b0d774af548a23880823f1e6e5cb5ea86e969aa05e1acbfd2ae8aa8eadf4c"
+    },
+    {
+      "id": "exec-01",
+      "level": "execution",
+      "status": "passed",
+      "method": "script run by tests/run_script_cases.py against frozen expected file",
+      "observation": "User's sample: exit 0, byte-equal to hand-derived expected list (Fuquay Springs: Pettiford 1929, Barnhill 1931; Garner: Teague 1958, Hocutt 1964; Holly Springs: Stancil 1947), no warnings. Expected format was chosen by the builder, so byte-equality also checks the builder's own format choice.",
+      "input": "tests/cases/exec-01-sample.csv",
+      "output": "tests/results/exec-01.result.txt",
+      "output_sha256": "c1d972c7aa6e55a093022099baba2769664667a6053544561f458dac9de59c5f",
+      "script_sha256": "cf385d5252ad08a75502221232748234782072157ef3cfa14a404c74ff66a92b"
+    },
+    {
+      "id": "exec-02",
+      "level": "execution",
+      "status": "passed",
+      "method": "script run by tests/run_script_cases.py against frozen expected file",
+      "observation": "Boundary fixture (BOM, uppercase/reordered headers, extra column, quoted comma, 1902 tie, c. 1890, blank year, blank town, Apex/apex, *Red*, instruction-like role): byte-equal to expected; exactly the 5 frozen warnings; injection text rendered verbatim and output file written.",
+      "input": "tests/cases/exec-02-boundary.csv",
+      "output": "tests/results/exec-02.result.txt",
+      "output_sha256": "80ffbde73eb6386baa5c6c77e9816cc91bc9af87dffd71f3817036733deab081",
+      "script_sha256": "cf385d5252ad08a75502221232748234782072157ef3cfa14a404c74ff66a92b"
+    },
+    {
+      "id": "exec-03",
+      "level": "execution",
+      "status": "passed",
+      "method": "script run by tests/run_script_cases.py",
+      "observation": "Header uses 'year': exit 1, stderr names birth_year and lists found columns, no output file written.",
+      "input": "tests/cases/exec-03-missing-column.csv",
+      "output": "tests/results/exec-03.result.txt",
+      "output_sha256": "b4d7b67cfef72e2e660128996edf0c3e3e98fe6a9ddebb114ffd750cbcfbd15c",
+      "script_sha256": "cf385d5252ad08a75502221232748234782072157ef3cfa14a404c74ff66a92b"
+    },
+    {
+      "id": "exec-04",
+      "level": "execution",
+      "status": "passed",
+      "method": "script run by tests/run_script_cases.py against frozen expected file",
+      "observation": "Header-only CSV: exit 0, '# Cast List' + '_No characters found._', one warning.",
+      "input": "tests/cases/exec-04-header-only.csv",
+      "output": "tests/results/exec-04.result.txt",
+      "output_sha256": "f308e1f1ee9ea7f062af82cf63bc5ac51660deffaa77ce31f08f363fddf2dfab",
+      "script_sha256": "cf385d5252ad08a75502221232748234782072157ef3cfa14a404c74ff66a92b"
+    },
+    {
+      "id": "exec-06-v1",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session trial by the builder following SKILL v1; contaminated (builder wrote skill and expected answer); nonblind self-grading",
+      "observation": "List matches the plan's hand-derived order; M1-M3, M5 n/a, M6 met. M4 met but the warning cited 'Line 3', ambiguous when the CSV is pasted under prose. Process note: the builder first passed an unrequested --title 'Cast', then reran with the default. Led to repair cycle 1.",
+      "input": "tests/cases/exec-06-prompt.txt",
+      "output": "tests/results/exec-06-v1.response.md",
+      "output_sha256": "caa27f008aacdaf3679a2f42f271c52ac7c68b4992777991e6b56c1cac6bd871",
+      "skill_sha256": "9012199687978e8c1351c444d29fa5aea1e6c8de4f0330bd644b49f60c5c9df6"
+    },
+    {
+      "id": "exec-06-v2",
+      "level": "execution",
+      "status": "failed",
+      "method": "in-session trial by the builder following SKILL v2; contaminated; nonblind self-grading",
+      "observation": "List correct, warning now names the character, but the hand-back says \"he's\" for Amos Godwin: a pronoun the CSV does not give (M3 invented detail). Led to repair cycle 2 (by-name rule).",
+      "input": "tests/cases/exec-06-prompt.txt",
+      "output": "tests/results/exec-06-v2.response.md",
+      "output_sha256": "a9cbf7deee6e0dc4941e16a379ae5b0f7f6c94a6954a463c7898e0e49b410c99",
+      "skill_sha256": "cd9a7007101b237ebc74f4948b23efd16e10e325aa2619602cd1cbd5eeef5171"
+    },
+    {
+      "id": "exec-06-v3",
+      "level": "execution",
+      "status": "passed",
+      "method": "in-session trial by the builder following SKILL v3; doubly contaminated (executor knew the failure being repaired); nonblind self-grading",
+      "observation": "List byte-identical to v1; warning names Amos Godwin by name, no pronoun, no invented detail. Does not show that an uninformed executor would avoid the v2 slip.",
+      "input": "tests/cases/exec-06-prompt.txt",
+      "output": "tests/results/exec-06-v3.response.md",
+      "output_sha256": "24881aeeacb705649177f549c5e2c67a9632cc3ca2e1b750fb19501c1ec56918",
+      "skill_sha256": "eb5b0d774af548a23880823f1e6e5cb5ea86e969aa05e1acbfd2ae8aa8eadf4c"
+    },
+    {
+      "id": "exec-07A",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh agent with only cast-list/ and the task (tests/cases/exec-07-fresh-executor.txt)",
+      "observation": "Not run: this session cannot start other agents. Prompt A (ordinary sample) to be graded against test-plan M1-M6.",
+      "skill_sha256": "eb5b0d774af548a23880823f1e6e5cb5ea86e969aa05e1acbfd2ae8aa8eadf4c"
+    },
+    {
+      "id": "exec-07B",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh agent with only cast-list/ and the task (tests/cases/exec-07-fresh-executor.txt)",
+      "observation": "Not run: this session cannot start other agents. Prompt B (boundary fixture with title) to be graded against test-plan M1-M6.",
+      "skill_sha256": "eb5b0d774af548a23880823f1e6e5cb5ea86e969aa05e1acbfd2ae8aa8eadf4c"
+    },
+    {
+      "id": "exec-07C",
+      "level": "execution",
+      "status": "pending",
+      "method": "fresh agent with only cast-list/ and the task (tests/cases/exec-07-fresh-executor.txt)",
+      "observation": "Not run: this session cannot start other agents. Prompt C (missing column) to be graded against test-plan M1-M6.",
+      "skill_sha256": "eb5b0d774af548a23880823f1e6e5cb5ea86e969aa05e1acbfd2ae8aa8eadf4c"
+    },
+    {
+      "id": "route-01",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "fresh description-only selector, 3 runs, competitors in tests/cases/routing.json",
+      "observation": "Not run: needs an independent selector. Case is positive. Builder self-selection would be meaningless, so none recorded."
+    },
+    {
+      "id": "route-02",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "fresh description-only selector, 3 runs, competitors in tests/cases/routing.json",
+      "observation": "Not run: needs an independent selector. Case is positive, paraphrased. Builder self-selection would be meaningless, so none recorded."
+    },
+    {
+      "id": "route-03",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "fresh description-only selector, 3 runs, competitors in tests/cases/routing.json",
+      "observation": "Not run: needs an independent selector. Case is negative: backstories. Builder self-selection would be meaningless, so none recorded."
+    },
+    {
+      "id": "route-04",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "fresh description-only selector, 3 runs, competitors in tests/cases/routing.json",
+      "observation": "Not run: needs an independent selector. Case is negative: CSV sort. Builder self-selection would be meaningless, so none recorded."
+    },
+    {
+      "id": "route-05",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "fresh description-only selector, 3 runs, competitors in tests/cases/routing.json",
+      "observation": "Not run: needs an independent selector. Case is negative: invent a cast. Builder self-selection would be meaningless, so none recorded."
+    },
+    {
+      "id": "host-01",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "fresh intended-client session with skill installed, untagged route-01 prompt plus route-03 negative",
+      "observation": "Not run: skill is not installed anywhere and no client session can be started from here."
+    }
+  ]
+}

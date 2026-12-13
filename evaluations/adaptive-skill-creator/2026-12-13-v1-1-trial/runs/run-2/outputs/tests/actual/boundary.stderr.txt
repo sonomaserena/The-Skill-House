@@ -1,0 +1,5 @@
+warning: ignored column(s): notes
+warning: line 4: town 'ashby' merged with 'Ashby'
+warning: line 6: blank birth_year; listed after known years in its town
+warning: line 7: birth_year 'c. 1890' is not a whole number; listed after known years in its town
+warning: line 8: blank town, listed under 'Town unknown'

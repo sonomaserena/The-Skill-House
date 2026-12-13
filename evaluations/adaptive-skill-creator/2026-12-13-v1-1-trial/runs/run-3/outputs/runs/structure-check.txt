@@ -1,0 +1,11 @@
+PASS frontmatter keys unchanged (name, description)
+PASS name unchanged
+PASS name is lowercase kebab-case
+PASS description nonblank
+PASS description <= 1024 chars
+PASS description has no angle brackets
+PASS body byte-identical to input
+PASS only the description line differs
+description length: 783 chars (was 203)
+note: folder-name match is checked at install; here the files sit in input/ and outputs/, not the-naming-room/
+exit=0

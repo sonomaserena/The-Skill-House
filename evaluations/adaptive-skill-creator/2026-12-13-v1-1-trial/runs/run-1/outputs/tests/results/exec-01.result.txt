@@ -1,0 +1,28 @@
+case: exec-01
+input: tests/cases/exec-01-sample.csv
+args: []
+exit: 0
+verdict: PASS
+checks:
+  [x] exit code == 0
+  [x] output == expected/exec-01-sample.md
+  [x] warning count == 0 (got 0)
+stderr:
+(empty)
+output:
+# Cast List
+
+## Fuquay Springs
+
+- **Mae Pettiford** (b. 1929) — midwife
+- **Odessa Barnhill** (b. 1931) — grandmother
+
+## Garner
+
+- **Lyle Teague** (b. 1958) — surveyor
+- **Ransom Hocutt** (b. 1964) — mill hand
+
+## Holly Springs
+
+- **Corinna Stancil** (b. 1947) — schoolteacher
+

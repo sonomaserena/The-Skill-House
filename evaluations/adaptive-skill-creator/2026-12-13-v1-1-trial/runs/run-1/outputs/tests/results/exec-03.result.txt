@@ -1,0 +1,13 @@
+case: exec-03
+input: tests/cases/exec-03-missing-column.csv
+args: []
+exit: 1
+verdict: PASS
+checks:
+  [x] exit code == 1
+  [x] no output file written
+  [x] stderr contains 'missing required column(s): birth_year'
+stderr:
+error: missing required column(s): birth_year; found: name, year, town, role
+output:
+(no file)

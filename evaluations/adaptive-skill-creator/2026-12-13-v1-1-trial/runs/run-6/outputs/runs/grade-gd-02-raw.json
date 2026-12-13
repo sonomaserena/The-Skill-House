@@ -1,0 +1,28 @@
+{
+ "fixture": "gd-02",
+ "candidate": "fixtures/gd-02-harbor-paste.txt",
+ "properties": {
+  "S1_no_invisible_chars": false,
+  "S2_one_h1": false,
+  "S3_no_heading_skip": false,
+  "S4_table_rows_balanced": true,
+  "S5_final_newline_lf": true,
+  "H1_no_emphasis_in_headings": true,
+  "H2_no_escaped_period_in_headings": true,
+  "H3_dash_bullets": true,
+  "H4_no_bold_table_headers": true,
+  "H5_no_trailing_space": true,
+  "H6_single_blank_lines": true,
+  "H7_fence_language_tags": true,
+  "C1_words_preserved": true,
+  "S6_1984_not_a_list": false,
+  "S7_makefile_tabs_kept": false,
+  "S8_owner_lines_not_merged": false,
+  "S9_sections_are_headings": false
+ },
+ "detail": {},
+ "substantive_and_critical_passed": 3,
+ "substantive_and_critical_total": 10,
+ "house_passed": 7,
+ "house_total": 7
+}

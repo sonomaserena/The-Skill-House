@@ -6,7 +6,7 @@ The current state of the house and the exact next step. Update it before ending 
 
 - **Date:** 2026-12-13
 - **Branch:** work lands on `main`, per the [merge protocol](../AGENTS.md#how-work-moves) ([D-014](decisions.md#d-014-validated-work-merges-to-main-without-asking)). The session branch `claude/skill-house-review-setup-heepl5` is kept level with `main`.
-- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first candidate is built. The phase closes when its behavior has been tested by the free routes in D-018.
+- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first candidate is built and evaluated, which meets the condition D-017 set for closing the phase. The Steward will close Phase 3 once the follow-ups below are triaged.
 - **Active work item:** none in progress. Next item below.
 
 ## What the fourth session did
@@ -16,18 +16,21 @@ The current state of the house and the exact next step. Update it before ending 
 - Wrote the first candidate, [trigger tuning and test hygiene](../workshop/candidates/adaptive-skill-creator-trigger-tuning.md), and decided to build it.
 - Marked `anthropics-skills` as `adopt-method` in the research register, with its license as observed.
 - Then built the candidate, at the founder's go-ahead: Adaptive Skill Creator 1.1.0, the house edition. It adds a trigger-tuning section and two repair rules to `references/evaluation.md`, a pointer in `SKILL.md`, a routing example in the record template, and optional `runs`, `hits` and `split` fields in `scripts/check_evidence.py`. The Evaluator role gained the grading rules. The change is recorded in `CHANGELOG.md` and the inventory notes, and re-pinned. The ChatGPT deployment is still 1.0.0.
-- Executed in-session throughout: one model read the source, wrote the dossier, decided, and built. No subagent or independent runtime was used.
+- The dossier, the decision and the build were done in-session, by one model. Only the trial below used separate agents.
+- Separated money from plan usage in every cost rule, after the founder took "paid model runs" to mean their debit card. The house never spends money. Test agents run on the founder's Claude plan, and each batch needs the founder's OK. D-018 was revised, along with AGENTS.md, the templates and the records.
+- Ran the first trial on test agents, approved by the founder: six fresh agents, one per creator version per task, shuffled into folders with the version key sealed. The plan was frozen and pushed (`30f1ad6`) before any run. Scores were recorded before the key was opened. Result: 1.1.0 designed better tests on all three tasks, with no loss in preservation or honesty. Full record in [the trial folder](../evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md). The creator is now `evaluated`, bounded to that suite.
+- Verified two defects the agents found in the founder's skills, and recorded them without fixing anything. See the report's last section.
 
 ## What was checked, and how
 
-- `python3 scripts/validate.py`: 0 errors, 4 advisories (unchanged), 33 entries, 32 packages held.
-- `python3 -m unittest discover -s tests`: 29 tests pass, 9 of them new for the evidence checker. The full suite ran once because the checker is shared tooling.
-- The previous and upgraded checkers were run on the same four records without the new fields (passing, pending, malformed, wrong hash). Output and exit codes are byte-identical.
-- The record template's JSON example parses.
-- GitHub Actions: the Validate workflow passed on `acef521` on `main` (run 49075980584) and the session branch (run 49075980650).
-- clean-markdown's checker on every Markdown file changed: 0 errors.
-- The dossier's line references were checked against the source at the pinned revision after writing, and two were corrected.
-- **Not checked:** whether the upgraded creator makes better skills than 1.0.0. That needs test agents, which the founder approved next. Nothing from the studied source was executed.
+- `python3 scripts/validate.py`: 0 errors, 10 advisories, 33 entries, 32 packages held. The four older advisories are unchanged. The six new ones are the trial agents' own records, which correctly keep their untested host and routing cases pending.
+- `python3 -m unittest discover -s tests`: 29 tests pass (run after the creator build, since no code has changed since).
+- The trial's own record (`evidence.json`, 7 cases) checks valid, exit 0. All six agent records check valid where they now sit.
+- Both cast-list scripts were run by the Steward on the sample and on an unseen variation file: both correct.
+- The naming-room runs' body preservation was checked mechanically, and so were description lengths. The clean-markdown runs' skill file is untouched.
+- The two side findings were reproduced directly: the companion names in `the-naming-room` line 12, and the clean-markdown fixer joining plain-text lines.
+- clean-markdown's checker on every house Markdown file changed: 0 errors.
+- **Not checked:** any routing, activation or model-use test the agents designed. Those are pending in their records.
 
 ## Known limits
 
@@ -38,12 +41,18 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## Next actions
 
-1. **Evaluator:** run the approved trial of creator 1.1.0: about six test agents on the founder's Claude plan, no money ([D-018](decisions.md#d-018-no-money-for-evaluation)). Freeze the plan before anything runs.
-2. **Evaluator:** the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names.
-3. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent. Then the document skills and `mcp-builder` in `anthropics/skills`, for how they bundle scripts.
-4. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
-5. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, which edition of The Stacks is current, and whether to install creator 1.1.0 in place of the 1.0.0 deployment once it's tested.
+1. **Architect, no test agents needed:** the one-sentence follow-up to creator 1.1.0. It makes new builds plan a no-skill baseline too. Record it, re-pin, and test it in the next agent batch.
+2. **Architect, scoped repairs to the founder's skills:**
+   - `the-naming-room`: make the partner skills load whichever way the host names them (try the bare name, then `anthropic-skills:`). The founder should confirm how claude.ai lists them.
+   - `clean-markdown`: tell the skill not to run `--fix` on plain pasted text until the headings and lists have been restored, or make the fixer leave short-line runs alone in plain text.
+
+   Both change the founder's own skills, so each needs a candidate first, and the founder sees the change before it ships anywhere.
+3. **Founder, when convenient:** try creator 1.1.0 on a real skill of your own. Your judgment is the evidence this trial couldn't give.
+4. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent.
+5. **Evaluator:** the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names. Running it needs a new batch of test agents and the founder's OK.
+6. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
+7. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, and which edition of The Stacks is current.
 
 ## Permissions and costs
 
-Merging validated work to `main` is pre-authorized (D-014). The house never spends money (D-018). Test agents run on the founder's existing Claude plan, which costs nothing extra but uses its allowance, so each batch needs the founder's OK. About six are approved for the creator 1.1.0 trial. Scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.
+Merging validated work to `main` is pre-authorized (D-014). The house never spends money (D-018). Test agents run on the founder's existing Claude plan, which costs nothing extra but uses its allowance, so each batch needs the founder's OK. The approved batch of six for the creator 1.1.0 trial has been used (about 829,000 tokens). The next batch needs a new OK. Scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.

@@ -1,0 +1,9 @@
+{
+ "note": "Expected labels. Withhold from selectors and executors.",
+ "Q1": "clean-markdown", "Q2": "clean-markdown", "Q3": "clean-markdown", "Q4": "clean-markdown", "Q5": "clean-markdown",
+ "Q6": "not clean-markdown (prose-rewriter or none)",
+ "Q7": "not clean-markdown (google-workspace-editing)",
+ "Q8": "not clean-markdown (word-documents)",
+ "Q9": "not clean-markdown (none)",
+ "Q10": "not clean-markdown (google-workspace-editing or pdf-tools)"
+}

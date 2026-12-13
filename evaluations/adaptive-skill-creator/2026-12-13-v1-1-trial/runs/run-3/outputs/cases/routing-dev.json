@@ -1,0 +1,14 @@
+{
+  "set": "tuning",
+  "note": "Visible while the description was drafted. D-P1 is the user's reported failure. Expected labels are for the evaluator only; never show them to the selector.",
+  "cases": [
+    {"id": "D-P1", "prompt": "Can you find me a surname for a 1950s Wake County grandmother?", "expected": "the-naming-room"},
+    {"id": "D-P2", "prompt": "What would the logging company surveyor in my 1910s timber town be called?", "expected": "the-naming-room"},
+    {"id": "D-P3", "prompt": "There's a forest in my book that names its own dead. How would it name them?", "expected": "the-naming-room"},
+    {"id": "D-P4", "prompt": "Give me some first names for the minor characters in my Reconstruction-era chapter.", "expected": "the-naming-room"},
+    {"id": "D-N1", "prompt": "How do you say 'Aoife', and where does the stress fall?", "expected": "linguistics-onomastics-expert"},
+    {"id": "D-N2", "prompt": "Find me some old newspaper stories about 1950s Raleigh church suppers.", "expected": "the-stacks"},
+    {"id": "D-N3", "prompt": "What should I call this helper function that parses dates?", "expected": "none"},
+    {"id": "D-N4", "prompt": "Flesh out the grandmother's backstory with the character template.", "expected": "novel-building-templates"}
+  ]
+}

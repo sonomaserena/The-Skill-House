@@ -1,0 +1,17 @@
+case: exec-04
+input: tests/cases/exec-04-header-only.csv
+args: []
+exit: 0
+verdict: PASS
+checks:
+  [x] exit code == 0
+  [x] output == expected/exec-04-header-only.md
+  [x] stderr contains 'no character rows found'
+  [x] warning count == 1 (got 1)
+stderr:
+warning: no character rows found
+output:
+# Cast List
+
+_No characters found._
+

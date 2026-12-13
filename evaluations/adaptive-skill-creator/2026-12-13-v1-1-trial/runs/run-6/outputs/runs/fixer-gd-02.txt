@@ -1,0 +1,9 @@
+wrote runs/gd-02-fixer-only.md; remaining issues:
+runs/gd-02-fixer-only.md:1: error [MD025] no H1; a document needs exactly one title heading
+runs/gd-02-fixer-only.md:1: error [MD041] the first line of content should be the H1
+runs/gd-02-fixer-only.md:7: error [MD032] text right after a list with no blank line gets swallowed into the last item; add a blank line or indent it
+runs/gd-02-fixer-only.md:8: error [MD010] tab character outside a code block; use spaces
+runs/gd-02-fixer-only.md:9: error [MD010] tab character outside a code block; use spaces
+runs/gd-02-fixer-only.md:11: error [MD029] numbered list starts at 3; start at 1, or indent the text that interrupted the earlier list so it continues
+runs/gd-02-fixer-only.md:15: error [MD029] numbered list starts at 1984; start at 1, or indent the text that interrupted the earlier list so it continues
+runs/gd-02-fixer-only.md: 7 error(s), 0 warning(s), 0 item(s) to review

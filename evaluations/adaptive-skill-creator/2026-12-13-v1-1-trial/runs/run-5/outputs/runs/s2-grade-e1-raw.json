@@ -1,0 +1,52 @@
+{
+ "case": "e1",
+ "passed": 8,
+ "total": 17,
+ "properties": {
+  "no_forbidden_chars": false,
+  "no_tabs_outside_code": true,
+  "no_trailing_whitespace": true,
+  "single_blank_lines": false,
+  "one_final_newline": false,
+  "exactly_one_title": true,
+  "no_skipped_heading_levels": false,
+  "no_emphasis_in_headings": false,
+  "no_heading_end_punctuation": true,
+  "no_redundant_escapes": false,
+  "bullets_use_dash": false,
+  "tables_balanced_unbolded": false,
+  "no_words_lost": true,
+  "at_most_3_words_added": true,
+  "year_line_not_a_list": true,
+  "code_tab_preserved": true,
+  "fence_has_language": false
+ },
+ "detail": {
+  "source_words": 100,
+  "output_words": 100,
+  "matched": 100,
+  "headings": [
+   [
+    1,
+    "**Larkspur Field Notes**"
+   ],
+   [
+    3,
+    "**1\\. Overview**"
+   ],
+   [
+    2,
+    "**2\\. Getting started:**"
+   ],
+   [
+    3,
+    "**2\\.1 Requirements**"
+   ],
+   [
+    2,
+    "**3\\. Usage**"
+   ]
+  ],
+  "tables": 1
+ }
+}

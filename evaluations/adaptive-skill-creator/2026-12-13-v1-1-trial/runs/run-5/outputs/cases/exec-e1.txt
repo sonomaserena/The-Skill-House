@@ -1,0 +1,3 @@
+Executor prompt (identical for both arms; attach fixtures/e1-larkspur-gdocs-export.md as larkspur.md in the working folder):
+
+I downloaded our project doc from Google Docs as Markdown. It's in larkspur.md. Clean it up so it renders properly as README.md on GitHub. Don't change my wording. Save the result as README.md.

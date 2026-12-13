@@ -1,0 +1,1 @@
+error: bad --map 'nme=Character'; expected FIELD=HEADER with FIELD in name, birth_year, town, role

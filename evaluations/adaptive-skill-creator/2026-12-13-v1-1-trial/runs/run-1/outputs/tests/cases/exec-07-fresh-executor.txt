@@ -1,0 +1,5 @@
+Fresh executor protocol (pending). Give a new agent only outputs/cast-list/ and one of these user messages, plus the named CSV copied into its working folder. Withhold tests/expected/ and test-plan.md.
+A. "Make a cast list from characters.csv." (file = cases/exec-01-sample.csv renamed characters.csv)
+B. "Here's my roster, roster.csv. Cast list by town please, oldest first, title it Cast of the Sauls Country." (file = cases/exec-02-boundary.csv renamed roster.csv)
+C. "Make a cast list from people.csv." (file = cases/exec-03-missing-column.csv renamed people.csv)
+Grade against test-plan.md section 3 (model-level properties M1-M6).

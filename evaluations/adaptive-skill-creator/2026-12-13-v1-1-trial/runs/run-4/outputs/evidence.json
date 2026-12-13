@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "run": "naming-room-description-repair-2026-12-13",
+  "candidate": {
+    "delivered": "candidate_a (provisional, pending selection)",
+    "source_sha256": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024",
+    "revised_sha256": "29f16965e32475699970bbac6612ee2f9bbb632b905d8744f96f10e5efec2b9e",
+    "descriptions_sha256": "7255e0a1685011cbd2ba4281a85e0cca683c7974daf35c6cfb367417bdac41a1",
+    "frozen_plan_sha256": "d5fad44f09abd5d0de969a96e71cb926f27f4ceeecc7ff5c8370d9d64785a1b0"
+  },
+  "cases": [
+    {
+      "id": "struct-00",
+      "level": "structure",
+      "status": "failed",
+      "method": "in-session script evidence/structural_check.py, first run",
+      "observation": "Initial check failed: candidates shared 'IPA' with frozen prompt S07, and the detector miscounted sentence-initial 'What'/'Give' as distinctive. Kept as the initial result; repaired before any routing run.",
+      "input": "evidence/source-SKILL.md",
+      "output": "evidence/structural-report-initial.json",
+      "output_sha256": "aed76ba0ec944e88ed41e5e866b68f1de165b119349f34a5e47b5c429391a19b"
+    },
+    {
+      "id": "struct-01",
+      "level": "structure",
+      "status": "passed",
+      "method": "in-session script evidence/structural_check.py, rerun after repair",
+      "observation": "Frontmatter parses; name unchanged; body byte-identical to source; delivered description equals candidate_a; all descriptions under 1024 chars (203/714/640); zero distinctive-token overlap between candidates and the 36 frozen prompts. Structural only: says nothing about routing.",
+      "input": "evidence/source-SKILL.md",
+      "output": "evidence/structural-report.json",
+      "output_sha256": "c7557a61487386fbc39455a87a8e9efeb7c43b70c35615d5ebb6265d819b0bbd"
+    },
+    {
+      "id": "route-T01",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Can you give me a surname for a 1950s Wake County grandmother?"
+    },
+    {
+      "id": "route-T02",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "What would a sharecropper's wife in the Mississippi Delta around 1910 have called her youngest boy?"
+    },
+    {
+      "id": "route-T03",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "My logging camp needs a name, something surveyors would have put on a map in the 1880s Pacific Northwest."
+    },
+    {
+      "id": "route-T04",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "I'm building a river people's culture. How would they name their children, and what would the names sound like?"
+    },
+    {
+      "id": "route-T05",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Delphine isn't working for my midwife. Help me find something better for a Creole woman in 1890s New Orleans."
+    },
+    {
+      "id": "route-T06",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "What nicknames would the other girls in a 1960s HBCU dorm give a bookish roommate?"
+    },
+    {
+      "id": "route-T07",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics",
+      "prompt": "How do you pronounce Saoirse, and where's the stress?"
+    },
+    {
+      "id": "route-T08",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics",
+      "prompt": "Why does Kestrel Vane feel so fantasy-generic? Just analyze it; I'm keeping it."
+    },
+    {
+      "id": "route-T09",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "the-stacks",
+      "prompt": "Find me 1950s Raleigh newspaper ads for church suppers so I can get the texture of the period."
+    },
+    {
+      "id": "route-T10",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "novel-building-templates",
+      "prompt": "Fill out the family template for the Holloway clan."
+    },
+    {
+      "id": "route-T11",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "none",
+      "prompt": "What should I call this Python helper that parses dates?"
+    },
+    {
+      "id": "route-T12",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "tuning",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "brainstorming",
+      "prompt": "Brainstorm three ways the grandmother's secret could come out at the funeral."
+    },
+    {
+      "id": "route-S01",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Give me some first names for twin sisters born in rural Georgia during the Depression."
+    },
+    {
+      "id": "route-S02",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "What's a good name for a creek in my Appalachian town, the kind locals named after something that happened there?"
+    },
+    {
+      "id": "route-S03",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "What would his congregation have called the preacher behind his back? Late 1800s, a Black church in Durham."
+    },
+    {
+      "id": "route-S04",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "I like Merriweather as my schoolteacher's surname. What did it carry back then, and where does it turn up?"
+    },
+    {
+      "id": "route-S05",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "I need names for six minor characters in a Victorian boarding house."
+    },
+    {
+      "id": "route-S06",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "The forest in my book names its own dead. What names would it use?"
+    },
+    {
+      "id": "route-S07",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics",
+      "prompt": "Transcribe Thibodeaux into IPA and split it into syllables."
+    },
+    {
+      "id": "route-S08",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics or none",
+      "prompt": "Does Lumen work as a name for my meditation app?"
+    },
+    {
+      "id": "route-S09",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "the-stacks",
+      "prompt": "What did a midwife's work look like in 1920s North Carolina?"
+    },
+    {
+      "id": "route-S10",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "novel-building-templates",
+      "prompt": "Help me flesh out my grandmother character's voice and habits."
+    },
+    {
+      "id": "route-S11",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "organize-folders",
+      "prompt": "Rename the chapter files in this folder so they sort properly."
+    },
+    {
+      "id": "route-S12",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "selection",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline, candidate_a, candidate_b; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "none",
+      "prompt": "Is it the Smiths' or the Smith's house when I mean the whole family?"
+    },
+    {
+      "id": "route-F01",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "My character is a freedman in eastern North Carolina in 1866, choosing his own surname. What would he pick?"
+    },
+    {
+      "id": "route-F02",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Name the mill village in my novel, a 1920s Piedmont textile town."
+    },
+    {
+      "id": "route-F03",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "What did the kids on a 1970s South Side block call the man who ran the corner store?"
+    },
+    {
+      "id": "route-F04",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "I'm inventing a desert trading culture. Give me its naming customs and some sample names."
+    },
+    {
+      "id": "route-F05",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Help me pick the mother's maiden name, a Gullah family on the Carolina coast around 1930."
+    },
+    {
+      "id": "route-F06",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "P",
+      "expected_route_if_negative": null,
+      "prompt": "Surprise me with some odd real names from old newspapers that I could borrow for side characters."
+    },
+    {
+      "id": "route-F07",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics",
+      "prompt": "Does Ysolde read as Welsh or French, and how will readers say it?"
+    },
+    {
+      "id": "route-F08",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "linguistics",
+      "prompt": "Walk me through the sound changes from Proto-Varr to Middle Varr in my conlang."
+    },
+    {
+      "id": "route-F09",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "the-stacks",
+      "prompt": "Find public-domain folktales about crossroads spirits."
+    },
+    {
+      "id": "route-F10",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "novel-building-templates",
+      "prompt": "Build me a timeline for the Pettiford family from 1900 to 1965."
+    },
+    {
+      "id": "route-F11",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "none",
+      "prompt": "Suggest a name for my Etsy candle shop."
+    },
+    {
+      "id": "route-F12",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: fresh description-only selector, 3 runs each for baseline and the selected candidate, once; competitor set and none option per test-plan.md",
+      "observation": "Not run. No independent selector or fresh session was available here; an author self-classification would be contaminated and was not substituted.",
+      "label": "N",
+      "expected_route_if_negative": "none",
+      "prompt": "Rename the variables in this spreadsheet formula so they're clearer."
+    },
+    {
+      "id": "route-FU",
+      "level": "routing_proxy",
+      "status": "pending",
+      "split": "final",
+      "method": "planned: user's own labelled test questions, fresh selector, 3 runs each, chosen candidate and baseline, once",
+      "observation": "Not run. The user's test questions were not supplied; they are the strongest held-out evidence because the repairer never saw them."
+    },
+    {
+      "id": "exec-E01",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned: fresh session with revised skill and its two component skills loaded",
+      "observation": "Not run. Ordinary case: surname for a 1950s Wake County grandmother; pass/fail anchors in test-plan.md. Also confirms the component skill IDs resolve."
+    },
+    {
+      "id": "exec-E02",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned: fresh session with revised skill loaded",
+      "observation": "Not run. Boundary case: a liked name (Odessa) researched for kin without replacement."
+    },
+    {
+      "id": "host-H01",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "planned: fresh intended Claude client, skill installed, untagged prompt, 3 runs",
+      "observation": "Not run. Positive T01 prompt; pass is a Skill tool call to the-naming-room in at least 2 of 3 runs."
+    },
+    {
+      "id": "host-H02",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "planned: fresh intended Claude client, skill installed, untagged prompt, 3 runs",
+      "observation": "Not run. Nearby negative T07 (pronunciation); pass is no call to the-naming-room in at least 2 of 3 runs."
+    }
+  ]
+}

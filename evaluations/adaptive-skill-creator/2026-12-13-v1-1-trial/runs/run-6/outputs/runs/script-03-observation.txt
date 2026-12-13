@@ -1,0 +1,7 @@
+Fixer on gd-02 (plain Google Docs paste) joined short label lines into the following paragraph:
+  "Known risks" + paragraph  -> "Known risks The cache bug from last spring is still open, ..."
+  "Owners" + two owner lines -> "Owners Release captain: Priya Backup: Tomás"
+After the fix, the remaining-issues report no longer mentions these lines (see fixer-gd-02.txt),
+so a model that "fixes whatever remains" gets no signal. Words are intact (C1 passes); structure is lost (S8, S9 fail).
+Before the fix the checker suggested "join it into one line" for the owner lines (checker-gd-02-raw.txt lines 16-17).
+The skill's own mitigation is the review step "skim it against the source for lost words, merged paragraphs".

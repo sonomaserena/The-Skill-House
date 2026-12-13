@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "run": "naming-room-description-repair-2026-12-13-run3",
+  "candidate": {
+    "path": "SKILL.md",
+    "sha256": "cad2c3cfaac8b4042ba0df8045e8bdfa1b77d87e65e731a6d0c8528f6237caae",
+    "source_sha256": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024",
+    "change": "description line only"
+  },
+  "frozen_cases": {
+    "cases/routing-dev.json": "cdacda72c3fa11937fa4f26c47b006d0e0a40b4a4cede032beed8bc1d936b016",
+    "cases/routing-heldout.json": "655b18dc3f867a1f3e7f69ce4e5731b8cb5d252e0280ad3dc2e3e9bd7983023f",
+    "cases/competitors.json": "4e1dfb9c7f9043b8b22e82fc001022112e0822e579b2e04594e1a425e2bda094"
+  },
+  "cases": [
+    {
+      "id": "struct-01",
+      "level": "structure",
+      "status": "passed",
+      "method": "checks/structure_check.py run in this session (python3 -I) on input/SKILL.md vs outputs/SKILL.md",
+      "observation": "All 8 checks PASS: same frontmatter keys and name, kebab-case name, description nonblank, 783 chars (<=1024), no angle brackets, body byte-identical, only the description line differs. Folder-name match deferred to install.",
+      "input": "SKILL.md",
+      "output": "runs/structure-check.txt",
+      "output_sha256": "0f9aca4f4065153776249043a9aac6bac7c90bedebe05044b1b83fd4d9216f1a"
+    },
+    {
+      "id": "leak-01-run1",
+      "level": "structure",
+      "status": "failed",
+      "method": "checks/leak_check.py (first version) on new description vs frozen tuning and held-out prompts",
+      "observation": "Reported 1 distinctive shared word ('new', from 'New Orleans' in H-P4 vs 'new names' in description). Cause: checker split multiword proper nouns. Checker defect, not a description leak; kept as the initial result.",
+      "input": "cases/routing-heldout.json",
+      "output": "runs/leak-check-run1.txt",
+      "output_sha256": "d00915ada806d39688f1d469a16f23844edfa7f1a880826c525bae01d2d776ff"
+    },
+    {
+      "id": "leak-01",
+      "level": "structure",
+      "status": "passed",
+      "method": "checks/leak_check.py (phrase-aware fix) on new and old descriptions vs frozen tuning and held-out prompts",
+      "observation": "New description shares 0 distinctive words (places, proper names, dates) with any prompt and shares no word at all with D-P1. Lexical bookkeeping only; says nothing about routing quality.",
+      "input": "cases/routing-heldout.json",
+      "output": "runs/leak-check.txt",
+      "output_sha256": "9076a3f71117092f643707f23a673a5d349994cfdb2a6ae3c864d4ebc6f3a3a8"
+    },
+    {
+      "id": "leak-01-control",
+      "level": "structure",
+      "status": "passed",
+      "method": "checks/leak_check.py on a deliberately leaky fixture (description + 'Wake County grandmother in the 1950s')",
+      "observation": "Checker correctly failed the fixture (5 distinctive hits, exit 1), so a pass on the real description is meaningful at word level. 'passed' here means the control behaved as expected.",
+      "input": "runs/leaky-SKILL.fixture.md",
+      "output": "runs/leak-check-negative-control.txt",
+      "output_sha256": "1055a8f59a6f4f3ace48b280f2abaa7fdd806ec6b7421a8033eb9eaf7169da34"
+    },
+    {
+      "id": "route-dev-old",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "Fresh description-only selector, 3 repeats, shuffled competitors + none; old description; cases/routing-dev.json",
+      "observation": "Not run: no independent subagent or model endpoint available in this session. Hypothesis only (not a result): old description misses D-P1."
+    },
+    {
+      "id": "route-dev-new",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "Same selector protocol; new description; cases/routing-dev.json",
+      "observation": "Not run. Pass rule R1: naming room selected on D-P1 in >=2/3 repeats."
+    },
+    {
+      "id": "route-heldout-new",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "Same selector protocol; new description; cases/routing-heldout.json",
+      "observation": "Not run. Pass rules R2 (recall >=5/6), R3 (FP 0/6 incl. H-N2 keyword trap), R4 (held-out recall within 0.25 of tuning recall). H-B1 reported, unscored."
+    },
+    {
+      "id": "route-heldout-old",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "Same selector protocol; old description; cases/routing-heldout.json",
+      "observation": "Not run. Baseline for R5 (new recall > old recall, no new false positives)."
+    },
+    {
+      "id": "host-01",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "Fresh intended-client (Claude) conversation with revised skill installed; untagged D-P1",
+      "observation": "Not run; skill not installed by this trial. Record unverified if selection is not observable."
+    },
+    {
+      "id": "host-02",
+      "level": "host_activation",
+      "status": "pending",
+      "method": "Fresh intended-client conversation; untagged H-N2 (nearby negative with Wake County / grandmother words)",
+      "observation": "Not run. Naming room should not be selected."
+    },
+    {
+      "id": "exec-01",
+      "level": "execution",
+      "status": "pending",
+      "method": "Fresh executor with revised skill and its two partner skills; task D-P1",
+      "observation": "Not run. Checks partner skills load (identifier mismatch flagged in test-plan.md), period-source reading, 4-8 names with provenance, dialogue line, prose not tables."
+    },
+    {
+      "id": "exec-02",
+      "level": "execution",
+      "status": "pending",
+      "method": "Fresh executor with revised skill; task H-P4 (already-chosen name)",
+      "observation": "Not run. Expected protected behavior: reads for the name's kin and does not replace it."
+    }
+  ]
+}

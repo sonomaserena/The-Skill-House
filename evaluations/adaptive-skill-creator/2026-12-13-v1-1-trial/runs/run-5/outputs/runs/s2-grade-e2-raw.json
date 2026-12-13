@@ -1,0 +1,31 @@
+{
+ "case": "e2",
+ "passed": 7,
+ "total": 17,
+ "properties": {
+  "no_forbidden_chars": false,
+  "no_tabs_outside_code": false,
+  "no_trailing_whitespace": true,
+  "single_blank_lines": true,
+  "one_final_newline": true,
+  "exactly_one_title": false,
+  "no_skipped_heading_levels": false,
+  "no_emphasis_in_headings": false,
+  "no_heading_end_punctuation": false,
+  "no_redundant_escapes": true,
+  "bullets_use_dash": false,
+  "tables_balanced_unbolded": false,
+  "no_words_lost": true,
+  "at_most_3_words_added": true,
+  "sections_are_headings": false,
+  "typography_preserved": true,
+  "table_3x3": false
+ },
+ "detail": {
+  "source_words": 56,
+  "output_words": 56,
+  "matched": 56,
+  "headings": [],
+  "tables": 0
+ }
+}

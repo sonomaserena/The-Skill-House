@@ -1,0 +1,28 @@
+fixtures/gd-01-atlas-export.md:1: error [heading-emphasis] heading text is wrapped in bold or italics; headings are already styled
+fixtures/gd-01-atlas-export.md:3: error [MD012] more than one blank line in a row
+fixtures/gd-01-atlas-export.md:4: error [MD012] more than one blank line in a row
+fixtures/gd-01-atlas-export.md:5: error [escape] unneeded backslash before '.'
+fixtures/gd-01-atlas-export.md:5: error [heading-emphasis] heading text is wrapped in bold or italics; headings are already styled
+fixtures/gd-01-atlas-export.md:7: error [MD009] trailing whitespace
+fixtures/gd-01-atlas-export.md:7: error [characters] U+00A0 NO-BREAK SPACE at column 91
+fixtures/gd-01-atlas-export.md:9: error [MD001] heading jumps from H2 to H4
+fixtures/gd-01-atlas-export.md:9: error [heading-emphasis] heading text is wrapped in bold or italics; headings are already styled
+fixtures/gd-01-atlas-export.md:11: error [MD004] use - for bullet points, not *
+fixtures/gd-01-atlas-export.md:11: error [MD009] trailing whitespace
+fixtures/gd-01-atlas-export.md:12: error [MD004] use - for bullet points, not *
+fixtures/gd-01-atlas-export.md:12: error [MD009] trailing whitespace
+fixtures/gd-01-atlas-export.md:13: error [MD004] use - for bullet points, not *
+fixtures/gd-01-atlas-export.md:15: error [MD012] more than one blank line in a row
+fixtures/gd-01-atlas-export.md:16: error [escape] unneeded backslash before '.'
+fixtures/gd-01-atlas-export.md:16: error [heading-emphasis] heading text is wrapped in bold or italics; headings are already styled
+fixtures/gd-01-atlas-export.md:18: error [table-header-bold] header cell '**Task**' is bolded; headers are already styled
+fixtures/gd-01-atlas-export.md:18: error [table-header-bold] header cell '**Owner**' is bolded; headers are already styled
+fixtures/gd-01-atlas-export.md:18: error [table-header-bold] header cell '**Day**' is bolded; headers are already styled
+fixtures/gd-01-atlas-export.md:20: error [characters] U+00A0 NO-BREAK SPACE at column 34
+fixtures/gd-01-atlas-export.md:22: error [MD056] row has 2 cells; the header has 3
+fixtures/gd-01-atlas-export.md:24: error [escape] unneeded backslash before '.'
+fixtures/gd-01-atlas-export.md:24: error [heading-emphasis] heading text is wrapped in bold or italics; headings are already styled
+fixtures/gd-01-atlas-export.md:26: error [MD047] file must end with exactly one newline
+fixtures/gd-01-atlas-export.md:26: error [characters] U+200B ZERO WIDTH SPACE at column 79
+fixtures/gd-01-atlas-export.md:26: error [characters] U+200B ZERO WIDTH SPACE at column 36
+fixtures/gd-01-atlas-export.md: 27 error(s), 0 warning(s), 0 item(s) to review

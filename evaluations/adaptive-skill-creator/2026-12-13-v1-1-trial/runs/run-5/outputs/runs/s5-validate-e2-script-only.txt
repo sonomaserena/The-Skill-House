@@ -1,0 +1,4 @@
+wrote runs/s5-e2-script-only.md; remaining issues:
+runs/s5-e2-script-only.md:1: error [MD025] no H1; a document needs exactly one title heading
+runs/s5-e2-script-only.md:1: error [MD041] the first line of content should be the H1
+runs/s5-e2-script-only.md: 2 error(s), 0 warning(s), 0 item(s) to review

@@ -1,0 +1,8 @@
+Competitor set (synthetic descriptions written for this proxy, paraphrasing common neighbors; replace with the real installed set for host tests). Order is shuffled per run.
+
+- clean-markdown: Write, clean, and verify Markdown so it renders correctly everywhere: one title, no skipped heading levels, balanced tables, no invisible or garbled characters, no stray backslashes, single blank lines, one final newline. Use this skill whenever you create, edit, convert, or deliver any Markdown, including .md files, READMEs, notes, documentation, templates, research files, prompts saved as Markdown, and text pasted from Word, Google Docs, Notion, pandoc, or a chat window that needs cleaning. Also use it when someone asks for a Markdown template, asks why Markdown renders wrong, or mentions markdownlint, CommonMark, or GitHub Flavored Markdown. Always run its checker before handing over a Markdown file.
+- word-documents: Create, read and edit Word .docx files, including tracked changes, comments and templates. Use when the user names Word or .docx.
+- google-workspace-editing: Create or change Google Docs, Sheets and Slides files in the user's Drive through the connector, including formatting and styles.
+- prose-rewriter: Rewrite, proofread, shorten or change the tone of text written for or by the user, such as emails, posts and messages.
+- pdf-tools: Create, merge, split, fill or extract text from PDF files.
+- none: No skill applies.

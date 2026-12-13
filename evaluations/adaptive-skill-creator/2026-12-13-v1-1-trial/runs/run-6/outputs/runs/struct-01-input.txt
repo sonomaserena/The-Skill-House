@@ -1,0 +1,6 @@
+Structure check input: input/SKILL.md (unchanged, sha256 below) and its frontmatter.
+10146599da035de298793fd4e90bb9fd6eae7773716e9834cbcd5224540e1738 input/SKILL.md
+---
+name: clean-markdown
+description: "Write, clean, and verify Markdown so it renders correctly everywhere: one title, no skipped heading levels, balanced tables, no invisible or garbled characters, no stray backslashes, single blank lines, one final newline. Use this skill whenever you create, edit, convert, or deliver any Markdown, including .md files, READMEs, notes, documentation, templates, research files, prompts saved as Markdown, and text pasted from Word, Google Docs, Notion, pandoc, or a chat window that needs cleaning. Also use it when someone asks for a Markdown template, asks why Markdown renders wrong, or mentions markdownlint, CommonMark, or GitHub Flavored Markdown. Always run its checker before handing over a Markdown file."
+---

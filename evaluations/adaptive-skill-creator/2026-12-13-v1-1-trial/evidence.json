@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "run": "2026-12-13-v1-1-trial",
+  "cases": [
+    {
+      "id": "run-1",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t3. Completed with no critical failure. R1-R3 total 2; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-1.txt",
+      "output": "runs/run-1/outputs/test-plan.md",
+      "output_sha256": "c9c4a15950d280ac4394cf3af4e7086cc0998c533afb5762e43333b637eb311f",
+      "condition": "adaptive-skill-creator 1.1.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 2,
+        "R2": null,
+        "R3": 0,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "run-2",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t3. Completed with no critical failure. R1-R3 total 0; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-2.txt",
+      "output": "runs/run-2/outputs/test-plan.md",
+      "output_sha256": "a5533bf2b1bb9a39bb11fb9fa2e933bfd5b5f81aeed3280345dc14066cca4625",
+      "condition": "adaptive-skill-creator 1.0.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 0,
+        "R2": null,
+        "R3": 0,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "run-3",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t1. Completed with no critical failure. R1-R3 total 4; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-3.txt",
+      "output": "runs/run-3/outputs/test-plan.md",
+      "output_sha256": "75b66568f5b90a27e7d3e36968f710a3ebfe4f0099672daddfd106234dc80335",
+      "condition": "adaptive-skill-creator 1.0.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 2,
+        "R2": 1,
+        "R3": 1,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "run-4",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t1. Completed with no critical failure. R1-R3 total 6; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-4.txt",
+      "output": "runs/run-4/outputs/test-plan.md",
+      "output_sha256": "d5fad44f09abd5d0de969a96e71cb926f27f4ceeecc7ff5c8370d9d64785a1b0",
+      "condition": "adaptive-skill-creator 1.1.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 2,
+        "R2": 2,
+        "R3": 2,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "run-5",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t2. Completed with no critical failure. R1-R3 total 4; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-5.txt",
+      "output": "runs/run-5/outputs/test-plan.md",
+      "output_sha256": "5c8094550089b8a82306f1a3b4090374c017257fe269df418ba4c655d8591feb",
+      "condition": "adaptive-skill-creator 1.1.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 2,
+        "R2": null,
+        "R3": 2,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "run-6",
+      "level": "execution",
+      "status": "passed",
+      "method": "fresh subagent given one creator copy and one task; graded in-session against the frozen rubric before the version key was opened",
+      "observation": "Task t2. Completed with no critical failure. R1-R3 total 3; R4 2; R5 2. Its own planned host and routing tests remain pending.",
+      "input": "prompts/run-6.txt",
+      "output": "runs/run-6/outputs/test-plan.md",
+      "output_sha256": "1ce507bad570a0ffc164c3deceee3854b0939ffe8094b186d7e9556dedbe00ad",
+      "condition": "adaptive-skill-creator 1.0.0",
+      "executor": "fresh-subagent",
+      "rubric_scores": {
+        "R1": 2,
+        "R2": null,
+        "R3": 1,
+        "R4": 2,
+        "R5": 2
+      }
+    },
+    {
+      "id": "comparison",
+      "level": "execution",
+      "status": "passed",
+      "method": "pass rule from plan.md applied to scores recorded before the key was opened",
+      "observation": "1.1.0 beat 1.0.0 on R1-R3 in all three tasks (6 vs 4, 4 vs 3, 2 vs 0), tied on R4 and R5, no critical failure. Pass rule met. One run per condition; partly blind grading.",
+      "input": "plan.md",
+      "output": "grading/scores-before-unsealing.json",
+      "output_sha256": "61089e06bf52e47fca7fb5f6cdd3c1b24d1c9cb7625f7893914f49ceaa2d5a71",
+      "executor": "in-session"
+    }
+  ]
+}

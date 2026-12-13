@@ -1,0 +1,3 @@
+Executor prompt (identical for both arms; attach fixtures/e2-garden-gdocs-paste.txt as minutes.txt in the working folder):
+
+I pasted our meeting minutes from the Google Doc into minutes.txt. Turn them into a clean Markdown note for our Obsidian vault and keep everything we wrote. Save it as garden-club-2026-03.md.

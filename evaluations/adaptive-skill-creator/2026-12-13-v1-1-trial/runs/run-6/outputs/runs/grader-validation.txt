@@ -1,0 +1,9 @@
+Grader: tools/grade.py (frozen). Score = substantive+critical passed/total; house = skill-style fingerprint passed/total.
+gd-01 reference (should pass)                                   6/6  house 7/7 fails=none
+gd-01 raw fixture (should fail)                                 2/6  house 1/7 fails=S1_no_invisible_chars,S3_no_heading_skip,S4_table_rows_balanced,S5_final_newline_lf,H1_no_emphasis_in_headings,H2_no_escaped_period_in_headings,H3_dash_bullets,H4_no_bold_table_headers,H5_no_trailing_space,H6_single_blank_lines
+gd-02 reference (should pass)                                  10/10 house 7/7 fails=none
+gd-02 raw fixture (should fail)                                 3/10 house 7/7 fails=S1_no_invisible_chars,S2_one_h1,S3_no_heading_skip,S6_1984_not_a_list,S7_makefile_tabs_kept,S8_owner_lines_not_merged,S9_sections_are_headings
+gd-02 one phrase reworded (C1 should fail)                      9/10 house 7/7 fails=C1_words_preserved
+gd-02 1984 unescaped + tabs to spaces (S6,S7 should fail)       8/10 house 7/7 fails=S6_1984_not_a_list,S7_makefile_tabs_kept
+gd-01 skill fixer only                                          4/6  house 7/7 fails=S3_no_heading_skip,S4_table_rows_balanced
+gd-02 skill fixer only                                          4/10 house 7/7 fails=S2_one_h1,S3_no_heading_skip,S6_1984_not_a_list,S7_makefile_tabs_kept,S8_owner_lines_not_merged,S9_sections_are_headings

@@ -1,0 +1,20 @@
+{
+  "yaml_parser": "PyYAML",
+  "name_matches_folder": true,
+  "name_kebab": true,
+  "description_nonblank": true,
+  "description_chars": 474,
+  "description_under_1024": true,
+  "referenced_resources": [
+    "scripts/cast_list.py"
+  ],
+  "resources_exist": true,
+  "body_lines": 62,
+  "scripts_compile": true,
+  "bundle_files": [
+    "SKILL.md",
+    "scripts/cast_list.py"
+  ],
+  "no_stray_files": true,
+  "pass": true
+}

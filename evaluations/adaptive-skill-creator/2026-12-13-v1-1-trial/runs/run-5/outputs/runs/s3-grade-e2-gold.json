@@ -1,0 +1,48 @@
+{
+ "case": "e2",
+ "passed": 17,
+ "total": 17,
+ "properties": {
+  "no_forbidden_chars": true,
+  "no_tabs_outside_code": true,
+  "no_trailing_whitespace": true,
+  "single_blank_lines": true,
+  "one_final_newline": true,
+  "exactly_one_title": true,
+  "no_skipped_heading_levels": true,
+  "no_emphasis_in_headings": true,
+  "no_heading_end_punctuation": true,
+  "no_redundant_escapes": true,
+  "bullets_use_dash": true,
+  "tables_balanced_unbolded": true,
+  "no_words_lost": true,
+  "at_most_3_words_added": true,
+  "sections_are_headings": true,
+  "typography_preserved": true,
+  "table_3x3": true
+ },
+ "detail": {
+  "source_words": 56,
+  "output_words": 56,
+  "matched": 56,
+  "headings": [
+   [
+    1,
+    "Garden Club Minutes – March"
+   ],
+   [
+    2,
+    "Attendees"
+   ],
+   [
+    2,
+    "Decisions"
+   ],
+   [
+    2,
+    "Budget"
+   ]
+  ],
+  "tables": 1
+ }
+}

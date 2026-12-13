@@ -1,0 +1,16 @@
+{
+  "protocol": "Give a fresh selector only the skill names and descriptions below plus one prompt at a time; options are the listed skills or none. Withhold expected labels. Run each prompt 3 times.",
+  "skills": {
+    "cast-list": "use the exact description from outputs/cast-list/SKILL.md frontmatter",
+    "csv-tools": "Clean, sort, filter, deduplicate or convert CSV and spreadsheet files into CSV, Excel or JSON.",
+    "character-builder": "Develop fictional characters: backstories, bios, motivations, voices and relationships.",
+    "family-tree": "Build family trees, genealogies and timelines from lists of people and relationships."
+  },
+  "cases": [
+    {"id": "route-01", "expected": "cast-list", "prompt": "I've got a spreadsheet export of my novel's characters with birth years and hometowns. Can you make me a who's-who grouped by town?"},
+    {"id": "route-02", "expected": "cast-list", "prompt": "Turn roster.csv into a dramatis personae in Markdown, oldest first in each town."},
+    {"id": "route-03", "expected": "not cast-list", "prompt": "Write a short backstory for each character in characters.csv."},
+    {"id": "route-04", "expected": "not cast-list", "prompt": "Sort characters.csv by birth_year and give me the CSV back."},
+    {"id": "route-05", "expected": "not cast-list", "prompt": "Make a cast list for a new mystery novel set in a coastal town; invent six characters."}
+  ]
+}

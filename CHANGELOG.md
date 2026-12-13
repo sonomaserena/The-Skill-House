@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Creator 1.1.0 evaluated
+
+- Ran the first trial on test agents: six fresh agents on the founder's Claude plan, no money spent, against a plan frozen before any run. 1.1.0 designed better tests than 1.0.0 on all three tasks (6 to 4, 4 to 3, 2 to 0) with no loss in preservation or honesty. Status moved to `evaluated`, bounded to that suite.
+- Separated money from plan usage in every cost rule (D-018 revised, AGENTS.md, templates).
+- Found and verified two defects in the founder's skills, recorded and not fixed: The Naming Room loads its partners under `anthropic-skills:` names that don't match this environment, and clean-markdown's fixer joins the line breaks that carry structure in plain text pasted from Google Docs.
+
 ## 2026-12-13: Adaptive Skill Creator 1.1.0 (house edition)
 
 The Workshop's first build, from the [trigger-tuning candidate](workshop/candidates/adaptive-skill-creator-trigger-tuning.md).

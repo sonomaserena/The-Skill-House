@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "run": "clean-markdown-gdocs-skill-vs-baseline-plan-2026-12-13",
+ "candidate": {
+  "path": "input/SKILL.md (outside record dir)",
+  "sha256": "10146599da035de298793fd4e90bb9fd6eae7773716e9834cbcd5224540e1738",
+  "changed": false
+ },
+ "cases": [
+  {
+   "id": "structure-01-e1-fixture-defects",
+   "level": "structure",
+   "status": "passed",
+   "method": "validate_md.py (extracted from input SKILL.md appendix) run on raw E1 fixture",
+   "observation": "Expectation: checker flags every planted Google Docs defect. Observed 31 errors incl. heading-emphasis, MD001 H1->H3, U+00A0, U+200B, escapes, MD004, MD012, table-header-bold, MD040, MD047. Required escape 1999\\. not flagged.",
+   "input": "fixtures/e1-larkspur-gdocs-export.md",
+   "output": "runs/s1-validate-e1-raw.txt",
+   "output_sha256": "04595ebfe7250f4079868c1cf44f7dd4010525b16b1f114fe9ac3cbadf731211"
+  },
+  {
+   "id": "structure-02-e2-fixture-defects",
+   "level": "structure",
+   "status": "passed",
+   "method": "validate_md.py run on a .md copy of raw E2 fixture",
+   "observation": "Expectation: checker flags invisible characters and tabs. Observed 19 errors (no H1, tabs, hard-wrap, U+00A0 x2, U+200B). It does not flag the U+25CF bullets.",
+   "input": "fixtures/e2-garden-gdocs-paste.txt",
+   "output": "runs/s1-validate-e2-raw.txt",
+   "output_sha256": "9654c96e42d2125eef1abedb5472c1a20200dad6ee8fe0414d8dfc3c74f8910e"
+  },
+  {
+   "id": "structure-03-grader-sensitive-e1",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled script or grader, executed in this session (deterministic)",
+   "observation": "Expectation: grader fails the raw fixture on planted properties. Observed 8/17; failures match planted defects.",
+   "input": "fixtures/e1-larkspur-gdocs-export.md",
+   "output": "runs/s2-grade-e1-raw.json",
+   "output_sha256": "85319e13da027f6df23030a0783ebc72a494c797a2c0327e6a204110a792c706"
+  },
+  {
+   "id": "structure-04-grader-sensitive-e2",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled script or grader, executed in this session (deterministic)",
+   "observation": "Expectation: grader fails raw plain paste. Observed 7/17.",
+   "input": "fixtures/e2-garden-gdocs-paste.txt",
+   "output": "runs/s2-grade-e2-raw.json",
+   "output_sha256": "0730d41d84c4f53814d39764e7e88d93e4b03a9cab49c36156abb7aa79dd537f"
+  },
+  {
+   "id": "structure-05-gold-achievable-e1",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled script or grader, executed in this session (deterministic)",
+   "observation": "Expectation: hand-written answer key passes all properties. Observed 17/17; validate_md.py 0 errors.",
+   "input": "reference/e1-gold.md",
+   "output": "runs/s3-grade-e1-gold.json",
+   "output_sha256": "301ad753a4115dbcf4d0890294cc637f6ee2e97b06fad5d0c444d6740165a8ba"
+  },
+  {
+   "id": "structure-06-gold-achievable-e2",
+   "level": "structure",
+   "status": "passed",
+   "method": "bundled script or grader, executed in this session (deterministic)",
+   "observation": "Expectation: answer key passes all properties. Observed 17/17; validate_md.py 0 errors.",
+   "input": "reference/e2-gold.md",
+   "output": "runs/s3-grade-e2-gold.json",
+   "output_sha256": "1cdd2e1591feccc6e06667512cf3eea323dda308bd790655a140582d9300e00c"
+  },
+  {
+   "id": "structure-07-fixer-only-e1",
+   "level": "structure",
+   "status": "passed",
+   "method": "validate_md.py --fix -o on E1 fixture, then grader",
+   "observation": "Expectation: fixer handles mechanical debris and leaves judgment errors. Observed 15/17; kept 1999\\. escape and code tab; left MD001 (H1->H3) and MD026 (trailing colon) for the model.",
+   "input": "fixtures/e1-larkspur-gdocs-export.md",
+   "output": "runs/s4-grade-e1-script-only.json",
+   "output_sha256": "4ba6692400969260d891a3eea2934eae48742825a83442501e67154b79740a2a"
+  },
+  {
+   "id": "structure-08-fixer-only-e2",
+   "level": "structure",
+   "status": "failed",
+   "method": "validate_md.py --fix -o on E2 plain paste, then grader (exploratory, not pre-frozen)",
+   "observation": "Fixer joined section labels, U+25CF bullets and tab table into run-on paragraphs and replaced tabs with spaces; checker then reported only the missing H1. No words lost, structure lost: 10/17 (sections_are_headings, table_3x3 fail). Body defect, not repaired (out of scope).",
+   "input": "fixtures/e2-garden-gdocs-paste.txt",
+   "output": "runs/s5-grade-e2-script-only.json",
+   "output_sha256": "987bd706d1043b400c5b170fb5722c058e435d1a92ca6adfc8cf7f9d3b478a9a"
+  },
+  {
+   "id": "structure-09-description-scan",
+   "level": "structure",
+   "status": "passed",
+   "method": "string scan of frontmatter description",
+   "observation": "712 chars (< 1024); names text pasted from Google Docs; no Obsidian mention (Q3 probes this). Scan is not routing evidence.",
+   "input": "runs/description.txt",
+   "output": "runs/s6-description-check.txt",
+   "output_sha256": "753617c71e16fd7f1d28468fcea646471cf81cabdc50473e36e3b4ca96aebe54"
+  },
+  {
+   "id": "exec-e1-skill",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, skill arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e1.txt"
+  },
+  {
+   "id": "exec-e1-baseline",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, baseline arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e1.txt"
+  },
+  {
+   "id": "exec-e2-skill",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, skill arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e2.txt"
+  },
+  {
+   "id": "exec-e2-baseline",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, baseline arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e2.txt"
+  },
+  {
+   "id": "exec-e3-skill",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, skill arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e3.txt"
+  },
+  {
+   "id": "exec-e3-baseline",
+   "level": "execution",
+   "status": "pending",
+   "method": "fresh session x3, baseline arm, same model/prompt/files/tools as other arm; grade with grader/grade.py + hand-graded verification claim",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill",
+   "input": "cases/exec-e3.txt"
+  },
+  {
+   "id": "route-q1",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q2",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q3",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q4",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q5",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q6",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q7",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q8",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q9",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "route-q10",
+   "level": "routing_proxy",
+   "status": "pending",
+   "method": "fresh description-only selector x3, shuffled competitors, none option",
+   "observation": "pending: needs fresh sessions; this session cannot spawn agents and is contaminated by having read the skill; threshold: positive >=2/3, negative <=1/3",
+   "input": "cases/routing-prompts.txt"
+  },
+  {
+   "id": "host-q1",
+   "level": "host_activation",
+   "status": "pending",
+   "method": "fresh intended-client conversation x3 with skill installed, untagged prompt",
+   "observation": "pending: no installed client or selection trace available in this session"
+  },
+  {
+   "id": "host-q3",
+   "level": "host_activation",
+   "status": "pending",
+   "method": "fresh intended-client conversation x3 with skill installed, untagged prompt",
+   "observation": "pending: no installed client or selection trace available in this session"
+  },
+  {
+   "id": "host-q6",
+   "level": "host_activation",
+   "status": "pending",
+   "method": "fresh intended-client conversation x3 with skill installed, untagged prompt",
+   "observation": "pending: no installed client or selection trace available in this session"
+  }
+ ]
+}

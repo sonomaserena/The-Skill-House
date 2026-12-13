@@ -1,0 +1,4 @@
+wrote runs/s4-e1-script-only.md; remaining issues:
+runs/s4-e1-script-only.md:3: error [MD001] heading jumps from H1 to H3
+runs/s4-e1-script-only.md:9: error [MD026] heading ends with punctuation
+runs/s4-e1-script-only.md: 2 error(s), 0 warning(s), 0 item(s) to review

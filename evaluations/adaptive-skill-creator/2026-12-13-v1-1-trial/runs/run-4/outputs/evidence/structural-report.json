@@ -1,0 +1,30 @@
+{
+  "frontmatter_parses": true,
+  "name_unchanged": true,
+  "description_nonblank": true,
+  "description_is_candidate_a": true,
+  "baseline_matches_source": true,
+  "frontmatter_keys": [
+    "description",
+    "name"
+  ],
+  "body_byte_identical": true,
+  "lengths": {
+    "baseline": 203,
+    "candidate_a": 714,
+    "candidate_b": 640
+  },
+  "all_under_1024": true,
+  "source_sha256": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024",
+  "revised_sha256": "29f16965e32475699970bbac6612ee2f9bbb632b905d8744f96f10e5efec2b9e",
+  "frozen_plan_sha256": "d5fad44f09abd5d0de969a96e71cb926f27f4ceeecc7ff5c8370d9d64785a1b0",
+  "frozen_prompt_count": 36,
+  "distinctive_token_count": 65,
+  "description_overlap_with_distinctive_prompt_tokens": {
+    "baseline": [],
+    "candidate_a": [],
+    "candidate_b": []
+  },
+  "candidates_free_of_prompt_specific_tokens": true,
+  "passed": true
+}
