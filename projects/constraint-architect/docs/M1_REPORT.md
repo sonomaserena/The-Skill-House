@@ -31,3 +31,7 @@ Initial run 49149557839 retrieved 76 complete resources but the House validator 
 Per-file SHA-256 and upstream Git blob hashes, source paths, license evidence, script/dependency inventories and exceptions are recorded in registry/m1-acquisition.json. Exact license texts/notices are preserved where available. Nested licensing, transitive dependencies, executable behavior and host suitability require review before reuse or execution. No acquired text has instruction authority. No M2 work or release authorization.
 
 M1 is awaiting founder review; M2 remains locked.
+
+## Remote verification
+
+Acquisition commit: `e7e89dbaf47a685732913aebe4796670ae7f0bca`. [Retry run 49149669046](https://github.com/sonomaserena/The-Skill-House/actions/runs/49149669046) succeeded, including existing House validation and unit tests. Remote tree independently reconciled against manifest: 536/536 exact upstream Git blobs; 11,312,999 bytes. Original and frozen baseline trees remain identical. M1 is awaiting review of the three withheld files; no M2 authorization.

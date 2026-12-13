@@ -2,7 +2,7 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-The founder authorized M0 only on `project/constraint-architect`, starting at `e5699dd69bd51cc72381d571c39d0db6d602cdd3`. See [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md) and [workspace](../projects/constraint-architect/README.md). For this initiative the direct founder instruction explicitly supersedes D-014: do not merge to main or release; stop at each milestone for approval. The existing House Phase 4 handoff below remains intact and separate. The archived plugin matches the supplied ZIP's 21 file hashes. The branch contains an inert baseline snapshot and source records; no acquisition or model trials. Verify branch diff and CI, then seek M1 authorization. The ledger records the current scope; no work beyond M0 is authorized.
+The founder approved M0 and authorized M1 only on `project/constraint-architect`. M1 acquisition ran with 74 complete, 2 partial, 0 inaccessible; 536 stored files verified against upstream Git blobs at commit `e7e89dbaf47a685732913aebe4796670ae7f0bca`. The three quarantined files in KS-13 and RA-03 require founder review. See [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md) and [M1 report](../projects/constraint-architect/docs/M1_REPORT.md). D-014 remains suspended for this project: no merge, release, or M2 work without explicit founder approval. Existing House Phase 4 work below remains separate.
 
 The current state of the house and the exact next step. Update it before ending any session.
 

@@ -1,10 +1,10 @@
-# Project ledger — M0
+# Project ledger — M1
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -31,7 +31,7 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 | Milestone | Status / gate |
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
-| M1 Acquisition | Acquisition attempted; 74 acquired, 2 partial, 0 blocked. 76 reconciled; founder review pending. |
+| M1 Acquisition | 74 fully acquired, 2 partial, 0 blocked; 76 reconciled. Remote custody and runner validation verified; founder exception review pending. |
 | M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
@@ -41,8 +41,17 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 
 ## Next authorization
 
-Founder reviews verified initialization evidence and explicitly authorizes M1 only. Check CI for this ledger-only follow-up and repair any failure before acquisition. M1 must reconcile every intake ID and verify source and license at pinned commits; document exceptions. Do not execute upstream code or commence M2. No candidate exists and no performance claim is justified.
+Founder reviews M1 evidence and the three withheld files. Resolve them under separately authorized narrow security review, or explicitly accept the documented exceptions before authorizing M2. No upstream code execution, integration, candidate implementation or M2 work authorized.
 
 ## M1 execution checkpoint
 
-Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI passed (49149096458). See [M1_REPORT.md](M1_REPORT.md) and registry/m1-acquisition.json for exact pins, custody hashes, counts, exceptions and outstanding review. No M2 authorized. Verify runner validation and remote commit; if partial or blocked resolve exceptions or obtain explicit scope exception before M2 approval.
+Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI passed (49149096458). See [M1_REPORT.md](M1_REPORT.md) and registry/m1-acquisition.json for exact pins, custody hashes, counts, exceptions and outstanding review. No M2 authorized. Runner validation and remote acquisition commit verified. Resolve exceptions or obtain explicit scope exception before M2 approval.
+
+## M1 verified closeout
+
+- Initial acquisition run [49149557839](https://github.com/sonomaserena/The-Skill-House/actions/runs/49149557839) retrieved 539 files across all 76 entries but failed the existing credential scanner on three supporting files; no source commit resulted.
+- Retry [49149669046](https://github.com/sonomaserena/The-Skill-House/actions/runs/49149669046) passed acquisition, existing House validator, unit tests and frozen baseline comparison. The commit step succeeded.
+- Remote acquisition commit: `e7e89dbaf47a685732913aebe4796670ae7f0bca`. Verified recursive tree against acquisition manifest: 536/536 stored Git blobs identical to pinned upstream objects, 11,312,999 bytes, no missing/mismatching stored files. Baseline and original tree SHA both `2fba37c3225ff00899741ceb6c29384e112007fd`. All 76 applicable license texts matched reported classifications. Nested licensing and transitive dependencies remain unqualified.
+- CA-D006: use branch-specific, unscheduled, one-shot acquisition workflow and deterministic script rather than executing upstream scripts. The workflow triggers only when its own file changes; do not rerun without M1 remediation authorization. No paid model calls.
+- CA-D007: preserve House credential scanner unchanged; quarantine three files (KS-13 two, RA-03 one). Redacted inspection suggests URL-slug false positives but no automatic clearance. Metadata retained, exact bytes not in Git. Founder must authorize targeted review or accept exceptions before M2.
+- M1 review gate: closed to further milestones. Follow-up documentation commit CI must be checked before proceeding.
