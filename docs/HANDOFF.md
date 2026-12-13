@@ -23,7 +23,8 @@ The current state of the house and the exact next step. Update it before ending 
 - `python3 scripts/validate.py`: 0 errors, 4 advisories. The advisories are the same as before: three overlong `SKILL.md` files and clean-markdown's deliberately broken test fixture. All 37 skills pass the frontmatter rules.
 - `python3 -m unittest discover -s tests`: 20 tests pass.
 - Source reconciliation, a one-off script run in the session: every pinned hash equals the hash of the matching file in the original archive or synced plugin.
-- clean-markdown's checker on every house Markdown file, and GitHub Actions on the pushed commit: see the CI result recorded in the commit history for this session's merge.
+- clean-markdown's checker on every house Markdown file: 0 errors.
+- GitHub Actions: the Validate workflow passed on `13f6ee6` on both `main` (run 49073119281) and the session branch (run 49073116710).
 - **Not checked:** no skill's behavior has been tested. Everything held is `collected`, not `assessed`.
 
 ## Known limits
