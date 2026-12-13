@@ -30,7 +30,9 @@ def scriptlike(p,mode):
 def dependency(p):
     return bool(re.search(r"(^|/)(requirements[^/]*\.txt|pyproject\.toml|package(-lock)?\.json|uv\.lock|Pipfile(\.lock)?|Cargo\.(toml|lock)|go\.(mod|sum)|environment\.ya?ml|Dockerfile|Makefile|.*\.lock)$",p,re.I))
 def suspect(data):
-    return bool(re.search(rb"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{40,}",data))
+    # Match the house's own conservative credential policy before storing any bytes.
+    patterns=(rb"sk-[A-Za-z0-9_-]{20,}",rb"sk-ant-[A-Za-z0-9_-]{20,}",rb"gh[pousr]_[A-Za-z0-9]{30,}",rb"github_pat_[A-Za-z0-9_]{30,}",rb"AKIA[0-9A-Z]{16}",rb"-----BEGIN [A-Z ]*PRIVATE KEY-----",rb"xox[baprs]-[A-Za-z0-9-]{10,}")
+    return any(re.search(p,data) for p in patterns)
 records=[]; repo_records=[]
 for code,pin in PINS.items():
     rows=[x for x in Q if x["id"].startswith(code+"-")]
@@ -94,7 +96,7 @@ for code,pin in PINS.items():
                         # Inert custody: do not set executable bit; retain upstream mode in manifest.
                         assert target.read_bytes()==b
                         rr["files"].append({"path":p,"upstream_blob":m["oid"],"sha256":sha(b),"size":len(b),"upstream_mode":m["mode"],"stored_mode":"100644"})
-                if error:rr["exceptions"].append({"path":p,"reason":error})
+                if error:rr["exceptions"].append({"path":p,"reason":error,"upstream_blob":m["oid"],"size":m["size"],"upstream_mode":m["mode"],"sha256":sha(b) if error.startswith("Potential credential") else None})
             copied={v["path"] for v in rr["files"]}
             withheld={v["path"]:v["reason"] for v in rr["exceptions"]}
             for row in result.values():
@@ -119,13 +121,19 @@ records.sort(key=lambda x:x["id"])
 counts={s:sum(x["status"]==s for x in records) for s in ("acquired","partial","blocked")}
 report={"milestone":"M1","date":"2026-12-13","executor":"GitHub-hosted runner, deterministic source retrieval; no upstream execution","counts":counts,"entries":records,"repositories":repo_records,"limitations":["Nested license files preserved and listed, but third-party terms and transitive dependency rights are not comprehensively cleared.","Scripts and dependency files inventoried; execution, network, host requirements and mechanism analysis remain unqualified.","Upstream executable modes retained as metadata; all archived files stored inert as regular non-executable bytes.","No upstream code, model trials, installation, integration, paid services or M2 work."]}
 (REG/"m1-acquisition.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
+intake=json.loads((REG/"intake.json").read_text())
+by_id={row["id"]:row for row in records}
+for entry in intake["entries"]:
+    row=by_id[entry["id"]]
+    entry.update({"status":row["status"],"pinned_commit":row["pinned_commit"],"license_verified_at_pin":row["license_verified_at_pin"],"acquisition_evidence":"m1-acquisition.json#"+row["id"]})
+(REG/"intake.json").write_text(json.dumps(intake,indent=2)+"\n")
 summary=["# M1 source acquisition report","","M0 approved; M0 final CI 49149096458 passed. Scope: source acquisition only.","",f"Acquired {counts['acquired']}/76; partial {counts['partial']}; blocked {counts['blocked']}. All 76 IDs reconciled.","","| Repository | Pinned commit | Files preserved | License observed | Status |","| --- | --- | ---: | --- | --- |"]
-for rr in repo_records:summary.append(f"| {rr['repository']} | \`{rr['commit']}\` | {len(rr['files'])} | {rr.get('license_observed','unknown')} | {rr['status']} |")
+for rr in repo_records:summary.append(f"| {rr['repository']} | `{rr['commit']}` | {len(rr['files'])} | {rr.get('license_observed','unknown')} | {rr['status']} |")
 summary+=["","## Exceptions",""]
 for row in records:
     if row["exceptions"]:summary.append("- "+row["id"]+": "+"; ".join(row["exceptions"]).replace("\n"," "))
 if not any(x["exceptions"] for x in records):summary.append("No registered source directory exceptions.")
-summary+=["","## Evidence and boundaries","","Per-file SHA-256 and upstream Git blob hashes, source paths, license evidence, script/dependency inventories and exceptions are recorded in registry/m1-acquisition.json. Exact license texts/notices are preserved where available. Nested licensing, transitive dependencies, executable behavior and host suitability require review before reuse or execution. No acquired text has instruction authority. No M2 work or release authorization.","","M1 is awaiting founder review; M2 remains locked."]
+summary+=["","## Security exception handling","","Initial run 49149557839 retrieved 76 complete resources but the House validator flagged three files. All were inspected in a redacted diagnostic: the matches were embedded in lowercase URL-like slugs and appear to be false positives; this is not a guarantee. This retry withholds the flagged original bytes, retains their upstream blob/SHA-256 metadata, and does not weaken the House validator. Founder approval is required before any scanner exception or recovery of these exact files.","","## Evidence and boundaries","","Per-file SHA-256 and upstream Git blob hashes, source paths, license evidence, script/dependency inventories and exceptions are recorded in registry/m1-acquisition.json. Exact license texts/notices are preserved where available. Nested licensing, transitive dependencies, executable behavior and host suitability require review before reuse or execution. No acquired text has instruction authority. No M2 work or release authorization.","","M1 is awaiting founder review; M2 remains locked."]
 (ROOT/"docs"/"M1_REPORT.md").write_text("\n".join(summary)+"\n")
 ledger=ROOT/"docs"/"PROJECT_LEDGER.md"
 s=ledger.read_text()

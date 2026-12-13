@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Retry using the unchanged House credential policy (initial run withheld).
       - name: Acquire pinned source bytes without running upstream code
         run: python3 projects/constraint-architect/registry/acquire_m1.py
       - name: Validate existing house and frozen baseline
@@ -30,7 +31,7 @@ jobs:
       - name: Commit only project-local evidence and inert custody
         run: |
           test "$GITHUB_REF" = refs/heads/project/constraint-architect
-          git add -f -- projects/constraint-architect/upstream projects/constraint-architect/registry/m1-acquisition.json projects/constraint-architect/docs/M1_REPORT.md projects/constraint-architect/docs/PROJECT_LEDGER.md
+          git add -f -- projects/constraint-architect/upstream projects/constraint-architect/registry/m1-acquisition.json projects/constraint-architect/registry/intake.json projects/constraint-architect/docs/M1_REPORT.md projects/constraint-architect/docs/PROJECT_LEDGER.md
           git diff --cached --name-only | python3 -c 'import sys; assert all(x.startswith("projects/constraint-architect/") for x in sys.stdin.read().splitlines())'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
