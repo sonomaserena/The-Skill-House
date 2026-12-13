@@ -1,0 +1,35 @@
+{
+  "preview_tree": "70c71ff7fe51573af87a7dc83dff76e565388aa2",
+  "candidate_tree": "96f40b4afb37e6e29b18c3d1dd43ce900d09053e",
+  "baseline_tree": "2fba37c3225ff00899741ceb6c29384e112007fd",
+  "modified_packaging_files": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "plugin.json",
+    "skills/constraint-architecture-preview/SKILL.md",
+    "skills/constraint-architecture-preview/agents/openai.yaml",
+    "skills/constraint-architecture-preview/references/Plugin_Authority_and_Consultation_Map.md"
+  ],
+  "archives": [
+    {
+      "file": "Constraint_Architect_Preview_1.1.0-alpha.3.zip",
+      "sha256": "e125bbbce5ae850ed7a0397f2a3c81104e2f718ac904916820f745bec86406db",
+      "bytes": 83310,
+      "members": 32
+    },
+    {
+      "file": "Constraint_Architect_1.0.0_Rollback.zip",
+      "sha256": "e246c17de1d46580f87240bfad672360235c05ace41d1bb91975cab91e8fe374",
+      "bytes": 62861,
+      "members": 21
+    }
+  ],
+  "scope": "private preview, structural packaging verification only",
+  "artifact_id": 16696880643,
+  "bundle_sha256": "2b3e0d0387b5a4c763f347b328c96a2f1775f53cf92d7186e3366691890bf527",
+  "preview_plugin_id": "plugins_6b1f0753d73c8191ad4582833a7e702f",
+  "preview_release_id": "splugrel_6b1f0754aa788191b9b7d6de1d9181c9",
+  "original_plugin_id": "plugins_6adb043f54dc81918910f2e03fc076ba",
+  "original_release_id": "pluginrel_6adb0440d424819191ca60733c89c7d0",
+  "client_activation": "unverified"
+}

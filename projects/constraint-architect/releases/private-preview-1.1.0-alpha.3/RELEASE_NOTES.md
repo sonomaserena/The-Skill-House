@@ -5,3 +5,7 @@ Founder M7 authorization: approve M6 within documented limitations, package a pr
 Preview packaging deliberately changes plugin names/interface metadata, skill directory and frontmatter name, explicit-only selection fence, agent metadata (implicit invocation disabled), corresponding authority-map path and README. The canonical MASTER, original source snapshot, failure pack, icon and all eleven native module files remain byte-identical. No runtime mechanism added or removed. Module 12 stays offline. Original package and previous candidates are untouched.
 
 Build archives privately with the branch-only packaging workflow. Preview archive and baseline rollback archive are separate; no public GitHub release or main merge. Package validation is structural, not an assertion of measured model performance. A separate preview plugin creation/activation receipt must be recorded before claiming installation. Use only one version at a time; revert by selecting the existing original. If actual side-by-side activation is not available, stop without replacing the original.
+
+## Actual release receipt
+
+Private preview creation succeeded. [Open preview](https://chatgpt.com/plugins/plugins_6b1f0753d73c8191ad4582833a7e702f). Original 1.0.0 unchanged. Packaging CI passed and both archives verified; client activation still user-side. See [M7 preview receipt](../../docs/M7_PREVIEW_RECEIPT.md).

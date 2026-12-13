@@ -1,10 +1,10 @@
-# Project ledger — M6 qualification review
+# Project ledger — M7 private experimental preview
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-M0–M2 approved within documented scope; M3 construction accepted for development progression; M4/M5 development complete under CA-D015; M6 review authorized and complete within documented scope. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0–M2 approved within documented scope; M3 construction accepted for development progression; M4/M5 development complete under CA-D015; M6 review accepted within documented scope; M7 private preview authorized and created under CA-D017. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -37,11 +37,11 @@ M0–M2 approved within documented scope; M3 construction accepted for developme
 | M4 Intelligence | Development complete: six mechanisms and routing integrated; House CI passed; behavioral qualification deferred. |
 | M5 Optimization | Development complete: 10 and selective consultation integrated; House CI passed; measured benefit deferred. |
 | M6 Qualification | Review complete; structural and custody verification passed; integrated runtime performance and full production qualification unestablished. Private experimental preview recommended for separate approval. |
-| M7 Release | Locked. Separate founder approval for a private experimental preview or qualified release; verified backup, install and rollback required. |
+| M7 Release | Private preview package and creation verified; original preserved. Client activation and field evaluation pending; production replacement unapproved. |
 
 ## Next authorization
 
-M6 review complete; full production qualification not established. Founder may separately authorize a private experimental M7 preview of exact alpha.3 with baseline retained and rollback verified, as a documented exception to full-release qualification. No public release, production replacement, installation or merge authorized. Verify final M6 ledger CI before further action.
+Private preview created and verified under CA-D017. User can explicitly add/select it using the private link in M7_PREVIEW_RECEIPT.md. Client installation/activation unverified. No production replacement, public publication, main merge or additional generic trial batches authorized.
 
 ## M1 execution checkpoint
 
@@ -134,3 +134,7 @@ Final M3 supplement ledger CI [49158465228](https://github.com/sonomaserena/The-
 - Founder authorized M6 via “Proceed”. Final M4/M5 ledger [CI 49159529777](https://github.com/sonomaserena/The-Skill-House/actions/runs/49159529777) passed before work. M6 reviewed exact candidate entrypoint, MASTER, authority map, all eleven runtime references, offline factory, T01–T10 failure pack, prior trial reports and remediation record. No new behavioral trial, independent agent, paid call or package edit.
 - Consolidated remote inspection: candidate tree `96f40b4afb37e6e29b18c3d1dd43ce900d09053e`, 32 files, original line sequence intact, all 22 reference links resolve; protected baseline, archive, M3 candidate, evaluation, registry and ledger trees unchanged. Main unchanged. Git blob bytes: entrypoint 8050 → 13336; full package 144613 → 181371; no measured latency/token savings. Existing alpha.1 trials tied; alpha.3 performance, REPAIR execution, routing/host activation and holdouts not observed.
 - [M6 qualification report](M6_QUALIFICATION_REPORT.md) maps all ten protected failure categories to actual instructions, separates source-derived historical failure targets from model behavior, states release-criterion limitations and recommends an explicitly experimental private preview with baseline retained. Full production qualification not established. CA-D016 (review recommendation, not a founder release decision): do not repeat generic batches; private field evaluation can establish practical evidence if separately approved. M7 locked. Final documentation CI to verify before further action.
+
+## CA-D017 — M7 private experimental preview receipt
+
+Founder explicitly approved M6 with limitations and M7 private packaging/side-by-side installation where supported. Prior [M6 CI 49160894425](https://github.com/sonomaserena/The-Skill-House/actions/runs/49160894425) passed. Packaging commit `202fcbef02a438add5c463f9d71f17edcaf95323`; House and packaging CI both passed (49163079106, 49163079172). Preview source tree `70c71ff7fe51573af87a7dc83dff76e565388aa2`; 32-member archive verified against package manifest, separate 21-member baseline rollback verified byte-identical by member to original upload. Distinct plugin/skill names, explicit-only invocation, original eleven mechanism files unchanged. Created new private personal plugin [Constraint Architect — Preview](https://chatgpt.com/plugins/plugins_6b1f0753d73c8191ad4582833a7e702f), version 1.1.0-alpha.3. Original version 1.0.0 and release ID unchanged on readback. Host file inventory complete; manifest serialization normalized but objects identical, entrypoint and YAML exact. Client install/activation not verified. No public release, merge, replacement, paid calls or agent batches. See [M7 preview receipt](M7_PREVIEW_RECEIPT.md) and release manifest for exact IDs and hashes. Final ledger CI to verify; production qualification remains unestablished.

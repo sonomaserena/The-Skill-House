@@ -1,6 +1,6 @@
 # Constraint Architect engineering project
 
-Status: integrated candidate 1.1.0-alpha.3, all twelve capabilities built, M6 consolidated qualification review complete. Structural/custody verification passed; production qualification and incremental benefit unproven. Private experimental M7 preview recommended; separate founder approval required. Full upstream executable reuse clearance not granted. Branch: `project/constraint-architect`.
+Status: all twelve planned capabilities constructed; M6 reviewed, M7 private experimental preview created at 1.1.0-alpha.3 under a separate personal plugin identity. Original 1.0.0 preserved; rollback archive verified. Client activation and live field evaluation pending; production qualification unproven. Branch: `project/constraint-architect`.
 
 This is an isolated, inert R&D workspace. The canonical collected package remains at `plugins/constraint-architect/` and the original is frozen independently under `baseline/package/`. No changes to the installed plugin, root registry, shared factory methods, or main are authorized. The narrow branch-only M1 credential false-positive correction and tests are recorded in the ledger. The explicit project directive supersedes D-014 automatic merging for this branch only. Do not open or merge a PR or release without separate approval.
 
