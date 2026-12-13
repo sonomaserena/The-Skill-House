@@ -14,9 +14,9 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 | M0-02 | Reconcile workspace conventions | Verified design: project-local scaffold maps to Workshop, Laboratory and custody; global inventory, factory and release paths unchanged. |
 | M0-03 | Verify uploaded baseline | Verified local ZIP CRC and safe member paths; 21 Git blob hashes and SHA-256 hashes match existing package/inventory; archive hash 2078e1346eb0c25f268154770791d18d06b73d1b50eb88de681046150f11e492. |
 | M0-04 | Create isolated branch | Verified GitHub branch create returned project/constraint-architect from pinned main. |
-| M0-05 | Preserve baseline, source records and workspace | Files in this commit; verify remote tree, diff and branch head after ref update. |
+| M0-05 | Preserve baseline, source records and workspace | Verified remote initialization commit `b7b32eacacd6f0537c82ae4d1f5f2ec3af7b7889`; 36 added project files plus one branch-only handoff modification. Frozen and canonical package tree SHA `2fba37c3225ff00899741ceb6c29384e112007fd` identical; 21/21 member blobs match. |
 | M0-06 | Check separate release repository | Search installed repositories for constraint-architect returned none; existence outside accessible installation unknown; do not create one in M0. |
-| M0-07 | Validate and stop | Base commit has successful push workflows 49099411294 and 49099408885; current branch CI must be checked after push. Local full repository validator/test execution not available through connector. No M1 before explicit approval. |
+| M0-07 | Validate and stop | Verified GitHub Actions Validate run [49149004425](https://github.com/sonomaserena/The-Skill-House/actions/runs/49149004425) succeeded for initialization commit: house validator, house unit tests and Markdown check all passed. Local full repo commands were not separately run. Main remained at its pinned base; branch ahead 1, behind 0 before this ledger-only follow-up. No M1 before explicit approval. |
 
 ## Decisions
 
@@ -30,7 +30,7 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 
 | Milestone | Status / gate |
 | --- | --- |
-| M0 Initialization | Initialized; remote verification and founder review required. |
+| M0 Initialization | Verified initialization and CI; founder review pending. |
 | M1 Acquisition | Locked. Acquire all 76 where access, security and licenses allow; pin, preserve complete applicable directories, notices and exceptions. |
 | M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
@@ -41,4 +41,4 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 
 ## Next authorization
 
-Founder reviews remote initialization evidence and explicitly authorizes M1 only. If current branch validation fails, repair M0 in isolation before acquisition. M1 must reconcile every intake ID and verify source and license at pinned commits; document exceptions. Do not execute upstream code or commence M2. No candidate exists and no performance claim is justified.
+Founder reviews verified initialization evidence and explicitly authorizes M1 only. Check CI for this ledger-only follow-up and repair any failure before acquisition. M1 must reconcile every intake ID and verify source and license at pinned commits; document exceptions. Do not execute upstream code or commence M2. No candidate exists and no performance claim is justified.
