@@ -30,6 +30,14 @@ For a new capability or an uncertain repair, the Steward starts with the [resear
 - Follow [the Adaptive Skill Creator](skills/adaptive-skill-creator/SKILL.md) when building or repairing a skill. Preserve the author's voice and protected content.
 - Every skill in `skills/` has an entry in [registry/inventory.json](registry/inventory.json). Status tracks what the house has verified; `deployments` tracks where it's installed. They're different claims.
 
+## Skill packaging and naming standard
+
+- Every standalone skill created, adapted or prepared for installation must have its own directory, with exactly one main instruction file named `SKILL.md` (case-sensitive).
+- Use a unique lowercase, hyphen-separated skill identifier for the directory. The YAML frontmatter must include `name` and `description`; `name` must match the skill directory basename and comply with the [Agent Skills specification](https://agentskills.io/specification).
+- Supporting files may have descriptive names. Use `references/`, `scripts/` and `assets/` as appropriate; retain required license and provenance files. Do not rename every Markdown file to `SKILL.md` or flatten multiple skill packages into one folder.
+- Preserve acquired upstream packages, submodules, source layouts, licenses and provenance unchanged. If a source does not meet the standard, record the discrepancy and normalize only a separately tracked derivative or installation-ready export, with the appropriate license and approval.
+- Check filename, directory/frontmatter agreement and required supporting files during skill intake, creation, repair and packaging. Do not mark a nonconforming package installation-ready until corrected or explicitly qualified.
+
 ## Evidence
 
 - Use the [evidence vocabulary](docs/evidence.md). Separate what you verified from what you observed, were told, inferred or guessed.
