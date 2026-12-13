@@ -2,6 +2,13 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Collection complete
+
+- Collected the six remaining plug-ins whole into `plugins/`: pfs, continuity-fix, casey-calder, github-flavored-markdown-converter, plugin-intelligence-agent, and mux (the ChatGPT edition, 0.2.0, held beside the Claude skill `mux-directory`).
+- A second PLIA archive was identical to the one already held; no change.
+- Reconciled all 21 plugin archives byte-for-byte with their pinned files.
+- Updated the gap report and closed Phase 2 (D-016).
+
 ## 2026-12-13: Collection
 
 - Merged the foundation to `main`, and made merging validated work to `main` standing protocol (D-014).

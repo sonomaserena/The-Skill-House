@@ -1,0 +1,14 @@
+MODE: FAST PATH
+## DELIVERABLE
+```markdown
+# Iris wording patch
+Baseline: tests/target_fixture.md, version 1.0.0, Operating Instructions.
+Replace exactly: Use concise labels.
+With exactly: Use brief labels.
+All other supplied content is unchanged. Proposed version: 1.0.1.
+```
+## QUALITY GATE
+Structure: PASS
+Behavior: PENDING
+Release: PENDING
+Author review: one wording replacement; no routing, audience or boundary change. This gold is an authored fixture, not runtime evidence. Risk: the synonym could alter perceived brevity; rerun I03 and I04. Target behavioral execution is pending. Next step: apply the replacement and run the affected cases.

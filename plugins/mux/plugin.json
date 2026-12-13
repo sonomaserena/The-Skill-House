@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Mux provides evidence-aware plugin navigation, operational readiness, scoped directory maintenance and recoverable handoffs using the existing Notion connection when available.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": "Mux, help me choose the right specialist or workflow for this task and check its readiness.",
+        "developerName": "Serena Sonoma",
+        "displayName": "Mux",
+        "longDescription": "Find a suitable specialist, inspect version and availability evidence, prepare Charter handoffs, and maintain authorized directory records with recovery safeguards. Skills-only; no background monitoring or agent execution.",
+        "shortDescription": "Ecosystem operations"
+      }
+    }
+  },
+  "name": "mux-directory",
+  "version": "0.2.0"
+}

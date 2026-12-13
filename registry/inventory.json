@@ -55,6 +55,78 @@
       "notes": "Same plug-in as the Claude edition held at skills/brainstorming-system (Mux records Claude edition 1.1.0, skill v0.4; this ChatGPT package 1.0.1, skill v0.3). Its skill is named 'brainstorming'. Kept as a separate entry because the files differ."
     },
     {
+      "id": "casey-calder",
+      "name": "Casey Calder",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Engineers, audits, upgrades and validates AI persona specifications with strict routing, preserved identity and testable contracts.",
+      "path": "plugins/casey-calder",
+      "version": "2.0.0-rc.3",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "casey-calder",
+      "source": {
+        "kind": "upload",
+        "locator": "Casey_Calder.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "463988d07cc37816f89976fcd3239851384b3019ea531550d1c7f5c16ae288c5",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Casey Calder.zip; Claude edition built 2026-10-24",
+          "version": "2.0.0-rc.3",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "casey-persona-architect"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "c0dca70f7c0a0523405cded9e8dbcc6445824268c579439c407298765c17de4f",
+        "README.md": "7d1b3f916f315886d2a8ce5901c9964c8ebfa40f511e86126192db184bda84b6",
+        "assets/casey-calder-icon.png": "1f029f233fd0d6a14a999209be2165445d1326012afa881b7224a5330b90c84b",
+        "assets/source-release/casey_calder_2.0.0-rc.1/BASELINE.md": "3379cb0ee15926f55971e1430ade6d50147884cf8ec1f552df3f2544077a301c",
+        "assets/source-release/casey_calder_2.0.0-rc.1/CHANGELOG.md": "541f18ff32367c8a7f40ebcc4a68e99ffd5a3402bde94d37099f64cec590d06b",
+        "assets/source-release/casey_calder_2.0.0-rc.1/EVALUATION_SUITE.md": "29c08e0417faeff7cc6b6d8717577a83137c8787475ce1bbf853cf94637d8e0b",
+        "assets/source-release/casey_calder_2.0.0-rc.1/OPERATING_CONTRACT.md": "faeafc5a86e7f4fd081a9195615823829c6645c0c5b4bfc248604b64d7c3153a",
+        "assets/source-release/casey_calder_2.0.0-rc.1/README.md": "c3c9c8f4aceed11a63c68a5bf80c5677c1775872b581c88eff99c44b1c87d918",
+        "assets/source-release/casey_calder_2.0.0-rc.1/RELEASE_MANIFEST.json": "e66a21712aee6415374b83d4b3420e48cc5d78d6c104975990acb7f048067b71",
+        "assets/source-release/casey_calder_2.0.0-rc.1/VALIDATION_REPORT.md": "f2ded8d7efd7a5215ad2f138f17a302dc7a436744fdce622c74355a0170d6ece",
+        "assets/source-release/casey_calder_2.0.0-rc.1/casey_calder_v2.0.0-rc.1_spec.md": "dc1d86274209a25d389780bf9281c78533d41daf97b8171cfabc7a5f7da770e2",
+        "assets/source-release/casey_calder_2.0.0-rc.1/provenance/casey_calder_v1.1.1_original.md": "d6d0fe354859342417fb67edafafcd9451c10b53c8211c2572c553b9be2d9bfb",
+        "assets/source-release/casey_calder_2.0.0-rc.1/provenance/full_assessment_original.md": "c9f501ee1470ac0e1ba28b46d3f257623d1f6043d0cfeb909684e935f50b2e15",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/gold_outputs.md": "8885812ef790264ca8445c1d3d4ddedff11f1868ab916e94a3e7b53c57dc9c38",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/golds/audit.txt": "0f7524196e0551ff6056aae72056b5f51701843b574d98fab7447207407923fe",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/golds/fast_path.txt": "6f497788d76944729a1ab618411dda2ed22076d433d30712545e413662617338",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/golds/halt.txt": "406316780efa279166ef59c608fdcddb0169e7387559138fc74ba0ece4490a14",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/regression_cases.json": "9442c4febdd669132901482454d4f04d06a25340da2b4fb8278a097c7d25b940",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/static_results.json": "352bf5196575ec8bbc2473dee82b91c84b4c72c245fbb8689fab1ad6a86e270e",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/target_fixture.md": "47e802448aa784e75cb9e76c1ada69a0b017f1e157cb360276b714079b762bb0",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/test_validator.py": "7d7ac21162c4eb663cb61a141a0dcb2be081a0dfdafdaee641c11dc217b792ac",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tests/validator_run.txt": "eb42655f0e939efcf7943353ba39978a3f7cf516c524ecbbd04f1e5005aa6ce2",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tools/check_package.py": "34a1e8c5f9a2da57a80ddf056172e1b4a3bb89de2f9bca620b67ccb856ad8454",
+        "assets/source-release/casey_calder_2.0.0-rc.1/tools/validate_output.py": "14a52f544d96853e9d69bd137ab7470f1d78e1d36bc7ca727eaeb69410dcb837",
+        "plugin.json": "e35db89444b5ae1ac572d651e7dea84e0250392c59d1bc3815fdde2e22e4bb7d",
+        "skills/casey-persona-architect/SKILL.md": "69b1b2828ef36d09aade0f30a37d58533757a720a20ad1baae9d5bfdfb3f22ba",
+        "skills/casey-persona-architect/agents/openai.yaml": "d9f504eb458203049663250c4e9b9e0c46f2ae0282c821357ee8e57a2e6f5ea2",
+        "skills/casey-persona-architect/references/README.md": "571427b4d442db3b5d35a565d9e82c04a54174ca8fcbdeb023c119c725ccdd4f",
+        "skills/casey-persona-architect/references/authored-gold-envelopes.md": "8885812ef790264ca8445c1d3d4ddedff11f1868ab916e94a3e7b53c57dc9c38",
+        "skills/casey-persona-architect/references/evaluation-suite.md": "29c08e0417faeff7cc6b6d8717577a83137c8787475ce1bbf853cf94637d8e0b",
+        "skills/casey-persona-architect/references/operating-contract.md": "faeafc5a86e7f4fd081a9195615823829c6645c0c5b4bfc248604b64d7c3153a",
+        "skills/casey-persona-architect/references/preservation-baseline.md": "3379cb0ee15926f55971e1430ade6d50147884cf8ec1f552df3f2544077a301c",
+        "skills/casey-persona-architect/references/regression-cases.json": "9442c4febdd669132901482454d4f04d06a25340da2b4fb8278a097c7d25b940",
+        "skills/casey-persona-architect/references/target-fixture.md": "47e802448aa784e75cb9e76c1ada69a0b017f1e157cb360276b714079b762bb0",
+        "tests/check_plugin.py": "408a315c6f969e39e23a09bd63f5628b790ffcca59b183b81e2b5c7a63ff28ad",
+        "tests/static-validation.log": "948d1d5f496fd42c8da70cedf81531a9af7c12da58cac8ae95fabe85e02b369b"
+      },
+      "notes": "Carries the 2.0.0-rc.1 source release under assets/source-release with its own evaluation suite, regression cases and validators."
+    },
+    {
       "id": "constraint-architect",
       "name": "Constraint Architect",
       "kind": "plugin",
@@ -111,6 +183,51 @@
       }
     },
     {
+      "id": "continuity-fix",
+      "name": "Continuity Fix",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Audits continuity across project files, groups conflicting claims, and carries supported, author-grounded repairs through to verification.",
+      "path": "plugins/continuity-fix",
+      "version": "1.0.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "continuity-fix",
+      "source": {
+        "kind": "upload",
+        "locator": "Continuity_Fix.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "68dab42794882f7721792a0e75c35b7f6c72b763d2c83701db28245a88d6dda7",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6aeb87b03464819194663959bb33e3c2",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "continuity-fix"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "ea62c65a52c2341ef2bc56a42684e08b1d0a7b79c58ea495e085910bf4df4c0f",
+        "assets/continuity-fix-composer.png": "85bcf5a796556184fcd4f418d9e5d4700d9c121cb5b1e8eb469623df6f0fd255",
+        "assets/continuity-fix-logo.png": "2b3c785106b546c4b608a215357766af23e545c7e739310b9d3a9566e92f62b9",
+        "assets/continuity.svg": "3a3bc6e3929da804f35e75470a6dd53bc5cc615f11c6cea913c4c68f0e84514a",
+        "plugin.json": "8051558499e5e739b5d45a610a8ec40bead07a8287355afe1de1b1e8481b1795",
+        "skills/continuity-fix/SKILL.md": "2f903f4e4aaa64b03581ffe1ec5ef23601b685540f43046e504436b247ab7e95",
+        "skills/continuity-fix/references/project-and-ledger.md": "9a33fb5eb8f5c1337fa5008224e13f6dbc37c006d5be991bc5b8fa0ce41cf9b2",
+        "skills/continuity-fix/references/repair-runner.md": "871c8c5ca937322caa4766eea12577dc6229491e3242080d530a11e50a060e6e",
+        "skills/continuity-fix/scripts/repair.py": "129e0b711b5c3cf1394b5cbd870ea107492928174c912e0058758efeeb5cfde6"
+      },
+      "notes": "Package is 1.0.1; Mux records 1.0.0. Bundles scripts/repair.py (standard library only on reading)."
+    },
+    {
       "id": "everett-ransom-sloane",
       "name": "Everett Ransom Sloane, Keeper of SMEN",
       "kind": "plugin",
@@ -160,6 +277,56 @@
         "skills/everett-smen/references/smen-v2-standard.md": "6d90005b52d7b3b814a875824904a62710298c5ccbd169893cb522cc00bd5e91",
         "skills/everett-smen/references/static-quality-report.md": "70f9fc16b9572e10ad533f13cf0a0ce9209cbb9403f5769e38f92e7df3acc90c"
       }
+    },
+    {
+      "id": "github-flavored-markdown-converter",
+      "name": "GitHub Flavored Markdown Converter",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Produces and converts source-faithful GitHub Flavored Markdown with real .md outputs, portable assets and diagnostics.",
+      "path": "plugins/github-flavored-markdown-converter",
+      "version": "1.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "github-flavored-markdown-converter",
+      "source": {
+        "kind": "upload",
+        "locator": "GitHub_Flavored_MD_Converter.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "1532ddd3d200cabcba6886a1f2d5617d85bb179f60609d32e8913f9771268009",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6add4eb5f11481919c8e5515934151ab",
+          "version": "1.1.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "gfm-converter"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "d3ed796fc1c806c4172c4042a37393c269ef88b721e91be0d0ae527bb14ca12c",
+        "README.md": "db9d886361797095eea87e1918a57447996aa75f5e59fc4aa2e8cefa10b49175",
+        "assets/icon.png": "0e7cf04b72b9767a90b4c34502e4d7619d7c3dd188546b527fabe885b92f93de",
+        "plugin.json": "b177ffb00a77f87b0272a6ff092c0cb1d4f1dc0d065ec69e93ddb98d100596a6",
+        "skills/gfm-converter/SKILL.md": "8a28cc134700b0405a877d4a78dcd1339359cd1051969dd23d497789032ce5f5",
+        "skills/gfm-converter/references/conversion-rules.md": "9a6b7b60b2aa22ecc33e5fdc0e3eb6b338fed820d9729f223c42984980d4835a",
+        "skills/gfm-converter/references/example-gfm.md": "c69f49772f8082ee1f64806be6a3d53785221dc8be2b307372efc9e9f430df23",
+        "skills/gfm-converter/references/gfm-authoring-profile.md": "5ae2b52f7f1276c6eb547e35680cf7c6e808e95936eda01b7742a75e429a011d",
+        "skills/gfm-converter/references/sources/gfm-research-report.docx": "2eaee40ea14970202b566df609536213407995a6a233445edde7591d29b653b5",
+        "skills/gfm-converter/references/sources/gfm-showcase.md": "4f9d285dd2f82ee131b3f7202b0163d94b94d65cc2cf9f596e393e99ec97c57f",
+        "skills/gfm-converter/references/sources/gfm-spec-0.29-2019.pdf": "55cff4630ba4ba16c98905c1872e8153acb86aadd7ba11b561f2fe3cb9c00684",
+        "skills/gfm-converter/scripts/gfm_tool.py": "8bc8dc8910033b166f1aced3b2c0839946bd528d7d7da2217a181dd3b7844202",
+        "skills/gfm-converter/tests/test_gfm_tool.py": "a71f660d3aa8ea2f1781405bb814d3bedb6e6d503115b4ce2abaca9afcbaf0f9",
+        "skills/gfm-converter/tests/test_upgrade.py": "f723fc59d0c5b78b64579c97e87148db58d7c695f76204e40b905f099d1ee46c"
+      },
+      "notes": "Bundles the GFM 0.29 specification PDF and a research report as sources. scripts/gfm_tool.py states no network use and calls local converters through subprocess; confirmed on reading."
     },
     {
       "id": "integration-guide-bea",
@@ -314,6 +481,47 @@
       "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux."
     },
     {
+      "id": "mux",
+      "name": "Mux (ChatGPT edition)",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Evidence-aware plugin navigation, operational readiness, scoped directory maintenance and recovery over the Notion Plug-In Registry.",
+      "path": "plugins/mux",
+      "version": "0.2.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "mux",
+      "source": {
+        "kind": "upload",
+        "locator": "Mux.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "43a5705645db2b148c734b76b394e97f64a7431a86d1d742c0f9a4ea5afcf218",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin 'Mux (ChatGPT edition)' (package supplied by the founder)",
+          "version": "0.2.0",
+          "observed": "2026-12-13",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "mux-directory"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "fbef2970080fd43b2238efa19ac40b7f117115573d40c05e6d7caddf8af4b452",
+        "plugin.json": "9bc9f994a616152b3ffe6550b7d81337c1aba94c729b767dd78dc630ee39b81f",
+        "skills/mux-directory/SKILL.md": "f9e90c693d4046f4df65e47523925e5b41d249e964dfafbb5f433d0c211eb4d5",
+        "skills/mux-directory/references/operation-protocol.md": "4f82b1521c2826d1b64a9dbaa06266c65cdcda1acef52a2f6222b9431a8dc2f8",
+        "skills/mux-directory/references/schema-contract.json": "039280daf4bb285dbfff35104ca4556b49d8c54f1001a95c03e4a8f87b50f410"
+      },
+      "notes": "ChatGPT edition 0.2.0, newer than the 0.1.0 Mux records. Differs from the Claude skill held at skills/mux-directory (D-015). Its SKILL.md assigns roles: Mux owns directory evidence and navigation, the Collaboration Charter owns collaboration governance, and the Plugin Intelligence Agent owns assessment evidence."
+    },
+    {
       "id": "pandoc-gold-standard-converter",
       "name": "Pandoc Gold Standard Converter",
       "kind": "plugin",
@@ -386,6 +594,55 @@
       "notes": "Manifest name is the GPT id gpt-14dd8c4eca2a3f7fbef7e937296e91c0 and its skill folder is the generic 'instructions'. Ships its own CHECKSUMS.sha256 and contract tests. Scripts call a local pandoc binary; no network use seen on reading."
     },
     {
+      "id": "pfs",
+      "name": "Prompt Foundry System",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Improves prompts with the smallest useful changes: preserves strong structure, repairs weak or damaged drafts, evaluates and reviews regressions.",
+      "path": "plugins/pfs",
+      "version": "0.4.1+bundle.8459cea65fdb7850a0b06adfba874022",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "pfs",
+      "source": {
+        "kind": "upload",
+        "locator": "Prompt_Foundry_System_PFS.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "2bb58ade80b17e05601b36575f38384ed515dac3855bd2e4687620ed9464b401",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-a7194f5989da127bf6dfb9ca81db3ab7",
+          "version": "1.3.0 candidate",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "instructions"
+      ],
+      "depends_on": [],
+      "files": {
+        "assets/gpt-icon.png": "3285af093fabdb5002a36c024a00d011bed61165fcbe1cfe0a25960681a17226",
+        "plugin.json": "b9e50e016d51e6a267dfb069b2a9859296a547de6740aecef45d0dc9333dfaa6",
+        "skills/instructions/SKILL.md": "19b7f8a041353d5917261705a6f7f43a60b5b501b8129306daf8c8bcddee93ca",
+        "skills/instructions/agents/openai.yaml": "56242c920f5ceb99dc054b32638d2c3b6d862c485832681f3a017f1519e42fb9",
+        "skills/instructions/lookup/knowledge-index.json": "2b8dcaa42b5a1354257e3ee0cc37f5dfa2daf0c8881d8d989faf3771fe53c073",
+        "skills/instructions/references/README.md": "5d9136231dbf04996001f6a70fb3092ff1164ac53b5646ea733b9adf4a27f8ee",
+        "skills/instructions/references/pfs_bundle_v1_index_v1.3.md": "0bccf2528920a71c3df073bf4d2fa1bf376a8e1c8a2bad978324310fd3105b5d",
+        "skills/instructions/references/pfs_evaluation_v1_checklist.md": "3f8eadfde427d4d2fa5135ffeba3e7ec0734809d125dee6f7802a493684bcff6",
+        "skills/instructions/references/pfs_gold_patterns_v1.1_matrix.md": "be93ecd42ae3790bd1ee19c03dfcb357f30daf7692ec8c3c775a4e4625d08fcf",
+        "skills/instructions/references/pfs_prompt_compiler_v1_engine.md": "3cea00328b4eace068e5992f06a1262c263e8e7b745402cc2c6bf665c354ead7",
+        "skills/instructions/references/pfs_quick_intake_v1_template.md": "4ae33bc42363da9fda91772fcbc923636f1b4e7ecd2694af6d1df7a0ab66b75b",
+        "skills/instructions/references/pfs_runtime_orchestrator_v1_engine.md": "4bda97b1ed7238e42a38e5966b489d4398f9c331a9a5b6faa9d201e31fe00841",
+        "skills/instructions/references/prompt_elevation_v1_engine.md": "9ac39053024f65c4382d2613d9e5d3e5d2671f155e7a226543aa5f003fa2535c"
+      },
+      "notes": "Manifest name is the GPT id gpt-a7194f5989da127bf6dfb9ca81db3ab7 and its skill folder is the generic 'instructions' (the third such skill in the house). Mux records the runtime instructions as 1.3.0 candidate; the package's bundle version is numbered separately. Prompt Foundry Nexus synthesizes PFS mechanisms."
+    },
+    {
       "id": "plia",
       "name": "PLIA",
       "kind": "plugin",
@@ -449,6 +706,55 @@
         "skills/plia-project-naming/references/plia_naming_architect_v1_agent.docx": "a25ee8cc2ea3b98036490da030e33e9741cac4a65341e5ebac7bf1be672bc12f",
         "skills/plia-project-naming/references/plia_naming_architect_v1_agent.md": "81827796c6d0f020d118d6915a9a40a2e4ef6635fb20e7debac2712a6e299200"
       }
+    },
+    {
+      "id": "plugin-intelligence-agent",
+      "name": "Plugin Intelligence Agent",
+      "kind": "plugin",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Analyzes submitted plugin ZIP packages, classifies capabilities, scores quality and registers evidence-based reports.",
+      "path": "plugins/plugin-intelligence-agent",
+      "version": "1.1.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "plugin-intelligence-agent",
+      "source": {
+        "kind": "upload",
+        "locator": "Plugin_Intelligence_Agent.zip supplied by the founder on 2026-12-13",
+        "retrieved": "2026-12-13",
+        "sha256": "df13428c93d12117c5e7f0f3f331852e1ebfab5f3313cbc1b72b97e18d4d2e17",
+        "evidence": "verified",
+        "notes": "Extracted unchanged after a check for symlinks and path traversal. Archive not kept; its hash is recorded here. Version read from the package manifest."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin (release metadata per Mux)",
+          "version": "1.1.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "contains": [
+        "plugin-intelligence"
+      ],
+      "depends_on": [],
+      "files": {
+        ".codex-plugin/plugin.json": "871b529f137578b0a0494093ced156e870a21e1cffeb2569c0f9820383451a48",
+        "assets/icon.png": "62ffe4319cc0d8278d35a14ad88e1d8d37a906eea6718553587558eecce96b40",
+        "plugin.json": "d379f24aa7c437358a87646eeddc52765f587b83b314be316dc39495d1c9984a",
+        "skills/plugin-intelligence/SKILL.md": "b4f6a9e63b3a9500b83d72e74a77f884a835a1a1c68fb5ee83f2588c359358de",
+        "skills/plugin-intelligence/references/PIA-001.md": "8acdcb6938d725472afe126f684d136f1518c086c0c22e745c9d6ab5890b757f",
+        "skills/plugin-intelligence/references/PIA-002.md": "577b1030624312dae76f5b87f81baefe9086e772769a2aa43ff0a19bd83354ae",
+        "skills/plugin-intelligence/references/PIA-003.md": "c47ac9901ee416522efdbf8e44c31f12e02124147aa84eaa9ed2f90a3ce69176",
+        "skills/plugin-intelligence/references/PIA-004.md": "b74f04ae6949b659b966f3e8736d6443ceaaa607211cd9ace0009ab46a8ff266",
+        "skills/plugin-intelligence/references/PIA-005.md": "2458f27fa146b988897c2b36a738ab0815ff3014bd88ef29de69cb542fd40484",
+        "skills/plugin-intelligence/references/PIA-006.md": "270d8b287c6d2a1ce468d3a9125064238962156ade439223362989c304626cb9",
+        "skills/plugin-intelligence/references/PIA-007.md": "f2a666d498a94e5a469dcfe2c73363a0fcb123ed8309e52a716c6d5fabbdaa2a",
+        "skills/plugin-intelligence/references/PIA-008.md": "03f0a65b9a65f5818760fa5c4fd0db12cee9c5a0af18eaddb9902c8c9d1f8ecf",
+        "skills/plugin-intelligence/references/PIA-009.md": "3d20cefc7f2a455c09a210e12b19f0254d6e8f325eb7e147123ef71026dd93c3"
+      },
+      "notes": "Owns assessment evidence in the founder's plug-in ecosystem (per Mux 0.2.0). Overlaps the house Evaluator and Anatomist; see the gap report."
     },
     {
       "id": "prompt-foundry-nexus",
@@ -515,7 +821,7 @@
         "skills/prompt-foundry-nexus/scripts/test_evaluate.py": "d14a8a06c6917e9e2d1b14c45d8a1b526f13a3ee403d0191f01a8cefaa955d91",
         "skills/prompt-foundry-nexus/scripts/test_runtime_adapter.py": "1b72ad2d4963d1b09bdb095608b7a8bc99fbce44427e9b4abcee27eb9f0ef206"
       },
-      "notes": "Its SKILL.md and references/provenance.md describe it as a synthesis of Prompt Foundry System (PFS), Master Constraint Generator, Constraint Architect and PLIA. Not in the Mux registry. Mascot asset: fennwick.png."
+      "notes": "Its SKILL.md and references/provenance.md describe it as a synthesis of Prompt Foundry System (PFS, now held as pfs), Master Constraint Generator, Constraint Architect and PLIA. Not in the Mux registry. Mascot asset: fennwick.png."
     },
     {
       "id": "research-architect",
@@ -1044,7 +1350,7 @@
       "files": {
         "SKILL.md": "e3cf8c801a2506f996e836d3e6e10597bc9408a1e4bcfa009ade44c2128c78fc"
       },
-      "notes": "Mux's Notion registry overlaps with this inventory. See docs/decisions.md D-006 for how the two divide the work."
+      "notes": "Claude edition. The ChatGPT edition (0.2.0) is held separately as mux. Mux's Notion registry overlaps this inventory; see docs/decisions.md D-006."
     },
     {
       "id": "novel-building-templates",
@@ -1217,93 +1523,6 @@
       "notes": "Mux marks a 2026-11-02 source-registry update as staged; this copy may or may not include it. A different, shorter edition ships inside plugins/the-fiction-workshop/skills/the-stacks."
     },
     {
-      "id": "casey-calder",
-      "name": "Casey Calder",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Engineers, audits, upgrades and versions AI persona specifications with preserved identity and testable contracts.",
-      "path": null,
-      "version": "2.0.0-rc.3",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "casey-calder",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Casey Calder'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT package Casey Calder.zip; Claude edition built 2026-10-24",
-          "version": "2.0.0-rc.3",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
-    },
-    {
-      "id": "continuity-fix",
-      "name": "Continuity Fix",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Finds cross-file continuity conflicts and applies author-grounded, verified repairs.",
-      "path": null,
-      "version": "1.0.0",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "continuity-fix",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Continuity Fix'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT plugin plugins_6aeb87b03464819194663959bb33e3c2",
-          "version": "1.0.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
-    },
-    {
-      "id": "github-flavored-markdown-converter",
-      "name": "GitHub Flavored Markdown Converter",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Creates, converts, checks and conservatively repairs source-faithful GitHub Flavored Markdown.",
-      "path": null,
-      "version": "1.1.0",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "github-flavored-markdown-converter",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'GitHub Flavored Markdown Converter'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT plugin plugins_6add4eb5f11481919c8e5515934151ab",
-          "version": "1.1.0",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house. Overlaps clean-markdown."
-    },
-    {
       "id": "inner-workshop",
       "name": "The Inner Workshop",
       "kind": "agent-system",
@@ -1332,64 +1551,6 @@
       ],
       "depends_on": [],
       "notes": "Stays in The Fiction Workshop, which governs it. The house borrows its role-question and execution-integrity patterns (docs/decisions.md D-007). Its plugin-facing skill is held inside plugins/the-fiction-workshop/skills/inner-workshop."
-    },
-    {
-      "id": "pfs",
-      "name": "Prompt Foundry System",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Preserves strong prompt architecture while applying proportionate repairs, evaluation and regression review.",
-      "path": null,
-      "version": "1.3.0 candidate",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "pfs",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Prompt Foundry System'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "Classic GPT skill gpt-a7194f5989da127bf6dfb9ca81db3ab7",
-          "version": "1.3.0 candidate",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house. Prompt Foundry Nexus (plugins/prompt-foundry-nexus) synthesizes PFS mechanisms; PFS's own files are still not held."
-    },
-    {
-      "id": "plugin-intelligence-agent",
-      "name": "Plugin Intelligence Agent",
-      "kind": "plugin",
-      "status": "discovered",
-      "owner": "founder",
-      "summary": "Evaluates submitted plugin sources, scores quality and registers evidence-linked reports.",
-      "path": null,
-      "version": "1.1.1",
-      "license": "Founder-owned; all rights reserved",
-      "mux_id": "plugin-intelligence-agent",
-      "source": {
-        "kind": "mux-registry",
-        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Plugin Intelligence Agent'",
-        "retrieved": "2026-12-13",
-        "evidence": "user-reported"
-      },
-      "deployments": [
-        {
-          "platform": "chatgpt",
-          "locator": "ChatGPT plugin (release metadata per Mux)",
-          "version": "1.1.1",
-          "observed": "2026-10-24",
-          "evidence": "user-reported"
-        }
-      ],
-      "depends_on": [],
-      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house. Overlaps the house Evaluator and Anatomist roles; compare before building either further."
     }
   ]
 }

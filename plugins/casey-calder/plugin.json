@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "casey-calder",
+  "version": "2.0.0-rc.3",
+  "description": "Casey Calder engineers, audits, upgrades and validates AI persona specifications with strict routing, preserved identity, testable contracts and evidence-qualified release gates.",
+  "author": {
+    "name": "Serena Sonoma"
+  },
+  "keywords": [
+    "persona architect",
+    "AI persona design",
+    "instruction architecture",
+    "agent specifications",
+    "regression testing",
+    "prompt audits",
+    "versioning"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Casey Calder",
+        "shortDescription": "Design and audit AI personas",
+        "longDescription": "A specification-first Persona Architect for complete persona creation, reconstructive upgrades, concise edits, audit-only reviews, version-aware regression plans, and honest evidence gates. Derived from the complete Casey Calder v2.0.0-rc.1 release candidate; no external server is needed.",
+        "developerName": "Serena Sonoma",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/casey-calder-icon.png",
+        "composerIcon": "./assets/casey-calder-icon.png",
+        "defaultPrompt": [
+          "Build a complete, testable AI persona specification using Casey Calder.",
+          "Audit my existing persona specification without rewriting it.",
+          "Upgrade this AI persona specification while preserving its identity, versioning, and regressions."
+        ]
+      }
+    }
+  }
+}

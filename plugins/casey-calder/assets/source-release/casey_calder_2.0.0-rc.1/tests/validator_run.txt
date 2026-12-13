@@ -1,0 +1,55 @@
+test_accept_all_pass_claim (test_validator.GrammarTests.test_accept_all_pass_claim) ... ok
+test_accept_blank_separation (test_validator.GrammarTests.test_accept_blank_separation) ... ok
+test_accept_escaped_meta (test_validator.GrammarTests.test_accept_escaped_meta) ... ok
+test_accept_failed_gate (test_validator.GrammarTests.test_accept_failed_gate) ... ok
+test_accept_halt_CONTRADICTION (test_validator.GrammarTests.test_accept_halt_CONTRADICTION) ... ok
+test_accept_halt_FABRICATION (test_validator.GrammarTests.test_accept_halt_FABRICATION) ... ok
+test_accept_halt_MISSING_INFORMATION (test_validator.GrammarTests.test_accept_halt_MISSING_INFORMATION) ... ok
+test_accept_halt_SAFETY (test_validator.GrammarTests.test_accept_halt_SAFETY) ... ok
+test_accept_halt_SCOPE (test_validator.GrammarTests.test_accept_halt_SCOPE) ... ok
+test_accept_inline_ticks (test_validator.GrammarTests.test_accept_inline_ticks) ... ok
+test_accept_mode_AUDIT (test_validator.GrammarTests.test_accept_mode_AUDIT) ... ok
+test_accept_mode_FAST_PATH (test_validator.GrammarTests.test_accept_mode_FAST_PATH) ... ok
+test_accept_mode_NEW (test_validator.GrammarTests.test_accept_mode_NEW) ... ok
+test_accept_mode_RECONSTRUCT (test_validator.GrammarTests.test_accept_mode_RECONSTRUCT) ... ok
+test_accept_mode_UPGRADE (test_validator.GrammarTests.test_accept_mode_UPGRADE) ... ok
+test_accept_nested (test_validator.GrammarTests.test_accept_nested) ... ok
+test_accept_unicode_payload (test_validator.GrammarTests.test_accept_unicode_payload) ... ok
+test_gold_audit (test_validator.GrammarTests.test_gold_audit) ... ok
+test_gold_fast_path (test_validator.GrammarTests.test_gold_fast_path) ... ok
+test_gold_halt (test_validator.GrammarTests.test_gold_halt) ... ok
+test_reject_alternate_separator (test_validator.GrammarTests.test_reject_alternate_separator) ... ok
+test_reject_bad_status (test_validator.GrammarTests.test_reject_bad_status) ... ok
+test_reject_bare_halt (test_validator.GrammarTests.test_reject_bare_halt) ... ok
+test_reject_bom (test_validator.GrammarTests.test_reject_bom) ... ok
+test_reject_crlf (test_validator.GrammarTests.test_reject_crlf) ... ok
+test_reject_double_artifact (test_validator.GrammarTests.test_reject_double_artifact) ... ok
+test_reject_empty_artifact (test_validator.GrammarTests.test_reject_empty_artifact) ... ok
+test_reject_extra_heading (test_validator.GrammarTests.test_reject_extra_heading) ... ok
+test_reject_extra_terminal_newline (test_validator.GrammarTests.test_reject_extra_terminal_newline) ... ok
+test_reject_fast_extra (test_validator.GrammarTests.test_reject_fast_extra) ... ok
+test_reject_halt_empty_reason (test_validator.GrammarTests.test_reject_halt_empty_reason) ... ok
+test_reject_halt_extra (test_validator.GrammarTests.test_reject_halt_extra) ... ok
+test_reject_halt_missing_recovery (test_validator.GrammarTests.test_reject_halt_missing_recovery) ... ok
+test_reject_halt_unknown (test_validator.GrammarTests.test_reject_halt_unknown) ... ok
+test_reject_hidden_failure (test_validator.GrammarTests.test_reject_hidden_failure) ... ok
+test_reject_metadata_fence (test_validator.GrammarTests.test_reject_metadata_fence) ... ok
+test_reject_missing_audit_declaration (test_validator.GrammarTests.test_reject_missing_audit_declaration) ... ok
+test_reject_missing_deliverable (test_validator.GrammarTests.test_reject_missing_deliverable) ... ok
+test_reject_missing_evidence (test_validator.GrammarTests.test_reject_missing_evidence) ... ok
+test_reject_missing_mode (test_validator.GrammarTests.test_reject_missing_mode) ... ok
+test_reject_no_terminal_newline (test_validator.GrammarTests.test_reject_no_terminal_newline) ... ok
+test_reject_outside_prefix (test_validator.GrammarTests.test_reject_outside_prefix) ... ok
+test_reject_oversized_fence (test_validator.GrammarTests.test_reject_oversized_fence) ... ok
+test_reject_payload_closure_collision (test_validator.GrammarTests.test_reject_payload_closure_collision) ... ok
+test_reject_space_prefixed_heading (test_validator.GrammarTests.test_reject_space_prefixed_heading) ... ok
+test_reject_unclosed_fence (test_validator.GrammarTests.test_reject_unclosed_fence) ... ok
+test_reject_unknown_mode (test_validator.GrammarTests.test_reject_unknown_mode) ... ok
+test_reject_unsupported_release (test_validator.GrammarTests.test_reject_unsupported_release) ... ok
+test_reject_wrong_fence_language (test_validator.GrammarTests.test_reject_wrong_fence_language) ... ok
+test_reject_wrong_order (test_validator.GrammarTests.test_reject_wrong_order) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.002s
+
+OK

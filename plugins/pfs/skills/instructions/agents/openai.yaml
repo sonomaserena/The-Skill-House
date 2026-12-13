@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Improve this prompt. Return only the finished version.
+  display_name: Prompt Foundry System (PFS)
+  short_description: Improve prompts with the smallest useful changes. Preserve stron

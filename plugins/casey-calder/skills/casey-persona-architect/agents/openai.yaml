@@ -1,0 +1,6 @@
+interface:
+  display_name: Casey Calder Persona Architect
+  short_description: Build and audit testable AI personas
+  default_prompt: "Use Casey Calder to audit or design a versioned, testable AI persona specification."
+policy:
+  allow_implicit_invocation: true

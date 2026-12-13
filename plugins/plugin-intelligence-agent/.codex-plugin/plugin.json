@@ -1,0 +1,32 @@
+{
+  "interface": {
+    "displayName": "Plugin Intelligence Agent",
+    "shortDescription": "Plugin audits and intelligence",
+    "longDescription": "Analyze one submitted plugin ZIP at a time, classify its capabilities, score quality, and maintain evidence-linked Notion reports. Compare submitted plugins and recommend upgrades on request. Uses available file tools and connected Notion; never modifies assessed plugins.",
+    "developerName": "Serena Sonoma",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Analyze and register a submitted plugin.",
+      "Inspect a submitted plugin in chat only.",
+      "Show my upgrade queue."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "name": "plugin-intelligence-agent",
+  "version": "1.1.1",
+  "description": "Analyze user-submitted plugin ZIP packages, classify capabilities, score quality and register evidence-based Notion reports; compare submitted plugins on request.",
+  "author": {
+    "name": "Serena Sonoma"
+  },
+  "keywords": [
+    "plugin audit",
+    "quality rating",
+    "notion",
+    "registry"
+  ],
+  "skills": "./skills"
+}

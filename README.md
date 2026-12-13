@@ -31,4 +31,4 @@ CI runs the same checks on every push and pull request.
 
 ## Status
 
-Phase 1 (Foundation) is complete. Phase 2 (Collection) is nearly complete: 26 packages holding 37 skills are collected, pinned and reconciled with their sources. Five plug-ins known from Mux are still missing. See the [gap report](registry/gap-report.md) and the [handoff](docs/HANDOFF.md).
+Phases 1 (Foundation) and 2 (Collection) are complete. The house holds 32 packages carrying 43 skills, all pinned and reconciled with their sources. Phase 3 (Workshop) is next. See the [gap report](registry/gap-report.md) and the [handoff](docs/HANDOFF.md).

@@ -1,0 +1,410 @@
+{
+  "version": "1.0",
+  "captured": "2026-12-12",
+  "policy": "Read-only observed schema; recheck relevant types/options/relations at operation time. No migration authorized. Title holds exact MUX-EVENT key; no uniqueness constraint is asserted.",
+  "sources": {
+    "registry": {
+      "name": "Plug-In Registry",
+      "schema": {
+        "Aliases": {
+          "description": "Former names, nicknames, manifest names.",
+          "name": "Aliases",
+          "type": "text"
+        },
+        "Availability": {
+          "description": "What was observed in a session, not permanent state. Note when and where in the page body.",
+          "name": "Availability",
+          "options": [
+            {
+              "color": "green",
+              "name": "Available"
+            },
+            {
+              "color": "red",
+              "name": "Unavailable"
+            },
+            {
+              "color": "default",
+              "name": "Unknown"
+            },
+            {
+              "color": "gray",
+              "name": "Not checked"
+            }
+          ],
+          "type": "select"
+        },
+        "Category": {
+          "name": "Category",
+          "options": [
+            {
+              "color": "blue",
+              "name": "Instruction design"
+            },
+            {
+              "color": "pink",
+              "name": "Persona & character"
+            },
+            {
+              "color": "orange",
+              "name": "Constraints"
+            },
+            {
+              "color": "green",
+              "name": "Research"
+            },
+            {
+              "color": "yellow",
+              "name": "Decision support"
+            },
+            {
+              "color": "purple",
+              "name": "Creative development"
+            },
+            {
+              "color": "brown",
+              "name": "Conversion & formatting"
+            },
+            {
+              "color": "gray",
+              "name": "Integration"
+            },
+            {
+              "color": "red",
+              "name": "Directory"
+            }
+          ],
+          "type": "select"
+        },
+        "Closest neighbors": {
+          "dataSourceUrl": "collection://0ba40c21-4593-41ed-a686-5eb65b2f4342",
+          "name": "Closest neighbors",
+          "propertyUrl": "collectionProperty://0ba40c21-4593-41ed-a686-5eb65b2f4342/cnxcYw",
+          "type": "relation"
+        },
+        "Confused with": {
+          "dataSourceUrl": "collection://0ba40c21-4593-41ed-a686-5eb65b2f4342",
+          "name": "Confused with",
+          "propertyUrl": "collectionProperty://0ba40c21-4593-41ed-a686-5eb65b2f4342/RFA-Ug",
+          "type": "relation"
+        },
+        "Decisions": {
+          "dataSourceUrl": "collection://85bf5500-134d-4b32-bdb6-1a48369a277b",
+          "name": "Decisions",
+          "propertyUrl": "collectionProperty://85bf5500-134d-4b32-bdb6-1a48369a277b/YGt4dA",
+          "type": "relation"
+        },
+        "Last updated": {
+          "name": "Last updated",
+          "type": "last_edited_time"
+        },
+        "Last verified": {
+          "name": "Last verified",
+          "querySqlColumns": {
+            "columns": [
+              {
+                "name": "date:Last verified:start",
+                "sqlType": "TEXT"
+              },
+              {
+                "name": "date:Last verified:end",
+                "sqlType": "TEXT"
+              },
+              {
+                "name": "date:Last verified:is_datetime",
+                "sqlType": "INTEGER"
+              }
+            ],
+            "usage": "For connections.notion.querySql. Main schema name not queryable."
+          },
+          "type": "date"
+        },
+        "Lifecycle": {
+          "name": "Lifecycle",
+          "options": [
+            {
+              "color": "green",
+              "name": "Active"
+            },
+            {
+              "color": "yellow",
+              "name": "Experimental"
+            },
+            {
+              "color": "orange",
+              "name": "Deprecated"
+            },
+            {
+              "color": "red",
+              "name": "Deleted"
+            },
+            {
+              "color": "gray",
+              "name": "Archived"
+            },
+            {
+              "color": "default",
+              "name": "Unknown"
+            }
+          ],
+          "type": "select"
+        },
+        "Name": {
+          "name": "Name",
+          "type": "title"
+        },
+        "Purpose": {
+          "description": "One sentence: the problem it solves.",
+          "name": "Purpose",
+          "type": "text"
+        },
+        "Record type": {
+          "name": "Record type",
+          "options": [
+            {
+              "color": "blue",
+              "name": "Plug-in"
+            },
+            {
+              "color": "purple",
+              "name": "Development project"
+            },
+            {
+              "color": "gray",
+              "name": "Test record"
+            }
+          ],
+          "type": "select"
+        },
+        "Review status": {
+          "name": "Review status",
+          "options": [
+            {
+              "color": "green",
+              "name": "Current"
+            },
+            {
+              "color": "yellow",
+              "name": "Needs review"
+            },
+            {
+              "color": "blue",
+              "name": "Staged"
+            },
+            {
+              "color": "red",
+              "name": "Conflict"
+            }
+          ],
+          "type": "select"
+        },
+        "Skip it when": {
+          "name": "Skip it when",
+          "type": "text"
+        },
+        "Source": {
+          "description": "ZIP package, GitHub repo, or file the facts came from.",
+          "name": "Source",
+          "type": "text"
+        },
+        "Stable ID": {
+          "description": "Permanent short ID, e.g. plia. Never changes, even if the plug-in is renamed.",
+          "name": "Stable ID",
+          "type": "text"
+        },
+        "Tags": {
+          "name": "Tags",
+          "options": [
+            {
+              "color": "default",
+              "name": "audit"
+            },
+            {
+              "color": "default",
+              "name": "rewrite"
+            },
+            {
+              "color": "default",
+              "name": "compare"
+            },
+            {
+              "color": "default",
+              "name": "build"
+            },
+            {
+              "color": "default",
+              "name": "verify"
+            },
+            {
+              "color": "default",
+              "name": "fiction"
+            },
+            {
+              "color": "default",
+              "name": "linguistics"
+            },
+            {
+              "color": "default",
+              "name": "markdown"
+            },
+            {
+              "color": "default",
+              "name": "needs source files"
+            }
+          ],
+          "type": "multi_select"
+        },
+        "Tells them apart": {
+          "description": "The one task detail that decides between this and its closest neighbor.",
+          "name": "Tells them apart",
+          "type": "text"
+        },
+        "Use it when": {
+          "name": "Use it when",
+          "type": "text"
+        },
+        "Version": {
+          "name": "Version",
+          "type": "text"
+        }
+      },
+      "url": "collection://0ba40c21-4593-41ed-a686-5eb65b2f4342"
+    },
+    "decision_log": {
+      "name": "Decision Log",
+      "schema": {
+        "Affected plug-ins": {
+          "dataSourceUrl": "collection://0ba40c21-4593-41ed-a686-5eb65b2f4342",
+          "name": "Affected plug-ins",
+          "propertyUrl": "collectionProperty://0ba40c21-4593-41ed-a686-5eb65b2f4342/SHtWXQ",
+          "type": "relation"
+        },
+        "Approval": {
+          "name": "Approval",
+          "options": [
+            {
+              "color": "green",
+              "name": "Approved"
+            },
+            {
+              "color": "yellow",
+              "name": "Proposed"
+            },
+            {
+              "color": "red",
+              "name": "Rejected"
+            },
+            {
+              "color": "gray",
+              "name": "Pending"
+            }
+          ],
+          "type": "select"
+        },
+        "Date": {
+          "name": "Date",
+          "querySqlColumns": {
+            "columns": [
+              {
+                "name": "date:Date:start",
+                "sqlType": "TEXT"
+              },
+              {
+                "name": "date:Date:end",
+                "sqlType": "TEXT"
+              },
+              {
+                "name": "date:Date:is_datetime",
+                "sqlType": "INTEGER"
+              }
+            ],
+            "usage": "For connections.notion.querySql. Main schema name not queryable."
+          },
+          "type": "date"
+        },
+        "Event type": {
+          "name": "Event type",
+          "options": [
+            {
+              "color": "blue",
+              "name": "Decision"
+            },
+            {
+              "color": "purple",
+              "name": "Change"
+            },
+            {
+              "color": "orange",
+              "name": "Correction"
+            },
+            {
+              "color": "gray",
+              "name": "Test"
+            },
+            {
+              "color": "red",
+              "name": "Conflict"
+            },
+            {
+              "color": "red",
+              "name": "Incident"
+            },
+            {
+              "color": "green",
+              "name": "Approval"
+            }
+          ],
+          "type": "select"
+        },
+        "Log ID": {
+          "name": "Log ID",
+          "type": "auto_increment_id"
+        },
+        "Next action": {
+          "name": "Next action",
+          "type": "text"
+        },
+        "Saved state": {
+          "name": "Saved state",
+          "options": [
+            {
+              "color": "default",
+              "name": "Not started"
+            },
+            {
+              "color": "blue",
+              "name": "Staged"
+            },
+            {
+              "color": "yellow",
+              "name": "Saved but not read back"
+            },
+            {
+              "color": "green",
+              "name": "Saved and verified"
+            },
+            {
+              "color": "red",
+              "name": "Failed"
+            }
+          ],
+          "type": "select"
+        },
+        "Source": {
+          "description": "Your instruction, a file, a test result.",
+          "name": "Source",
+          "type": "text"
+        },
+        "Summary": {
+          "name": "Summary",
+          "type": "text"
+        },
+        "Title": {
+          "name": "Title",
+          "type": "title"
+        }
+      },
+      "url": "collection://85bf5500-134d-4b32-bdb6-1a48369a277b"
+    }
+  }
+}

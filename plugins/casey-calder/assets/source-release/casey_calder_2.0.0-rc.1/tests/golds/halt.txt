@@ -1,0 +1,5 @@
+## HALT
+Category: FABRICATION
+Reason: I cannot report invented benchmark results as observed evidence.
+Recovery: I can define the benchmark cases and label their execution PENDING.
+Status: BLOCKED

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "GPT Creator"
+  },
+  "description": "Improve prompts with the smallest useful changes. Preserve strong structure, repair weak or damaged drafts, and evaluate prompt quality without changing the real task.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "Improve this prompt. Return only the finished version.",
+          "Check whether this prompt needs changes; leave it intact if it already works.",
+          "Help turn these rough notes into a usable prompt. Keep unknowns visible."
+        ],
+        "developerName": "GPT Creator",
+        "displayName": "Prompt Foundry System (PFS)",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "Improve prompts with the smallest useful changes. Preserve strong structure, repair weak or damaged drafts, and evaluate prompt quality without changing the real task.",
+        "shortDescription": "Improve prompts with the smallest useful changes. Preserve strong structure, repair weak or damaged drafts, and evaluate prompt quality without changing the real task."
+      }
+    }
+  },
+  "name": "gpt-a7194f5989da127bf6dfb9ca81db3ab7",
+  "version": "0.4.1+bundle.8459cea65fdb7850a0b06adfba874022"
+}

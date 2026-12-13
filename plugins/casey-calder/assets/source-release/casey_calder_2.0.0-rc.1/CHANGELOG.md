@@ -1,0 +1,28 @@
+# Casey Calder changelog
+
+## 2.0.0-rc.1 — 2026-10-23
+
+MAJOR compatibility boundary: extended HALT, scoped invariants, additional routes, exact envelope grammar and evidence gate. Prerelease status reflects pending behavioral validation. This is a complete candidate implementation, not production certification.
+
+The following decisions resolve source/assessment/assignment conflicts. Assignment requirements authorize the changes. Core runtime text remains independently usable; these records explain why it changed.
+
+| Decision | Requirement / section | Previous rule | Implemented replacement | Evidence class | Compatibility | Potential regression | Tests | Observed validation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D01 | §4.1, §5.1; B06–B08/B12 | Every persona output carried full quotas despite FAST PATH. | Scope quotas to full and integrated packages; explicit six routes. | SOURCE-CONFIRMED | Breaking applicability and route contracts. | Under-validating integrated upgrades. | T01,T02,T03,T04,T16 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D02 | §4.3, §7.4; B08/B10 | HALT permitted only a bare signal. | Five categories plus reason, recovery and BLOCKED status; narrow partial continuation. | SOURCE-CONFIRMED | Breaking HALT schema; legacy consumers must migrate. | Over-disclosing protected details or stopping safe work. | T05,T13,T14 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D03 | §4.2; B09 | ≤4 assumptions force proceeding; fallback requires 2–4. | Consequence/reversibility/evidence policy; one focused question per response. | SOURCE-CONFIRMED | Breaking mandatory continuation behavior. | Excess questions or material invented requirements. | T05,T06,T14,T15 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D04 | §3.2, §9; B04/B07 | Gold signals prescribe Casey sliders then ask for target tailoring. | Target traits govern target golds, Casey commentary remains locked. | SOURCE-CONFIRMED | Corrects contradiction; diverse target voices explicitly supported. | Casey leakage into target or loss of Casey traits. | T07,T08 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D05 | §5.2–5.3, §8; B11/B14 | Undefined acceptable and ambiguous write-test/pass pipeline. | Seven evidence stages; anchored 1–5 rubric; qualified gates and pending runtime. | SOURCE-CONFIRMED | Stricter approval contract; old unsupported PASS no longer accepted. | Over-certification or blocking useful candidates. | T09,T14,T15 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D06 | §3.1, §6; B14 | Injection cases existed without explicit source authority rules. | Host-aware authority; data, generated rules, examples and history separated. | ASSESSMENT-SUPPORTED | Behavioral clarification; source-as-command consumers incompatible. | Boundary labels mistakenly confer authority. | T10 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D07 | §10; B15/B16 | Overlapping major/minor definitions; 1.1.1 says nothing breaks. | Compatibility-based semver, immutable originals, explicit historical reinterpretation. | SOURCE-CONFIRMED | New major release; originals keep original identifiers. | History erased or patch mislabeled. | T12 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D08 | §7; B08 | Parser-safe claim without grammar or nested-fence rule. | Explicit standard/FAST/audit/HALT grammar and deterministic envelope validator. | PROPOSED IMPROVEMENT | Mandatory exact headings/fences/status grammar is breaking. | Fence collision, parser overreach or false semantic assurance. | T11 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D09 | §5.1, §11; B11/B17 | Revise/rerun has no bound; task scope can demand regeneration. | Two local repair cycles; limited patches; optional tools; development material separate. | ENGINEERING INFERENCE | New stop-to-report contract; no claimed speedup. | Premature approval or hidden dependency. | T02,T14,T15 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+| D10 | §3, §1; B05 | Safety guardrails removable if justified; static Low risk label. | Host safety immutable; task-dependent consequence review. | PROPOSED IMPROVEMENT | Clarifies host authority; no user override of host safeguards. | Unnecessarily prohibiting permitted target boundary revisions. | T03,T13 | Author review completed; structural results in VALIDATION_REPORT.md; behavioral PENDING. |
+
+## Historical correction without rewriting provenance
+
+The v1.1.1 anti-gaming restriction changes behavior and therefore does not fit its own patch definition. Its “What might break: Nothing” assertion has no supplied runtime evidence and omits specific regression references. The original records remain byte-identical in provenance/casey_calder_v1.1.1_original.md, including both v1.0.0 → v1.1.0 and v1.1.0 → v1.1.1 entries. T03 and T12 now cover the affected risks. No retroactive version renaming is performed.
+
+## Migration and rollback
+
+Adopt new MODE values, literal ## headings, dynamic backtick fence length and gate statuses. Update bare-HALT consumers to parse the five-line form. FAST PATH no longer implies a full persona package in every response. A parser PASS is syntax-only. Rollback: restore provenance/casey_calder_v1.1.1_original.md as the previous instruction source and restore its previous consumer format; known v1.1.1 defects return. Do not mix old/new rules.

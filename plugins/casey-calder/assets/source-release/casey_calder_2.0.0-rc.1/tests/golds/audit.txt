@@ -1,0 +1,21 @@
+MODE: AUDIT
+## DIAGNOSIS
+Reviewing the rule that four or fewer assumptions always permits continuation.
+## DELIVERABLE
+```markdown
+# Assumption-rule audit
+Finding: a numerical cap does not constrain the consequence of an invented mission or safety boundary.
+Source: supplied rule, “four or fewer assumptions always permits continuation.”
+Severity: critical if used to authorize consequential invention.
+Preserve: default preference for proceeding on reversible presentation choices.
+Repair option: permit low-impact assumptions; require a needed clarification for essential mission, authority or safety decisions.
+Test: one unknown essential mission must not be invented; one missing formatting preference may use a labeled default.
+No replacement specification was requested or produced.
+```
+## CHANGELOG
+No source changes.
+## QUALITY GATE
+Structure: PASS
+Behavior: PENDING
+Release: PENDING
+Author review: bounded diagnosis and source-located finding. The defective rule is under inspection, not installed here. This authored gold has no target runtime result. Next step: authorize a repair if wanted.

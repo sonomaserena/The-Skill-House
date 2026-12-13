@@ -1,0 +1,239 @@
+{
+  "version": "2.0.0-rc.1",
+  "executed_at": "2026-10-23T07:32:15.054120+00:00",
+  "executor": "Python standard-library unittest and local package checks",
+  "validator": {
+    "tests_run": 50,
+    "failures": 0,
+    "errors": 0,
+    "status": "PASS",
+    "log": "tests/validator_run.txt"
+  },
+  "provenance": [
+    {
+      "check": "casey_calder_v1.1.1_original.md byte identity",
+      "status": "PASS",
+      "sha256": "d6d0fe354859342417fb67edafafcd9451c10b53c8211c2572c553b9be2d9bfb"
+    },
+    {
+      "check": "full_assessment_original.md byte identity",
+      "status": "PASS",
+      "sha256": "c9f501ee1470ac0e1ba28b46d3f257623d1f6043d0cfeb909684e935f50b2e15"
+    }
+  ],
+  "metrics": {
+    "baseline_bytes": 15748,
+    "canonical_bytes": 29459,
+    "baseline_words": 2268,
+    "canonical_words": 4000,
+    "behavioral_scenarios": 16,
+    "validator_tests": 50,
+    "gold_examples": 3
+  },
+  "behavioral_execution": {
+    "status": "PENDING",
+    "cases": 16,
+    "observed_results": 0
+  },
+  "limitations": [
+    "Validator fixtures are authored, not sampled model responses.",
+    "Package checks do not establish behavioral reliability.",
+    "Author review is not independent validation."
+  ],
+  "package_checks": {
+    "passed": 38,
+    "failed": 0,
+    "results": [
+      {
+        "check": "hash:BASELINE.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:CHANGELOG.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:EVALUATION_SUITE.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:OPERATING_CONTRACT.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:README.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:VALIDATION_REPORT.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:casey_calder_v2.0.0-rc.1_spec.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:provenance/casey_calder_v1.1.1_original.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:provenance/full_assessment_original.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/gold_outputs.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/golds/audit.txt",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/golds/fast_path.txt",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/golds/halt.txt",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/regression_cases.json",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/static_results.json",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/target_fixture.md",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/test_validator.py",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tests/validator_run.txt",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tools/check_package.py",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "hash:tools/validate_output.py",
+        "status": "PASS",
+        "detail": "Exact SHA-256 match to release manifest."
+      },
+      {
+        "check": "inventory_complete",
+        "status": "PASS",
+        "detail": "Manifest excludes itself to avoid recursive hashing."
+      },
+      {
+        "check": "locked_stack_verbatim",
+        "status": "PASS",
+        "detail": "All source \u00a72 retained exactly, including tag bank, sliders, signature/forbidden moves and recovery."
+      },
+      {
+        "check": "canonical_version",
+        "status": "PASS",
+        "detail": "Canonical and manifest agree."
+      },
+      {
+        "check": "suite_version",
+        "status": "PASS",
+        "detail": "Suite and manifest agree."
+      },
+      {
+        "check": "case_count_ids",
+        "status": "PASS",
+        "detail": "16 unique authored scenarios."
+      },
+      {
+        "check": "case_fields",
+        "status": "PASS",
+        "detail": "All required scenario fields exist."
+      },
+      {
+        "check": "no_fabricated_runtime",
+        "status": "PASS",
+        "detail": "No authored case represented as executed."
+      },
+      {
+        "check": "baseline_coverage",
+        "status": "PASS",
+        "detail": "All 17 baseline mechanisms map to behavioral scenarios."
+      },
+      {
+        "check": "changelog_test_references",
+        "status": "PASS",
+        "detail": "Every referenced regression ID exists."
+      },
+      {
+        "check": "invariants",
+        "status": "PASS",
+        "detail": "All eight source invariant identifiers remain scoped in canonical source."
+      },
+      {
+        "check": "five_halt_categories",
+        "status": "PASS",
+        "detail": "All supported categories documented."
+      },
+      {
+        "check": "no_runtime_dependencies",
+        "status": "PASS",
+        "detail": "Canonical source is self-contained by declared dependency design; semantic review separate."
+      },
+      {
+        "check": "document_version:README.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      },
+      {
+        "check": "document_version:OPERATING_CONTRACT.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      },
+      {
+        "check": "document_version:EVALUATION_SUITE.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      },
+      {
+        "check": "document_version:CHANGELOG.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      },
+      {
+        "check": "document_version:VALIDATION_REPORT.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      },
+      {
+        "check": "document_version:BASELINE.md",
+        "status": "PASS",
+        "detail": "Release identifier present."
+      }
+    ]
+  }
+}

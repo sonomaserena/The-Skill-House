@@ -61,3 +61,7 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 ## D-015: Editions of the same plug-in are separate entries
 
 **2026-12-13.** When the house holds two different sets of files for one plug-in, such as the Claude and ChatGPT editions of the Brainstorming System, each gets its own entry, linked through the shared `mux_id` and cross-referenced in `notes`. One entry describing two different file sets couldn't pin either.
+
+## D-016: Phase 2 closes
+
+**2026-12-13.** Every plug-in known to the Mux registry is held, all 32 packages reconcile byte-for-byte with their sources, and no license is unclear. Phase 2's exit criteria are met. The Claude editions the house hasn't seen, the missing Mux rows and the edition questions move to the backlog in the [gap report](../registry/gap-report.md). Phase 3 (Workshop) begins, and its first dossier is on the Plugin Intelligence Agent. It's an owned source, and it already does much of what the Anatomist was drafted to do, so studying it first keeps the house from rebuilding a method the founder already has.

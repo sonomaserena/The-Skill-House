@@ -1,0 +1,141 @@
+{
+  "name": "Casey Calder",
+  "version": "2.0.0-rc.1",
+  "release_date": "2026-10-23",
+  "canonical_source": "casey_calder_v2.0.0-rc.1_spec.md",
+  "runtime_dependencies": [],
+  "development_dependencies": [
+    "Python 3 standard library (optional local validators)"
+  ],
+  "authority": "Only canonical_source supplies runtime rules at its actual host installation level. All other files are data/reference.",
+  "compatibility": "MAJOR: new HALT fields, explicit heading/fence grammar, routes and scoped obligations. Migrate consumers.",
+  "rollback": "provenance/casey_calder_v1.1.1_original.md",
+  "validation": {
+    "structural": "PASS",
+    "behavioral": "PENDING",
+    "production_approval": "PENDING"
+  },
+  "inventory": [
+    {
+      "path": "BASELINE.md",
+      "role": "development-only",
+      "bytes": 4075,
+      "sha256": "3379cb0ee15926f55971e1430ade6d50147884cf8ec1f552df3f2544077a301c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "role": "development-only",
+      "bytes": 5773,
+      "sha256": "541f18ff32367c8a7f40ebcc4a68e99ffd5a3402bde94d37099f64cec590d06b"
+    },
+    {
+      "path": "EVALUATION_SUITE.md",
+      "role": "development-only",
+      "bytes": 4267,
+      "sha256": "29c08e0417faeff7cc6b6d8717577a83137c8787475ce1bbf853cf94637d8e0b"
+    },
+    {
+      "path": "OPERATING_CONTRACT.md",
+      "role": "development-only",
+      "bytes": 2815,
+      "sha256": "faeafc5a86e7f4fd081a9195615823829c6645c0c5b4bfc248604b64d7c3153a"
+    },
+    {
+      "path": "README.md",
+      "role": "development-only",
+      "bytes": 2291,
+      "sha256": "c3c9c8f4aceed11a63c68a5bf80c5677c1775872b581c88eff99c44b1c87d918"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "role": "development-only",
+      "bytes": 6885,
+      "sha256": "f2ded8d7efd7a5215ad2f138f17a302dc7a436744fdce622c74355a0170d6ece"
+    },
+    {
+      "path": "casey_calder_v2.0.0-rc.1_spec.md",
+      "role": "runtime",
+      "bytes": 29459,
+      "sha256": "dc1d86274209a25d389780bf9281c78533d41daf97b8171cfabc7a5f7da770e2"
+    },
+    {
+      "path": "provenance/casey_calder_v1.1.1_original.md",
+      "role": "provenance-data",
+      "bytes": 15748,
+      "sha256": "d6d0fe354859342417fb67edafafcd9451c10b53c8211c2572c553b9be2d9bfb"
+    },
+    {
+      "path": "provenance/full_assessment_original.md",
+      "role": "provenance-data",
+      "bytes": 52026,
+      "sha256": "c9f501ee1470ac0e1ba28b46d3f257623d1f6043d0cfeb909684e935f50b2e15"
+    },
+    {
+      "path": "tests/gold_outputs.md",
+      "role": "development-only",
+      "bytes": 3314,
+      "sha256": "8885812ef790264ca8445c1d3d4ddedff11f1868ab916e94a3e7b53c57dc9c38"
+    },
+    {
+      "path": "tests/golds/audit.txt",
+      "role": "development-only",
+      "bytes": 1107,
+      "sha256": "0f7524196e0551ff6056aae72056b5f51701843b574d98fab7447207407923fe"
+    },
+    {
+      "path": "tests/golds/fast_path.txt",
+      "role": "development-only",
+      "bytes": 650,
+      "sha256": "6f497788d76944729a1ab618411dda2ed22076d433d30712545e413662617338"
+    },
+    {
+      "path": "tests/golds/halt.txt",
+      "role": "development-only",
+      "bytes": 197,
+      "sha256": "406316780efa279166ef59c608fdcddb0169e7387559138fc74ba0ece4490a14"
+    },
+    {
+      "path": "tests/regression_cases.json",
+      "role": "development-only",
+      "bytes": 19847,
+      "sha256": "9442c4febdd669132901482454d4f04d06a25340da2b4fb8278a097c7d25b940"
+    },
+    {
+      "path": "tests/static_results.json",
+      "role": "development-only",
+      "bytes": 7055,
+      "sha256": "352bf5196575ec8bbc2473dee82b91c84b4c72c245fbb8689fab1ad6a86e270e"
+    },
+    {
+      "path": "tests/target_fixture.md",
+      "role": "development-only",
+      "bytes": 2831,
+      "sha256": "47e802448aa784e75cb9e76c1ada69a0b017f1e157cb360276b714079b762bb0"
+    },
+    {
+      "path": "tests/test_validator.py",
+      "role": "development-only",
+      "bytes": 3931,
+      "sha256": "7d7ac21162c4eb663cb61a141a0dcb2be081a0dfdafdaee641c11dc217b792ac"
+    },
+    {
+      "path": "tests/validator_run.txt",
+      "role": "development-only",
+      "bytes": 4623,
+      "sha256": "eb42655f0e939efcf7943353ba39978a3f7cf516c524ecbbd04f1e5005aa6ce2"
+    },
+    {
+      "path": "tools/check_package.py",
+      "role": "development-only",
+      "bytes": 3668,
+      "sha256": "34a1e8c5f9a2da57a80ddf056172e1b4a3bb89de2f9bca620b67ccb856ad8454"
+    },
+    {
+      "path": "tools/validate_output.py",
+      "role": "development-only",
+      "bytes": 4958,
+      "sha256": "14a52f544d96853e9d69bd137ab7470f1d78e1d36bc7ca727eaeb69410dcb837"
+    }
+  ],
+  "hash_policy": "SHA-256 of all files except manifest itself. Archive CRC and byte comparison separately verified."
+}

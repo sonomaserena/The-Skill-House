@@ -1,0 +1,39 @@
+PASS: agent-plugin schema
+PASS: plugin name
+PASS: plugin packaging version
+PASS: listing subtitle <=30
+PASS: icon exists
+PASS: skill frontmatter starts
+PASS: skill header parsed
+PASS: canonical body byte-identical
+PASS: source manifest version
+PASS: source sha256:BASELINE.md
+PASS: source sha256:CHANGELOG.md
+PASS: source sha256:EVALUATION_SUITE.md
+PASS: source sha256:OPERATING_CONTRACT.md
+PASS: source sha256:README.md
+PASS: source sha256:VALIDATION_REPORT.md
+PASS: source sha256:casey_calder_v2.0.0-rc.1_spec.md
+PASS: source sha256:provenance/casey_calder_v1.1.1_original.md
+PASS: source sha256:provenance/full_assessment_original.md
+PASS: source sha256:tests/gold_outputs.md
+PASS: source sha256:tests/golds/audit.txt
+PASS: source sha256:tests/golds/fast_path.txt
+PASS: source sha256:tests/golds/halt.txt
+PASS: source sha256:tests/regression_cases.json
+PASS: source sha256:tests/static_results.json
+PASS: source sha256:tests/target_fixture.md
+PASS: source sha256:tests/test_validator.py
+PASS: source sha256:tests/validator_run.txt
+PASS: source sha256:tools/check_package.py
+PASS: source sha256:tools/validate_output.py
+PASS: 16 behavioral cases authored
+PASS: no behavioral tests misrepresented
+PASS: reference byte-preserved:operating-contract.md
+PASS: reference byte-preserved:evaluation-suite.md
+PASS: reference byte-preserved:preservation-baseline.md
+PASS: reference byte-preserved:regression-cases.json
+PASS: reference byte-preserved:target-fixture.md
+PASS: reference byte-preserved:authored-gold-envelopes.md
+PASS: no unverified endpoint
+38/38 checks passed

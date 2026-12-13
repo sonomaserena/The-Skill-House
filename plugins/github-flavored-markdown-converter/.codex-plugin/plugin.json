@@ -1,0 +1,31 @@
+{
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Produce and convert source-faithful GitHub Flavored Markdown with real .md outputs, portable assets, diagnostic reports, and conservative validation.",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": "Convert my attached document to GitHub Flavored Markdown, preserve its content, and provide the .md and fidelity report.",
+    "developerName": "Serena Sonoma",
+    "displayName": "GitHub Flavored MD Converter",
+    "logo": "./assets/icon.png",
+    "longDescription": "Converts supported documents to real GitHub Flavored Markdown files, creates new GFM from supplied material, audits/repairs existing Markdown conservatively, and reports fidelity risks. Includes a tested Python conversion engine with optional portable ZIP bundles of .md, JSON report and local media. Rich conversions need a file-capable execution environment and optional Pandoc / PyMuPDF; no cloud MCP backend is bundled.",
+    "shortDescription": "Create, convert & validate GFM"
+  },
+  "keywords": [
+    "markdown",
+    "github-flavored-markdown",
+    "gfm",
+    "docx",
+    "pdf",
+    "pandoc",
+    "converter",
+    "validation"
+  ],
+  "name": "github-flavored-markdown-converter",
+  "skills": "./skills",
+  "version": "1.1.0"
+}

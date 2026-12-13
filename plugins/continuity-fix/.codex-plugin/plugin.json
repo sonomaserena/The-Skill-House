@@ -1,0 +1,25 @@
+{
+  "interface": {
+    "category": "Productivity",
+    "composerIcon": "./assets/continuity-fix-composer.png",
+    "defaultPrompt": [
+      "Audit continuity in The Tithe. Start with the family tree and character bibles.",
+      "Fix continuity across the attached files using my approved decisions."
+    ],
+    "developerName": "Serena Sonoma",
+    "displayName": "Continuity Fix",
+    "logo": "./assets/continuity-fix-logo.png",
+    "longDescription": "Cross-reference project canon and manuscripts, keep a readable findings ledger, and apply scoped repairs to GitHub or supplied files.",
+    "shortDescription": "Find and fix continuity errors",
+    "capabilities": []
+  },
+  "name": "continuity-fix",
+  "version": "1.0.1",
+  "description": "Audit continuity across project files, group conflicting claims, and carry supported repairs through to verified copies or a Git diff.",
+  "author": {
+    "name": "Serena Sonoma",
+    "email": "sonomaserena@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
