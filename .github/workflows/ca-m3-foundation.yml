@@ -1,0 +1,43 @@
+name: CA M3 native foundation checks
+on:
+  push:
+    branches: ["project/constraint-architect"]
+    paths:
+      - ".github/workflows/ca-m3-foundation.yml"
+permissions:
+  contents: write
+jobs:
+  checks:
+    if: github.ref == 'refs/heads/project/constraint-architect' && github.repository == 'sonomaserena/The-Skill-House'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run native deterministic tests and retain raw outputs
+        run: python3 projects/constraint-architect/evaluations/m3-foundation-01/run_deterministic.py
+      - name: Validate House and frozen source custody
+        run: |
+          pip install -r requirements-dev.txt
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -v
+          git diff --exit-code 66c33fac35c007e3da269e513cfcf1bd724f6c69 -- plugins/constraint-architect projects/constraint-architect/baseline projects/constraint-architect/upstream
+          set +e
+          python3 -I skills/adaptive-skill-creator/scripts/check_evidence.py projects/constraint-architect/evaluations/m3-foundation-01/evidence.json
+          rc=$?
+          set -e
+          test "$rc" = 2
+      - name: Save actual deterministic evidence (including failures)
+        run: |
+          test "$GITHUB_REF" = refs/heads/project/constraint-architect
+          git add -- projects/constraint-architect/evaluations/m3-foundation-01/evidence.json projects/constraint-architect/evaluations/m3-foundation-01/deterministic-summary.json projects/constraint-architect/evaluations/m3-foundation-01/outputs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "M3: retain native deterministic test outputs and evidence"
+          git push origin HEAD:refs/heads/project/constraint-architect
+      - name: Fail gate if deterministic checks fail
+        run: python3 -c 'import json; assert json.load(open("projects/constraint-architect/evaluations/m3-foundation-01/deterministic-summary.json"))["failed"] == 0'
