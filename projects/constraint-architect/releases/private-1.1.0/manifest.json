@@ -1,0 +1,20 @@
+{
+  "version": "1.1.0",
+  "tree": "ea6a2dd7054911e2c1563afd0872241805d692ca",
+  "candidate_tree": "96f40b4afb37e6e29b18c3d1dd43ce900d09053e",
+  "archive": {
+    "file": "Constraint_Architect_1.1.0.zip",
+    "sha256": "1bb4b6e7de15c126862849749994080ba5c4991dd48acc4b1dc7b954c7fe738d",
+    "bytes": 82620,
+    "members": 32
+  },
+  "rollback": {
+    "tree": "2fba37c3225ff00899741ceb6c29384e112007fd",
+    "sha256": "e246c17de1d46580f87240bfad672360235c05ace41d1bb91975cab91e8fe374",
+    "historical_release_id": "ScopedPluginRelease_7bd332306e608191baffdcc63de8b970"
+  },
+  "plugin_id": "plugins_6adb043f54dc81918910f2e03fc076ba",
+  "release_id": "splugrel_6b1f0a2a649c8191ba03a77281f9dbb9",
+  "discoverability": "PRIVATE",
+  "qualification": "Founder-approved normal private use; integrated model performance unmeasured"
+}

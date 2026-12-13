@@ -1,4 +1,4 @@
-# Project ledger — M7 private experimental preview
+# Project ledger — M7 normal private upgrade
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
@@ -37,11 +37,11 @@ M0–M2 approved within documented scope; M3 construction accepted for developme
 | M4 Intelligence | Development complete: six mechanisms and routing integrated; House CI passed; behavioral qualification deferred. |
 | M5 Optimization | Development complete: 10 and selective consultation integrated; House CI passed; measured benefit deferred. |
 | M6 Qualification | Review complete; structural and custody verification passed; integrated runtime performance and full production qualification unestablished. Private experimental preview recommended for separate approval. |
-| M7 Release | Private preview package and creation verified; original preserved. Client activation and field evaluation pending; production replacement unapproved. |
+| M7 Release | Normal private upgrade 1.1.0 updated and read back under CA-D018; 1.0.0 retained in history and rollback archive. Performance unqualified. |
 
 ## Next authorization
 
-Private preview created and verified under CA-D017. User can explicitly add/select it using the private link in M7_PREVIEW_RECEIPT.md. Client installation/activation unverified. No production replacement, public publication, main merge or additional generic trial batches authorized.
+Normal private upgrade 1.1.0 deployed to the existing personal plugin under CA-D018. Address concrete issues as encountered; no further generic test batches, public release, main merge or automatic edits authorized.
 
 ## M1 execution checkpoint
 
@@ -138,3 +138,7 @@ Final M3 supplement ledger CI [49158465228](https://github.com/sonomaserena/The-
 ## CA-D017 — M7 private experimental preview receipt
 
 Founder explicitly approved M6 with limitations and M7 private packaging/side-by-side installation where supported. Prior [M6 CI 49160894425](https://github.com/sonomaserena/The-Skill-House/actions/runs/49160894425) passed. Packaging commit `202fcbef02a438add5c463f9d71f17edcaf95323`; House and packaging CI both passed (49163079106, 49163079172). Preview source tree `70c71ff7fe51573af87a7dc83dff76e565388aa2`; 32-member archive verified against package manifest, separate 21-member baseline rollback verified byte-identical by member to original upload. Distinct plugin/skill names, explicit-only invocation, original eleven mechanism files unchanged. Created new private personal plugin [Constraint Architect — Preview](https://chatgpt.com/plugins/plugins_6b1f0753d73c8191ad4582833a7e702f), version 1.1.0-alpha.3. Original version 1.0.0 and release ID unchanged on readback. Host file inventory complete; manifest serialization normalized but objects identical, entrypoint and YAML exact. Client install/activation not verified. No public release, merge, replacement, paid calls or agent batches. See [M7 preview receipt](M7_PREVIEW_RECEIPT.md) and release manifest for exact IDs and hashes. Final ledger CI to verify; production qualification remains unestablished.
+
+## CA-D018 — normal private release
+
+Founder authorized full ordinary-use upgrade of the existing private plugin in place of restricted preview; M6 limitations retained. Prior preview final CI 49163276159 passed. Exact integrated runtime reconstructed and verified by Git tree hash; manifests bumped to 1.1.0, README updated. Local ZIP integrity passed. Updated existing private plugin and verified 32-file inventory, manifests, exact entrypoint and normal implicit invocation YAML; 1.0.0 release history and byte-identical baseline rollback retained. See [M7 normal release receipt](M7_NORMAL_RELEASE_RECEIPT.md). No public release or new independent trials. Final ledger CI to verify.

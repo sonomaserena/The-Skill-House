@@ -2,6 +2,8 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
+Current CA-D018: normal private upgrade 1.1.0 updated and verified on original plugin identity. [Open plugin](https://chatgpt.com/plugins/plugins_6adb043f54dc81918910f2e03fc076ba) · [M7 normal release receipt](../projects/constraint-architect/docs/M7_NORMAL_RELEASE_RECEIPT.md). Original release history and rollback bytes retained, preview untouched. No public release or new generic tests; actual performance unmeasured. Prior checkpoints below are historical.
+
 Current M7 state: founder-approved private experimental preview created and verified, distinct identity and unchanged original. [Preview](https://chatgpt.com/plugins/plugins_6b1f0753d73c8191ad4582833a7e702f) · [M7 receipt](../projects/constraint-architect/docs/M7_PREVIEW_RECEIPT.md). Both packaging CI runs passed; rollback member bytes match original. Client activation pending user action; full production qualification not established. No public release or main merge; no replacement of original. Earlier checkpoints below are historical.
 
 Current state: M6 consolidated qualification review complete; final M4/M5 ledger CI 49159529777 passed. Candidate 1.1.0-alpha.3 tree 96f40b4afb37e6e29b18c3d1dd43ce900d09053e, all twelve capabilities built. Structural and custody verification passed; full production qualification and integrated runtime benefit unproven. [M6 report](../projects/constraint-architect/docs/M6_QUALIFICATION_REPORT.md) recommends a private experimental M7 preview with baseline retained and rollback verified, only on separate founder approval. No further generic batches, install, release or main merge authorized. Verify final M6 ledger CI. Historical records below retained as history.

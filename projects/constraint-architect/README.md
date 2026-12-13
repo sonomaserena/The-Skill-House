@@ -1,6 +1,6 @@
 # Constraint Architect engineering project
 
-Status: all twelve planned capabilities constructed; M6 reviewed, M7 private experimental preview created at 1.1.0-alpha.3 under a separate personal plugin identity. Original 1.0.0 preserved; rollback archive verified. Client activation and live field evaluation pending; production qualification unproven. Branch: `project/constraint-architect`.
+Status: normal private Constraint Architect 1.1.0 upgrade completed and verified under CA-D018. Original 1.0.0 historical release and rollback archive retained; preview separate. All twelve planned capabilities built; integrated performance unmeasured. Branch: `project/constraint-architect`.
 
 This is an isolated, inert R&D workspace. The canonical collected package remains at `plugins/constraint-architect/` and the original is frozen independently under `baseline/package/`. No changes to the installed plugin, root registry, shared factory methods, or main are authorized. The narrow branch-only M1 credential false-positive correction and tests are recorded in the ledger. The explicit project directive supersedes D-014 automatic merging for this branch only. Do not open or merge a PR or release without separate approval.
 
