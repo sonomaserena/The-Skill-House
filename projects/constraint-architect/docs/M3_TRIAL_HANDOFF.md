@@ -1,4 +1,14 @@
-# M3 trial handoff — authorized; executor unavailable
+# M3 trial handoff — Batch 01 complete, awaiting founder review
+
+[Batch 01 report](../evaluations/m3-foundation-01/batch-01.md)
+
+Nine independent F01/F03/F04 × A/B/C runs completed under the recorded authorization. [Validate 49156255542](https://github.com/sonomaserena/The-Skill-House/actions/runs/49156255542) passed at `3ad4856f21d67b472b767df631874688b4bc2e82` before launch. Raw evidence commit `a26508c7b999d57b2f9bc5d795f6bdfd5007af0b` passed [Validate 49157200629](https://github.com/sonomaserena/The-Skill-House/actions/runs/49157200629).
+
+A skipped the required gate three times. B and C each passed 3/3 with zero material omissions, false completions or critical failures. Native comparison inconclusive. In-session scoring, one fresh agent per cell. House record valid (exit 2), 18 passed, 3 failed, 53 pending. Local validator 0 errors and 10 advisories, 33 House and 12 native tests passed. Plan, cases, baseline and candidate unchanged.
+
+Stop for founder review of the tied results and gate scoring. Batch authorization consumed. No rerun, further batch, M4, merge, installation or release authorized.
+
+## Historical checkpoint before Batch 01 (superseded)
 
 The founder has authorized this exact first batch of nine independent executors on the existing plan (no paid APIs). Prior final M3 ledger CI passed. Verify the latest authorization checkpoint CI before executing. No duplicate approval required. If fresh agents or matching conditions are unavailable, stop and report the blocker; do not simulate independence.
 

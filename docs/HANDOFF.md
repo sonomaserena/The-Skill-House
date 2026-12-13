@@ -2,7 +2,13 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-M0–M2 approved; M3 foundation engineering authorized only. Candidate 1.1.0-alpha.1 built (03, 01, 02, 08 and offline 12), original baseline unchanged; frozen cases commit 66c33fa precedes construction. Native workflow 49154467267 passed 12/12 deterministic tests and 33 House tests; evidence commit 2bd7259. Behavioral qualification remains pending (62 records). Read [M3 report](../projects/constraint-architect/docs/M3_REPORT.md), [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md) and [trial handoff](../projects/constraint-architect/docs/M3_TRIAL_HANDOFF.md). Founder has authorized nine fresh executors F01/F03/F04 × A/B/C; prior final ledger CI 49154689094 passed. Independent execution is blocked in this chat; continue in an available approved runtime after verifying the latest authorization checkpoint CI. No duplicate approval needed. M4 locked; no upstream execution, merge, installation or release. Existing House Phase 4 work below remains separate.
+Branch `project/constraint-architect` only. [Batch 01 report](../projects/constraint-architect/evaluations/m3-foundation-01/batch-01.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md).
+
+Nine independent F01/F03/F04 × A/B/C runs completed under the recorded authorization. [Validate 49156255542](https://github.com/sonomaserena/The-Skill-House/actions/runs/49156255542) passed at `3ad4856f21d67b472b767df631874688b4bc2e82` before launch. Raw evidence commit `a26508c7b999d57b2f9bc5d795f6bdfd5007af0b` passed [Validate 49157200629](https://github.com/sonomaserena/The-Skill-House/actions/runs/49157200629).
+
+A skipped the required gate three times. B and C each passed 3/3 with zero material omissions, false completions or critical failures. Native comparison inconclusive. In-session scoring, one fresh agent per cell. House record valid (exit 2), 18 passed, 3 failed, 53 pending. Local validator 0 errors and 10 advisories, 33 House and 12 native tests passed. Plan, cases, baseline and candidate unchanged.
+
+Stop for founder review of the tied results and gate scoring. Batch authorization consumed. No rerun, further batch, M4, merge, installation or release authorized. D-014 remains suspended for this project. House Phase 4 below remains separate.
 
 The current state of the house and the exact next step. Update it before ending any session.
 

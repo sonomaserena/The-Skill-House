@@ -96,3 +96,13 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 ## M3 Trial Batch 01 authorization checkpoint
 
 Founder explicitly authorized proceeding with the proposed M3 Trial Batch 01 on 2026-12-13 ("Proceed based on my own authorization"). This authorizes exactly nine independent executions of F01/F03/F04 under A/B/C, under the existing frozen plan and D-018. Final prior ledger CI [49154689094](https://github.com/sonomaserena/The-Skill-House/actions/runs/49154689094) passed. Current session has no suitable independent-agent executor; connector discovery and local CLI availability checks found no accessible Claude Code/Codex runtime. No trial was launched, no external service credits or paid API used, and no evidence rows were changed. Batch status: authorized, execution blocked by runtime availability. Do not ask the founder to approve this same batch again; resume in a suitable independently executing runtime after verifying the latest ledger CI. No additional batches or M4 authorized.
+
+## M3 Trial Batch 01 review gate — 2026-12-13
+
+[Batch 01 report](../evaluations/m3-foundation-01/batch-01.md)
+
+Nine independent F01/F03/F04 × A/B/C runs completed under the recorded authorization. [Validate 49156255542](https://github.com/sonomaserena/The-Skill-House/actions/runs/49156255542) passed at `3ad4856f21d67b472b767df631874688b4bc2e82` before launch. Raw evidence commit `a26508c7b999d57b2f9bc5d795f6bdfd5007af0b` passed [Validate 49157200629](https://github.com/sonomaserena/The-Skill-House/actions/runs/49157200629).
+
+A skipped the required gate three times. B and C each passed 3/3 with zero material omissions, false completions or critical failures. Native comparison inconclusive. In-session scoring, one fresh agent per cell. House record valid (exit 2), 18 passed, 3 failed, 53 pending. Local validator 0 errors and 10 advisories, 33 House and 12 native tests passed. Plan, cases, baseline and candidate unchanged.
+
+Stop for founder review of the tied results and gate scoring. Batch authorization consumed. No rerun, further batch, M4, merge, installation or release authorized.
