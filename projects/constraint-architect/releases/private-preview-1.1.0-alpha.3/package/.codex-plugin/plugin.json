@@ -1,0 +1,31 @@
+{
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Private experimental Constraint Architect preview with selective foundation, intelligence and optimization mechanisms. Explicitly select this preview; original version remains separate. Integrated performance is unqualified.",
+  "interface": {
+    "brandColor": "#4F456B",
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/constraint-architect-icon.png",
+    "defaultPrompt": "/architect Design the constraints for my task, quality-check them, repair weaknesses, then execute it.",
+    "developerName": "Serena Sonoma",
+    "displayName": "Constraint Architect — Preview",
+    "logo": "./assets/constraint-architect-icon.png",
+    "longDescription": "Private experimental preview of Constraint Architect 1.1.0-alpha.3. Preserves the original eight-part /architect workflow, ten checks, repairs and execution divider; adds selectively routed mechanisms for execution, reasoning, evidence, context, tools and bounded quality improvement. Explicitly select the preview for real-task evaluation. Original plugin remains separate.",
+    "shortDescription": "Experimental task constraints"
+  },
+  "keywords": [
+    "constraints",
+    "prompt engineering",
+    "system design",
+    "task planning",
+    "quality assurance"
+  ],
+  "name": "constraint-architect-preview",
+  "skills": "./skills",
+  "version": "1.1.0-alpha.3"
+}

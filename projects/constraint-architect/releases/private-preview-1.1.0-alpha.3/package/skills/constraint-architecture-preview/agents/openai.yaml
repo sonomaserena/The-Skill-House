@@ -1,0 +1,6 @@
+interface:
+  display_name: Constraint Architect — Preview
+  short_description: Experimental task constraints
+  default_prompt: /architect Design the constraints for my task and execute under them.
+policy:
+  allow_implicit_invocation: false

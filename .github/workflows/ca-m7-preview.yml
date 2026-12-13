@@ -1,0 +1,25 @@
+name: CA M7 private preview packaging
+on:
+  push:
+    branches: ["project/constraint-architect"]
+    paths:
+      - ".github/workflows/ca-m7-preview.yml"
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.ref == 'refs/heads/project/constraint-architect' && github.repository == 'sonomaserena/The-Skill-House'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and package preview and rollback archives
+        run: python3 projects/constraint-architect/releases/private-preview-1.1.0-alpha.3/package_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: constraint-architect-private-preview-1.1.0-alpha.3
+          path: /tmp/ca-preview-release/
+          if-no-files-found: error
+          retention-days: 30
