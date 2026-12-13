@@ -20,7 +20,7 @@ The current state of the house and the exact next step. Update it before ending 
 - Separated money from plan usage in every cost rule, after the founder took "paid model runs" to mean their debit card. The house never spends money. Test agents run on the founder's Claude plan, and each batch needs the founder's OK. D-018 was revised, along with AGENTS.md, the templates and the records.
 - Ran the first trial on test agents, approved by the founder: six fresh agents, one per creator version per task, shuffled into folders with the version key sealed. The plan was frozen and pushed (`30f1ad6`) before any run. Scores were recorded before the key was opened. Result: 1.1.0 designed better tests on all three tasks, with no loss in preservation or honesty. Full record in [the trial folder](../evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md). The creator is now `evaluated`, bounded to that suite.
 - Verified two defects the agents found in the founder's skills, and recorded them without fixing anything. See the report's last section.
-- Then, at the founder's go-ahead: creator 1.1.1 (the one-sentence baseline fix), repair proposals for both defects, and sharper cost rules in AGENTS.md. In-session, no agents.
+- Then, at the founder's go-ahead: creator 1.1.1 (the one-sentence baseline fix), repair proposals for both defects, and sharper cost rules in AGENTS.md. In-session, no agents. The Validate workflow passed on `d700c37` on `main` (run 49079844213) and the session branch (run 49079844258).
 
 ## What was checked, and how
 
