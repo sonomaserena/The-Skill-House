@@ -1,10 +1,10 @@
-# Project ledger — integrated upgrade constructed
+# Project ledger — M6 qualification review
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-M0–M2 approved within documented scope; M3 construction accepted for development progression; M4/M5 development authorized under CA-D015. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0–M2 approved within documented scope; M3 construction accepted for development progression; M4/M5 development complete under CA-D015; M6 review authorized and complete within documented scope. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -36,12 +36,12 @@ M0–M2 approved within documented scope; M3 construction accepted for developme
 | M3 Foundation | Construction accepted for progression under CA-D015. Two trial batches tied after corrected scoring; benefit unproven, qualification deferred. |
 | M4 Intelligence | Development complete: six mechanisms and routing integrated; House CI passed; behavioral qualification deferred. |
 | M5 Optimization | Development complete: 10 and selective consultation integrated; House CI passed; measured benefit deferred. |
-| M6 Qualification | Next: proportionate integrated qualification review under CA-D015; no independent batch authorized. |
-| M7 Release | Locked. Separate approval, independent release repo, install verification and rollback. |
+| M6 Qualification | Review complete; structural and custody verification passed; integrated runtime performance and full production qualification unestablished. Private experimental preview recommended for separate approval. |
+| M7 Release | Locked. Separate founder approval for a private experimental preview or qualified release; verified backup, install and rollback required. |
 
 ## Next authorization
 
-All twelve planned capabilities constructed in the isolated candidate 1.1.0-alpha.3. Next: M6 integrated qualification review, with no new generic agent batches or release actions authorized. Verify final ledger CI before further work.
+M6 review complete; full production qualification not established. Founder may separately authorize a private experimental M7 preview of exact alpha.3 with baseline retained and rollback verified, as a documented exception to full-release qualification. No public release, production replacement, installation or merge authorized. Verify final M6 ledger CI before further action.
 
 ## M1 execution checkpoint
 
@@ -128,3 +128,9 @@ Final M3 supplement ledger CI [49158465228](https://github.com/sonomaserena/The-
 - M5 commit `2b1f4e924d366d5f01588a44ebf960018e5817a2` and [CI 49159386062](https://github.com/sonomaserena/The-Skill-House/actions/runs/49159386062) passed: 10 bounded artifact quality optimization and selective consultation integrated. Candidate 1.1.0-alpha.3 at candidates/integrated-0.2.0/package; tree `96f40b4afb37e6e29b18c3d1dd43ce900d09053e`. 32 files, 18 original unchanged, manifests version only, entrypoint additive, 11 native references. Offline 12 retained separately.
 - Consolidated remote verification: every original entrypoint line preserved in order, all 22 reference links resolve, all 11 native IDs wired; original MASTER, authority map and failure pack intact. Upstream, baseline, M3 candidate, evaluations, runtime ledger, registry and canonical plugin trees unchanged. Main still e5699dd69bd51cc72381d571c39d0db6d602cdd3. No new agent/model trials, paid calls, upstream code reuse, installation or merge. M4/M5 are instruction mechanisms, not live tool enforcement. No measured incremental benefit, equivalence or efficiency claim.
 - [Integrated development report](M4_M5_REPORT.md). M4/M5 development complete; M6 qualification remains next, M7 separate release approval. Final ledger CI to be checked; no additional agent batch or M6/M7 release action authorized.
+
+## M6 integrated qualification review — 2026-12-13
+
+- Founder authorized M6 via “Proceed”. Final M4/M5 ledger [CI 49159529777](https://github.com/sonomaserena/The-Skill-House/actions/runs/49159529777) passed before work. M6 reviewed exact candidate entrypoint, MASTER, authority map, all eleven runtime references, offline factory, T01–T10 failure pack, prior trial reports and remediation record. No new behavioral trial, independent agent, paid call or package edit.
+- Consolidated remote inspection: candidate tree `96f40b4afb37e6e29b18c3d1dd43ce900d09053e`, 32 files, original line sequence intact, all 22 reference links resolve; protected baseline, archive, M3 candidate, evaluation, registry and ledger trees unchanged. Main unchanged. Git blob bytes: entrypoint 8050 → 13336; full package 144613 → 181371; no measured latency/token savings. Existing alpha.1 trials tied; alpha.3 performance, REPAIR execution, routing/host activation and holdouts not observed.
+- [M6 qualification report](M6_QUALIFICATION_REPORT.md) maps all ten protected failure categories to actual instructions, separates source-derived historical failure targets from model behavior, states release-criterion limitations and recommends an explicitly experimental private preview with baseline retained. Full production qualification not established. CA-D016 (review recommendation, not a founder release decision): do not repeat generic batches; private field evaluation can establish practical evidence if separately approved. M7 locked. Final documentation CI to verify before further action.

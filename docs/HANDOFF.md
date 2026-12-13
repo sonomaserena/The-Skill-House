@@ -2,7 +2,7 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-Current state: M4/M5 development complete under CA-D015. All twelve capabilities constructed; integrated candidate 1.1.0-alpha.3 at projects/constraint-architect/candidates/integrated-0.2.0/package, tree 96f40b4afb37e6e29b18c3d1dd43ce900d09053e. M4 CI 49159318379 and M5 CI 49159386062 passed, consolidated custody and routing checks passed. Prior M3 trial results remain tied; benefit unproven. See [integrated report](../projects/constraint-architect/docs/M4_M5_REPORT.md) and [development progression](../projects/constraint-architect/docs/DEVELOPMENT_PROGRESSION.md). Verify final ledger CI. M6 integrated qualification next; no generic agent batches, release, installation or main merge authorized. Historical M3 records below retained as history, not current blockers.
+Current state: M6 consolidated qualification review complete; final M4/M5 ledger CI 49159529777 passed. Candidate 1.1.0-alpha.3 tree 96f40b4afb37e6e29b18c3d1dd43ce900d09053e, all twelve capabilities built. Structural and custody verification passed; full production qualification and integrated runtime benefit unproven. [M6 report](../projects/constraint-architect/docs/M6_QUALIFICATION_REPORT.md) recommends a private experimental M7 preview with baseline retained and rollback verified, only on separate founder approval. No further generic batches, install, release or main merge authorized. Verify final M6 ledger CI. Historical records below retained as history.
 
 Branch `project/constraint-architect` only. [Batch 01 report](../projects/constraint-architect/evaluations/m3-foundation-01/batch-01.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md).
 
