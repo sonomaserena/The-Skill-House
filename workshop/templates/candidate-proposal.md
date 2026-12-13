@@ -29,7 +29,7 @@ The baseline to beat (usually no skill, or the current version), the tasks, and 
 
 ## Risks and costs
 
-Licensing, privacy, credentials, network access, paid execution, overlap with existing skills.
+Licensing, privacy, credentials, network access, plan usage for testing (the house never spends money), overlap with existing skills.
 
 ## Decision
 

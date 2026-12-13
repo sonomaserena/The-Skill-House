@@ -14,13 +14,13 @@ The Workshop's first build, from the [trigger-tuning candidate](workshop/candida
   - `scripts/check_evidence.py` accepts optional `runs`, `hits` and `split` fields, rejects work listed after a final case, and totals each split
 - **Kept:** every other instruction and the founder's wording. Records without the new fields produce byte-identical checker output and exit codes, compared against the previous checker.
 - **House role:** the Evaluator gains the grading rules (burden of proof on the pass, checking an output's own claims, non-discriminating checks, keeping held-out sets away from the repairer).
-- **Tested:** 9 new unit tests for the checker. Behavior is not tested yet. That needs model runs and a founder budget decision.
+- **Tested:** 9 new unit tests for the checker. Behavior is not tested yet. That needs test agents, run on the founder's Claude plan with their OK.
 
 ## 2026-12-13: The Workshop opens
 
 - Restated the house's purpose: a workshop first, with the archive behind it (D-017). Rewrote the README to match.
 - First dossier: Anthropic's skill-creator at `anthropics/skills@c82f95b`, read and not run, studied at depth 3 with the testing loop at depth 4.
-- First candidate: trigger tuning and test hygiene for the Adaptive Skill Creator. Decision: build. Behavior tests wait on the founder's budget.
+- First candidate: trigger tuning and test hygiene for the Adaptive Skill Creator. Decision: build. Behavior tests wait on the founder's OK to run test agents.
 - Marked `anthropics-skills` as `adopt-method` in the research register, with its per-skill Apache 2.0 license.
 
 ## 2026-12-13: Collection complete

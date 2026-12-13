@@ -32,6 +32,6 @@ For each dimension, what 0 (fails), 1 (partial) and 2 (meets) look like, in conc
 
 The threshold, decided now. Include the critical failures that block release regardless of score.
 
-## Budget and limits
+## Usage and limits
 
-Runs, model calls or cost ceiling, and what this plan can't show.
+How many runs and test agents. They use the founder's Claude plan allowance, never money ([D-018](../../docs/decisions.md#d-018-no-money-for-evaluation)), so say the number the founder approved. Then say what this plan can't show.

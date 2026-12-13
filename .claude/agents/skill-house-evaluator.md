@@ -17,7 +17,7 @@ You find out whether a skill earns its place. Your question is the Challenger's:
 ## When you're handed a task
 
 1. Copy `evaluations/templates/evaluation-plan.md` into `evaluations/<skill-id>/<run-id>/plan.md`. Fill it in and commit it before any trial runs: tasks, baseline, rubric, pass threshold, model and settings as far as they're exposed.
-2. Run the baseline and the skill-enabled condition on the same tasks with the same access and budget.
+2. Run the baseline and the skill-enabled condition on the same tasks with the same access and the same limits on time and tools.
 3. Save every actual output under the run folder. Write `evidence.json` in the Adaptive Skill Creator's record format and check it with `skills/adaptive-skill-creator/scripts/check_evidence.py`.
 4. Score against the frozen rubric. Quote the passage behind each judgment. Keep taste separate from observable failure.
 5. Write `report.md`: denominators, gains, regressions, critical failures, and the limits of what was measured.

@@ -69,7 +69,7 @@ Changes to the existing package only. No new files except tests.
 
 The house validator must pass, with the package re-pinned and the change recorded.
 
-**Behavior, which needs the founder's go-ahead on model runs.** The baseline is the current creator, at its pinned hashes. Three tasks, one from each of the categories the creator itself requires:
+**Behavior, which needs test agents run on the founder's Claude plan, with their OK.** The baseline is the current creator, at its pinned hashes. Three tasks, one from each of the categories the creator itself requires:
 
 - a creative skill, using the naming briefs planned for [D-011](../../docs/decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)
 - a scoped edit, the clean-markdown description
@@ -87,13 +87,13 @@ The Evaluator freezes this as a plan before anything runs.
 ## Risks and costs
 
 - **The founder's own creator.** The change is scoped, recorded in `CHANGELOG.md` and the inventory notes, re-pinned, and reversible by reverting one commit. If the founder would rather approve changes to the creator personally, that preference wins and this waits.
-- **Model calls.** Repeated trigger runs multiply the cost: 20 queries × 3 runs × up to 5 rounds is as many as 300 calls for one description. Nothing in the build itself spends anything. Running the behavior tests needs a recorded budget.
+- **Usage.** No money is involved ([D-018](../../docs/decisions.md#d-018-no-money-for-evaluation)). Test runs draw on the founder's Claude plan allowance, and repeated trigger runs multiply that: 20 queries × 3 runs × up to 5 rounds is as many as 300 calls for one description. That's too many for now, so the first trial is small. Building the upgrade used no test agents at all.
 - **Platforms.** The creator is used in ChatGPT as well as Claude. Repeated runs aren't always possible there, so the rule must say what to record instead (a single run, labeled as such) rather than assume a Claude-only tool.
 - **Licensing.** Ideas only, credited in the changelog to `anthropics/skills` under Apache 2.0. No source text enters the package.
 - **Overlap.** None. Nothing else in the inventory tests skills.
 
 ## Decision
 
-**Build.** Steward, 2026-12-13. This is the gap that most limits the house's ability to prove anything, and the structural half costs nothing. The Architect builds and the Librarian re-pins. The behavior tests wait for the founder's budget decision, and until then the upgraded creator stays at `collected`, whatever its unit tests say.
+**Build.** Steward, 2026-12-13. This is the gap that most limits the house's ability to prove anything, and the structural half costs nothing. The Architect builds and the Librarian re-pins. The behavior tests wait for the founder's OK to use their plan for test agents, and until then the upgraded creator stays at `collected`, whatever its unit tests say.
 
-**Built.** Steward acting as Architect, in-session, 2026-12-13, as Adaptive Skill Creator 1.1.0. See `CHANGELOG.md` for the change record. Structural checks pass: the house validator, 9 checker unit tests, and a byte-for-byte comparison of old and new checker output on records without the new fields. Behavior tests are pending the founder's budget decision. The skill stays `collected` until then.
+**Built.** Steward acting as Architect, in-session, 2026-12-13, as Adaptive Skill Creator 1.1.0. See `CHANGELOG.md` for the change record. Structural checks pass: the house validator, 9 checker unit tests, and a byte-for-byte comparison of old and new checker output on records without the new fields. Behavior tests come next: the founder approved about six test agents on their Claude plan on 2026-12-13. The skill stays `collected` until they've run.

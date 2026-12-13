@@ -27,7 +27,7 @@ The current state of the house and the exact next step. Update it before ending 
 - GitHub Actions: the Validate workflow passed on `acef521` on `main` (run 49075980584) and the session branch (run 49075980650).
 - clean-markdown's checker on every Markdown file changed: 0 errors.
 - The dossier's line references were checked against the source at the pinned revision after writing, and two were corrected.
-- **Not checked:** whether the upgraded creator makes better skills than 1.0.0. That needs model runs. Nothing from the studied source was executed.
+- **Not checked:** whether the upgraded creator makes better skills than 1.0.0. That needs test agents, which the founder approved next. Nothing from the studied source was executed.
 
 ## Known limits
 
@@ -38,12 +38,12 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## Next actions
 
-1. **No money for evaluation ([D-018](decisions.md#d-018-no-money-for-evaluation)).** Behavior tests of creator 1.1.0 use free routes only: a few fresh-subagent trials inside the founder's existing Claude plan if the founder agrees to spend that usage, and the founder trying it in their own chats. Until one of those happens, the upgrade stays `collected`.
-2. **Evaluator:** freeze a small behavior plan for creator 1.1.0 in `evaluations/adaptive-skill-creator/`, sized for free routes, and the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names.
+1. **Evaluator:** run the approved trial of creator 1.1.0: about six test agents on the founder's Claude plan, no money ([D-018](decisions.md#d-018-no-money-for-evaluation)). Freeze the plan before anything runs.
+2. **Evaluator:** the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names.
 3. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent. Then the document skills and `mcp-builder` in `anthropics/skills`, for how they bundle scripts.
 4. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
 5. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, which edition of The Stacks is current, and whether to install creator 1.1.0 in place of the 1.0.0 deployment once it's tested.
 
-## Permissions and budget
+## Permissions and costs
 
-Merging validated work to `main` is pre-authorized (D-014). The money budget for evaluation is zero (D-018). Paid services, model-driven evaluation runs, scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.
+Merging validated work to `main` is pre-authorized (D-014). The house never spends money (D-018). Test agents run on the founder's existing Claude plan, which costs nothing extra but uses its allowance, so each batch needs the founder's OK. About six are approved for the creator 1.1.0 trial. Scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.

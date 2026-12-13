@@ -72,4 +72,10 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 
 ## D-018: No money for evaluation
 
-**2026-12-13.** The founder has no budget for paid model runs. The house spends no money on evaluation: no API keys, no pay-per-call services. Testing uses only what the founder already has: this kind of session under the Claude plan they already pay for, their existing ChatGPT and Claude chats, and their own judgment as the human tester. Each trial says which it was, under the evidence vocabulary. A test that only paid runs could settle is recorded as pending, not assumed. Results from free routes are smaller and weaker, and they're labeled that way, not dressed up.
+**2026-12-13.** Testing a skill can cost two different things, and the house keeps them apart.
+
+**Money** means anything that would put a charge on the founder's card: API keys, pay-per-use model calls, paid services. The house never spends money. That holds until the founder says otherwise.
+
+**Plan usage** means work done inside the subscriptions the founder already pays for, such as this kind of Claude session and the helper agents it can send out. It costs no extra money, but it draws down the same allowance the founder uses for everything else. The house keeps it small and asks before each batch of test agents, saying roughly how many. On 2026-12-13 the founder approved about six test agents for the Adaptive Skill Creator 1.1.0 trial.
+
+The founder's own judgment, given in their ordinary chats, is the third free route, and the one that matters most for creative work. Every trial says which route it used. A question that only a larger run could settle stays open and is labeled that way.
