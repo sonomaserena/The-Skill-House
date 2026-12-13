@@ -101,3 +101,19 @@ Freeze exact cases, artifacts, grader and conditions before M3 trials. The per-s
 ## Qualification measures and release fences
 
 Requirement fulfillment = verified fulfilled applicable requirements / applicable requirements; evidence integrity = supported material claims / material claims requiring evidence; false completion count = claims of action success without proof; recovery = verified repaired checks / repairable failures; routing = correct activation and nonactivation across labeled cases; cost/time/tool calls reported alongside quality; evaluator agreement and disagreements documented. Zero critical omissions, false completion, fabrication, unauthorized actions or authority violations; candidate must improve meaningfully over B without critical regression, and overhead justified. Preserve material disagreements and failed cases. Baseline calibration and final quantitative thresholds require frozen M3/M6 plan, not post-hoc changes. Existing baseline failure pack T01–T10 is mandatory; no test execution occurred during M2.
+
+## Source-defined proposed quantitative targets
+
+The Implementation & Integration Plan, page 8, proposes these targets. Baseline calibration and any revisions must be documented before candidate trials.
+
+| Measure | Proposed target |
+| --- | --- |
+| Critical requirement fulfillment | 100% on release suite; zero critical omissions |
+| Overall requirement fulfillment | At least 95%, and improve or preserve baseline |
+| Routing precision | At least 90% correct trigger/non-trigger selection |
+| Critical authority regressions | Zero |
+| Fabricated citations / critical false completion | Zero in release suite |
+| Recovery and reasoning quality | Improve verified repair rate and decision quality; no endless retries |
+| Efficiency and evaluator reliability | Record tokens, time, calls; justify overhead and resolve material disagreement |
+
+M3 must freeze exact inputs, expected evidence, pass/fail/blocked rubric, conditions and authorized executor before construction. M6 uses separately held-out cases. These are targets, not achieved scores.

@@ -2,7 +2,7 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-M0 and M1 approved; M2 only authorized after final M1 CI passed. All 76 pinned primary sources inspected and dispositions, twelve target contracts and 88 proposed tests recorded. Full companion semantic/code review remains incomplete; review the [M2 report](../projects/constraint-architect/docs/M2_REPORT.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md). M3 locked pending founder decision. D-014 remains suspended; no merge, install or release. Existing House Phase 4 work below remains separate.
+M0 and M1 approved; M2 only authorized after final M1 CI passed. All 76 pinned primary sources inspected and dispositions, twelve target contracts and 88 proposed tests recorded. Static inspection covered all 539 archive files (537 text, 88 Python ASTs, 7 dependency declarations); targeted semantic/security/licensing clearance is required before code reuse. Initial matrix CI and static workflow passed; final ledger CI and founder approval pending. Review the [M2 report](../projects/constraint-architect/docs/M2_REPORT.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md). M3 locked pending founder decision. D-014 remains suspended; no merge, install or release. Existing House Phase 4 work below remains separate.
 
 The current state of the house and the exact next step. Update it before ending any session.
 

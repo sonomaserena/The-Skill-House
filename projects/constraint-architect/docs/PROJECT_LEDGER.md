@@ -32,7 +32,7 @@ M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
 | M1 Acquisition | Approved; 76 acquired, 539 verified files, final CI 49150726537 passed. |
-| M2 Mechanism engineering | Primary-source analysis delivered: 76/76 dispositions, 12 targets, 88 proposed cases. Companion semantic/code review gap remains; founder review pending. |
+| M2 Mechanism engineering | 76/76 dispositions, 12 targets, 88 proposed cases; all 539 files statically inspected. Founder review pending; targeted semantic and licensing clearance required before upstream code reuse. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
 | M5 Optimization | Locked. 10, measurable benefit and cost. |
@@ -41,7 +41,7 @@ M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-
 
 ## Next authorization
 
-Founder reviews M2 primary analysis and companion inspection gap; authorize further M2 review or explicitly accept bounded scope before any separately approved M3. No upstream execution or implementation.
+Founder reviews M2 analysis and static inspection limits. M3 requires explicit authorization after final ledger CI; no upstream execution or implementation.
 
 ## M1 execution checkpoint
 
@@ -75,3 +75,11 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 - All 76 pinned primary files/templates retrieved and operative sections inspected; 76 entry-specific treatments, source references, constraints and tests recorded. Role counts {"Factory":13,"Host":13,"Core":24,"Reference":26}. Twelve capability interfaces, overlap rulings and 88 proposed acceptance cases are documented. No trials executed.
 - M1 manifest supplied companion-path inventory. Full semantic review of all companion scripts, nested licenses and network/credential behavior remains incomplete; no code reuse or execution cleared. Do not claim complete companion review. See M2_REPORT.md for limits. The next authorized scope remains M2 review only until founder decision. No M3 candidate or runtime changes.
 - M2 branch commit and CI to be checked after push; no main merge or deployment.
+
+## M2 verified closeout
+
+- Mechanism design commit `5430f87fba27ef41f2e80a9c5bc7ea76de5af7cd`, [Validate 49151467301](https://github.com/sonomaserena/The-Skill-House/actions/runs/49151467301) passed. Verified 76 unique IDs and primary blobs, twelve targets, 76 unique source test IDs, and 539 original archive blob matches. Roles: 24 core, 26 reference, 13 host, 13 factory. Treatments: 33 adapt, 22 isolate, 11 synthesize, 10 retain.
+- CA-D010: compile, orchestrate, verify, bounded repair under one authority. Proposed default two targeted repair attempts; stricter task budget wins. Existing House creator/evidence standard governs offline factory. No paid calls or independent-agent trials without separate approval.
+- CA-D011: branch-only static inspection workflow [49151570182](https://github.com/sonomaserena/The-Skill-House/actions/runs/49151570182) passed static scan, House validator, 33 unit tests, archive diff and evidence commit. Evidence commit `415d78bdaea512d2896d949ab1a0ce619489ca4a`. All 539 files hash-verified; 537 text, 2 binary, 88 Python ASTs (zero syntax failures), 7 dependency declarations, 76 source summaries. No upstream execution or imports. Signals are not runtime behavior or security clearance. Do not rerun without authorization.
+- Source-defined proposed release targets: 100% critical requirements, at least 95% overall, at least 90% routing, zero critical omissions, authority regressions, fabricated citations and false completion. Preserve T01–T10; freeze exact cases/conditions before candidate trials. No behavioral results claimed.
+- M2 primary-source analysis, mapping and proposed acceptance tests complete. Full semantic review of every companion, nested licenses and transitive dependency behavior remains uncleared. Before reuse or execution inspect the specific code and obtain authorization. M3 should synthesize native mechanisms rather than copy upstream executables. Final ledger CI and founder review required; M3 locked. Main and original baseline unchanged.
