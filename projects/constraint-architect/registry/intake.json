@@ -9,10 +9,11 @@
       "source_path": "skills/skill-creator/SKILL.md",
       "kind": "skill",
       "license_reported": "Apache-2.0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#AN-01"
     },
     {
       "id": "AWS-01",
@@ -21,10 +22,11 @@
       "source_path": "fact-check-loop/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT-0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#AWS-01"
     },
     {
       "id": "AWS-02",
@@ -33,10 +35,11 @@
       "source_path": "finding-your-unknowns/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT-0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#AWS-02"
     },
     {
       "id": "AWS-03",
@@ -45,10 +48,11 @@
       "source_path": "api-to-agent-cli/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT-0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#AWS-03"
     },
     {
       "id": "CE-01",
@@ -57,10 +61,11 @@
       "source_path": "skills/context-fundamentals/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-01"
     },
     {
       "id": "CE-02",
@@ -69,10 +74,11 @@
       "source_path": "skills/context-degradation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-02"
     },
     {
       "id": "CE-03",
@@ -81,10 +87,11 @@
       "source_path": "skills/context-compression/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-03"
     },
     {
       "id": "CE-04",
@@ -93,10 +100,11 @@
       "source_path": "skills/context-optimization/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-04"
     },
     {
       "id": "CE-05",
@@ -105,10 +113,11 @@
       "source_path": "skills/self-managed-context/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-05"
     },
     {
       "id": "CE-06",
@@ -117,10 +126,11 @@
       "source_path": "skills/compaction-control-profiling/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-06"
     },
     {
       "id": "CE-07",
@@ -129,10 +139,11 @@
       "source_path": "skills/latent-briefing/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-07"
     },
     {
       "id": "CE-08",
@@ -141,10 +152,11 @@
       "source_path": "skills/multi-agent-patterns/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-08"
     },
     {
       "id": "CE-09",
@@ -153,10 +165,11 @@
       "source_path": "skills/long-horizon-prompting/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-09"
     },
     {
       "id": "CE-10",
@@ -165,10 +178,11 @@
       "source_path": "skills/memory-systems/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-10"
     },
     {
       "id": "CE-11",
@@ -177,10 +191,11 @@
       "source_path": "skills/tool-design/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-11"
     },
     {
       "id": "CE-12",
@@ -189,10 +204,11 @@
       "source_path": "skills/filesystem-context/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-12"
     },
     {
       "id": "CE-13",
@@ -201,10 +217,11 @@
       "source_path": "skills/hosted-agents/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-13"
     },
     {
       "id": "CE-14",
@@ -213,10 +230,11 @@
       "source_path": "skills/evaluation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-14"
     },
     {
       "id": "CE-15",
@@ -225,10 +243,11 @@
       "source_path": "skills/advanced-evaluation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-15"
     },
     {
       "id": "CE-16",
@@ -237,10 +256,11 @@
       "source_path": "skills/harness-engineering/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-16"
     },
     {
       "id": "CE-17",
@@ -249,10 +269,11 @@
       "source_path": "skills/instruction-surface-security/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-17"
     },
     {
       "id": "CE-18",
@@ -261,10 +282,11 @@
       "source_path": "skills/self-improvement-loops/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-18"
     },
     {
       "id": "CE-19",
@@ -273,10 +295,11 @@
       "source_path": "skills/project-development/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-19"
     },
     {
       "id": "CE-20",
@@ -285,10 +308,11 @@
       "source_path": "skills/bdi-mental-states/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#CE-20"
     },
     {
       "id": "KS-01",
@@ -297,10 +321,11 @@
       "source_path": "first-principles/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-01"
     },
     {
       "id": "KS-02",
@@ -309,10 +334,11 @@
       "source_path": "inversion/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-02"
     },
     {
       "id": "KS-03",
@@ -321,10 +347,11 @@
       "source_path": "bayesian-reasoning/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-03"
     },
     {
       "id": "KS-04",
@@ -333,10 +360,11 @@
       "source_path": "second-order-thinking/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-04"
     },
     {
       "id": "KS-05",
@@ -345,10 +373,11 @@
       "source_path": "occams-razor/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-05"
     },
     {
       "id": "KS-06",
@@ -357,10 +386,11 @@
       "source_path": "abductive-reasoning/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-06"
     },
     {
       "id": "KS-07",
@@ -369,10 +399,11 @@
       "source_path": "logical-fallacies/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-07"
     },
     {
       "id": "KS-08",
@@ -381,10 +412,11 @@
       "source_path": "metacognition/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-08"
     },
     {
       "id": "KS-09",
@@ -393,10 +425,11 @@
       "source_path": "falsifiability/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-09"
     },
     {
       "id": "KS-10",
@@ -405,10 +438,11 @@
       "source_path": "mece/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-10"
     },
     {
       "id": "KS-11",
@@ -417,10 +451,11 @@
       "source_path": "lateral-thinking/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-11"
     },
     {
       "id": "KS-12",
@@ -429,10 +464,11 @@
       "source_path": "feedback-loops/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-12"
     },
     {
       "id": "KS-13",
@@ -441,10 +477,11 @@
       "source_path": "scenario-planning/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "partial",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-13"
     },
     {
       "id": "KS-14",
@@ -453,10 +490,11 @@
       "source_path": "six-thinking-hats/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-14"
     },
     {
       "id": "KS-15",
@@ -465,10 +503,11 @@
       "source_path": "latticework/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#KS-15"
     },
     {
       "id": "OA-01",
@@ -477,10 +516,11 @@
       "source_path": "skills/.system/skill-creator/SKILL.md",
       "kind": "skill",
       "license_reported": "Apache-2.0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#OA-01"
     },
     {
       "id": "OC-01",
@@ -489,10 +529,11 @@
       "source_path": "codex-rs/skills/src/assets/samples/skill-creator/SKILL.md",
       "kind": "skill",
       "license_reported": "Apache-2.0",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "5418a5a7d1085397a765196e702687f8e84ebc83",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#OC-01"
     },
     {
       "id": "RA-01",
@@ -501,10 +542,11 @@
       "source_path": "skills/scientific-critical-thinking/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-01"
     },
     {
       "id": "RA-02",
@@ -513,10 +555,11 @@
       "source_path": "skills/citation-verification/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-02"
     },
     {
       "id": "RA-03",
@@ -525,10 +568,11 @@
       "source_path": "skills/hypothesis-generation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "partial",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-03"
     },
     {
       "id": "RA-04",
@@ -537,10 +581,11 @@
       "source_path": "skills/peer-review/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-04"
     },
     {
       "id": "RA-05",
@@ -549,10 +594,11 @@
       "source_path": "skills/literature-review/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-05"
     },
     {
       "id": "RA-06",
@@ -561,10 +607,11 @@
       "source_path": "skills/research-lookup/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-06"
     },
     {
       "id": "RA-07",
@@ -573,10 +620,11 @@
       "source_path": "skills/experimental-design/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-07"
     },
     {
       "id": "RA-08",
@@ -585,10 +633,11 @@
       "source_path": "skills/scholar-evaluation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-08"
     },
     {
       "id": "RA-09",
@@ -597,10 +646,11 @@
       "source_path": "skills/brainstorming-research-ideas/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-09"
     },
     {
       "id": "RA-10",
@@ -609,10 +659,11 @@
       "source_path": "skills/creative-thinking-for-research/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-10"
     },
     {
       "id": "RA-11",
@@ -621,10 +672,11 @@
       "source_path": "skills/autoresearch/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-11"
     },
     {
       "id": "RA-12",
@@ -633,10 +685,11 @@
       "source_path": "skills/arbor/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-12"
     },
     {
       "id": "RA-13",
@@ -645,10 +698,11 @@
       "source_path": "skills/consciousness-council/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#RA-13"
     },
     {
       "id": "SK-01",
@@ -657,10 +711,11 @@
       "source_path": "templates/commands/constitution.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-01"
     },
     {
       "id": "SK-02",
@@ -669,10 +724,11 @@
       "source_path": "templates/commands/specify.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-02"
     },
     {
       "id": "SK-03",
@@ -681,10 +737,11 @@
       "source_path": "templates/commands/clarify.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-03"
     },
     {
       "id": "SK-04",
@@ -693,10 +750,11 @@
       "source_path": "templates/commands/plan.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-04"
     },
     {
       "id": "SK-05",
@@ -705,10 +763,11 @@
       "source_path": "templates/commands/checklist.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-05"
     },
     {
       "id": "SK-06",
@@ -717,10 +776,11 @@
       "source_path": "templates/commands/tasks.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-06"
     },
     {
       "id": "SK-07",
@@ -729,10 +789,11 @@
       "source_path": "templates/commands/analyze.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-07"
     },
     {
       "id": "SK-08",
@@ -741,10 +802,11 @@
       "source_path": "templates/commands/implement.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-08"
     },
     {
       "id": "SK-09",
@@ -753,10 +815,11 @@
       "source_path": "templates/commands/converge.md",
       "kind": "command-template",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SK-09"
     },
     {
       "id": "SP-01",
@@ -765,10 +828,11 @@
       "source_path": "skills/writing-plans/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-01"
     },
     {
       "id": "SP-02",
@@ -777,10 +841,11 @@
       "source_path": "skills/executing-plans/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-02"
     },
     {
       "id": "SP-03",
@@ -789,10 +854,11 @@
       "source_path": "skills/systematic-debugging/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-03"
     },
     {
       "id": "SP-04",
@@ -801,10 +867,11 @@
       "source_path": "skills/verification-before-completion/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-04"
     },
     {
       "id": "SP-05",
@@ -813,10 +880,11 @@
       "source_path": "skills/subagent-driven-development/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-05"
     },
     {
       "id": "SP-06",
@@ -825,10 +893,11 @@
       "source_path": "skills/dispatching-parallel-agents/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-06"
     },
     {
       "id": "SP-07",
@@ -837,10 +906,11 @@
       "source_path": "skills/test-driven-development/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-07"
     },
     {
       "id": "SP-08",
@@ -849,10 +919,11 @@
       "source_path": "skills/brainstorming/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-08"
     },
     {
       "id": "SP-09",
@@ -861,10 +932,11 @@
       "source_path": "skills/requesting-code-review/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-09"
     },
     {
       "id": "SP-10",
@@ -873,10 +945,11 @@
       "source_path": "skills/receiving-code-review/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-10"
     },
     {
       "id": "SP-11",
@@ -885,10 +958,11 @@
       "source_path": "skills/writing-skills/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-11"
     },
     {
       "id": "SP-12",
@@ -897,10 +971,11 @@
       "source_path": "skills/diagnosing-superpowers/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#SP-12"
     },
     {
       "id": "TT-01",
@@ -909,10 +984,11 @@
       "source_path": "SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "pending-M1",
-      "pinned_commit": null,
-      "license_verified_at_pin": null,
-      "disposition": null
+      "status": "acquired",
+      "pinned_commit": "75f17c3078044dedb881b4ecde4f802300a594a1",
+      "license_verified_at_pin": true,
+      "disposition": null,
+      "acquisition_evidence": "m1-acquisition.json#TT-01"
     }
   ]
 }

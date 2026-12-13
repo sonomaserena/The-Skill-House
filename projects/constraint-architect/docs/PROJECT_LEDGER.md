@@ -30,8 +30,8 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 
 | Milestone | Status / gate |
 | --- | --- |
-| M0 Initialization | Verified initialization and CI; founder review pending. |
-| M1 Acquisition | Locked. Acquire all 76 where access, security and licenses allow; pin, preserve complete applicable directories, notices and exceptions. |
+| M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
+| M1 Acquisition | Acquisition attempted; 74 acquired, 2 partial, 0 blocked. 76 reconciled; founder review pending. |
 | M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
@@ -42,3 +42,7 @@ Initialize only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Suc
 ## Next authorization
 
 Founder reviews verified initialization evidence and explicitly authorizes M1 only. Check CI for this ledger-only follow-up and repair any failure before acquisition. M1 must reconcile every intake ID and verify source and license at pinned commits; document exceptions. Do not execute upstream code or commence M2. No candidate exists and no performance claim is justified.
+
+## M1 execution checkpoint
+
+Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI passed (49149096458). See [M1_REPORT.md](M1_REPORT.md) and registry/m1-acquisition.json for exact pins, custody hashes, counts, exceptions and outstanding review. No M2 authorized. Verify runner validation and remote commit; if partial or blocked resolve exceptions or obtain explicit scope exception before M2 approval.

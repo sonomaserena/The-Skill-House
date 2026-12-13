@@ -1,0 +1,8 @@
+This project does not bundle any third-party code, images, datasets, or
+documentation.
+
+Runtime dependencies (not included in this repository):
+
+  - AWS CLI (https://github.com/aws/aws-cli) — Apache License 2.0
+  - jq (https://github.com/jqlang/jq) — MIT License
+  - Bash — GNU General Public License v3 (system utility, not bundled)
