@@ -1,0 +1,6 @@
+interface:
+  display_name: Constraint Architect
+  short_description: Build, audit, and apply task constraints
+  default_prompt: /architect Design the constraints for my task and execute under them.
+policy:
+  allow_implicit_invocation: true

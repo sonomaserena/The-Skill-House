@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "sonomaserena@gmail.com",
+    "name": "Serena Sonoma"
+  },
+  "description": "Operational constraint architecture for source-aware task execution, prompt/system audits, and decision-ready repairs. Preserves the eight-part /architect workflow with quality checks and an execution gate.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#263449",
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/constraint-architect-icon.png",
+        "defaultPrompt": "/architect Design the constraints for my task, quality-check them, repair weaknesses, then execute it.",
+        "developerName": "Serena Sonoma",
+        "displayName": "Constraint Architect",
+        "logo": "./assets/constraint-architect-icon.png",
+        "longDescription": "Build an eight-part constraint architecture before executing a /architect task, run a ten-check quality gate, repair weaknesses, and then deliver the governed result. Also audit prompts, systems, evidence hierarchies, and failure fences on request.",
+        "shortDescription": "Operational task constraints"
+      }
+    }
+  },
+  "keywords": [
+    "constraints",
+    "prompt engineering",
+    "system design",
+    "task planning",
+    "quality assurance"
+  ],
+  "name": "constraint-architect",
+  "version": "1.1.0-alpha.1"
+}
