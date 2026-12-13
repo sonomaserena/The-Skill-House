@@ -15,12 +15,12 @@
         "checked": "2026-12-13"
       },
       "license": {
-        "detected": "no root license file",
-        "file": null,
+        "detected": "Apache-2.0 (per skill)",
+        "file": "skills/skill-creator/LICENSE.txt",
         "evidence": "observed",
-        "notes": "Checked LICENSE, LICENSE.md, LICENSE.txt, COPYING at the pinned revision. Licensing may be per-skill; inspect before reuse."
+        "notes": "No root license file. Each skill carries its own LICENSE.txt. Read the first lines of skill-creator's; full terms not reviewed. Dossier: workshop/dossiers/anthropics-skills.md."
       },
-      "disposition": "queued"
+      "disposition": "adopt-method"
     },
     {
       "id": "agentskills",

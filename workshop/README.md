@@ -22,6 +22,12 @@ Never run code from a source during discovery. Read it. Any later execution happ
 - [templates/capability-dossier.md](templates/capability-dossier.md): the Anatomist's report for one source. Save filled copies in `workshop/dossiers/`.
 - [templates/candidate-proposal.md](templates/candidate-proposal.md): one proposed skill, ready for the Architect. Save filled copies in `workshop/candidates/`.
 
+## Work so far
+
+| Dossier | Source | Candidate it produced | Decision |
+| --- | --- | --- | --- |
+| [anthropics-skills](dossiers/anthropics-skills.md) | Anthropic's skill-creator, `c82f95b` | [Trigger tuning for the Adaptive Skill Creator](candidates/adaptive-skill-creator-trigger-tuning.md) | Build (Steward, 2026-12-13) |
+
 ## Depth
 
 A dossier declares how deep it goes before it starts, using the six levels adapted from the URESE specification. Most studies should stop at level 3 or 4. Go deeper only when the answer would change what gets built.

@@ -2,6 +2,13 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: The Workshop opens
+
+- Restated the house's purpose: a workshop first, with the archive behind it (D-017). Rewrote the README to match.
+- First dossier: Anthropic's skill-creator at `anthropics/skills@c82f95b`, read and not run, studied at depth 3 with the testing loop at depth 4.
+- First candidate: trigger tuning and test hygiene for the Adaptive Skill Creator. Decision: build. Behavior tests wait on the founder's budget.
+- Marked `anthropics-skills` as `adopt-method` in the research register, with its per-skill Apache 2.0 license.
+
 ## 2026-12-13: Collection complete
 
 - Collected the six remaining plug-ins whole into `plugins/`: pfs, continuity-fix, casey-calder, github-flavored-markdown-converter, plugin-intelligence-agent, and mux (the ChatGPT edition, 0.2.0, held beside the Claude skill `mux-directory`).

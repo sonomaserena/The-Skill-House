@@ -65,3 +65,7 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 ## D-016: Phase 2 closes
 
 **2026-12-13.** Every plug-in known to the Mux registry is held, all 32 packages reconcile byte-for-byte with their sources, and no license is unclear. Phase 2's exit criteria are met. The Claude editions the house hasn't seen, the missing Mux rows and the edition questions move to the backlog in the [gap report](../registry/gap-report.md). Phase 3 (Workshop) begins, and its first dossier is on the Plugin Intelligence Agent. It's an owned source, and it already does much of what the Anatomist was drafted to do, so studying it first keeps the house from rebuilding a method the founder already has.
+
+## D-017: The house is a workshop first
+
+**2026-12-13.** The founder's priority, restated today: the Skill House exists to engineer skills. That means researching methods, reverse-engineering what it's allowed to study, and building and developing new skills, often with agents. Storage is secondary. The archive built in Phase 2 stays, because the workshop needs the real files to work from, but from here the house's effort goes into dossiers, candidates, builds and tests. Phase 3's exit criterion in the master plan is one source decomposed into a traceable candidate. The first dossier meets it, but the phase stays open until that candidate is built and tested, because a workshop that only writes proposals isn't what the founder asked for.

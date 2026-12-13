@@ -6,24 +6,24 @@ The current state of the house and the exact next step. Update it before ending 
 
 - **Date:** 2026-12-13
 - **Branch:** work lands on `main`, per the [merge protocol](../AGENTS.md#how-work-moves) ([D-014](decisions.md#d-014-validated-work-merges-to-main-without-asking)). The session branch `claude/skill-house-review-setup-heepl5` is kept level with `main`.
-- **Phase:** Phases 1 (Foundation) and 2 (Collection) are complete ([D-016](decisions.md#d-016-phase-2-closes)). Phase 3 (Workshop) is next. Its roles exist as untested drafts.
-- **Active work item:** none in progress. Next item below.
+- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first dossier meets the master plan's exit criterion, but the phase stays open until its candidate is built and tested.
+- **Active work item:** build the first candidate. See the next actions.
 
-## What the third session did
+## What the fourth session did
 
-- Took in the founder's second delivery of seven archives. Checked each for symlinks and path traversal, and found none. Read the bundled scripts without running them. The GFM Converter calls a local `pandoc` and says it makes no network calls, Continuity Fix's repair script imports only the standard library, and the Casey tools work on local files.
-- Collected six plug-ins whole into `plugins/`: `pfs`, `continuity-fix`, `casey-calder`, `github-flavored-markdown-converter`, `plugin-intelligence-agent`, and `mux`, the ChatGPT edition 0.2.0, held beside the Claude skill `mux-directory` (D-015). The PLIA archive was identical to the one already held, so nothing changed there.
-- Reconciled all 21 plugin archives byte-for-byte against their pinned files: every one matches.
-- Rewrote the [gap report](../registry/gap-report.md) and closed Phase 2 (D-016).
+- At the founder's prompting, restated the house's purpose: it engineers skills, and the archive serves that work. Rewrote the README and recorded D-017.
+- Fetched `anthropics/skills` at the pinned `c82f95b` into a scratch folder and read `skills/skill-creator/` without running it. Wrote the first dossier, [workshop/dossiers/anthropics-skills.md](../workshop/dossiers/anthropics-skills.md). It has 19 findings with locations, six transferable mechanisms, and a comparison with the founder's Adaptive Skill Creator.
+- Wrote the first candidate, [trigger tuning and test hygiene](../workshop/candidates/adaptive-skill-creator-trigger-tuning.md), and decided to build it.
+- Marked `anthropics-skills` as `adopt-method` in the research register, with its license as observed.
+- Executed in-session: one model read the source, wrote the dossier and made the decision. No subagent or independent runtime was used.
 
 ## What was checked, and how
 
-- `python3 scripts/validate.py`: 0 errors, 4 advisories, 33 entries, 32 packages held. The advisories are unchanged: three overlong `SKILL.md` files and clean-markdown's deliberately broken test fixture. All 43 skills pass the frontmatter rules.
-- `python3 -m unittest discover -s tests`: 20 tests pass.
-- Source reconciliation, a one-off script run in the session: every pinned hash in the six new plug-ins equals the hash of the matching file in its archive.
-- clean-markdown's checker on the changed house Markdown: 0 errors.
-- GitHub Actions: the Validate workflow passed on `60af97d` on `main` (run 49074119619) and the session branch (run 49074121412).
-- **Not checked:** no skill's behavior has been tested. Everything held is `collected`, not `assessed`.
+- `python3 scripts/validate.py`: 0 errors, 4 advisories (unchanged), 33 entries, 32 packages held.
+- clean-markdown's checker on every Markdown file changed: 0 errors.
+- The dossier's line references were checked against the source at the pinned revision after writing, and two were corrected.
+- No code changed, so the unittest suite wasn't rerun. It passed (20 tests) at `60af97d`.
+- **Not checked:** no claim in the dossier about how well Anthropic's tuning loop works in practice. The source ships no results. Nothing was executed.
 
 ## Known limits
 
@@ -34,10 +34,17 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## Next actions
 
-1. **Anatomist:** first dossier, on the founder's own Plugin Intelligence Agent, at depth 3. It already does much of what the Anatomist was drafted to do. Decide from the dossier what the house adopts from it before building its own method further. Then `anthropics/skills` at the pinned revision.
-2. **Librarian:** move held packages from `collected` to `assessed`, one short note each, starting with the prompt-design cluster (PFS, MCG, Constraint Architect, PLIA, Nexus, Casey).
-3. **Evaluator, with the founder:** write and freeze the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)). Six fictional briefs, three conditions: no skill, `linguistics-onomastics-expert`, `the-naming-room`. The founder judges creative quality. Model runs need the founder's go-ahead on budget.
-4. **Founder, low urgency:** the Claude editions above if they differ from the ChatGPT packages, whether the house should add the twelve Mux rows, and which edition of The Stacks is current.
+1. **Architect:** build the [candidate](../workshop/candidates/adaptive-skill-creator-trigger-tuning.md):
+   - the "Trigger tuning" section in `skills/adaptive-skill-creator/references/evaluation.md`, in the creator's own terse register
+   - a one-line pointer in its `SKILL.md`
+   - the optional `runs`, `hits` and `split` fields in `scripts/check_evidence.py`, with unit tests
+   - the grader rules in `agents/evaluator.md` (then run `python3 scripts/sync_agents.py`)
+
+   Record the reason in `CHANGELOG.md` and the inventory notes, then `python3 scripts/pin.py adaptive-skill-creator`. Credit `anthropics/skills` (Apache 2.0) for the ideas, and copy no text.
+2. **Evaluator, with the founder:** freeze the behavior plan for the upgraded creator, and the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)). Both need the founder's go-ahead on model-run budget before anything runs.
+3. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent. Then the document skills and `mcp-builder` in `anthropics/skills`, for how they bundle scripts.
+4. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
+5. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, and which edition of The Stacks is current.
 
 ## Permissions and budget
 

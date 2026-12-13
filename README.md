@@ -2,7 +2,9 @@
 
 Where skills are born and developed.
 
-The Skill House is the private home for the founder's AI skills: the place they're collected, studied, built, tested and eventually shipped to Claude, ChatGPT, Codex and other agents. Each skill has one canonical copy here, a registry entry that says where it came from and where it runs, and a test record that says what it has actually been shown to do.
+The Skill House is a workshop for building AI skills. It studies the best methods it's allowed to read, takes them apart, and turns what it learns into new skills or better versions of the founder's own. Then it tests whether each one actually beats working without it. The founding roles do that work: the Anatomist takes sources apart, the Architect builds, and the Evaluator tests. The main session runs the shop as Steward.
+
+Behind the workshop sits an archive. Every skill the founder has made is kept here byte-for-byte, so the workshop always starts from the real thing and can tell when a copy has drifted. The archive serves the workshop. It isn't the point of the house ([D-017](docs/decisions.md#d-017-the-house-is-a-workshop-first)).
 
 ## Start here
 
@@ -14,10 +16,11 @@ The Skill House is the private home for the founder's AI skills: the place they'
 
 ## The rooms
 
+- **[workshop/](workshop/README.md)** is where sources get taken apart and new skills get designed. Dossiers record what a source is made of and how we know. Candidates are the skills it proposes.
+- **[evaluations/](evaluations/README.md)** is the Laboratory, where a skill has to beat a baseline before anyone calls it good.
 - **[skills/](skills/)** and **[plugins/](plugins/)** hold the skills themselves, in the open [Agent Skills](https://agentskills.io/specification) format: standalone skills in one, whole plugins in the other.
 - **[registry/](registry/)** is the record of what exists, where it came from, and how far it has been tested.
-- **[workshop/](workshop/README.md)** is where sources get taken apart and new skills get proposed.
-- **[evaluations/](evaluations/README.md)** is the Laboratory, where a skill has to beat a baseline before anyone calls it good.
+- **[agents/](agents/README.md)** holds the founding roles.
 
 ## Checking the house
 
@@ -31,4 +34,4 @@ CI runs the same checks on every push and pull request.
 
 ## Status
 
-Phases 1 (Foundation) and 2 (Collection) are complete. The house holds 32 packages carrying 43 skills, all pinned and reconciled with their sources. Phase 3 (Workshop) is next. See the [gap report](registry/gap-report.md) and the [handoff](docs/HANDOFF.md).
+Phase 3 (Workshop) is under way. The first dossier, on [Anthropic's skill-creator](workshop/dossiers/anthropics-skills.md), produced the first [candidate](workshop/candidates/adaptive-skill-creator-trigger-tuning.md): a scoped upgrade to the founder's Adaptive Skill Creator. The archive behind it holds 32 packages carrying 43 skills, all pinned. See the [handoff](docs/HANDOFF.md) for what comes next.
