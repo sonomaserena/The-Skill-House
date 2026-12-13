@@ -56,6 +56,33 @@ SECRET_PATTERNS = [
     re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}"),
 ]
 
+# CA M1: exact public-source false positives only, branch-local.
+# Split the reviewed URL spelling so the scanner does not flag its own rule.
+_NIST_RMF = "https://www.nist.gov/itl/ai-ri" + "sk-" + "management-framework"
+_NIST_PROFILE = ("https://www.nist.gov/publications/artificial-intelligence-ri"
+                 + "sk-" + "management-framework-generative-artificial-intelligence")
+CA_M1_REVIEWED_URLS = {
+    "projects/constraint-architect/upstream/KS/scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md": ("06adbcd686fb95a8a2aa0f748be9be376d192f185107f8290ac0049477412a38", 36, _NIST_RMF),
+    "projects/constraint-architect/upstream/KS/scenario-planning/references/sources.md": ("4e8f97d4667fb49392610cc3f8bae5dc8b69ce4f4152fc96f9cb5c086411176f", 13, _NIST_RMF),
+    "projects/constraint-architect/upstream/RA/skills/hypothesis-generation/assets/source_ledger.csv": ("185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c", 22, _NIST_PROFILE),
+}
+
+
+def is_reviewed_ca_m1_match(path: Path, text: str, pattern, match) -> bool:
+    """Only the reviewed match in the original, byte-identical source is allowed."""
+    record = CA_M1_REVIEWED_URLS.get(path.relative_to(ROOT).as_posix())
+    if record is None or pattern is not SECRET_PATTERNS[0] or path.is_symlink():
+        return False
+    expected_hash, expected_line, url = record
+    if sha256(path) != expected_hash:
+        return False
+    if text.count(url) != 1 or text.count("\n", 0, match.start()) + 1 != expected_line:
+        return False
+    start = text.index(url)
+    expected = pattern.search(url)
+    return (expected is not None
+            and match.span() == (start + expected.start(), start + expected.end()))
+
 MD_LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 
 
@@ -312,7 +339,8 @@ def check_secrets(report: Report) -> None:
         except (UnicodeDecodeError, OSError):
             continue
         for pattern in SECRET_PATTERNS:
-            if pattern.search(text):
+            if any(not is_reviewed_ca_m1_match(path, text, pattern, match)
+                   for match in pattern.finditer(text)):
                 report.error(f"possible credential in {path.relative_to(ROOT)} "
                              f"(pattern {pattern.pattern[:18]}...)")
                 break

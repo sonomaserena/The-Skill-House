@@ -31,7 +31,7 @@ M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part archi
 | Milestone | Status / gate |
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
-| M1 Acquisition | 74 fully acquired, 2 partial, 0 blocked; 76 reconciled. Remote custody and runner validation verified; founder exception review pending. |
+| M1 Acquisition | 76 acquired, 0 partial, 0 blocked after authorized remediation; final CI and founder approval pending. |
 | M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
@@ -41,7 +41,7 @@ M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part archi
 
 ## Next authorization
 
-Founder reviews M1 evidence and the three withheld files. Resolve them under separately authorized narrow security review, or explicitly accept the documented exceptions before authorizing M2. No upstream code execution, integration, candidate implementation or M2 work authorized.
+Founder reviews completed remediation and final CI, then may explicitly approve M1 and authorize M2 only. No upstream code execution, integration, candidate implementation or M2 work authorized.
 
 ## M1 execution checkpoint
 
@@ -55,3 +55,10 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 - CA-D006: use branch-specific, unscheduled, one-shot acquisition workflow and deterministic script rather than executing upstream scripts. The workflow triggers only when its own file changes; do not rerun without M1 remediation authorization. No paid model calls.
 - CA-D007: preserve House credential scanner unchanged; quarantine three files (KS-13 two, RA-03 one). Redacted inspection suggests URL-slug false positives but no automatic clearance. Metadata retained, exact bytes not in Git. Founder must authorize targeted review or accept exceptions before M2.
 - M1 review gate: closed to further milestones. Follow-up documentation commit CI must be checked before proceeding.
+
+## M1 remediation (authorized 2026-12-13)
+
+- Previous final M1 ledger CI 49149809249 verified successful before remediation.
+- CA-D008: restore only the three exact source blobs; public NIST references independently confirmed (DOIs 10.6028/NIST.AI.100-1 and 10.6028/NIST.AI.600-1). Exact paths, upstream pins, SHA-256 and match lines are in registry/m1-remediation.json. All original files retained, all prior exceptions retained as historical evidence.
+- CA-D009: branch-only narrowly scoped validator exception for the exact path, file digest, line and specific match within the verified URL; no change to the seven patterns and no blanket suppression. Tests prove original bytes pass, changed and relocated files fail, all seven original patterns still detect, and 539 archived file hashes match. This shared validator/test change is confined to the isolated branch, not approved for main or production.
+- M1 closure: 76 acquired, 539 original source files, zero current acquisition exceptions. CI and remote verification required before approval. M2 remains locked.

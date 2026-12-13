@@ -3,8 +3,8 @@
   "date": "2026-12-13",
   "executor": "GitHub-hosted runner, deterministic source retrieval; no upstream execution",
   "counts": {
-    "acquired": 74,
-    "partial": 2,
+    "acquired": 76,
+    "partial": 0,
     "blocked": 0
   },
   "entries": [
@@ -1148,23 +1148,26 @@
       "license_observed": "MIT",
       "license_path": "LICENSE",
       "license_verified_at_pin": true,
-      "status": "partial",
-      "exceptions": [
-        "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md: Potential credential/private key; withheld for review.",
-        "scenario-planning/references/sources.md: Potential credential/private key; withheld for review."
-      ],
+      "status": "acquired",
+      "exceptions": [],
       "directory_files": 4,
       "files": [
         "LICENSE",
         "README.md",
         "scenario-planning/SKILL.md",
-        "scenario-planning/examples/shell-group-planning-1973-oil-crisis.md"
+        "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+        "scenario-planning/examples/shell-group-planning-1973-oil-crisis.md",
+        "scenario-planning/references/sources.md"
       ],
       "executable_or_script_paths": [],
       "dependency_manifest_paths": [],
       "nested_legal_paths": [],
       "review_status": "Static custody inventory only; dependency, credential, network and host semantics require review before any execution; M2 mechanism engineering not authorized.",
-      "directory_complete_at_pin": false
+      "directory_complete_at_pin": true,
+      "historical_exceptions": [
+        "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md: Potential credential/private key; withheld for review.",
+        "scenario-planning/references/sources.md: Potential credential/private key; withheld for review."
+      ]
     },
     {
       "id": "KS-14",
@@ -1436,10 +1439,8 @@
       "license_observed": "MIT",
       "license_path": "LICENSE",
       "license_verified_at_pin": true,
-      "status": "partial",
-      "exceptions": [
-        "skills/hypothesis-generation/assets/source_ledger.csv: Potential credential/private key; withheld for review."
-      ],
+      "status": "acquired",
+      "exceptions": [],
       "directory_files": 27,
       "files": [
         "LICENSE",
@@ -1455,6 +1456,7 @@
         "skills/hypothesis-generation/assets/prediction_rival_matrix_template.csv",
         "skills/hypothesis-generation/assets/preregistration_scaffold_template.md",
         "skills/hypothesis-generation/assets/search_boundary_template.json",
+        "skills/hypothesis-generation/assets/source_ledger.csv",
         "skills/hypothesis-generation/references/causal_inference_and_claims.md",
         "skills/hypothesis-generation/references/concepts_and_workflow.md",
         "skills/hypothesis-generation/references/ethics_safety_and_ai.md",
@@ -1518,7 +1520,10 @@
         "skills/pacsomatic/LICENSE"
       ],
       "review_status": "Static custody inventory only; dependency, credential, network and host semantics require review before any execution; M2 mechanism engineering not authorized.",
-      "directory_complete_at_pin": false
+      "directory_complete_at_pin": true,
+      "historical_exceptions": [
+        "skills/hypothesis-generation/assets/source_ledger.csv: Potential credential/private key; withheld for review."
+      ]
     },
     {
       "id": "RA-04",
@@ -4615,30 +4620,6 @@
       "commit": "01dcc466b2367c317752693419c1fad70824dbe4",
       "files": [
         {
-          "path": "LICENSE",
-          "upstream_blob": "bcb47f12f664cbc701ddfb624091ddb6f7da91b1",
-          "sha256": "33dbb89210934aa1afa95a1e527b769596693857c3b7b61bd647db7229e27354",
-          "size": 1064,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
-          "path": "README.md",
-          "upstream_blob": "258d3e1882e2f08f26fe92f7526501d244a7c892",
-          "sha256": "d37cb19e3ac4b6a4625ae5c24842a739dfb11cf741c9446c1c87a0766b753bcc",
-          "size": 78779,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
-          "path": "abductive-reasoning/SKILL.md",
-          "upstream_blob": "9b334c460547dadca9d73c817d9ed8bec78ee687",
-          "sha256": "2b08de50c60af68203f1adfb693b6ee3609d2d693d6d7af1821dc2a4bd81ab0f",
-          "size": 8027,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
           "path": "abductive-reasoning/examples/peirce-the-wine-cellar-and-the-watch-1879.md",
           "upstream_blob": "fb7d5cf8292e79e934d2d806a5e0a9b5a5364c5a",
           "sha256": "356c89e7287111fc386aaa9529bdff1612a689f9dd3024173e7030616086c3ba",
@@ -4663,10 +4644,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "bayesian-reasoning/SKILL.md",
-          "upstream_blob": "7ae705e9febc31acd6f754c6937d0ded2a01d3e2",
-          "sha256": "c7bd9cd8213d644ae4c26a4d21a95d841f37a64f446a184bfcb9ac104eda5eaa",
-          "size": 8329,
+          "path": "abductive-reasoning/SKILL.md",
+          "upstream_blob": "9b334c460547dadca9d73c817d9ed8bec78ee687",
+          "sha256": "2b08de50c60af68203f1adfb693b6ee3609d2d693d6d7af1821dc2a4bd81ab0f",
+          "size": 8027,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4703,10 +4684,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "falsifiability/SKILL.md",
-          "upstream_blob": "87fda8c3278b6bff103de1f9f6dca402954889ef",
-          "sha256": "d505eac6775adc71b3686594adb67f6ec48d3a6aa74396484e513efc41c6e878",
-          "size": 7391,
+          "path": "bayesian-reasoning/SKILL.md",
+          "upstream_blob": "7ae705e9febc31acd6f754c6937d0ded2a01d3e2",
+          "sha256": "c7bd9cd8213d644ae4c26a4d21a95d841f37a64f446a184bfcb9ac104eda5eaa",
+          "size": 8329,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4735,10 +4716,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "feedback-loops/SKILL.md",
-          "upstream_blob": "701a2ba7ca4bb4d57f3f2d78796e1c239dd63cc1",
-          "sha256": "3d58bef6cff37f0b54b6a5618392188a525cfe30e0a364a4d05a081acfe1d9dc",
-          "size": 9423,
+          "path": "falsifiability/SKILL.md",
+          "upstream_blob": "87fda8c3278b6bff103de1f9f6dca402954889ef",
+          "sha256": "d505eac6775adc71b3686594adb67f6ec48d3a6aa74396484e513efc41c6e878",
+          "size": 7391,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4767,10 +4748,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "first-principles/SKILL.md",
-          "upstream_blob": "e76826a52cff28ab5b1ae9085152961e97513075",
-          "sha256": "4bc9916b82c7e343fcd0bc5f99208787ea95d8d62f2955020cc6e5512b61b191",
-          "size": 11105,
+          "path": "feedback-loops/SKILL.md",
+          "upstream_blob": "701a2ba7ca4bb4d57f3f2d78796e1c239dd63cc1",
+          "sha256": "3d58bef6cff37f0b54b6a5618392188a525cfe30e0a364a4d05a081acfe1d9dc",
+          "size": 9423,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4807,10 +4788,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "inversion/SKILL.md",
-          "upstream_blob": "080ae552c829a66770bf66b3e0b6a129ab533b70",
-          "sha256": "2fb474080b3b61e06be6750c298803c077b6cea81b1070192adeaf38fa73cd1f",
-          "size": 9426,
+          "path": "first-principles/SKILL.md",
+          "upstream_blob": "e76826a52cff28ab5b1ae9085152961e97513075",
+          "sha256": "4bc9916b82c7e343fcd0bc5f99208787ea95d8d62f2955020cc6e5512b61b191",
+          "size": 11105,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4847,10 +4828,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "lateral-thinking/SKILL.md",
-          "upstream_blob": "b9956d21ef1dfe7a485c6927cdb7733c89372a9b",
-          "sha256": "3286e3374e2c59447dcd7676a3d18921114a0532306d45545d74df745148c2c8",
-          "size": 10135,
+          "path": "inversion/SKILL.md",
+          "upstream_blob": "080ae552c829a66770bf66b3e0b6a129ab533b70",
+          "sha256": "2fb474080b3b61e06be6750c298803c077b6cea81b1070192adeaf38fa73cd1f",
+          "size": 9426,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4871,10 +4852,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "latticework/SKILL.md",
-          "upstream_blob": "cffe7bd9d2dcc81aea449b1cf861a669551c17b9",
-          "sha256": "8f19c98cd4ceaab3f88ab5506209dafb4036b7905f6e0065998d5a21b66b6b1c",
-          "size": 6672,
+          "path": "lateral-thinking/SKILL.md",
+          "upstream_blob": "b9956d21ef1dfe7a485c6927cdb7733c89372a9b",
+          "sha256": "3286e3374e2c59447dcd7676a3d18921114a0532306d45545d74df745148c2c8",
+          "size": 10135,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4903,10 +4884,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "logical-fallacies/SKILL.md",
-          "upstream_blob": "6615d83472f32ae937197fdd580784c44f91bc98",
-          "sha256": "e72b50de2e0118f5aded8bdb273aee35b46caf67a5402ddb68f6738670fe71b5",
-          "size": 9281,
+          "path": "latticework/SKILL.md",
+          "upstream_blob": "cffe7bd9d2dcc81aea449b1cf861a669551c17b9",
+          "sha256": "8f19c98cd4ceaab3f88ab5506209dafb4036b7905f6e0065998d5a21b66b6b1c",
+          "size": 6672,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstream_blob": "bcb47f12f664cbc701ddfb624091ddb6f7da91b1",
+          "sha256": "33dbb89210934aa1afa95a1e527b769596693857c3b7b61bd647db7229e27354",
+          "size": 1064,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4935,10 +4924,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "mece/SKILL.md",
-          "upstream_blob": "f5c71044e77e74c22071ef35c543c45fee43079d",
-          "sha256": "119e23af5982c9095c555fee1312cb6730c0ea37787a8c5d6ea2cd3e0da394f5",
-          "size": 9649,
+          "path": "logical-fallacies/SKILL.md",
+          "upstream_blob": "6615d83472f32ae937197fdd580784c44f91bc98",
+          "sha256": "e72b50de2e0118f5aded8bdb273aee35b46caf67a5402ddb68f6738670fe71b5",
+          "size": 9281,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4967,10 +4956,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "metacognition/SKILL.md",
-          "upstream_blob": "412419bf00824b34488b8bdd82ff9e6a80d3a860",
-          "sha256": "64299f9fce2d1e385938d379b1a6f15fa2fba0e8602a93ed0a865c5c4e3263f4",
-          "size": 9628,
+          "path": "mece/SKILL.md",
+          "upstream_blob": "f5c71044e77e74c22071ef35c543c45fee43079d",
+          "sha256": "119e23af5982c9095c555fee1312cb6730c0ea37787a8c5d6ea2cd3e0da394f5",
+          "size": 9649,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -4999,10 +4988,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "occams-razor/SKILL.md",
-          "upstream_blob": "b6ec85bad4ddfc82cf531173917d92d88505927e",
-          "sha256": "cc5b441a03f55f401eaa95583ea7aa10313afaa0ad947608faaf9b95ab7ee5b5",
-          "size": 9599,
+          "path": "metacognition/SKILL.md",
+          "upstream_blob": "412419bf00824b34488b8bdd82ff9e6a80d3a860",
+          "sha256": "64299f9fce2d1e385938d379b1a6f15fa2fba0e8602a93ed0a865c5c4e3263f4",
+          "size": 9628,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -5039,10 +5028,26 @@
           "stored_mode": "100644"
         },
         {
-          "path": "scenario-planning/SKILL.md",
-          "upstream_blob": "d25598ccb6888ef6daf8fede523c47184f33c67f",
-          "sha256": "1987fb04a07bd0bf1abf86f1f2f3f45b0ce1381373fef82247fc519f538bbd8b",
-          "size": 10486,
+          "path": "occams-razor/SKILL.md",
+          "upstream_blob": "b6ec85bad4ddfc82cf531173917d92d88505927e",
+          "sha256": "cc5b441a03f55f401eaa95583ea7aa10313afaa0ad947608faaf9b95ab7ee5b5",
+          "size": 9599,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstream_blob": "258d3e1882e2f08f26fe92f7526501d244a7c892",
+          "sha256": "d37cb19e3ac4b6a4625ae5c24842a739dfb11cf741c9446c1c87a0766b753bcc",
+          "size": 78779,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+          "upstream_blob": "941f3bc86db7813686b1b692d0dea18b591b6241",
+          "sha256": "06adbcd686fb95a8a2aa0f748be9be376d192f185107f8290ac0049477412a38",
+          "size": 9539,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -5055,10 +5060,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "second-order-thinking/SKILL.md",
-          "upstream_blob": "d3665f700943b3fa3edb07c85758662ea16c446d",
-          "sha256": "e606a1ef3fa11906bca3c3856711215735f0319530f41d3cbe7a08cc8254de30",
-          "size": 11806,
+          "path": "scenario-planning/references/sources.md",
+          "upstream_blob": "3a0bbe12a97b3e84b0e3f5b3460baeb7e0418f5f",
+          "sha256": "4e8f97d4667fb49392610cc3f8bae5dc8b69ce4f4152fc96f9cb5c086411176f",
+          "size": 3582,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "scenario-planning/SKILL.md",
+          "upstream_blob": "d25598ccb6888ef6daf8fede523c47184f33c67f",
+          "sha256": "1987fb04a07bd0bf1abf86f1f2f3f45b0ce1381373fef82247fc519f538bbd8b",
+          "size": 10486,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -5095,10 +5108,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "six-thinking-hats/SKILL.md",
-          "upstream_blob": "8ee5341d84c98d3ae244a5305913e67f6d9a0d76",
-          "sha256": "4b5ece6f4682a2897a31c3b6dee033179b4dc5cc0f8ec3c64b914452ea192f55",
-          "size": 9558,
+          "path": "second-order-thinking/SKILL.md",
+          "upstream_blob": "d3665f700943b3fa3edb07c85758662ea16c446d",
+          "sha256": "e606a1ef3fa11906bca3c3856711215735f0319530f41d3cbe7a08cc8254de30",
+          "size": 11806,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -5125,9 +5138,23 @@
           "size": 2286,
           "upstream_mode": "100644",
           "stored_mode": "100644"
+        },
+        {
+          "path": "six-thinking-hats/SKILL.md",
+          "upstream_blob": "8ee5341d84c98d3ae244a5305913e67f6d9a0d76",
+          "sha256": "4b5ece6f4682a2897a31c3b6dee033179b4dc5cc0f8ec3c64b914452ea192f55",
+          "size": 9558,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
         }
       ],
-      "exceptions": [
+      "exceptions": [],
+      "license_path": "LICENSE",
+      "license_observed": "MIT",
+      "license_expected": "MIT",
+      "license_sha256": "33dbb89210934aa1afa95a1e527b769596693857c3b7b61bd647db7229e27354",
+      "status": "verified-custody",
+      "historical_exceptions": [
         {
           "path": "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
           "reason": "Potential credential/private key; withheld for review.",
@@ -5144,12 +5171,7 @@
           "upstream_mode": "100644",
           "sha256": "4e8f97d4667fb49392610cc3f8bae5dc8b69ce4f4152fc96f9cb5c086411176f"
         }
-      ],
-      "license_path": "LICENSE",
-      "license_observed": "MIT",
-      "license_expected": "MIT",
-      "license_sha256": "33dbb89210934aa1afa95a1e527b769596693857c3b7b61bd647db7229e27354",
-      "status": "exceptions"
+      ]
     },
     {
       "code": "TT",
@@ -5967,22 +5989,6 @@
           "stored_mode": "100644"
         },
         {
-          "path": "README.md",
-          "upstream_blob": "f2277a58665a59472992e6f840f371deb9a7140d",
-          "sha256": "b31d54de58792784eca2b7228a270646210363131dc6f5f2ed9e14e579e654d7",
-          "size": 93364,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
-          "path": "THIRD_PARTY_NOTICES.md",
-          "upstream_blob": "64190812a9344d5139e485fa1fc0d6a1fea482cc",
-          "sha256": "ca9be3083e0a802524a9e40c59eb7c4604eb2cb849399eec4c9763a6df130f05",
-          "size": 7918,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
           "path": "pyproject.toml",
           "upstream_blob": "d15b6e855a9ba89c81745db951bccdb2f6ad859a",
           "sha256": "3098ef179daf42dbf581432acafd2e056c8c1dcb715737aeaaa38df3c22a8026",
@@ -5991,10 +5997,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/arbor/SKILL.md",
-          "upstream_blob": "b7a5d274feff8ae1f63495572966f3169a99ef9e",
-          "sha256": "c57b973ee19d965219d111630f1a21d99c933b2911fbc4f0288e11c10fa6bad5",
-          "size": 15959,
+          "path": "README.md",
+          "upstream_blob": "f2277a58665a59472992e6f840f371deb9a7140d",
+          "sha256": "b31d54de58792784eca2b7228a270646210363131dc6f5f2ed9e14e579e654d7",
+          "size": 93364,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6039,10 +6045,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/autoresearch/SKILL.md",
-          "upstream_blob": "d0ba742bdc057600eabffe171f8cea9889a7d248",
-          "sha256": "15044580ef1aacb92ad81f50bcf939ad50adffe700164d108f970cd801f749bc",
-          "size": 25104,
+          "path": "skills/arbor/SKILL.md",
+          "upstream_blob": "b7a5d274feff8ae1f63495572966f3169a99ef9e",
+          "sha256": "c57b973ee19d965219d111630f1a21d99c933b2911fbc4f0288e11c10fa6bad5",
+          "size": 15959,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6067,6 +6073,14 @@
           "upstream_blob": "d9230745f406bb69570a79a8c639c6e95a521461",
           "sha256": "a64f3877b4c0515ddcd5401a9eb4683824f4f9c0e9c010cee360a5409bd4e734",
           "size": 8546,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "skills/autoresearch/SKILL.md",
+          "upstream_blob": "d0ba742bdc057600eabffe171f8cea9889a7d248",
+          "sha256": "15044580ef1aacb92ad81f50bcf939ad50adffe700164d108f970cd801f749bc",
+          "size": 25104,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6111,14 +6125,6 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/citation-verification/SKILL.md",
-          "upstream_blob": "337c8325cdeed7b5449591a656e425abf9330e80",
-          "sha256": "e029dcb02f733fc56418943bf74318049fd879acb2e9d1ed1383d34a11b7724f",
-          "size": 6205,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
           "path": "skills/citation-verification/scripts/verify_citations.py",
           "upstream_blob": "3adc0d218c9ec4d830677ba456b84714ed246477",
           "sha256": "48db190af054823a79dfda06fc6ec22ab3b8c4261ac9c0e67591c15f5dfb2252",
@@ -6127,10 +6133,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/consciousness-council/SKILL.md",
-          "upstream_blob": "a51e6f25fb965dbe719dffaaa012185a0d2c8edf",
-          "sha256": "eca4d13cd866bb9625e05f85d12ddd6fe91b278d76b0e8cbaa12916feb36fd0c",
-          "size": 10814,
+          "path": "skills/citation-verification/SKILL.md",
+          "upstream_blob": "337c8325cdeed7b5449591a656e425abf9330e80",
+          "sha256": "e029dcb02f733fc56418943bf74318049fd879acb2e9d1ed1383d34a11b7724f",
+          "size": 6205,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6143,18 +6149,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/creative-thinking-for-research/SKILL.md",
-          "upstream_blob": "8171186f3d564f30759d3fb86317e7b77ac8585f",
-          "sha256": "bd9d7fb3b1ff786e6f392d029f05742a89e6236820e851b019bb1090df8d16cb",
-          "size": 22414,
+          "path": "skills/consciousness-council/SKILL.md",
+          "upstream_blob": "a51e6f25fb965dbe719dffaaa012185a0d2c8edf",
+          "sha256": "eca4d13cd866bb9625e05f85d12ddd6fe91b278d76b0e8cbaa12916feb36fd0c",
+          "size": 10814,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
         {
-          "path": "skills/experimental-design/SKILL.md",
-          "upstream_blob": "c81c86bb55ea2e07e8895fa45585f6dabd3d63a8",
-          "sha256": "f2a6f3bef5ddac313ca4b739119cd8e03a464b133b637e5fbb4561230200028d",
-          "size": 14979,
+          "path": "skills/creative-thinking-for-research/SKILL.md",
+          "upstream_blob": "8171186f3d564f30759d3fb86317e7b77ac8585f",
+          "sha256": "bd9d7fb3b1ff786e6f392d029f05742a89e6236820e851b019bb1090df8d16cb",
+          "size": 22414,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6207,10 +6213,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/hypothesis-generation/SKILL.md",
-          "upstream_blob": "a13802c756638e4ff19d5d676e29af6be19ec3e9",
-          "sha256": "5d6bd8f131b4c8ba8b524eb455bf62f6c13bf057498a662e9c1718920b19192b",
-          "size": 15239,
+          "path": "skills/experimental-design/SKILL.md",
+          "upstream_blob": "c81c86bb55ea2e07e8895fa45585f6dabd3d63a8",
+          "sha256": "f2a6f3bef5ddac313ca4b739119cd8e03a464b133b637e5fbb4561230200028d",
+          "size": 14979,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6267,6 +6273,14 @@
           "upstream_blob": "0e6194a27e07b111461c8c0b30248803be860b56",
           "sha256": "b885d4e252c0df7010d8fca3dab7e3fef49e9f386b7a1b15240531ce374bf6ec",
           "size": 1114,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "skills/hypothesis-generation/assets/source_ledger.csv",
+          "upstream_blob": "a891f6a01119d714be23f7fe16944a59c8fa8445",
+          "sha256": "185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c",
+          "size": 12750,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6415,10 +6429,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/literature-review/SKILL.md",
-          "upstream_blob": "474312f959b41de31b5e3a345305cfb01ef4b21c",
-          "sha256": "f17ebe7620cfdf89bb7dd7458156fec732960fc8f52fa7ae9ae3f817c78d81e7",
-          "size": 15424,
+          "path": "skills/hypothesis-generation/SKILL.md",
+          "upstream_blob": "a13802c756638e4ff19d5d676e29af6be19ec3e9",
+          "sha256": "5d6bd8f131b4c8ba8b524eb455bf62f6c13bf057498a662e9c1718920b19192b",
+          "size": 15239,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6479,18 +6493,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/literature-review/scripts/generate_schematic.py",
-          "upstream_blob": "bcd104ec86b32e8494f797925d80d5684d4ee343",
-          "sha256": "1bdfe369c5a3289c17f8c3c09a34d49ebfa0fcdfeabc21c1c607be68bda9fe93",
-          "size": 7836,
-          "upstream_mode": "100644",
-          "stored_mode": "100644"
-        },
-        {
           "path": "skills/literature-review/scripts/generate_schematic_ai.py",
           "upstream_blob": "3536cedca6ef5ef89a5447244e921e6761fba359",
           "sha256": "4a2addce06da8f3da09b9c478080c0a0111376a1c00a8475562621832e6983cc",
           "size": 38809,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "skills/literature-review/scripts/generate_schematic.py",
+          "upstream_blob": "bcd104ec86b32e8494f797925d80d5684d4ee343",
+          "sha256": "1bdfe369c5a3289c17f8c3c09a34d49ebfa0fcdfeabc21c1c607be68bda9fe93",
+          "size": 7836,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6511,18 +6525,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/pacsomatic/LICENSE",
-          "upstream_blob": "ce77b3c19783faef213aac04759b539019f934f7",
-          "sha256": "bd75c6ca96dbf29c56c1735066bbb7e2898a19701a8e5cd674bd46b27451b64c",
-          "size": 1068,
+          "path": "skills/literature-review/SKILL.md",
+          "upstream_blob": "474312f959b41de31b5e3a345305cfb01ef4b21c",
+          "sha256": "f17ebe7620cfdf89bb7dd7458156fec732960fc8f52fa7ae9ae3f817c78d81e7",
+          "size": 15424,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
         {
-          "path": "skills/peer-review/SKILL.md",
-          "upstream_blob": "cb86d043cc8ea1a247161dadb296e023f6dedefd",
-          "sha256": "7b1af3d1d35ad0f92083df853a07a88c0982b258bc628b26fdf63838972db676",
-          "size": 14082,
+          "path": "skills/pacsomatic/LICENSE",
+          "upstream_blob": "ce77b3c19783faef213aac04759b539019f934f7",
+          "sha256": "bd75c6ca96dbf29c56c1735066bbb7e2898a19701a8e5cd674bd46b27451b64c",
+          "size": 1068,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6711,18 +6725,18 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/research-lookup/README.md",
-          "upstream_blob": "e4039920fd10ad4d57226cac6c86b506dda01643",
-          "sha256": "502279670369898188cca5a1562fb42475104a0bed61cd821b78bc378357f237",
-          "size": 3573,
+          "path": "skills/peer-review/SKILL.md",
+          "upstream_blob": "cb86d043cc8ea1a247161dadb296e023f6dedefd",
+          "sha256": "7b1af3d1d35ad0f92083df853a07a88c0982b258bc628b26fdf63838972db676",
+          "size": 14082,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
         {
-          "path": "skills/research-lookup/SKILL.md",
-          "upstream_blob": "79081cabd2cc8a027c8b9f8a28ebe3bcc437ebb5",
-          "sha256": "b30bec83fcb61b8bae8e4e277118991d98f313b7a7912fb6f3613403560ea1ed",
-          "size": 13641,
+          "path": "skills/research-lookup/README.md",
+          "upstream_blob": "e4039920fd10ad4d57226cac6c86b506dda01643",
+          "sha256": "502279670369898188cca5a1562fb42475104a0bed61cd821b78bc378357f237",
+          "size": 3573,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6743,10 +6757,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/scholar-evaluation/SKILL.md",
-          "upstream_blob": "1dc625b4e98f73f3e1b7c40cfdea470cdbcdd798",
-          "sha256": "12f236700030048f99025fced2a3b2dca7f53f3a31dacc2a3b8aee4cdd19a0bf",
-          "size": 12554,
+          "path": "skills/research-lookup/SKILL.md",
+          "upstream_blob": "79081cabd2cc8a027c8b9f8a28ebe3bcc437ebb5",
+          "sha256": "b30bec83fcb61b8bae8e4e277118991d98f313b7a7912fb6f3613403560ea1ed",
+          "size": 13641,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6895,10 +6909,10 @@
           "stored_mode": "100644"
         },
         {
-          "path": "skills/scientific-critical-thinking/SKILL.md",
-          "upstream_blob": "0ee2b3e5310fb68a46de7d2bd5a320ba2f6c800f",
-          "sha256": "4cffb3c61b53a62074bf5046431a9716ccf551a3b42dcbb52b8fdf4da88a8086",
-          "size": 11516,
+          "path": "skills/scholar-evaluation/SKILL.md",
+          "upstream_blob": "1dc625b4e98f73f3e1b7c40cfdea470cdbcdd798",
+          "sha256": "12f236700030048f99025fced2a3b2dca7f53f3a31dacc2a3b8aee4cdd19a0bf",
+          "size": 12554,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -6955,6 +6969,22 @@
           "upstream_blob": "727366d4c56f41898613136029cec31527fc2bb1",
           "sha256": "c525ed590c36eef9dfca95c9c8bc2ab3e228e9247aa476a2c2ddcf07ffc62172",
           "size": 15726,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "skills/scientific-critical-thinking/SKILL.md",
+          "upstream_blob": "0ee2b3e5310fb68a46de7d2bd5a320ba2f6c800f",
+          "sha256": "4cffb3c61b53a62074bf5046431a9716ccf551a3b42dcbb52b8fdf4da88a8086",
+          "size": 11516,
+          "upstream_mode": "100644",
+          "stored_mode": "100644"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "upstream_blob": "64190812a9344d5139e485fa1fc0d6a1fea482cc",
+          "sha256": "ca9be3083e0a802524a9e40c59eb7c4604eb2cb849399eec4c9763a6df130f05",
+          "size": 7918,
           "upstream_mode": "100644",
           "stored_mode": "100644"
         },
@@ -7143,7 +7173,13 @@
           "stored_mode": "100644"
         }
       ],
-      "exceptions": [
+      "exceptions": [],
+      "license_path": "LICENSE",
+      "license_observed": "MIT",
+      "license_expected": "MIT",
+      "license_sha256": "0e5b3b9a6a640ba83663fb88313c30e991d5a28dfddef5bf1eebe59e7cbec12d",
+      "status": "verified-custody",
+      "historical_exceptions": [
         {
           "path": "skills/hypothesis-generation/assets/source_ledger.csv",
           "reason": "Potential credential/private key; withheld for review.",
@@ -7152,12 +7188,7 @@
           "upstream_mode": "100644",
           "sha256": "185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c"
         }
-      ],
-      "license_path": "LICENSE",
-      "license_observed": "MIT",
-      "license_expected": "MIT",
-      "license_sha256": "0e5b3b9a6a640ba83663fb88313c30e991d5a28dfddef5bf1eebe59e7cbec12d",
-      "status": "exceptions"
+      ]
     },
     {
       "code": "AWS",
@@ -7873,5 +7904,51 @@
     "Scripts and dependency files inventoried; execution, network, host requirements and mechanism analysis remain unqualified.",
     "Upstream executable modes retained as metadata; all archived files stored inert as regular non-executable bytes.",
     "No upstream code, model trials, installation, integration, paid services or M2 work."
-  ]
+  ],
+  "remediation": {
+    "authorized": "2026-12-13",
+    "prior_ledger_ci": 49149809249,
+    "method": "Exact file/path/digest and specific NIST URL match exception on isolated branch; all other matches remain blocked. No upstream code executed.",
+    "reviewed": [
+      {
+        "path": "projects/constraint-architect/upstream/KS/scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+        "source_path": "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "upstream_blob": "941f3bc86db7813686b1b692d0dea18b591b6241",
+        "sha256": "06adbcd686fb95a8a2aa0f748be9be376d192f185107f8290ac0049477412a38",
+        "size": 9539,
+        "line": 36,
+        "reference": "NIST AI Risk Management Framework",
+        "matched_pattern_index": 0,
+        "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+      },
+      {
+        "path": "projects/constraint-architect/upstream/KS/scenario-planning/references/sources.md",
+        "source_path": "scenario-planning/references/sources.md",
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "upstream_blob": "3a0bbe12a97b3e84b0e3f5b3460baeb7e0418f5f",
+        "sha256": "4e8f97d4667fb49392610cc3f8bae5dc8b69ce4f4152fc96f9cb5c086411176f",
+        "size": 3582,
+        "line": 13,
+        "reference": "NIST AI Risk Management Framework",
+        "matched_pattern_index": 0,
+        "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+      },
+      {
+        "path": "projects/constraint-architect/upstream/RA/skills/hypothesis-generation/assets/source_ledger.csv",
+        "source_path": "skills/hypothesis-generation/assets/source_ledger.csv",
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "upstream_blob": "a891f6a01119d714be23f7fe16944a59c8fa8445",
+        "sha256": "185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c",
+        "size": 12750,
+        "line": 22,
+        "reference": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+        "matched_pattern_index": 0,
+        "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+      }
+    ]
+  }
 }

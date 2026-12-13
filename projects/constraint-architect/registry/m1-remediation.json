@@ -1,0 +1,48 @@
+{
+  "reviewed": [
+    {
+      "path": "projects/constraint-architect/upstream/KS/scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+      "source_path": "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+      "repository": "deciqAI/knowledge-skills",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "upstream_blob": "941f3bc86db7813686b1b692d0dea18b591b6241",
+      "sha256": "06adbcd686fb95a8a2aa0f748be9be376d192f185107f8290ac0049477412a38",
+      "size": 9539,
+      "line": 36,
+      "reference": "NIST AI Risk Management Framework",
+      "matched_pattern_index": 0,
+      "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+    },
+    {
+      "path": "projects/constraint-architect/upstream/KS/scenario-planning/references/sources.md",
+      "source_path": "scenario-planning/references/sources.md",
+      "repository": "deciqAI/knowledge-skills",
+      "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+      "upstream_blob": "3a0bbe12a97b3e84b0e3f5b3460baeb7e0418f5f",
+      "sha256": "4e8f97d4667fb49392610cc3f8bae5dc8b69ce4f4152fc96f9cb5c086411176f",
+      "size": 3582,
+      "line": 13,
+      "reference": "NIST AI Risk Management Framework",
+      "matched_pattern_index": 0,
+      "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+    },
+    {
+      "path": "projects/constraint-architect/upstream/RA/skills/hypothesis-generation/assets/source_ledger.csv",
+      "source_path": "skills/hypothesis-generation/assets/source_ledger.csv",
+      "repository": "KalarisLabs/research-agent-skills",
+      "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+      "upstream_blob": "a891f6a01119d714be23f7fe16944a59c8fa8445",
+      "sha256": "185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c",
+      "size": 12750,
+      "line": 22,
+      "reference": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+      "matched_pattern_index": 0,
+      "review": "Single match begins inside risk in exact public NIST HTTPS URL path; no query, fragment, userinfo or other scanner matches. Original bytes copied by Git blob identity."
+    }
+  ],
+  "public_verification": [
+    "https://doi.org/10.6028/NIST.AI.100-1",
+    "https://doi.org/10.6028/NIST.AI.600-1"
+  ],
+  "scope": "Only the three pinned files and single confirmed generic scanner match per file; no broad exclusions. No runtime execution."
+}

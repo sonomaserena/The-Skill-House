@@ -35,3 +35,7 @@ M1 is awaiting founder review; M2 remains locked.
 ## Remote verification
 
 Acquisition commit: `e7e89dbaf47a685732913aebe4796670ae7f0bca`. [Retry run 49149669046](https://github.com/sonomaserena/The-Skill-House/actions/runs/49149669046) succeeded, including existing House validation and unit tests. Remote tree independently reconciled against manifest: 536/536 exact upstream Git blobs; 11,312,999 bytes. Original and frozen baseline trees remain identical. M1 is awaiting review of the three withheld files; no M2 authorization.
+
+## M1 authorized remediation
+
+Previous ledger CI 49149809249 passed. Founder authorized remediation only. All three detected strings were part of verified public NIST reference URLs (AI RMF 1.0 and NIST AI 600-1); the scanner matched inside the word risk. The URL spelling, citation context, exact upstream commit and blob were checked, and the original bytes were recovered without edits. The project-branch validator now permits only the single exact reviewed match in each exact path with the exact original SHA-256 and line. All other patterns and all other matches are still scanned. Tests cover altered content, moved files, seven credential patterns and all 539 archived file hashes. No global pattern was relaxed. See registry/m1-remediation.json for evidence. Prior exceptions are retained in acquisition history. Current counts: 76 acquired, 0 partial, 0 blocked; 539 files. Validation pending. No M2 authorization.

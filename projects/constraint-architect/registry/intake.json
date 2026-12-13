@@ -1,5 +1,5 @@
 {
-  "status": "queued, not acquired",
+  "status": "All 76 acquired; remediation validation pending founder review.",
   "source": "Acquisition Register revision 2; source URLs transcribed from DOCX hyperlinks; IDs reconciled against extracted register. License values inherited, not newly verified.",
   "entries": [
     {
@@ -477,7 +477,7 @@
       "source_path": "scenario-planning/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "partial",
+      "status": "acquired",
       "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
       "license_verified_at_pin": true,
       "disposition": null,
@@ -568,7 +568,7 @@
       "source_path": "skills/hypothesis-generation/SKILL.md",
       "kind": "skill",
       "license_reported": "MIT",
-      "status": "partial",
+      "status": "acquired",
       "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
       "license_verified_at_pin": true,
       "disposition": null,
