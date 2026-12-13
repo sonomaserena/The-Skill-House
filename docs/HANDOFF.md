@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-13 — MCG upgrade skill intake
+
+- Added seven collected skill instruction files and two discovery-only registry records from the founder's ten-file ZIP. See the inventory and changelog for sources, pins, duplicate handling and license limitations.
+- Source blob and SHA-256 checks were completed before staging. The validation workflow must pass before merge; no behavioral evaluations or installations were performed.
+- Next: obtain missing supporting assets and clear the two unresolved licenses before installation qualification; existing phase work below remains unchanged.
+
 ## 2026-12-13 — Skill packaging rule
 
 - Founder authorized a shared naming and packaging standard for The Skill House and Master Skill Factory. `AGENTS.md` now requires a case-sensitive `SKILL.md` per standalone skill, matching directory/frontmatter name, descriptive supporting filenames, and preservation of upstream originals. Policy commit on `main`: `bc349e082361aa4cb57d5638d2e854829b1e0035`.

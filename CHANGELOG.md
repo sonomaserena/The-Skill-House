@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: MCG upgrade skill intake
+
+- Registered nine distinct skills from ten uploaded Markdown files. The two Agent Context Audit copies are byte-identical. Seven licensed instruction files were collected under unique skill folders, with the main file named `SKILL.md` and available upstream license notices preserved.
+- The two Skill Creator editions use `skill-creator-anthropic` and `skill-creator-openai`; Conflict Patterns uses `conflict-patterns`. Only their frontmatter names were normalized. Original source hashes and locators are in the inventory.
+- Agent Context Audit and Compress Prompt remain discovered, with no files published pending verified redistribution permission. The upload did not contain required supporting assets, so the collected skills are not qualified for installation.
+
 ## 2026-12-13: Two repairs to the founder's skills, house copies only
 
 - **The Naming Room.** Why: line 12 loaded its partners as `anthropic-skills:the-stacks` and `anthropic-skills:linguistics-onomastics-expert`, names this Claude Code environment doesn't use, so the relay could fail silently and fall back on invented names. Changed: that one sentence now names the partners and tells Claude to load them under whatever names the host lists, with examples, and to say so if either can't be found. Kept: the relay order, the rule for settling conflicts, every red line and the rest of the founder's wording. From [the candidate](workshop/candidates/the-naming-room-partner-loading.md). Untested.

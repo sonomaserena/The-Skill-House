@@ -1751,6 +1751,73 @@
         "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
       },
       "notes": "Instruction file collected; supporting assets were not supplied. Not installation-qualified. Only frontmatter name normalized; original source retained at upstream blob and in founder upload. "
+    },
+    {
+      "id": "skill-creator-openai",
+      "name": "Skill Creator — OpenAI",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "third-party",
+      "summary": "OpenAI Codex skill creation and packaging.",
+      "path": "skills/skill-creator-openai",
+      "version": null,
+      "license": "Apache-2.0",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL.md; https://github.com/openai/skills/blob/main/skills/.system/skill-creator/SKILL.md (blob 72bc0b97e7a6476254a9d5c424c9971748402ec3)",
+        "retrieved": "2026-12-13",
+        "sha256": "a17383bfb1448637ac1f757ad891ddb9676fa30b0eff620200f0e1cbc0cc0d50",
+        "evidence": "verified",
+        "notes": "Matched uploaded SHA-256."
+      },
+      "deployments": [],
+      "files": {
+        "SKILL.md": "4d004804d5de61efb0e63ceff2a9fa7776c75923e4379af81456f082176cc340",
+        "LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "notes": "Only frontmatter name normalized; original source retained at upstream blob and in founder upload. Supporting assets not supplied. Not installation-qualified."
+    },
+    {
+      "id": "agent-context-audit",
+      "name": "Agent Context Audit",
+      "kind": "skill",
+      "status": "discovered",
+      "owner": "third-party",
+      "summary": "Audit agent context for overconstraint and redundant instructions.",
+      "path": null,
+      "version": null,
+      "license": "Unverified; no redistribution license located in upstream tree or README.",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 4.md and SKILL 5.md; https://github.com/AI-Builder-Club/skills/blob/main/skills/agent-context-audit/SKILL.md (Git blob 4969ee3ed8e90296ac6a5246e2c6bcb8cab8720a)",
+        "retrieved": "2026-12-13",
+        "sha256": "cee32f8ae5915cac52e718873037c4b1ae43697f94d8989eebde4e74423304f1",
+        "evidence": "verified",
+        "notes": "Uploaded blob matches upstream tree."
+      },
+      "deployments": [],
+      "notes": "Source file held by founder; not copied into public repository pending redistribution permission. The two uploaded copies are byte-identical."
+    },
+    {
+      "id": "compress-prompt",
+      "name": "Compress Prompt",
+      "kind": "skill",
+      "status": "discovered",
+      "owner": "third-party",
+      "summary": "Semantics-preserving prompt compression.",
+      "path": null,
+      "version": null,
+      "license": "Unverified; no redistribution license located in upstream tree or README.",
+      "source": {
+        "kind": "upload",
+        "locator": "Skills .zip / SKILL 10.md; https://github.com/agentpatterns-ai/skills/blob/main/compress-prompt/SKILL.md (Git blob f9e51ec13fc2e3687ec226e1e9cf8c5cc9140828)",
+        "retrieved": "2026-12-13",
+        "sha256": "af2a93ed7865d20f3ad4df62857db05810326720eec02486e1d69c7a8437a0c7",
+        "evidence": "verified",
+        "notes": "Uploaded blob matches upstream tree."
+      },
+      "deployments": [],
+      "notes": "Source file held by founder; not copied into public repository pending redistribution permission. "
     }
   ]
 }
