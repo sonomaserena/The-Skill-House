@@ -1,4 +1,4 @@
-# Project ledger — M4/M5 development
+# Project ledger — integrated upgrade constructed
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
@@ -34,14 +34,14 @@ M0–M2 approved within documented scope; M3 construction accepted for developme
 | M1 Acquisition | Approved; 76 acquired, 539 verified files, final CI 49150726537 passed. |
 | M2 Mechanism engineering | Approved within documented scope; final CI 49151806471 passed. 76 dispositions, 12 targets and static inspection complete; direct upstream code remains uncleared. |
 | M3 Foundation | Construction accepted for progression under CA-D015. Two trial batches tied after corrected scoring; benefit unproven, qualification deferred. |
-| M4 Intelligence | Authorized: 04, 05, 06, 07, 09, 11; selective routing and capability checks. |
-| M5 Optimization | Authorized: 10 and selective consultation; benefit assessment deferred to integrated qualification. |
-| M6 Qualification | Locked. Matched A/B/C, holdouts, adversarial and host tests; release/no-release verdict. |
+| M4 Intelligence | Development complete: six mechanisms and routing integrated; House CI passed; behavioral qualification deferred. |
+| M5 Optimization | Development complete: 10 and selective consultation integrated; House CI passed; measured benefit deferred. |
+| M6 Qualification | Next: proportionate integrated qualification review under CA-D015; no independent batch authorized. |
 | M7 Release | Locked. Separate approval, independent release repo, install verification and rollback. |
 
 ## Next authorization
 
-Develop M4 and M5 under CA-D015. No new independent-agent batches or release actions authorized. Stop after the integrated development candidate and proportionate structural validation; present M6 qualification and M7 release separately.
+All twelve planned capabilities constructed in the isolated candidate 1.1.0-alpha.3. Next: M6 integrated qualification review, with no new generic agent batches or release actions authorized. Verify final ledger CI before further work.
 
 ## M1 execution checkpoint
 
@@ -120,3 +120,11 @@ Freeze `efae51811a5ef89a4fa5556b26ea9ce11cd20c3c` passed [CI 49158075293](https:
 ## CA-D015 — founder development progression ruling
 
 Final M3 supplement ledger CI [49158465228](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158465228) passed. Founder explicitly accepted preserving all work and continuing upgrades without hard-blocking development on excessive or inconclusive preliminary tests. M3 construction accepted; no comparative benefit claimed. M4 and M5 authorized for isolated development. See [DEVELOPMENT_PROGRESSION.md](DEVELOPMENT_PROGRESSION.md) for scope, protected conditions and frozen pre-build checks. Original sources, frozen evaluations and earlier candidate untouched. No independent batches, M6 agent tests, installation, release or main merge authorized.
+
+## M4/M5 verified development closeout
+
+- CA-D015 decision commit `82a7ccdc42c0c5a3995f17fc4a3bb9c907356b28` preserves the prior evaluations and permits development progression without proven superiority on preliminary trials.
+- M4 commit `b765ad87282cc6df99a6b13c09a618de6870309f` and [CI 49159318379](https://github.com/sonomaserena/The-Skill-House/actions/runs/49159318379) passed: 04, 05, 06, 07, 09, 11 integrated as subordinate references and selectively routed.
+- M5 commit `2b1f4e924d366d5f01588a44ebf960018e5817a2` and [CI 49159386062](https://github.com/sonomaserena/The-Skill-House/actions/runs/49159386062) passed: 10 bounded artifact quality optimization and selective consultation integrated. Candidate 1.1.0-alpha.3 at candidates/integrated-0.2.0/package; tree `96f40b4afb37e6e29b18c3d1dd43ce900d09053e`. 32 files, 18 original unchanged, manifests version only, entrypoint additive, 11 native references. Offline 12 retained separately.
+- Consolidated remote verification: every original entrypoint line preserved in order, all 22 reference links resolve, all 11 native IDs wired; original MASTER, authority map and failure pack intact. Upstream, baseline, M3 candidate, evaluations, runtime ledger, registry and canonical plugin trees unchanged. Main still e5699dd69bd51cc72381d571c39d0db6d602cdd3. No new agent/model trials, paid calls, upstream code reuse, installation or merge. M4/M5 are instruction mechanisms, not live tool enforcement. No measured incremental benefit, equivalence or efficiency claim.
+- [Integrated development report](M4_M5_REPORT.md). M4/M5 development complete; M6 qualification remains next, M7 separate release approval. Final ledger CI to be checked; no additional agent batch or M6/M7 release action authorized.

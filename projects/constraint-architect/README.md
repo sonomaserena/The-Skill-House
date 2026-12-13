@@ -1,6 +1,6 @@
 # Constraint Architect engineering project
 
-Status: M3 construction accepted; comparative benefit unproven. M4/M5 development authorized under CA-D015, integrated qualification remains separate. Full upstream code reuse clearance is not granted. Branch: `project/constraint-architect`. Base: `e5699dd69bd51cc72381d571c39d0db6d602cdd3`.
+Status: all twelve planned capabilities constructed in integrated candidate 1.1.0-alpha.3; M4/M5 House CI and consolidated structural checks passed. Comparative benefit and production qualification unproven. M6 next; M7 release separate. Full upstream executable reuse clearance is not granted. Branch: `project/constraint-architect`. Base: `e5699dd69bd51cc72381d571c39d0db6d602cdd3`.
 
 This is an isolated, inert R&D workspace. The canonical collected package remains at `plugins/constraint-architect/` and the original is frozen independently under `baseline/package/`. No changes to the installed plugin, root registry, shared factory methods, or main are authorized. The narrow branch-only M1 credential false-positive correction and tests are recorded in the ledger. The explicit project directive supersedes D-014 automatic merging for this branch only. Do not open or merge a PR or release without separate approval.
 

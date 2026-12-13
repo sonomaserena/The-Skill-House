@@ -2,7 +2,7 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-Current founder ruling CA-D015: M3 construction accepted for progression, trial results remain tied and benefit unproven. M4/M5 remaining development upgrades authorized; preliminary comparative results no longer hard-block development. No new agent batches, M6 qualification calls, release, installation or merge authorized. See [development progression](../projects/constraint-architect/docs/DEVELOPMENT_PROGRESSION.md). Historical M3 records below are retained as history, not current blockers.
+Current state: M4/M5 development complete under CA-D015. All twelve capabilities constructed; integrated candidate 1.1.0-alpha.3 at projects/constraint-architect/candidates/integrated-0.2.0/package, tree 96f40b4afb37e6e29b18c3d1dd43ce900d09053e. M4 CI 49159318379 and M5 CI 49159386062 passed, consolidated custody and routing checks passed. Prior M3 trial results remain tied; benefit unproven. See [integrated report](../projects/constraint-architect/docs/M4_M5_REPORT.md) and [development progression](../projects/constraint-architect/docs/DEVELOPMENT_PROGRESSION.md). Verify final ledger CI. M6 integrated qualification next; no generic agent batches, release, installation or main merge authorized. Historical M3 records below retained as history, not current blockers.
 
 Branch `project/constraint-architect` only. [Batch 01 report](../projects/constraint-architect/evaluations/m3-foundation-01/batch-01.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md).
 
