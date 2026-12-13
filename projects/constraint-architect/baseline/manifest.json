@@ -1,0 +1,120 @@
+{
+  "version": "1.0.0",
+  "archive_sha256": "2078e1346eb0c25f268154770791d18d06b73d1b50eb88de681046150f11e492",
+  "archive_name": "Constraint Architect(2).zip",
+  "archive_retention": "Original ZIP supplied in conversation; original archive container not copied to Git. Exact member bytes preserved in package/.",
+  "archive_crc": "pass",
+  "unsafe_paths_or_symlinks": 0,
+  "member_count": 21,
+  "source_commit": "e5699dd69bd51cc72381d571c39d0db6d602cdd3",
+  "source_path": "plugins/constraint-architect",
+  "source_tree_sha": "2fba37c3225ff00899741ceb6c29384e112007fd",
+  "custody": "All 21 ZIP member Git blob hashes and SHA-256 values match source Git tree and inventory; freeze these files for all matched trials. No installed runtime changes.",
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "git_blob_sha": "67801ca9dd3ba0f57309c7995e911b3595a4626b",
+      "sha256": "3f1c1bfc20bdbfc6a5c2060aa44776beace7f1e897960860a7a1c04cbf1758f9"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "ad54d450bcadf1b2df6449ac723a98dcf5098651",
+      "sha256": "70b167d7fc2ff96c95873e14b6e32b560c77adc8c79304007f5aa0624c5f3522"
+    },
+    {
+      "path": "assets/constraint-architect-icon.png",
+      "git_blob_sha": "88f50f6db8925dbe115b6dbb427580dc3a309307",
+      "sha256": "8ebfc8460d2b4cb40aa635a44b3368e3900f6a846816afca08985d8049e6d629"
+    },
+    {
+      "path": "plugin.json",
+      "git_blob_sha": "4971e44868aa891c50f1df27753afc563c1c1ba0",
+      "sha256": "fe6e13c953b9d0dfb01059fec341f52349ffce2d383d71e3bbb54c371e8f74b0"
+    },
+    {
+      "path": "skills/constraint-architecture/SKILL.md",
+      "git_blob_sha": "84e8f7de58b47f2d37128e44cc06ee2e9facad39",
+      "sha256": "9910885300a152adab403d26dd392c5aa59496ddad995092a9929d08a7209b1d"
+    },
+    {
+      "path": "skills/constraint-architecture/agents/openai.yaml",
+      "git_blob_sha": "81c3a0193740b3ddb903e1b241bfb9d78dc827cd",
+      "sha256": "c08d9f509907e55c142fb8b91e152b19e7a564fb2b106883a510c5ee9d601930"
+    },
+    {
+      "path": "skills/constraint-architecture/references/00_Architect_Internal_Loop_Router_Living.md",
+      "git_blob_sha": "0dffca9a144b63ab6a688cd4f4e6e1ef50c5d6be",
+      "sha256": "5d56d81c98f2d77ca0dbd731afc8cbb1c14cca7dda744e2da2d4f631b192ec17"
+    },
+    {
+      "path": "skills/constraint-architecture/references/02_One_Lever_Rule_Map_Living.md",
+      "git_blob_sha": "7d5981e758c59b82c5a5dce24f7949f4505f2b7d",
+      "sha256": "fb59d89225199c6b65fbd1a2ab85671bb04555a08f51c077909f1cd26700724d"
+    },
+    {
+      "path": "skills/constraint-architecture/references/03_Composite_Mechanisms_Library_Living.md",
+      "git_blob_sha": "8a8c6666e1de9a90aa2ecde352af31fb8efb6a08",
+      "sha256": "7393bf09d712fdee55c7f76b02608be410fa79bebc646c53e86d0e82fb7a4fc9"
+    },
+    {
+      "path": "skills/constraint-architecture/references/05_Model_Failure_Test_Pack_Living.md",
+      "git_blob_sha": "2384a769b2d3b7330860914bb07c61c2d8ae8873",
+      "sha256": "653f28994d2bb1f41fdbff962b97a1273e108a4edb2fb578641e9baee7137465"
+    },
+    {
+      "path": "skills/constraint-architecture/references/MASTER.md",
+      "git_blob_sha": "be71f094290596f2e5c1663639be240075c33b01",
+      "sha256": "94d62443ec300d8a6314511bf6b8a235ccab56b8e3c783d340bf3cfa09a6b6ec"
+    },
+    {
+      "path": "skills/constraint-architecture/references/Plugin_Authority_and_Consultation_Map.md",
+      "git_blob_sha": "85a18eb1b43b7528ba366dc0a628cf2a86815f64",
+      "sha256": "604d04abb180a015fda2fbc00e72275ab96d819d257d81c9c8d3b7d187250630"
+    },
+    {
+      "path": "skills/constraint-architecture/references/The_Architecture_of_a_Perfect_Constraint.md",
+      "git_blob_sha": "df1ac0c8b414b68683c96d7fb2d0dd0d7dfb740b",
+      "sha256": "dee84c76773e0875eb8466ecd44e670f5a30dc5b8aa6c433f3f18f7913337bf8"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/00_Architect_Internal_Loop_Router_Living.md",
+      "git_blob_sha": "1e1a0094ffb67835f3050affdf45249e8a735c21",
+      "sha256": "dc3278cc632f4cda36778dbe714caf46ca742ddefbd0db1a68a7ee31c893e8c6"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/01_GPT_Router_and_Authority_Map_Living.md",
+      "git_blob_sha": "05b2a9d7601dbc0b15cb2f99b388cc33863b26c9",
+      "sha256": "1c38517504ea1300b9d2f0e23475616b6c77fe4cac676e34f7d3bb073e5072d5"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/02_One_Lever_Rule_Map_Living.md",
+      "git_blob_sha": "7d5981e758c59b82c5a5dce24f7949f4505f2b7d",
+      "sha256": "fb59d89225199c6b65fbd1a2ab85671bb04555a08f51c077909f1cd26700724d"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/03_Composite_Mechanisms_Library_Living.md",
+      "git_blob_sha": "47533ce7173120c0996e10b51a0f0a169903022c",
+      "sha256": "afaea645f2fb0da869c4be369a58b4e71823b71d3772e864b517c6482ba1bee3"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/05_Model_Failure_Test_Pack_Living.md",
+      "git_blob_sha": "fe7b1f9edf6b70ab98393d3e400630c9ae79cf3d",
+      "sha256": "9ac2494cf167c67dec507e8b7d1cfef649cc83dba20ce909fa85633023a05ef4"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/Constraint_Architect_GPT_Manifest.md",
+      "git_blob_sha": "c9d6b8c4b60d93d51b1ab1cc9138f4ce6d64a08e",
+      "sha256": "949c643b8ccce794da5ab9d33c6f4baf5a85079ac390874e93d11767b1e2390d"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/MASTER.md",
+      "git_blob_sha": "be71f094290596f2e5c1663639be240075c33b01",
+      "sha256": "94d62443ec300d8a6314511bf6b8a235ccab56b8e3c783d340bf3cfa09a6b6ec"
+    },
+    {
+      "path": "skills/constraint-architecture/references/original-sources/The_Architecture_of_a_Perfect_Constraint.md",
+      "git_blob_sha": "df1ac0c8b414b68683c96d7fb2d0dd0d7dfb740b",
+      "sha256": "dee84c76773e0875eb8466ecd44e670f5a30dc5b8aa6c433f3f18f7913337bf8"
+    }
+  ]
+}

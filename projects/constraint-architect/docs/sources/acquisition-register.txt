@@ -1,0 +1,485 @@
+<PARSED TEXT FOR PAGE: 1 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+SOURCE & LICENSE AUDIT / REVISION 2
+
+
+External Skill
+Acquisition Register
+Constraint Architect | The Skill House
+A source-verified directory of external agent skills and reusable command templates. Reorganized by functional capability, with
+individual source and license links, acquisition priorities and licensing evidence.
+  76 entries                                  10 repositories                              76 exact source files
+
+  67 skill entries + 9 command templates      70 MIT • 3 MIT-0 • 3 Apache-2.0              All original entries retained
+
+
+
+
+How to use this register
+Critical = foundational; High = substantial enhancement; Medium = specialized support. Priorities are retained from the original
+document and are not benchmark scores.
+Every skill name links to its exact SKILL.md (or upstream command template). Every license label links to the applicable license
+text. License basis: Repo = repository-level grant; Declared + repo = explicit SKILL.md license and repository grant; Local = skill-
+directory license file.
+Verification: 76 source files were located through upstream GitHub pages or the raw GitHub source. The abductive-reasoning
+GitHub page was inaccessible to the retrieval service; its raw source was successfully retrieved and used instead. Spec Kit
+entries are upstream command templates, which require adaptation or generation into portable skills.
+
+
+
+License obligations
+MIT — Commercial use, modification and redistribution permitted; retain copyright and permission notice in copies or
+substantial portions.
+MIT-0 — Permissive license without the MIT attribution condition; retain any separate third-party notices where applicable.
+Apache-2.0 — Commercial use and modification permitted; distribute license, mark modified files, retain required notices and
+include applicable NOTICE content. Patent terms apply.
+Scope: license identification is not a complete legal or dependency audit. Repository-level grants are marked as such;
+uninspected companion files may have separate terms. No skills were downloaded, installed or executed. Verify the pinned
+commit, nested licenses and dependencies before redistribution.
+
+
+
+
+                                                                                EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   1
+<PARSED TEXT FOR PAGE: 2 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+Source index & acquisition controls
+  Code       Upstream repository                                             License             License evidence
+
+  SP         obra/superpowers                                                MIT                 Repo / license
+
+  CE         muratcankoylan/Agent-Skills-for-Context-Engineering             MIT                 Repo / license
+
+  KS         deciqAI/knowledge-skills                                        MIT                 Repo / license
+
+  TT         ponomr/thinking-toolkit                                         MIT                 Repo / license
+
+  SK         github/spec-kit                                                 MIT                 Repo / license
+
+  RA         KalarisLabs/research-agent-skills                               MIT                 Declared + repo / license
+
+  AWS        aws-samples/sample-aws-ops-skills-for-agents                    MIT-0               Repo / license
+
+  AN         anthropics/skills                                               Apache-2.0          Local / license
+
+  OA         openai/skills                                                   Apache-2.0          Local / license
+
+  OC         openai/codex                                                    Apache-2.0          Local / license
+Additional notices: Kalaris Labs third-party notices | AWS repository (NOTICE and THIRD-PARTY-LICENSES listed)
+
+Acquisition workflow
+1. Open the source file and retain the complete upstream skill directory, including supporting references. 2. Record a commit
+SHA and original license/notice files. 3. Review executable scripts, dependencies, credentials and network behavior. 4. Extract
+mechanisms into Constraint Architect’s authority structure. 5. Test against the baseline and failure pack before activation.
+Keep raw upstream sources separate from adapted production versions. In particular, Spec Kit is a software workflow template
+source, and skills requiring subagents, shell commands or external services need capability checks. The Kalaris research-lookup
+skill requires external search infrastructure; citation-verification uses network APIs.
+
+Discovery resources (not acquisition entries)
+Skills.sh
+Agent Skills specification
+OpenAI Skills
+Anthropic Skills
+Compound Engineering
+
+
+
+
+                                                                               EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   2
+<PARSED TEXT FOR PAGE: 3 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+01 Intent, requirements & constraint compilation
+Formalize the requested outcome and translate it into testable requirements.
+8 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                                 Priority      License / basis
+
+                                                                                                                        MIT-0
+  AWS-02        finding-your-unknowns                            Detecting hidden knowledge gaps          Critical
+                                                                                                                        Repo
+
+                speckit-specify                                                                                         MIT
+  SK-02                                                          Requirements formalization               Critical
+                Command template                                                                                        Repo
+
+                speckit-checklist                                                                                       MIT
+  SK-05                                                          Requirements quality testing             Critical
+                Command template                                                                                        Repo
+
+                                                                 Comprehensive problem                                  MIT
+  KS-10         MECE                                                                                      High
+                                                                 decomposition                                          Repo
+
+                speckit-constitution                                                                                    MIT
+  SK-01                                                          Governing principles                     High
+                Command template                                                                                        Repo
+
+                speckit-clarify                                                                                         MIT
+  SK-03                                                          Ambiguity resolution                     High
+                Command template                                                                                        Repo
+
+                                                                                                                        MIT
+  SP-08         brainstorming                                    Intent and possibility exploration       High
+                                                                                                                        Repo
+
+                                                                                                                        MIT
+  RA-09         brainstorming-research-ideas                     Structured ideation                      Medium
+                                                                                                                        Declared + repo
+Integration note: preserve Constraint Architect’s existing governance and avoid inheriting software-specific approval gates
+indiscriminately.
+
+
+
+
+                                                                                       EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   3
+<PARSED TEXT FOR PAGE: 4 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+02 Execution, orchestration & recovery
+Plan, sequence, coordinate and recover from execution failures.
+13 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                                Priority      License / basis
+
+                                                                                                                       MIT
+  CE-09         long-horizon-prompting                           Complex, extended execution             Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-01         writing-plans                                    Task decomposition                      Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-02         executing-plans                                  Structured execution                    Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-03         systematic-debugging                             Root cause analysis and recovery        Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-08         multi-agent-patterns                             Agent coordination                      High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  RA-11         autoresearch                                     Autonomous research orchestration       High
+                                                                                                                       Declared + repo
+
+                speckit-plan                                                                                           MIT
+  SK-04                                                          Execution planning                      High
+                Command template                                                                                       Repo
+
+                speckit-tasks                                                                                          MIT
+  SK-06                                                          Dependency-ordered operations           High
+                Command template                                                                                       Repo
+
+                speckit-implement                                                                                      MIT
+  SK-08                                                          Specification-driven execution          High
+                Command template                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-05         subagent-driven-development                      Delegation and independent review       High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-06         dispatching-parallel-agents                      Parallel execution                      High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-12         diagnosing-superpowers                           Agent behavior diagnostics              High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-19         project-development                              Project execution architecture          Medium
+                                                                                                                       Repo
+
+
+
+
+                                                                                      EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   4
+<PARSED TEXT FOR PAGE: 5 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+03 Context, tools & runtime engineering
+Manage input quality, tool access, durable state and instruction boundaries.
+14 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                                Priority      License / basis
+
+                                                                                                                       MIT
+  CE-02         context-degradation                              Context failure detection               Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-04         context-optimization                             Context efficiency                      Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-16         harness-engineering                              Runtime constraint enforcement          Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-01         context-fundamentals                             Context engineering foundations         High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-03         context-compression                              Context condensation                    High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-05         self-managed-context                             Adaptive context management             High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-10         memory-systems                                   Persistent memory architecture          High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-11         tool-design                                      Tool interface optimization             High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-17         instruction-surface-security                     Instruction boundary protection         High
+                                                                                                                       Repo
+
+                                                                                                                       MIT-0
+  AWS-03        api-to-agent-cli                                 Agent-friendly tool interfaces          Medium
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-06         compaction-control-profiling                     Context compaction evaluation           Medium
+                                                                                                                       Repo
+
+                                                                 Specialized inter-agent context                       MIT
+  CE-07         latent-briefing                                                                          Medium
+                                                                 transfer                                              Repo
+
+                                                                                                                       MIT
+  CE-12         filesystem-context                               File-based context management           Medium
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  CE-13         hosted-agents                                    Hosted execution architecture           Medium
+                                                                                                                       Repo
+
+
+
+
+                                                                                      EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   5
+<PARSED TEXT FOR PAGE: 6 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+04 Adaptive reasoning & decision intelligence
+Select and apply compact reasoning procedures, with explicit assumptions.
+16 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                                Priority      License / basis
+
+                                                                                                                       MIT
+  KS-01         First Principles                                 Foundational reasoning                  Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-02         Inversion                                        Failure prevention                      Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-08         Metacognition                                    Reasoning strategy monitoring           Critical
+                                                                                                                       Repo
+
+                                                                 Adaptive selection and application of                 MIT
+  TT-01         thinking-toolkit                                                                         Critical
+                                                                 reasoning frameworks                                  Repo
+
+                                                                                                                       MIT
+  KS-03         Bayesian Reasoning                               Evidence-based belief revision          High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-04         Second Order Thinking                            Downstream consequence analysis         High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-05         Occam’s Razor                                    Complexity reduction                    High
+                                                                                                                       Repo
+
+                Abductive Reasoning                                                                                    MIT
+  KS-06                                                          Alternative explanation generation      High
+                Raw source verified                                                                                    Repo
+
+                                                                                                                       MIT
+  KS-11         Lateral Thinking                                 Alternative solution discovery          High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-13         Scenario Planning                                Uncertainty analysis                    High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-15         Latticework                                      Combining reasoning models              High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  RA-03         hypothesis-generation                            Competing hypothesis formulation        High
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  CE-20         bdi-mental-states                                Belief, desire and intention modeling   Medium
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-14         Six Thinking Hats                                Multi-perspective analysis              Medium
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  RA-10         creative-thinking-for-research                   Creative problem-solving                Medium
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  RA-13         consciousness-council                            Multi-perspective deliberation          Medium
+                                                                                                                       Declared + repo
+
+
+
+
+                                                                                      EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   6
+<PARSED TEXT FOR PAGE: 7 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+05 Evidence, verification & output assurance
+Challenge claims, validate deliverables and isolate errors.
+14 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                                Priority      License / basis
+
+                                                                                                                       MIT-0
+  AWS-01        fact-check-loop                                  Independent source verification         Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-07         Logical Fallacies                                Logical error detection                 Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  RA-01         scientific-critical-thinking                     Evidence and claim evaluation           Critical
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  RA-02         citation-verification                            Source integrity verification           Critical
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  RA-04         peer-review                                      Critical output assessment              Critical
+                                                                                                                       Declared + repo
+
+                speckit-analyze                                  Consistency and contradiction                         MIT
+  SK-07                                                                                                  Critical
+                Command template                                 analysis                                              Repo
+
+                speckit-converge                                                                                       MIT
+  SK-09                                                          Completion verification and repair      Critical
+                Command template                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-04         verification-before-completion                   Completion verification                 Critical
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  KS-09         Falsifiability                                   Testable claim formulation              High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  RA-05         literature-review                                Evidence synthesis                      High
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  RA-06         research-lookup                                  Evidence retrieval                      High
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  RA-08         scholar-evaluation                               Evidence-traceable assessment           High
+                                                                                                                       Declared + repo
+
+                                                                                                                       MIT
+  SP-09         requesting-code-review                           Independent quality review              High
+                                                                                                                       Repo
+
+                                                                                                                       MIT
+  SP-10         receiving-code-review                            Critical evaluation of feedback         High
+                                                                                                                       Repo
+
+
+
+
+                                                                                      EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   7
+<PARSED TEXT FOR PAGE: 8 / 8>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+06 Evaluation, skill development & optimization
+Measure performance and improve the architecture using controlled tests.
+11 entries in this capability area | Source codes refer to the source index.
+  ID            Skill / direct source                            Function                               Priority      License / basis
+
+                                                                 Skill creation, benchmarking,                        Apache-2.0
+  AN-01         skill-creator                                                                           Critical
+                                                                 evaluation and trigger optimization                  Local
+
+                                                                                                                      MIT
+  CE-14         evaluation                                       Agent performance testing              Critical
+                                                                                                                      Repo
+
+                                                                                                                      MIT
+  CE-15         advanced-evaluation                              Advanced quality assessment            Critical
+                                                                                                                      Repo
+
+                                                                                                                      Apache-2.0
+  OA-01         Skill Creator — Skills repository                Skill architecture and validation      Critical
+                                                                                                                      Local
+
+                                                                 Skill development and forward                        Apache-2.0
+  OC-01         Skill Creator — Codex implementation                                                    Critical
+                                                                 testing                                              Local
+
+                                                                 Evaluator-guided artifact                            MIT
+  RA-12         arbor                                                                                   Critical
+                                                                 optimization                                         Declared + repo
+
+                                                                                                                      MIT
+  CE-18         self-improvement-loops                           Iterative agent improvement            High
+                                                                                                                      Repo
+
+                                                                                                                      MIT
+  KS-12         Feedback Loops                                   Iterative improvement                  High
+                                                                                                                      Repo
+
+                                                                                                                      MIT
+  RA-07         experimental-design                              Controlled testing methodology         High
+                                                                                                                      Declared + repo
+
+                                                                                                                      MIT
+  SP-07         test-driven-development                          Test-based acceptance criteria         High
+                                                                                                                      Repo
+
+                                                                                                                      MIT
+  SP-11         writing-skills                                   Skill development and testing          High
+                                                                                                                      Repo
+Use skill-creator variants as development and evaluation tools; compare their overlapping mechanisms before selecting one for
+production. Do not activate all three for ordinary task execution.
+
+
+
+
+                                                                                     EXTERNAL SKILL ACQUISITION REGISTER • 13 DEC 2026   |   8

@@ -1,0 +1,669 @@
+<PARSED TEXT FOR PAGE: 1 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+COMPANION STRATEGY / PROPOSED DESIGN
+
+
+External Skill Application Strategy
+Constraint Architect | The Skill House
+Best applications, integration roles, synthesis targets and acceptance evidence for the 76 external entries in the audited Acquisition
+Register.
+ Register coverage                      Core mechanisms                  Selective references              Host-dependent                    Factory-only
+ 76 / 76 entries                        24                               26                                13                                13
+Executive recommendation
+Use the register as a source inventory and build a small set of native Constraint Architect modules from its strongest complementary mechanisms. Preserve
+the existing constraint architecture as the single governing authority. Route modules by task difficulty, evidence requirements and available capabilities; avoid
+loading all 76 entries into a prompt.
+
+Source authority and scope
+Primary: External Skill Acquisition Register, Revision 2, 13 Dec 2026 (pp. 1–8). IDs, skill names, direct source links, priorities, license classifications and
+acquisition controls are inherited from that register. Its verification and licensing findings are not independently repeated here.
+Secondary: C Plan.docx (pp. 2, 4–9). The four capability cards on p. 2 identify core execution improvements; the factory architecture on pp. 4–5, operating
+modes on p. 6, three-level hierarchy on pp. 7–8, and phases on p. 9 inform the separation of upstream engines, synthesis and evaluation. The factory plan is
+broader than Constraint Architect; its repository names and engine list do not expand this 76-entry register.
+This companion is a proposed application and integration analysis, not a live implementation or a benchmark. The remaining eight target capabilities draw on the earlier
+Constraint Architect design discussion; the exact upstream mechanisms still need inspection at pinned commits before extraction.
+
+Disposition legend
+ Role                         Meaning
+ Core                         Extract a compact mechanism into an integrated execution module; activate only when relevant.
+ Reference                    Keep a selectively loaded method or rubric; never a competing global instruction set.
+ Host                         Use only when a supported, authorized tool, storage, subagent or executable runtime exists; degrade honestly.
+ Factory                      Use offline for building, evaluating, diagnosing or maintaining skills; exclude from ordinary task execution.
+
+
+
+
+                                                                                                        EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |        1
+<PARSED TEXT FOR PAGE: 2 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+01 Target capability architecture
+Twelve proposed synthesis targets. IDs below identify candidate production modules; source IDs refer to the audited register. The matrix assigns each source
+entry one primary target, although secondary contributions are possible.
+ Target     Native module                             Lead candidates (register IDs)                 Integrated mechanism
+ 01         Execution Orchestration                   SP-01/02; SK-04/06/08; CE-09                   Dependency graph, staged execution and evidence ledger.
+ 02         Adversarial Output Verification           SP-04; SK-07; RA-04; AWS-01                    Deliverable review and requirement-level verdicts.
+ 03         Constraint Compilation                    SK-02/05/01; KS-09                             Observable contracts, acceptance and rejection tests.
+ 04         Deep Intent Resolution                    AWS-02; SK-03; KS-10; SP-08                    Intent frame, unknowns and scope boundaries.
+ 05         Adaptive Reasoning Strategy               TT-01; KS-01/02/08                             Selective method routing and failure anticipation.
+ 06         Evidence Intelligence                     RA-01/02/05/06/08                              Claim–source mapping and uncertainty controls.
+ 07         Context Engineering                       CE-02/03/04/17                                 Provenance, context health and bounded retrieval.
+ 08         Failure Recovery                          SP-03/10; SK-09                                Diagnose, repair, retest and stop.
+ 09         Tool Intelligence                         CE-11/16; AWS-03                               Capability-aware selection and tool-result proof.
+ 10         Quality Optimization                      KS-12; RA-12                                   Bounded improvement and measured quality delta.
+ 11         Counterfactual Analysis                   KS-06/13; RA-03/13                             Alternative hypotheses, scenarios and dissent.
+ 12         Constraint Regression Testing             CE-14/15; AN-01; OA-01; OC-01; SP-07/11        Baseline comparisons, holdout tests and release gates.
+
+Runtime authority boundary
+Constraint Architect retains the task frame, success criteria, governing lens, evidence hierarchy, decision mode, required operations, failure fences and output
+shape. Modules may propose methods and checks; only the governing architecture resolves instruction conflicts. Factory tools may propose changes but
+cannot alter live rules without approval.
+
+
+
+
+                                                                                               EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |     2
+<PARSED TEXT FOR PAGE: 3 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+02 Operating model & integration roadmap
+Recommended execution flow
+ Stage                          Mechanism                                           Required handoff or proof
+ 1 Interpret                    04 + 07; resolve scope and context                  Task frame, material unknowns and authority map
+ 2 Compile                      03; preserve the eight-part constraint gate         Requirement IDs, acceptance checks and failure conditions
+ 3 Execute                      01 + selectively 05/06/09/11                        Task ledger, retrieved evidence and validated tool results
+ 4 Verify & repair              02 + 08; 10 only if useful                          Check verdicts, localized repairs and explicit blocked items
+ 5 Deliver                      Final completion gate                               Verified deliverable; remaining limitations and provenance
+ 6 Improve offline              12 + factory applications of 08/09/10               Reproducible evaluation, approval and versioned release
+
+Implementation sequence
+ Phase                     Build / integrate                                                      Exit gate
+                           Pin upstream sources and licenses; inspect scripts, dependencies       All selected candidates have provenance, legal review status and
+ 0 Intake
+                           and capability requirements. Preserve original source copies.          a recorded baseline.
+                           03, 01, 02, 08 and 12; build minimum viable contract, plan, ledger     Matched trials show fewer material omissions and false
+ 1 Foundation
+                           and verification loop.                                                 completion claims without critical regressions.
+                           04, 05, 06, 07, 09 and 11; add selective routing and capability        Each module passes trigger/non-trigger and cross-module conflict
+ 2 Intelligence
+                           checks.                                                                tests.
+                                                                                                  Measured improvement justifies extra cost; approval before
+ 3 Optimization            10; add bounded quality refinement and factory feedback.
+                                                                                                  promotion.
+Suggested modes: simple tasks use a lightweight contract and completion check; complex tasks activate staged execution and evidence controls; high-consequence
+or contested tasks add targeted adversarial checks. Missing tools or inaccessible evidence produce a documented limitation, never a simulated success.
+
+
+
+
+                                                                                                 EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |         3
+<PARSED TEXT FOR PAGE: 4 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+03 Intent, requirements & constraint compilation
+Formalize scope and translate it into executable, testable requirements. | Register area 01 • 8 entries
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                When evidence or requirements are incomplete,
+ AWS-02 finding-your-unknowns                                                                                                                     Gap ledger; blocks unsupported assumptions
+                                                       04 / Core                identify known unknowns, hidden dependencies
+ Critical • MIT-0                                                                                                                                 and prompts only material clarification.
+                                                                                and the questions that could change the outcome.
+                                                                                Turn the task frame into numbered requirements,
+ SK-02 speckit-specify                                                                                                                            Requirement register; establishes a traceable
+                                                       03 / Core                deliverables, exclusions and constraints; adapt the
+ Critical • MIT • template                                                                                                                        contract for execution.
+                                                                                software template to any task.
+                                                                                For each material requirement define an
+ SK-05 speckit-checklist                                                                                                                          Acceptance checklist; reduces vague
+                                                       03 / Core                observable check, expected evidence and failure
+ Critical • MIT • template                                                                                                                        instructions and subjective completion.
+                                                                                condition before work starts.
+                                                                                For broad or multi-part tasks, partition the scope
+ KS-10 MECE                                                                                                                                       Scope map; reduces duplicated work and
+                                                       04 / Reference           into non-overlapping categories and inspect for
+ High • MIT                                                                                                                                       omissions.
+                                                                                coverage gaps.
+                                                                                Extract the governing-principle pattern into the
+ SK-01 speckit-constitution                                                                                                                       Precedence record; resolves conflicts without
+                                                       03 / Core                existing authority hierarchy; use it when constraints
+ High • MIT • template                                                                                                                            a competing constitution.
+                                                                                conflict.
+                                                                                Identify ambiguous terms and consequential
+ SK-03 speckit-clarify                                                                                                                            Resolved intent and assumption log;
+                                                       04 / Core                decisions; resolve from context or ask a focused
+ High • MIT • template                                                                                                                            minimizes rework and silent scope changes.
+                                                                                question if necessary.
+                                                                                When objectives or methods are open-ended,
+ SP-08 brainstorming                                                                                                                              Selected task frame with rationale; expands
+                                                       04 / Reference           explore viable interpretations and compare options
+ High • MIT                                                                                                                                       possibilities while preserving intent.
+                                                                                against user goals.
+                                                                                For exploratory research, generate bounded
+ RA-09 brainstorming-research-ideas                                                                                                               Prioritized research questions; avoids
+                                                       04 / Reference           question families and narrow them against scope
+ Medium • MIT                                                                                                                                     unfocused evidence gathering.
+                                                                                and feasibility.
+Source: External Skill Acquisition Register, Rev 2, p. 3. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |             4
+<PARSED TEXT FOR PAGE: 5 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+04 Execution, orchestration & recovery
+Coordinate work, establish dependencies and handle failures. | Register area 02 • 13 entries • Part 1 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                For multi-stage tasks, use checkpoints, retained
+ CE-09 long-horizon-prompting                                                                                                                     Checkpoint plan and state record; prevents
+                                                       01 / Core                requirements and explicit handoffs between
+ Critical • MIT                                                                                                                                   goal drift over long execution.
+                                                                                operations.
+                                                                                Decompose the contract into discrete operations
+ SP-01 writing-plans                                                                                                                              Ordered work plan; makes complex work
+                                                       01 / Core                with dependencies, required inputs and exit
+ Critical • MIT                                                                                                                                   executable and auditable.
+                                                                                evidence.
+ SP-02 executing-plans                                                          Execute eligible steps in order, checking results                 Execution ledger; distinguishes actual work
+                                                       01 / Core
+ Critical • MIT                                                                 against the plan and recording blocked steps.                     from plans or claims.
+ SP-03 systematic-debugging                                                     When a check fails, reproduce and isolate the                     Root-cause and retest record; prevents
+                                                       08 / Core
+ Critical • MIT                                                                 cause before selecting a narrow repair.                           repeated unsuccessful attempts.
+                                                                                For separable work with delegation support,
+ CE-08 multi-agent-patterns                                                                                                                       Delegation plan and reconciled output;
+                                                       01 / Host                choose roles, isolate contexts and define merge
+ High • MIT                                                                                                                                       reduces coordination errors.
+                                                                                contracts.
+ RA-11 autoresearch                                                             For authorized research tasks, iterate retrieval and              Research log and stopping reason; extends
+                                                       01 / Host
+ High • MIT                                                                     synthesis toward a bounded question and budget.                   evidence coverage without unbounded loops.
+                                                                                Adapt the planning template to select methods,
+ SK-04 speckit-plan                                                                                                                               Execution design; makes method selection
+                                                       01 / Core                dependencies, tools and risks for each
+ High • MIT • template                                                                                                                            explicit before action.
+                                                                                requirement.
+Source: External Skill Acquisition Register, Rev 2, p. 4. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |           5
+<PARSED TEXT FOR PAGE: 6 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+04 Execution, orchestration & recovery
+Coordinate work, establish dependencies and handle failures. | Register area 02 • 13 entries • Part 2 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+ SK-06 speckit-tasks                                                            Translate planned work into dependency-ordered                    Task graph; prevents downstream work
+                                                       01 / Core
+ High • MIT • template                                                          task IDs and mark prerequisites.                                  starting on missing inputs.
+                                                                                Adapt implementation steps to act on the compiled
+ SK-08 speckit-implement                                                                                                                          Completed operations with evidence;
+                                                       01 / Core                contract and record deviations rather than
+ High • MIT • template                                                                                                                            improves requirement fidelity.
+                                                                                inventing completion.
+                                                                                If subagents are available, assign bounded tasks
+ SP-05 subagent-driven-development                                                                                                                Reviewed task results; improves isolation and
+                                                       01 / Host                and separate implementation from review;
+ High • MIT                                                                                                                                       scrutiny without claiming unavailable agents.
+                                                                                otherwise use sequential checks.
+ SP-06 dispatching-parallel-agents                                              Parallelize only independent operations; merge                    Parallel result set with merge record; reduces
+                                                       01 / Host
+ High • MIT                                                                     evidence and resolve conflicts before proceeding.                 latency where supported.
+ SP-12 diagnosing-superpowers                                                   Investigate repeated failures in activation, routing              Diagnostic report; improves the skill system
+                                                       08 / Factory
+ High • MIT                                                                     or rule application using reproducible examples.                  itself before release.
+ CE-19 project-development                                                      For sustained project work, select milestones,                    Project execution plan; avoids overplanning
+                                                       01 / Reference
+ Medium • MIT                                                                   artifacts and minimal coordination conventions.                   short prompts.
+Source: External Skill Acquisition Register, Rev 2, p. 4. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |              6
+<PARSED TEXT FOR PAGE: 7 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+05 Context, tools & runtime engineering
+Keep instructions, data, state and capabilities bounded and traceable. | Register area 03 • 14 entries • Part 1 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                When context becomes long or conflicting, check
+ CE-02 context-degradation                                                                                                                        Context health check; catches instruction loss
+                                                       07 / Core                missing requirements, stale summaries and source
+ Critical • MIT                                                                                                                                   and contamination.
+                                                                                provenance.
+ CE-04 context-optimization                                                     Keep only relevant, high-authority material in active             Context budget and source selection; reduces
+                                                       07 / Core
+ Critical • MIT                                                                 working context and retrieve detail when needed.                  overload and distraction.
+                                                                                In a programmable host, enforce routing,                          Harness checks and logs; makes
+ CE-16 harness-engineering
+ Critical • MIT
+                                                       09 / Host                permissions, tool-result checks and completion                    enforcement less dependent on prompt
+                                                                                gates in code.                                                    compliance.
+                                                                                Use context-window and relevance principles to
+ CE-01 context-fundamentals                                                                                                                       Context assembly guide; improves
+                                                       07 / Reference           design context assembly and instruction
+ High • MIT                                                                                                                                       consistency of prompt interpretation.
+                                                                                placement.
+                                                                                Compress long material while preserving
+ CE-03 context-compression                                                                                                                        Source-linked summary; reduces token use
+                                                       07 / Core                requirement IDs, exact facts, decisions and open
+ High • MIT                                                                                                                                       without dropping critical constraints.
+                                                                                questions.
+                                                                                When tasks span many steps, let the router refresh
+ CE-05 self-managed-context                                                                                                                       Updated context manifest; keeps work aligned
+                                                       07 / Reference           the active context from authorized sources and
+ High • MIT                                                                                                                                       as information changes.
+                                                                                state.
+                                                                                Where persistent storage exists and is authorized,
+ CE-10 memory-systems                                                                                                                             Durable project state; supports resumption
+                                                       07 / Host                record decisions, evidence and task state with
+ High • MIT                                                                                                                                       without fictitious memory.
+                                                                                scope and retention controls.
+Source: External Skill Acquisition Register, Rev 2, p. 5. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |              7
+<PARSED TEXT FOR PAGE: 8 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+05 Context, tools & runtime engineering
+Keep instructions, data, state and capabilities bounded and traceable. | Register area 03 • 14 entries • Part 2 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+ CE-11 tool-design                                                              Define tool selection by capability, inputs, output               Tool contract; reduces miscalls and
+                                                       09 / Reference
+ High • MIT                                                                     schema, errors and evidence of success.                           misinterpretation of results.
+                                                                                Separate trusted instructions from retrieved data
+ CE-17 instruction-surface-security                                                                                                               Authority and provenance check; mitigates
+                                                       07 / Core                and enforce source authority before following any
+ High • MIT                                                                                                                                       instruction injection and task drift.
+                                                                                embedded directive.
+                                                                                When integrating an API, assess whether a scoped
+ AWS-03 api-to-agent-cli                                                                                                                          Validated adapter contract; improves
+                                                       09 / Host                CLI wrapper gives a clearer interface; require
+ Medium • MIT-0                                                                                                                                   deterministic tool access where appropriate.
+                                                                                runtime and permission checks.
+                                                                                Stress-test compaction on long prompts and
+ CE-06 compaction-control-profiling                                                                                                               Compaction-loss profile; tunes context policy
+                                                       07 / Factory             compare retained requirements before and after
+ Medium • MIT                                                                                                                                     using observed failures.
+                                                                                summarization.
+                                                                                When passing work between supported agents,
+ CE-07 latent-briefing                                                                                                                            Handoff packet and fidelity check; lowers
+                                                       07 / Host                send a minimal structured brief and test whether
+ Medium • MIT                                                                                                                                     redundant context transfer.
+                                                                                essential constraints survive.
+ CE-12 filesystem-context                                                       If file access exists, store source-linked task state             File manifest and checkpoints; enables
+                                                       07 / Host
+ Medium • MIT                                                                   and retrieve relevant files on demand.                            reliable resumption and evidence lookup.
+                                                                                Use hosted-agent patterns when designing a future                 Deployment design and capability checks;
+ CE-13 hosted-agents
+ Medium • MIT
+                                                       09 / Factory             executable service, including environment and                     avoids assuming a hosted runtime exists
+                                                                                access boundaries.                                                today.
+Source: External Skill Acquisition Register, Rev 2, p. 5. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |             8
+<PARSED TEXT FOR PAGE: 9 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+06 Adaptive reasoning & decision intelligence
+Select methods by problem structure; avoid unnecessary reasoning overhead. | Register area 04 • 16 entries • Part 1 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                For foundational or poorly understood problems,
+ KS-01 First Principles                                                                                                                           Principle-based rationale; exposes inherited
+                                                       05 / Reference           separate assumptions from basic facts and rebuild
+ Critical • MIT                                                                                                                                   assumptions.
+                                                                                candidate solutions.
+                                                                                Before complex work, invert the objective into
+ KS-02 Inversion                                                                                                                                  Preventable-failure map; strengthens risk
+                                                       05 / Core                failure conditions and link the material risks to
+ Critical • MIT                                                                                                                                   anticipation.
+                                                                                failure fences.
+                                                                                At decision or failure checkpoints, assess whether
+ KS-08 Metacognition                                                                                                                              Strategy-change rationale; avoids persisting
+                                                       05 / Core                the selected reasoning method is still fit for the
+ Critical • MIT                                                                                                                                   with a weak method.
+                                                                                task.
+                                                                                Use a compact router to select reasoning
+ TT-01 thinking-toolkit                                                                                                                           Method-selection record; limits competing
+                                                       05 / Core                procedures by problem structure, then load only
+ Critical • MIT                                                                                                                                   reasoning frameworks.
+                                                                                the relevant reference.
+                                                                                When evidence changes, compare prior
+ KS-03 Bayesian Reasoning                                                                                                                         Revised confidence and rationale; reduces
+                                                       05 / Reference           expectations and new evidence; use qualitative
+ High • MIT                                                                                                                                       premature certainty.
+                                                                                updates unless probabilities are justified.
+ KS-04 Second Order Thinking                                                    For consequential recommendations, assess direct                  Consequence map; identifies overlooked
+                                                       05 / Reference
+ High • MIT                                                                     effects and plausible downstream consequences.                    tradeoffs.
+                                                                                When competing explanations fit the same
+ KS-05 Occam’s Razor                                                                                                                              Assumption comparison; reduces
+                                                       05 / Reference           evidence, prefer the least assumption-heavy
+ High • MIT                                                                                                                                       unnecessary complexity.
+                                                                                adequate option, while retaining uncertainty.
+                                                                                When facts admit several explanations, generate
+ KS-06 Abductive Reasoning                                                                                                                        Alternative explanation matrix; avoids first-
+                                                       11 / Reference           plausible accounts and identify discriminating
+ High • MIT                                                                                                                                       answer fixation.
+                                                                                evidence.
+Source: External Skill Acquisition Register, Rev 2, p. 6. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                          EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |             9
+<PARSED TEXT FOR PAGE: 10 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+06 Adaptive reasoning & decision intelligence
+Select methods by problem structure; avoid unnecessary reasoning overhead. | Register area 04 • 16 entries • Part 2 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                For blocked or creative tasks, vary assumptions,
+ KS-11 Lateral Thinking                                                                                                                           Alternative approach set; broadens feasible
+                                                       05 / Reference           framing and solution classes within the user’s
+ High • MIT                                                                                                                                       options.
+                                                                                boundaries.
+ KS-13 Scenario Planning                                                        For uncertain future outcomes, construct plausible                Scenario matrix; exposes fragile decisions
+                                                       11 / Reference
+ High • MIT                                                                     scenarios and test recommendations across them.                   without inventing probabilities.
+                                                                                For problems spanning several domains, combine
+ KS-15 Latticework                                                                                                                                Integrated decision rationale; avoids
+                                                       05 / Reference           complementary models only where each adds a
+ High • MIT                                                                                                                                       redundant reasoning.
+                                                                                distinct test.
+                                                                                For research questions with competing
+ RA-03 hypothesis-generation                                                                                                                      Hypothesis register; supports evidence-driven
+                                                       11 / Reference           explanations, formulate testable hypotheses and
+ High • MIT                                                                                                                                       comparison.
+                                                                                discriminating observations.
+                                                                                For agent or stakeholder modeling, distinguish
+ CE-20 bdi-mental-states                                                                                                                          Intent/state model; clarifies multi-actor
+                                                       04 / Reference           stated goals, known beliefs and intended actions;
+ Medium • MIT                                                                                                                                     workflows without mind-reading.
+                                                                                label inference.
+                                                                                For contested decisions, deliberately examine                     Perspective comparison; improves
+ KS-14 Six Thinking Hats
+ Medium • MIT
+                                                       05 / Reference           facts, risks, benefits, alternatives and process                  deliberation without mandatory multi-agent
+                                                                                before synthesis.                                                 execution.
+                                                                                When conventional research approaches stall,
+ RA-10 creative-thinking-for-research                                                                                                             Candidate methods; expands problem-solving
+                                                       05 / Reference           explore analogies, reframing and alternative
+ Medium • MIT                                                                                                                                     while preserving evidence standards.
+                                                                                methods under task constraints.
+                                                                                For ambiguous or contested judgments, borrow                      Dissent and synthesis note; avoids false
+ RA-13 consciousness-council
+ Medium • MIT
+                                                       11 / Reference           structured perspective comparison; require actual                 consensus or simulated independent
+                                                                                evidence for claims.                                              reviewers.
+Source: External Skill Acquisition Register, Rev 2, p. 6. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                         EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |            10
+<PARSED TEXT FOR PAGE: 11 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+07 Evidence, verification & output assurance
+Assess evidence and test actual deliverables against their contracts. | Register area 05 • 14 entries • Part 1 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                For source-based deliverables, compare claims
+ AWS-01 fact-check-loop                                                                                                                           Claim discrepancy log; improves factual
+                                                       02 / Host                against original evidence using independent review
+ Critical • MIT-0                                                                                                                                 verification without invented independence.
+                                                                                if supported; otherwise label a same-agent check.
+                                                                                When reviewing an argument, test inference
+ KS-07 Logical Fallacies                                                                                                                          Logic defect list; improves argumentative
+                                                       02 / Reference           validity, unsupported generalization and
+ Critical • MIT                                                                                                                                   integrity.
+                                                                                contradictory premises.
+                                                                                For material factual claims, assess evidence
+ RA-01 scientific-critical-thinking                                                                                                               Evidence assessment; prevents overclaiming
+                                                       06 / Core                quality, relevance, causality, uncertainty and
+ Critical • MIT                                                                                                                                   beyond sources.
+                                                                                competing explanations.
+                                                                                For cited material, verify source existence and
+ RA-02 citation-verification                                                                                                                      Citation status ledger; reduces fabricated or
+                                                       06 / Host                claim support using available retrieval; do not
+ Critical • MIT                                                                                                                                   misapplied references.
+                                                                                certify inaccessible sources.
+                                                                                For substantial analytical deliverables, adapt peer-
+ RA-04 peer-review                                                                                                                                Review report; reveals omissions and
+                                                       02 / Reference           review criteria into a task-specific rubric and
+ Critical • MIT                                                                                                                                   unsupported conclusions.
+                                                                                severity-rated findings.
+                                                                                Adapt the consistency check to compare task
+ SK-07 speckit-analyze                                                                                                                            Traceability discrepancy report; prevents
+                                                       02 / Core                frame, contract, plan and final output for conflicts or
+ Critical • MIT • template                                                                                                                        requirements drift.
+                                                                                gaps.
+                                                                                Use the convergence pattern to repair failed
+ SK-09 speckit-converge                                                                                                                           Convergence status; prevents premature
+                                                       08 / Core                acceptance checks and rerun affected checks
+ Critical • MIT • template                                                                                                                        closure and endless revision.
+                                                                                within a fixed budget.
+Source: External Skill Acquisition Register, Rev 2, p. 7. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                         EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |              11
+<PARSED TEXT FOR PAGE: 12 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+07 Evidence, verification & output assurance
+Assess evidence and test actual deliverables against their contracts. | Register area 05 • 14 entries • Part 2 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                Require fresh, observable evidence before
+ SP-04 verification-before-completion                                                                                                             Completion verdict and proof; blocks
+                                                       02 / Core                asserting that required actions or deliverables are
+ Critical • MIT                                                                                                                                   unsupported success claims.
+                                                                                complete.
+                                                                                For testable requirements or factual hypotheses,
+ KS-09 Falsifiability                                                                                                                             Disconfirmation test; makes vague standards
+                                                       03 / Reference           identify what observation would disconfirm a claim
+ High • MIT                                                                                                                                       inspectable.
+                                                                                or fail a check.
+                                                                                When synthesizing multiple sources, compare
+ RA-05 literature-review                                                                                                                          Evidence synthesis; prevents treating one
+                                                       06 / Reference           findings, methods and disagreements; retain
+ High • MIT                                                                                                                                       source as consensus.
+                                                                                citations and coverage limits.
+                                                                                When the task requires external research, choose
+ RA-06 research-lookup                                                                                                                            Retrieval log; improves source coverage; no
+                                                       06 / Host                available search infrastructure and record retrieved
+ High • MIT                                                                                                                                       claims of research when access fails.
+                                                                                source provenance.
+                                                                                For scholarly evidence, evaluate relevance,
+ RA-08 scholar-evaluation                                                                                                                         Source appraisal; improves evidence
+                                                       06 / Reference           methods and evidence traceability rather than
+ High • MIT                                                                                                                                       hierarchy decisions.
+                                                                                prestige alone.
+                                                                                For consequential artifacts, request a bounded
+ SP-09 requesting-code-review                                                                                                                     Reviewer findings; improves defect discovery
+                                                       02 / Host                independent review where available; otherwise use
+ High • MIT                                                                                                                                       without pretending independence.
+                                                                                a separate labeled review pass.
+ SP-10 receiving-code-review                                                    Evaluate each review finding against evidence and                 Accepted/rejected finding log; prevents blind
+                                                       08 / Core
+ High • MIT                                                                     requirements before accepting a repair.                           or damaging fixes.
+Source: External Skill Acquisition Register, Rev 2, p. 7. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                         EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |              12
+<PARSED TEXT FOR PAGE: 13 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+08 Evaluation, skill development & optimization
+Use controlled evaluation to improve the architecture safely. | Register area 06 • 11 entries • Part 1 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                Use controlled skill trials, trigger tuning and
+ AN-01 skill-creator                                                                                                                              Benchmark and trigger report; measures
+                                                       12 / Factory             comparative evaluation before approving a new
+ Critical • Apache-2.0                                                                                                                            improvement rather than assuming it.
+                                                                                module.
+ CE-14 evaluation                                                               Define test cases, metrics and scoring criteria                   Evaluation suite; tracks improvements and
+                                                       12 / Factory
+ Critical • MIT                                                                 aligned to the intended behavior.                                 regressions consistently.
+                                                                                Compare complex outputs with calibrated rubrics
+ CE-15 advanced-evaluation                                                                                                                        Evaluator agreement and quality scores;
+                                                       12 / Factory             and validate evaluator reliability against human
+ Critical • MIT                                                                                                                                   reduces noisy assessments.
+                                                                                judgments.
+                                                                                Use skill architecture and validation mechanisms to
+ OA-01 Skill Creator — Skills repository                                                                                                          Candidate skill package and validation report;
+                                                       12 / Factory             scaffold portable candidate modules with explicit
+ Critical • Apache-2.0                                                                                                                            standardizes production quality.
+                                                                                interfaces.
+ OC-01 Skill Creator — Codex                                                    Use development and forward-testing mechanisms
+                                                                                                                                                  Holdout test results; reduces overfitting to the
+ implementation                                        12 / Factory             to test candidate skills on unseen tasks without
+                                                                                                                                                  development set.
+ Critical • Apache-2.0                                                          leaking answers.
+                                                                                Use evaluator-guided optimization on isolated                     Versioned optimization results; prevents
+ RA-12 arbor
+ Critical • MIT
+                                                       10 / Factory             candidate artifacts; retain only measured                         speculative self-improvement in live
+                                                                                improvements under a fixed budget.                                execution.
+Source: External Skill Acquisition Register, Rev 2, p. 8. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                         EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |             13
+<PARSED TEXT FOR PAGE: 14 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+08 Evaluation, skill development & optimization
+Use controlled evaluation to improve the architecture safely. | Register area 06 • 11 entries • Part 2 of 2
+ Register ID / linked source                           Target / role            Best application and activation condition                         Expected output / benefit
+                                                                                Analyze recurring failures and propose changes;
+ CE-18 self-improvement-loops                                                                                                                     Change proposal and regression record;
+                                                       12 / Factory             test and obtain approval before changing the core
+ High • MIT                                                                                                                                       supports controlled system improvement.
+                                                                                architecture.
+                                                                                When a deliverable passes basic checks but
+ KS-12 Feedback Loops                                                                                                                             Improvement delta and stopping reason; limits
+                                                       10 / Reference           quality can improve, use bounded feedback and
+ High • MIT                                                                                                                                       unproductive polishing.
+                                                                                measurable revision targets.
+                                                                                Design paired baseline/candidate trials with
+ RA-07 experimental-design                                                                                                                        Experimental plan; separates module effects
+                                                       12 / Factory             matched prompts, conditions and repeated runs
+ High • MIT                                                                                                                                       from noise.
+                                                                                where feasible.
+                                                                                Write failure cases and acceptance tests before
+ SP-07 test-driven-development                                                                                                                    Regression test evidence; catches unintended
+                                                       12 / Factory             introducing a mechanism; confirm failures then
+ High • MIT                                                                                                                                       behavior changes.
+                                                                                retest after change.
+                                                                                Develop candidate skills using behavior-focused
+ SP-11 writing-skills                                                                                                                             Tested skill instructions; avoids vague or
+                                                       12 / Factory             tests and clear activation boundaries; revise based
+ High • MIT                                                                                                                                       overly broad modules.
+                                                                                on observed failures.
+Source: External Skill Acquisition Register, Rev 2, p. 8. Application, target and role are proposed; priority and license are carried over from the register.
+
+
+
+
+                                                                                                                         EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |            14
+<PARSED TEXT FOR PAGE: 15 / 15>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+
+
+09 Qualification and measurable success
+Acceptance tests should establish whether a proposed mechanism materially improves prompt execution. Use the existing Constraint Architect failure pack as
+a baseline and add representative non-software tasks before promotion.
+ Measure                                Suggested measurement                                                  Qualification criterion
+                                        Verified fulfilled applicable requirements ÷ total applicable
+ Requirement fulfillment                                                                                       No critical omission; improve or preserve baseline rate.
+                                        requirements
+ Evidence integrity                     Supported material claims ÷ material claims requiring evidence         No fabricated citations; unsupported claims qualified.
+ False completion                       Count claims of successful action without observable proof             Zero critical false-completion claims in release suite.
+ Recovery effectiveness                 Failed checks repaired and verified ÷ repairable failed checks         Improve baseline; no endless retries or hidden failures.
+                                        Correct activation / non-activation across positive and negative
+ Routing precision                                                                                             No critical authority conflict; avoid unnecessary loading.
+                                        cases
+                                                                                                               Additional cost justified by measured benefit; record
+ Efficiency                             Compare task time, token usage and tool calls against baseline
+                                                                                                               tradeoff.
+                                        Compare human-reviewed judgments with automated evaluator
+ Evaluator reliability                                                                                         Resolve important disagreement before release.
+                                        results
+
+Illustrative end-to-end application
+Request: “Research and compare three viable approaches; produce an evidence-based recommendation and an actionable plan.” The compiler defines
+comparison dimensions, evidence requirements and deliverables. Orchestration sequences research, comparison and recommendation. Evidence
+Intelligence links each claim to retrieved support; reasoning references test assumptions. Verification compares the result to the contract, then recovery
+repairs only failed checks. If sources cannot be accessed, mark the affected claims unverified and disclose the limitation. The factory later compares this run
+with the unchanged baseline.
+
+Release governance and limits
+Keep upstream, adapted candidates and approved production modules separate. Maintain a provenance manifest (register ID, pinned commit, license, notices,
+extracted mechanism, target module, tests and version). Follow register pp. 1–2 for license and acquisition controls; the nine Spec Kit entries are templates requiring
+adaptation. Evaluate actual host capabilities before enabling delegation, network research, persistent memory, CLI or hosted execution. No self-modification,
+deployment or permission expansion is authorized by this strategy.
+Status: design recommendation only. No upstream skill was newly acquired, executed or benchmarked for this companion. The source descriptions and link targets are
+inherited from the audited register; the proposed applications are interpretations that require validation against the complete source directories.
+
+
+
+
+                                                                                                    EXTERNAL SKILL APPLICATION STRATEGY • REV 1 • 13 DEC 2026 |        15

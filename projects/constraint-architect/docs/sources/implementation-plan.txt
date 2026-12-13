@@ -1,0 +1,412 @@
+<PARSED TEXT FOR PAGE: 1 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+COMPANION III / PROPOSED IMPLEMENTATION ARCHITECTURE
+
+
+Implementation & Integration Plan
+Constraint Architect | The Skill House
+Repository strategy, mechanism engineering, native runtime integration, qualification and deployment. This plan translates the two completed companion
+documents into an implementation program.
+ 76 external entries                                12 native capability targets                   8 milestones                              Release status
+ 24 core • 26 selective references                  Integrated modules, selectively
+                                                                                                   M0–M7 with approval gates                 Proposed; not built or benchmarked
+ 13 host-dependent • 13 factory-only                activated
+
+Executive recommendation
+Use Constraint Architect as the first major controlled skill engineering project of The Skill House. Develop on an isolated project branch, then publish a
+qualified production package to an independent Constraint Architect repository. The existing plugin remains unchanged until release approval.
+
+01 Repository strategy
+ Location                                                       Responsibility
+ The Skill House / main                                         General skill development methodology and reusable factory infrastructure.
+ The Skill House / project/constraint-architect                 Acquisition, mechanism extraction, experiments, candidate modules and qualification.
+                                                                Approved runtime instructions, adapters, tests and versioned releases. Reuse an existing repository if one
+ Constraint Architect repository
+                                                                is found.
+ Installed plugin / portable skills                             Qualified host-specific runtime package only.
+Promote reusable factory improvements selectively; do not merge the entire experimental branch into main. Verify repository conventions and existing
+repositories during M0.
+Source authority: External Skill Acquisition Register, Rev 2, pp. 1–2; External Skill Application Strategy, Rev 1, pp. 1–3, 15. Branch and release strategy are proposed design decisions.
+
+
+
+
+                                                                                                               IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 1
+<PARSED TEXT FOR PAGE: 2 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+02 / PROJECT WORKSPACE
+
+
+Repository structure and source acquisition
+Proposed paths under projects/constraint-architect/ on the isolated branch. Reconcile with actual conventions during M0.
+ Directory                     Purpose                                                       Directory                     Purpose
+ upstream/                     Unmodified source directories                                 registry/                     Provenance, licenses, pins
+ analysis/                     Mechanisms and overlap studies                                baseline/                     Unchanged original plugin
+ candidates/                   Refined and synthesized modules                               runtime/                      Router and integration contracts
+ adapters/                     Host-specific compatibility                                   evaluations/                  Benchmarks and regressions
+ releases/                     Qualified packages and rollback                               docs/                         Specifications and project records
+
+Acquisition requirements
+Acquire all 76 registered resources where licensing, security and access permit. Preserve complete applicable directories and supporting references, pin
+commits, record checksums where practical, and retain original licenses and notices. Record inaccessible or excluded resources as exceptions. Inspect
+scripts, dependencies, credentials and network behavior before execution. Keep originals separate from candidates; do not activate raw upstream skills. The
+nine Spec Kit command templates require adaptation rather than direct installation.
+
+03 Engineering treatments
+ Treatment               Application                                                         Treatment               Application
+ Retain                  Suitable selective reference                                        Refine                  Improve specificity and activation
+ Adapt                   Remove domain/host assumptions                                      Synthesize              Combine complementary mechanisms
+ Extend                  Develop missing capabilities                                        Isolate                 Restrict to authorized host or factory
+ Reject                  Redundant, ineffective or unsafe                                    Review                  Provisional until pinned sources inspected
+Workflow: acquire → deconstruct → compare → refine/adapt → synthesize → evaluate → qualify. Every entry needs a traceable disposition; the full
+application matrix remains the source of its proposed role.
+Acquisition Register pp. 1–2; Application Strategy pp. 4–14. License verification must be repeated at pinned commits, including nested dependencies.
+
+
+
+
+                                                                                                            IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 2
+<PARSED TEXT FOR PAGE: 3 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+04 / NATIVE MODULE ENGINEERING
+
+
+Foundation modules
+Develop the execution contract, orchestration, verification and recovery together. Build the evaluation system from the beginning.
+ Native module                          Lead source IDs                   Proposed engineering objective                                     Required evidence
+                                                                          Extend existing architecture. Translate eight primitives into
+                                                                                                                                             Contract with observable
+ 03 · Constraint Compilation            SK-01/02/05; KS-09                numbered executable requirements and acceptance/rejection
+                                                                                                                                             conditions.
+                                                                          checks.
+                                        SP-01/02; SK-04/06/08;            Major synthesis. Combine dependency mapping, planning,             Dependency graph and verified
+ 01 · Execution Orchestration
+                                        CE-09                             staged execution and long-horizon checkpoints.                     operation ledger.
+ 02 · Adversarial Output                SP-04; SK-07; RA-04;              Major synthesis. Review requirement-level evidence; use            Pass/fail/blocked verdicts with
+ Verification                           AWS-01                            independent review only if supported.                              proof.
+                                                                          Major synthesis. Diagnose, localize repair, retest affected        Root-cause record, repair result
+ 08 · Failure Recovery                  SP-03/10; SK-09
+                                                                          checks and bound retries.                                          and stop reason.
+ 12 · Constraint Regression             CE-14/15; AN-01; OA-01;           Factory engineering. Compare skill-creator variants; build         Reproducible evaluation and
+ Testing                                OC-01; SP-07/11                   baseline, holdout and trigger tests.                               release verdict.
+
+Primary intervention
+Execution Orchestration receives the greatest development attention. Constraint Architect already defines a task-specific constraint system; the proposed
+improvement is preserving that contract throughout actual execution. Compilation, verification and recovery provide its interfaces and closure checks.
+Regression testing belongs in the offline factory, not the ordinary production prompt. Preserve the existing failure pack and run it against each candidate.
+Application Strategy, pp. 2–3, 5–6, 11–15. Lead IDs are illustrative subsets of the complete 76-entry disposition matrix.
+
+
+
+
+                                                                                                                IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 3
+<PARSED TEXT FOR PAGE: 4 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+04 / NATIVE MODULE ENGINEERING — CONTINUED
+
+
+Intelligence and optimization modules
+Add these after the foundation passes matched trials. Use selective activation and explicit host capability checks.
+ Native module                         Lead source IDs         Proposed engineering objective                                    Required evidence
+                                       AWS-02; SK-03; KS-10;   Synthesize gap detection, ambiguity resolution and scope          Resolved frame and assumption
+ 04 · Deep Intent Resolution
+                                       SP-08                   partitioning.                                                     register.
+ 05 · Adaptive Reasoning                                       Route compact reasoning methods by problem structure; avoid
+                                       TT-01; KS-01/02/08                                                                        Method-selection rationale.
+ Strategy                                                      redundant loading.
+                                                               Combine evidence appraisal, retrieval, citation checks and        Claim–source map and
+ 06 · Evidence Intelligence            RA-01/02/05/06/08
+                                                               comparison; use adapters where necessary.                         uncertainty labels.
+                                                               Detect degradation, preserve constraints during compression,      Context manifest and retention
+ 07 · Context Engineering              CE-02/03/04/17
+                                                               protect instruction/data boundaries.                              checks.
+                                                               Check actual tool availability, permission, inputs, outputs and   Validated tool results or
+ 09 · Tool Intelligence                CE-11/16; AWS-03
+                                                               success evidence.                                                 documented blockers.
+                                                               Compare alternatives, hypotheses and scenarios only when          Alternatives with discriminating
+ 11 · Counterfactual Analysis          KS-06/13; RA-03/13
+                                                               useful.                                                           evidence.
+                                                               Use bounded runtime feedback; reserve evaluator-guided            Measured quality delta and stop
+ 10 · Quality Optimization             KS-12; RA-12
+                                                               artifact optimization for factory.                                rule.
+Engineering decisions are provisional: inspect full upstream sources, remove duplicate mechanisms, adapt platform-specific assumptions and qualify each
+module before promotion.
+Application Strategy, pp. 2–3, 7–15.
+
+
+
+
+                                                                                                IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 4
+<PARSED TEXT FOR PAGE: 5 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+05 / OPERATING ARCHITECTURE
+
+
+Runtime authority and execution flow
+Retain the current Constraint Architect skill as the governing entrypoint. The Execution Orchestrator coordinates supporting mechanisms underneath it.
+ Stage                          Activated mechanisms                                                      Handoff / required proof
+ 1 · Interpret                  04 Deep Intent + 07 Context Engineering when relevant                     Task frame, source authority, material unknowns.
+                                03 Constraint Compilation; existing eight primitives, quality             Numbered contract, acceptance checks, failure conditions. Print the
+ 2 · Compile and gate
+                                check and repairs                                                         existing gate for /architect.
+ 3 · Execute                    01 Orchestration; selectively 05, 06, 07, 09, 11                          Dependency plan, validated tool results, evidence ledger.
+ 4 · Verify / repair            02 Verification; 08 Recovery; 10 if useful                                Verdicts; localized fixes and bounded retests; blocked items.
+ 5 · Deliver                    Final completion gate                                                     Verified deliverable, provenance and unresolved limitations.
+ 6 · Improve offline            12 Regression Testing; factory-only development methods                   Candidate comparison, approval and versioned release.
+
+Module interface
+Each native module must declare activation and non-activation conditions, required inputs, outputs, dependencies, permitted tools, authority boundary,
+recovery conditions and acceptance tests. Modules recommend methods; only the governing architecture resolves plugin-level conflicts, subject to higher-
+priority host and user instructions.
+
+Preserve the existing /architect protocol
+Task Frame • Success Criteria • Governing Lens • Evidence Hierarchy • Decision Mode • Required Operations • Failure Fences • Output Shape. Retain the
+mandatory ten-check quality table, repairs, and exact execution divider before downstream execution. Ordinary requests should continue to follow existing
+mode routing.
+Application Strategy pp. 2–3; installed Constraint Architect skill entrypoint and existing failure test pack.
+
+
+
+
+                                                                                                                  IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 5
+<PARSED TEXT FOR PAGE: 6 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+06 / RUNTIME CONTROLS
+
+
+Execution ledger and adaptive modes
+Use a shared requirement-level record to connect the compiled contract to execution and actual proof.
+ Requirement               Operation                                               Status                     Example evidence
+ R-001                     Inspect supplied sources                                Verified                   Source inventory
+ R-002                     Extract required entries                                Verified                   Entry mapping
+ R-003                     Verify licensing evidence                               Verified                   License references
+ R-004                     Validate external links                                 In progress                Pending results
+ R-005                     Generate final directory                                Pending                    Artifact not yet generated
+ R-006                     Inspect finished deliverable                            Pending                    Validation not yet performed
+Illustrative ledger only; 3/6 verified. The completion gate remains closed.
+Record requirement ID, operation, prerequisites, status, evidence reference and blocker. In a programmable host, enforce eligible transitions and proof
+checks in code. A skills-only environment can use instruction-driven records but cannot guarantee enforcement or durable persistence. Never simulate
+unavailable tools, agents, storage or verification.
+
+Adaptive operating modes
+ Mode                          Typical requests                               Supporting mechanisms
+ Lightweight                   Simple questions and minor revisions           Compact framing, compilation, execution and completion check.
+                               Multi-stage research, documents and            Dependency mapping, selective module activation, execution ledger, verification and
+ Complex
+                               development                                    recovery.
+                                                                              Strict source hierarchy, risk analysis, targeted alternatives, adversarial review,
+ Rigorous                      High-consequence or contested tasks, audits
+                                                                              independent checks if supported, bounded repair.
+These modes are proposed routing policies, not existing command syntax. When /architect is invoked, preserve the complete mandatory protocol in every
+mode.
+Application Strategy pp. 3, 15; existing Constraint Architect SKILL.md.
+
+
+
+
+                                                                                                  IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 6
+<PARSED TEXT FOR PAGE: 7 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+07 / DELIVERY ROADMAP
+
+
+Milestones and approval gates
+Start with M0 only. Each milestone ends with a verified report and a request for authorization to proceed.
+ Milestone                              Scope                                                                      Exit gate
+                                        Inspect repository and conventions; create isolated
+ M0 · Initialization                                                                                               Verified baseline and clean workspace.
+                                        branch/workspace; freeze original plugin baseline.
+                                        Acquire 76 resources subject to access, security and licensing; pin        Register reconciled; exceptions and review status
+ M1 · Acquisition
+                                        and preserve originals.                                                    recorded.
+                                        Inspect every entry, compare overlap and conflicts, specify treatment
+ M2 · Mechanism engineering                                                                                        76-entry disposition and extraction report.
+                                        and tests.
+                                                                                                                   Matched trials show fewer material omissions and
+ M3 · Foundation                        Build 03, 01, 02, 08 and factory module 12.
+                                                                                                                   false completions without critical regressions.
+                                                                                                                   Trigger/non-trigger, conflict and compatibility tests
+ M4 · Intelligence                      Add 04, 05, 06, 07, 09 and 11 selectively.
+                                                                                                                   pass.
+ M5 · Optimization                      Add 10 and tune routing; eliminate unnecessary processing.                 Measured quality benefit justifies cost.
+ M6 · Qualification                     Full baseline comparisons, holdouts, adversarial and host tests.           Documented release or no-release verdict.
+ M7 · Release                           Publish approved package; install and verify; retain rollback.             Versioned production release and rollback package.
+
+Governance and handoff
+Maintain a durable project ledger where storage is available: milestone, actual work, changed files and commit IDs, tests and evidence, blockers, pending
+operations, decisions requiring approval and next authorized action. No automatic self-modification, main-branch merge or plugin deployment.
+Application Strategy pp. 3, 15. M0–M7 and approval boundaries are proposed implementation choices.
+
+
+
+
+                                                                                                         IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 7
+<PARSED TEXT FOR PAGE: 8 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+08 / QUALIFICATION
+
+
+Performance testing and release criteria
+Compare ordinary model execution (A), current unmodified Constraint Architect (B), and upgraded candidate (C) under matched prompts, models, tools and
+budgets.
+ Measure                                                         Proposed qualification target
+ Critical requirement fulfillment                                100% on release suite; zero critical omissions.
+ Overall requirement fulfillment                                 ≥95% and improve or preserve baseline rate.
+ Routing precision                                               ≥90% correct trigger/non-trigger selection.
+ Critical authority regressions                                  0; preserve eight primitives, execution gate and instruction/data boundaries.
+ Fabricated citations / critical false completion                0 in release suite; qualify inaccessible or unsupported evidence.
+ Recovery and reasoning quality                                  Improve verified repair rate and decision quality; no endless retries.
+ Efficiency and evaluator reliability                            Record tokens, time and tool calls; justify added cost; resolve material evaluator disagreement.
+Use the existing failure pack (T01–T10), plus research, writing, document production, coding, multi-source analysis, tool failure and injection cases. Include
+positive and negative routing tests, repeated paired trials where feasible, and unseen holdout tasks. Score against requirement-level rubrics; use human
+review for material disagreements. Test each supported host separately. These thresholds are proposals, not measured results; calibrate after baseline
+testing.
+
+Development responsibilities
+ Owner                          Responsibility                                                Owner                          Responsibility
+ The Skill House                Research, engineering, evaluation                             Constraint Architect           Governing authority
+ Adaptive Skill Creator         Candidate development                                         External skill creators        Specialized methods
+ Claude Code / Codex            Implementation and tests                                      Serena                         Architecture and release approval
+Application Strategy p. 15; existing Constraint Architect failure pack. Candidate must show meaningful improvement over B, not just meet numerical targets.
+
+
+
+
+                                                                                                             IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 8
+<PARSED TEXT FOR PAGE: 9 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+09 / IMPLEMENTATION DIRECTIVE
+
+
+Master prompt — part 1 of 2
+Provide Claude Code or Codex with the three companion documents and the original Constraint Architect package. Copy both prompt pages together.
+
+Constraint Architect — Skill Engineering and Integration Directive
+Mission: Undertake controlled research, development, integration and qualification of an enhanced Constraint Architect plugin through The Skill House.
+Develop an adaptive execution architecture capable of carrying operational constraints through planning, reasoning, tool use, execution, verification, failure
+recovery and final delivery.
+
+Authoritative materials
+Study in full: (1) External Skill Acquisition Register; (2) External Skill Application Strategy; (3) Implementation & Integration Plan; (4) original Constraint
+Architect plugin package; (5) The Skill House current repository architecture and governing development specifications. Preserve the original runtime
+authority, eight-part constraint architecture and mandatory execution gate.
+
+Repository authorization
+Inspect sonomaserena/The-Skill-House and its repository conventions. Create an isolated development branch named project/constraint-architect unless an
+equivalent authorized branch exists. Establish a dedicated workspace containing upstream resources, provenance, original baseline, mechanism analyses,
+candidate modules, evaluations, runtime architecture and release packages. Check whether an independent Constraint Architect repository already exists. Do
+not modify the installed plugin, merge into main, or publish a production release without separate approval.
+
+Development methodology
+Treat each external resource as a candidate source of operational mechanisms. For every registered entry: retrieve the complete applicable source directory;
+pin its upstream commit and preserve licenses/notices; inspect dependencies, executable content and host requirements; identify distinctive mechanisms;
+compare overlap and instruction conflicts; decide retain/refine/adapt/synthesize/extend/isolate/exclude; map mechanisms to the native architecture; define
+observable acceptance tests before implementation. Preserve originals separately from adaptations. Document access, license or security exceptions. Do not
+indiscriminately install or concatenate external skills.
+
+Native architecture
+Develop and qualify the twelve capability targets defined in the Application Strategy. Prioritize Constraint Compilation, Execution Orchestration, Adversarial
+Output Verification, Failure Recovery and Constraint Regression Testing. Establish a single governing authority, selective module routing, explicit interfaces, a
+requirement-level execution ledger, capability-aware tool selection and bounded verification/recovery. Keep offline skill engineering and evaluator-guided
+optimization separate from ordinary production execution.
+
+
+
+
+                                                                                                   IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 9
+<PARSED TEXT FOR PAGE: 10 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+09 / IMPLEMENTATION DIRECTIVE — CONTINUED
+
+
+Master prompt — part 2 of 2
+Evaluation
+Preserve the original plugin as an unchanged baseline. Compare ordinary model execution, baseline Constraint Architect and candidate versions using
+matched prompts, model conditions and available tools. Measure requirement fulfillment, evidence integrity, false completion, recovery, routing precision,
+authority preservation, efficiency and deliverable quality. Retain unseen holdout cases and document material regressions. Never declare an improvement
+based solely on the sophistication of instructions or architecture.
+
+Milestone governance
+Follow milestones M0–M7 in the Implementation & Integration Plan. Maintain a durable project ledger recording completed work, pending operations,
+blockers, decisions, test evidence, repository changes and the next authorized milestone. At every milestone boundary report work actually completed,
+changed files and commit references, validation evidence, unresolved issues, decisions requiring approval and the recommended next milestone.
+
+Initial authorization
+Begin with M0 — Repository Initialization. Inspect the repository, reconcile the directory structure with existing conventions, establish the isolated workspace
+and preserve the original Constraint Architect baseline. Do not proceed to M1 or later milestones until M0 has been reviewed and approved. End with a
+verified milestone report and a precise request for the next authorization.
+
+10 Prompting the finished plugin
+After qualification, use natural requests with the existing /architect trigger; module selection should be automatic. Optional mode names require
+implementation and testing before becoming supported syntax.
+ Use case                               Example invocation
+                                        /architect — Research the available approaches, compare their effectiveness, and produce an implementation-ready
+ Standard execution
+                                        recommendation.
+                                        /architect — Use rigorous evidence verification. Identify competing explanations, verify material claims and disclose unresolved
+ Rigorous research
+                                        uncertainty.
+                                        /architect — Audit this system for structural weaknesses, instruction conflicts and execution failures. Prioritize repairs and
+ System audit
+                                        validate effectiveness.
+                                        /architect — Produce the requested document from these sources. Verify coverage, source accuracy and the actual finished
+ Artifact production
+                                        artifact before delivery.
+For actual use, place /architect at the beginning of the message on its own line, followed by the request.
+
+
+
+
+                                                                                                             IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 10
+<PARSED TEXT FOR PAGE: 11 / 11>
+THE SKILL HOUSE / CONSTRAINT ARCHITECT
+
+
+11 / DECISION RECORD
+
+
+Release boundaries and next action
+Three complementary documents
+ Document                                                                                   Governing question
+ External Skill Acquisition Register (Rev 2, 13 Dec 2026)                                   What resources do we acquire?
+ External Skill Application Strategy (Rev 1, 13 Dec 2026)                                   How can those resources contribute?
+ Implementation & Integration Plan (this document)                                          How do we build, operate, test and release the upgraded system?
+
+Status and design decisions
+This is a proposed plan. No branch or repository has been created for this initiative; no new external skills have been acquired or installed, and no
+performance improvements have been demonstrated. A preliminary repository lookup did not establish whether a separate Constraint Architect repository
+exists. Resolve that during M0.
+The hybrid repository strategy, branch and directory names, eight milestones, operating modes and quantitative qualification thresholds are proposed design
+decisions, subject to review. Full upstream inspection at pinned commits is still necessary before definitive refinement or licensing conclusions. The original
+plugin is a skills-only package; stronger enforcement, independent review, persistence and tool execution require actual host support.
+
+Next authorized action
+Review and approve M0 — Repository Initialization, then send the master implementation directive with the three companion documents and original plugin
+package. At M0 completion, require a verified baseline and a clean isolated workspace before authorizing acquisition.
+Basis: External Skill Acquisition Register, Rev 2, pp. 1–8; External Skill Application Strategy, Rev 1, pp. 1–15; installed Constraint Architect entrypoint and failure test pack. The plan does
+not independently repeat the upstream audit.
+
+
+
+
+                                                                                                                IMPLEMENTATION & INTEGRATION PLAN • REV 1 • 13 DEC 2026 | 11

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "authority": "Founder-supplied documents, interpreted according to the direct directive; extracted text is a working copy, not original DOCX bytes.",
+  "documents": [
+    {
+      "filename": "Constraint_Architect_External_Skill_Directory_Audited(4).docx",
+      "sha256": "c68e32af968da34ed9c32c9d4b3d253307ff6e56bbc20f6a13d6631e4e2ccdf1",
+      "text_snapshot": "sources/acquisition-register.txt",
+      "lines": 485,
+      "original_docx_stored_in_git": false,
+      "hyperlinks": "Original source URLs transcribed separately in registry/intake.json; consult original documents for formatting and license hyperlinks."
+    },
+    {
+      "filename": "Constraint_Architect_External_Skill_Application_Strategy(3).docx",
+      "sha256": "6f85b3fcc4e31cd830bcf539e2f06b60df757eafc519899a3e640f5893f5d2fc",
+      "text_snapshot": "sources/application-strategy.txt",
+      "lines": 669,
+      "original_docx_stored_in_git": false,
+      "hyperlinks": "Original source URLs transcribed separately in registry/intake.json; consult original documents for formatting and license hyperlinks."
+    },
+    {
+      "filename": "Constraint_Architect_Implementation_and_Integration_Plan(1).docx",
+      "sha256": "d534be03a7fdebec91a3366aa95a1c235a717b75d6e4a834a3eed2c979043691",
+      "text_snapshot": "sources/implementation-plan.txt",
+      "lines": 412,
+      "original_docx_stored_in_git": false,
+      "hyperlinks": "Original source URLs transcribed separately in registry/intake.json; consult original documents for formatting and license hyperlinks."
+    }
+  ]
+}

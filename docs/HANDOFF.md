@@ -1,5 +1,9 @@
 # Handoff
 
+## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
+
+The founder authorized M0 only on `project/constraint-architect`, starting at `e5699dd69bd51cc72381d571c39d0db6d602cdd3`. See [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md) and [workspace](../projects/constraint-architect/README.md). For this initiative the direct founder instruction explicitly supersedes D-014: do not merge to main or release; stop at each milestone for approval. The existing House Phase 4 handoff below remains intact and separate. The archived plugin matches the supplied ZIP's 21 file hashes. The branch contains an inert baseline snapshot and source records; no acquisition or model trials. Verify branch diff and CI, then seek M1 authorization. The ledger records the current scope; no work beyond M0 is authorized.
+
 The current state of the house and the exact next step. Update it before ending any session.
 
 ## Where things stand
