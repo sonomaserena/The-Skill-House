@@ -1,0 +1,51 @@
+# Decisions
+
+Short records of decisions actually made. Newest last. Status is **Accepted** unless marked otherwise; the founder can reverse any of them.
+
+## D-001: The repository
+
+**2026-12-13.** The house lives in the existing private repository `sonomaserena/The-Skill-House`. The master plan proposed the name `skill-house`; renaming buys nothing and the repository already exists. Private visibility confirmed through the GitHub API.
+
+## D-002: Collected skills are copied exactly and pinned
+
+**2026-12-13.** Skills enter `skills/` byte-for-byte as found, and the registry pins a SHA-256 for every file. Any later change needs a recorded reason and a deliberate re-pin with `scripts/pin.py`. This makes a silent edit impossible to miss and lets anyone confirm that the house copy matches an installed one.
+
+## D-003: A `collected` stage, and deployments kept apart from status
+
+**2026-12-13.** Departure from the master plan's lifecycle, which has no stage for a skill that is held but not yet reviewed. Added `collected` between `discovered` and `assessed`. Where a skill is installed is recorded separately under `deployments`, so a skill in daily use is never mistaken for a validated one.
+
+## D-004: Registry format and tooling
+
+**2026-12-13.** The inventory and research register are JSON files with JSON Schemas beside them. The validator is Python using PyYAML and jsonschema, pinned in `requirements-dev.txt`. CI runs on push and pull request only. No scheduled jobs, no paid services, no model calls.
+
+## D-005: Defer platform folders until Phase 5
+
+**2026-12-13.** Departure from the master plan's Phase 1 scaffold. `adapters/`, `distribution/` and a generated `.claude/skills/` are not created yet. Empty folders are clutter, and a project-level `.claude/skills/` would load second copies of skills the founder already has installed as Claude plugins. They arrive with the first real export.
+
+## D-006: Mux and the house divide the work
+
+**2026-12-13.** The founder's Mux plugin keeps a Plug-In Registry in Notion, which overlaps this inventory. They split the job rather than compete. The house inventory is the source of truth for files, versions, hashes, licensing and test evidence. Mux stays the conversational directory: which plug-in to use for what, and how two differ. House ids reuse Mux Stable IDs where they exist, and `mux_id` links the two. The house made no changes to Notion. *Proposed for later:* a "Skill House" field on Mux rows pointing at the inventory entry.
+
+## D-007: What the house takes from The Inner Workshop
+
+**2026-12-13.** The Inner Workshop stays in The Fiction Workshop, which governs it; the house records it as a discovered agent system. The house borrows three of its patterns: a central question for each role, crew size scaled to the stakes (one role, a pair, or the full bench at a gate), and execution-integrity labels that say whether a result came from one model playing several parts or from independently run agents. The uploaded `The_Inner_Workshop_Runtime.zip` turned out to hold only a Codex app pointer, so the repository copy at `sonomaserena/-the-fiction-workshop@1273de0` was the source.
+
+## D-008: What the house takes from URESE
+
+**2026-12-13.** The Universal Reverse Engineering and Specification Engine is not built as a separate plugin. Its strongest parts become the Anatomist's method: the six provenance classes (merged into [the evidence vocabulary](evidence.md)), the six depth levels, the ingredient taxonomy trimmed to a completeness checklist, recursive decomposition with an explicit stopping rule, and the line between functional reconstruction and exact reproduction. Its 27-section master deliverable, 24 core skills and seven engines are not adopted. They would bury small skills under headings, and they overlap work the Anatomist and the Plugin Intelligence Agent already cover.
+
+## D-009: The Adaptive Skill Creator is the Architect's method and the Laboratory's record
+
+**2026-12-13.** The founder's own creator already sets the standard the master plan describes: preservation, frozen checks, independent execution, and honest claim levels. The Architect follows it, and the Laboratory uses its evidence-record format and checker, adding three fields (`condition`, `executor`, `rubric_scores`). The house builds no second creator and no second record format.
+
+## D-010: Founding roles drafted ahead of Phase 3
+
+**2026-12-13.** The four founding roles are written now as portable specifications with generated Claude Code subagents, because they cost little and make the repository usable in its first session. They are untested drafts. Phase 3's exit criterion still applies: one authorized source decomposed into a traceable candidate.
+
+## D-011: The first pilot tests the naming skills the founder already has
+
+**2026-12-13.** Departure from the master plan, which proposed building a new phonesthetics or linguistic-signature skill. The founder's `linguistics-onomastics-expert` already covers sound symbolism with checked citations, and `the-naming-room` composes it with The Stacks. Building a rival would split effort and leave the existing skills untested. The pilot instead evaluates the existing naming stack against a no-skill baseline on fictional naming briefs. Whatever fails becomes the first Workshop candidate, as a scoped repair.
+
+## D-012: Research register corrections
+
+**2026-12-13.** The plan's `repomix/repomix` does not resolve; the project is `yamadashy/repomix`. All 32 candidates are pinned to the default-branch commit found on 2026-12-13, with the license as read from the root license file. `anthropics/skills` and `openai/skills` have no root license file, so their contents must be checked skill by skill before any reuse.

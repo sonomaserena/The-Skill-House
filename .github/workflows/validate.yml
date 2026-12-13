@@ -1,0 +1,32 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install check dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Validate the house
+        run: python3 scripts/validate.py
+      - name: Test the house scripts
+        run: python3 -m unittest discover -s tests -v
+      - name: Check house Markdown with the clean-markdown skill
+        run: |
+          status=0
+          for f in README.md AGENTS.md CLAUDE.md CONTRIBUTING.md CHANGELOG.md LICENSE.md \
+                   $(find docs agents workshop evaluations registry -name '*.md' -not -path 'registry/manifests/*'); do
+            python3 -I skills/clean-markdown/scripts/validate_md.py "$f" || status=1
+          done
+          exit $status

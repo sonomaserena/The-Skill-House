@@ -1,0 +1,10 @@
+{
+  "name": "adaptive-folder-organizer",
+  "version": "0.4.0",
+  "description": "Reads a project folder or ZIP, designs a folder structure and file names from what the files actually contain, and returns a verified, reorganized ZIP that remembers its own layout for the next tidy-up.",
+  "author": {
+    "name": "Serena Sonoma"
+  },
+  "repository": "https://github.com/sonomaserena/adaptive-intelligent-folder-organizer",
+  "keywords": ["organize", "folders", "file naming", "zip", "archive", "writing projects", "maintenance"]
+}

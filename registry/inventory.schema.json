@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sonomaserena/The-Skill-House/registry/inventory.schema.json",
+  "title": "Skill House inventory",
+  "description": "One entry per skill, plugin or agent system the house knows about, whether or not it holds the files.",
+  "type": "object",
+  "required": ["schema_version", "updated", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "updated": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "entries": {"type": "array", "items": {"$ref": "#/$defs/entry"}}
+  },
+  "$defs": {
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64},
+    "entry": {
+      "type": "object",
+      "required": ["id", "name", "kind", "status", "owner", "summary", "path", "version", "license", "source", "deployments"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id", "description": "Stable house id. For a held skill it equals the skill folder name."},
+        "name": {"type": "string", "minLength": 1},
+        "kind": {"enum": ["skill", "plugin", "agent-system"]},
+        "status": {
+          "enum": ["discovered", "collected", "assessed", "candidate", "evaluated", "approved", "released", "deprecated"],
+          "description": "House lifecycle. Being installed somewhere says nothing about this; see deployments."
+        },
+        "owner": {"enum": ["founder", "third-party", "unknown"]},
+        "summary": {"type": "string", "minLength": 1, "maxLength": 300},
+        "path": {"type": ["string", "null"], "pattern": "^skills/[a-z0-9]+(-[a-z0-9]+)*$"},
+        "version": {"type": ["string", "null"]},
+        "license": {"type": "string", "minLength": 1},
+        "mux_id": {"type": ["string", "null"], "description": "Stable ID of the matching row in the Mux Plug-In Registry (Notion), if any."},
+        "source": {
+          "type": "object",
+          "required": ["kind", "locator", "retrieved", "evidence"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {"enum": ["claude-plugin-sync", "upload", "repository", "mux-registry", "notion"]},
+            "locator": {"type": "string", "minLength": 1},
+            "retrieved": {"$ref": "#/$defs/date"},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "evidence": {"enum": ["verified", "observed", "user-reported", "inferred", "hypothesized", "unknown"]},
+            "notes": {"type": "string"}
+          }
+        },
+        "deployments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["platform", "locator", "observed", "evidence"],
+            "additionalProperties": false,
+            "properties": {
+              "platform": {"enum": ["claude", "chatgpt", "codex", "other"]},
+              "locator": {"type": "string", "minLength": 1},
+              "version": {"type": ["string", "null"]},
+              "observed": {"$ref": "#/$defs/date"},
+              "evidence": {"enum": ["verified", "observed", "user-reported", "inferred", "hypothesized", "unknown"]}
+            }
+          }
+        },
+        "depends_on": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "files": {
+          "type": "object",
+          "description": "SHA-256 of every file in the held package, keyed by path inside the package. Written by scripts/pin.py.",
+          "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        },
+        "notes": {"type": "string"}
+      },
+      "allOf": [
+        {"if": {"properties": {"path": {"type": "string"}}}, "then": {"required": ["files"]}}
+      ]
+    }
+  }
+}

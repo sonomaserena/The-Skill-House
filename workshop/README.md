@@ -1,0 +1,36 @@
+# Workshop
+
+The Workshop is where outside methods and existing skills get taken apart and turned into candidate skills. It holds research leads, capability dossiers and candidate proposals. Nothing in here is a working skill yet; that lives in `skills/`.
+
+## The Capability Mining Protocol
+
+Every study of a source follows the same seven steps. The Anatomist owns steps 1 to 6, the Architect builds in step 7, and the Evaluator tests what the Architect builds.
+
+1. **Intake.** Name the source and pin its revision. Record its license and confirm the founder authorized studying it.
+2. **Decompose.** List what it does, what it takes in, what it puts out, and what it depends on.
+3. **Verify.** Attach evidence to each finding and label it with the [house vocabulary](../docs/evidence.md).
+4. **Abstract.** State the transferable mechanisms as plain principles that would work on any platform.
+5. **Compare.** Check the [inventory](../registry/inventory.json) for skills that already do this, partly or wholly.
+6. **Propose.** Write candidate skills with use cases, provenance and the tests that would prove them.
+7. **Reconstruct.** The Architect builds permitted candidates, the Evaluator tests them, and the Steward reviews provenance and licensing.
+
+Never run code from a source during discovery. Read it. Any later execution happens in a sandbox after a recorded decision.
+
+## Files
+
+- [research-register.json](research-register.json): the external sources queued for study, each pinned to a revision with its license as first observed. A row is a lead, never an approved dependency. Schema in [research-register.schema.json](research-register.schema.json).
+- [templates/capability-dossier.md](templates/capability-dossier.md): the Anatomist's report for one source. Save filled copies in `workshop/dossiers/`.
+- [templates/candidate-proposal.md](templates/candidate-proposal.md): one proposed skill, ready for the Architect. Save filled copies in `workshop/candidates/`.
+
+## Depth
+
+A dossier declares how deep it goes before it starts, using the six levels adapted from the URESE specification. Most studies should stop at level 3 or 4. Go deeper only when the answer would change what gets built.
+
+| Level | Name | Question |
+| --- | --- | --- |
+| 1 | Surface | What does it do? |
+| 2 | Structural | What is it made of? |
+| 3 | Functional | How does each part work? |
+| 4 | Architectural | How do the parts work together? |
+| 5 | Reconstruction | How would we rebuild its useful behavior? |
+| 6 | Evolutionary | How would we rebuild it better? |

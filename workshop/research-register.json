@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "candidates": [
+    {
+      "id": "anthropics-skills",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "skill-infrastructure",
+      "capability": "Skill creation, packaging, benchmarking and trigger optimization",
+      "queue_rank": 1,
+      "revision": {
+        "branch": "main",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "no root license file",
+        "file": null,
+        "evidence": "observed",
+        "notes": "Checked LICENSE, LICENSE.md, LICENSE.txt, COPYING at the pinned revision. Licensing may be per-skill; inspect before reuse."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "agentskills",
+      "repo": "agentskills/agentskills",
+      "url": "https://github.com/agentskills/agentskills",
+      "category": "skill-infrastructure",
+      "capability": "Platform-neutral skill specification and validation",
+      "queue_rank": 3,
+      "revision": {
+        "branch": "main",
+        "sha": "83021e2be457a9b6679148719c1f6074f0ad975e",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "adopt-method",
+      "mechanisms_observed": [
+        "Frontmatter rules for name, description, license, compatibility, metadata and allowed-tools (docs/specification.mdx)"
+      ],
+      "evidence_locations": [
+        "scripts/validate.py implements the frontmatter rules from this revision"
+      ]
+    },
+    {
+      "id": "openai-skills",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "category": "skill-infrastructure",
+      "capability": "Skill cataloguing and Codex integration",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "no root license file",
+        "file": null,
+        "evidence": "observed",
+        "notes": "Checked LICENSE, LICENSE.md, LICENSE.txt, COPYING at the pinned revision. Licensing may be per-skill; inspect before reuse."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "vercel-labs-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "category": "skill-infrastructure",
+      "capability": "Cross-platform skill discovery and installation",
+      "queue_rank": 8,
+      "revision": {
+        "branch": "main",
+        "sha": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "superpowers",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "skill-infrastructure",
+      "capability": "Skill composition and coordinated development workflows",
+      "queue_rank": 7,
+      "revision": {
+        "branch": "main",
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "sollexia-agent-skills",
+      "repo": "sollexia/agent-skills",
+      "url": "https://github.com/sollexia/agent-skills",
+      "category": "skill-infrastructure",
+      "capability": "External skill discovery and collection",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "f4a2d027b25b5526f85ab3567215d926f332a4ae",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed",
+      "notes": "License names VoltAgent as copyright holder; ownership and relationship to VoltAgent's collection unverified."
+    },
+    {
+      "id": "gepa",
+      "repo": "gepa-ai/gepa",
+      "url": "https://github.com/gepa-ai/gepa",
+      "category": "skill-improvement",
+      "capability": "Reflective optimization and iterative improvement",
+      "queue_rank": 2,
+      "revision": {
+        "branch": "main",
+        "sha": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "dspy",
+      "repo": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "category": "skill-improvement",
+      "capability": "Programmatic optimization of AI instructions",
+      "queue_rank": 5,
+      "revision": {
+        "branch": "main",
+        "sha": "c0595cfe8fe1e0f7ee8ea6730f6a2735b36e914a",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "textgrad",
+      "repo": "zou-group/textgrad",
+      "url": "https://github.com/zou-group/textgrad",
+      "category": "skill-improvement",
+      "capability": "Feedback-driven textual optimization",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "75e912e210864b61999781778cdf756d4468120f",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "promptwizard",
+      "repo": "microsoft/PromptWizard",
+      "url": "https://github.com/microsoft/PromptWizard",
+      "category": "skill-improvement",
+      "capability": "Automated prompt refinement",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "a1d43f876ef4468b0549a3ceff8bd691b80cd667",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "llmlingua",
+      "repo": "microsoft/LLMLingua",
+      "url": "https://github.com/microsoft/LLMLingua",
+      "category": "skill-improvement",
+      "capability": "Instruction and context compression",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "voyager",
+      "repo": "MineDojo/Voyager",
+      "url": "https://github.com/MineDojo/Voyager",
+      "category": "skill-improvement",
+      "capability": "Continual learning and reusable skill libraries",
+      "queue_rank": 4,
+      "revision": {
+        "branch": "main",
+        "sha": "55e45a880755d0c8c66ca7fb5fe7962ac8974f89",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "codeql",
+      "repo": "github/codeql",
+      "url": "https://github.com/github/codeql",
+      "category": "capability-extraction",
+      "capability": "Structural and semantic code analysis",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "39217b4c39ad0d6fc0e1074d000f650661889c07",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "tree-sitter",
+      "repo": "tree-sitter/tree-sitter",
+      "url": "https://github.com/tree-sitter/tree-sitter",
+      "category": "capability-extraction",
+      "capability": "Recursive source-code decomposition",
+      "queue_rank": null,
+      "revision": {
+        "branch": "master",
+        "sha": "e7d9f6d4d227e0fbb7950bfa47f2922e1c639183",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "joern",
+      "repo": "joernio/joern",
+      "url": "https://github.com/joernio/joern",
+      "category": "capability-extraction",
+      "capability": "Code property graphs and relationships",
+      "queue_rank": null,
+      "revision": {
+        "branch": "master",
+        "sha": "88764863328a7864cee40c0f1fa22cb1d7e955eb",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "repomix",
+      "repo": "yamadashy/repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "category": "capability-extraction",
+      "capability": "Repository preparation for AI analysis",
+      "queue_rank": 9,
+      "revision": {
+        "branch": "main",
+        "sha": "4eaffc144d35b363ed6db7a9dca38fa590e510b1",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued",
+      "notes": "The master plan lists repomix/repomix, which does not resolve. The project lives at yamadashy/repomix."
+    },
+    {
+      "id": "aider",
+      "repo": "Aider-AI/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "category": "capability-extraction",
+      "capability": "Repository mapping and codebase understanding",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE.txt",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "promptfoo",
+      "repo": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "category": "evaluation",
+      "capability": "Comparative testing and regression detection",
+      "queue_rank": 6,
+      "revision": {
+        "branch": "main",
+        "sha": "f511344a3d07adffc39c6aa04fe5263b7cea4c86",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "evals",
+      "repo": "openai/evals",
+      "url": "https://github.com/openai/evals",
+      "category": "evaluation",
+      "capability": "Reusable evaluation frameworks",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE.md",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "inspect-ai",
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "category": "evaluation",
+      "capability": "Structured model and agent evaluations",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "b0a495330a9284fb6a43ef1924a3351f98c99f13",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "deepeval",
+      "repo": "confident-ai/deepeval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "category": "evaluation",
+      "capability": "LLM output evaluation",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "3c4c77eb4f368eb09d3128e54d494625622842d7",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE.md",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "lm-evaluation-harness",
+      "repo": "EleutherAI/lm-evaluation-harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "category": "evaluation",
+      "capability": "Standardized benchmarking",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "f50cdef2834b9df0abc6cf3fdc1f52a5987aaad6",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE.md",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "crewai",
+      "repo": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "category": "multi-agent",
+      "capability": "Specialized agent teams",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "langgraph",
+      "repo": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "category": "multi-agent",
+      "capability": "Stateful workflows and conditional routing",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "metagpt",
+      "repo": "FoundationAgents/MetaGPT",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "category": "multi-agent",
+      "capability": "Role-based collaborative production",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "11cdf466d042aece04fc6cfd13b28e1a70341b1f",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "camel",
+      "repo": "camel-ai/camel",
+      "url": "https://github.com/camel-ai/camel",
+      "category": "multi-agent",
+      "capability": "Multi-agent cooperation",
+      "queue_rank": null,
+      "revision": {
+        "branch": "master",
+        "sha": "39675915b77b6004aebc7272eac05b86ac37c65a",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "openai-agents-python",
+      "repo": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "category": "multi-agent",
+      "capability": "Agent handoffs, guardrails and tracing",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "f997fdc44f9a99b6c41d5b75ea59620100144c58",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "graphrag",
+      "repo": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "category": "knowledge-memory",
+      "capability": "Knowledge relationships and synthesis",
+      "queue_rank": 10,
+      "revision": {
+        "branch": "main",
+        "sha": "51363e0f7f32c0ae74d2c0e3d84f40c08676541d",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "queued"
+    },
+    {
+      "id": "mem0",
+      "repo": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "category": "knowledge-memory",
+      "capability": "Persistent agent memory",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "graphiti",
+      "repo": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "category": "knowledge-memory",
+      "capability": "Evolving temporal knowledge graphs",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "d34b01a4c3931ee320ced9ac72756075f970d3d1",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "Apache-2.0",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "llama-index",
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "category": "knowledge-memory",
+      "capability": "Knowledge indexing and retrieval",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "abf5e30743f8c2c46fce69c9a935091e10423fb9",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    },
+    {
+      "id": "lightrag",
+      "repo": "HKUDS/LightRAG",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "category": "knowledge-memory",
+      "capability": "Graph-based knowledge retrieval",
+      "queue_rank": null,
+      "revision": {
+        "branch": "main",
+        "sha": "ff0190dc396720bce9c3cdf63be1da2e44ff0a43",
+        "checked": "2026-12-13"
+      },
+      "license": {
+        "detected": "MIT",
+        "file": "LICENSE",
+        "evidence": "observed",
+        "notes": "Read from the first lines of the root license file at the pinned revision; full terms not reviewed."
+      },
+      "disposition": "unreviewed"
+    }
+  ]
+}

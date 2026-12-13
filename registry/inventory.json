@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "entries": [
+    {
+      "id": "adaptive-skill-creator",
+      "name": "Adaptive Skill Creator",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Creates, repairs and tests reusable skills from rough ideas, examples or failures, with preservation safeguards and honest evidence levels.",
+      "path": "skills/adaptive-skill-creator",
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "adaptive-skill-creator",
+      "source": {
+        "kind": "upload",
+        "locator": "adaptive-skill-creator.zip supplied by the founder in the Skill House setup session",
+        "retrieved": "2026-12-13",
+        "sha256": "5b0c36d13377ceb2526bdd500c50bb9be644e736268e8a9eeb3bace542d1cc91",
+        "evidence": "verified",
+        "notes": "Extracted unchanged. Archive not kept; its hash is recorded here. Version 1.0.0 comes from the Mux registry, not from the archive."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT owned plugin plugins_6add3ebabdfc819193e72823a184b478 (release pluginrel_6add3ebb49dc8191ba115fe6bdb33175)",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "db1172496837a05289a333125c54facd85c72ad9a5f4bd05e7ec96082b2f29d2",
+        "agents/openai.yaml": "c33487f1391e22a9ed088b1b64d157f4d4b97463223e84b90944850ee2893fb3",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "references/evaluation.md": "1af57b466b2fda4a5464853cbde8b9c2aae7698be83978efacd14f82264d0860",
+        "references/inference-and-preservation.md": "1d200a6f9230078811c3e7643c16f851d79c078057805e04096935da79a325f7",
+        "references/platform-and-delivery.md": "2a783d9aa241e4c43a6e97a0456ec07705b10f924c4a325f85c956ccad8d5f3b",
+        "references/voice-and-creative-fidelity.md": "041cdc61325a93e0d6c70fa8159a26317b1b8d52e28fb52105064325e227d643",
+        "scripts/check_evidence.py": "03faaac4b2324da8a7a18f6f4ad47a172cae3fd13b1644b52127fdadd1394af9"
+      },
+      "notes": "Its evidence-record format and scripts/check_evidence.py are adopted as the house evaluation record (see evaluations/README.md). agents/openai.yaml inside the package is a ChatGPT/Codex interface file; left in place to preserve the package."
+    },
+    {
+      "id": "brainstorming-system",
+      "name": "The Brainstorming System",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Mechanism-first ideation: brainstorm, develop, critique, choose between and harvest ideas, with approval-gated saving to Notion.",
+      "path": "skills/brainstorming-system",
+      "version": "1.1.0 (Claude edition; per Mux)",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "brainstorming-system",
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'brainstorming-system', skills/brainstorming-system/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'brainstorming-system'",
+          "version": "1.1.0 (Claude edition; per Mux)",
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "fa8fd2f0ffadea5acbafaaa13775a507f1b9c5ce6d12afbde0ec908d37c7c785"
+      }
+    },
+    {
+      "id": "clean-markdown",
+      "name": "Clean Markdown",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Writes, cleans and verifies Markdown so it renders correctly everywhere, with a bundled checker and fixer.",
+      "path": "skills/clean-markdown",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'clean-markdown', skills/clean-markdown/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'clean-markdown'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "10146599da035de298793fd4e90bb9fd6eae7773716e9834cbcd5224540e1738",
+        "assets/markdownlint-cli2.jsonc": "d0c1631170a9a9e2a511a7db0696fda7c15825910900631758d6ef6488e5130c",
+        "scripts/validate_md.py": "09630dec85b242e5656fc9a232d6fa6bd4d1a7fce085e6d6ceb96d9c2d8ac8c4",
+        "tests/bad-encoding.md": "246f90834c03245f27803bc69a82fc24fe59c700242ea32547fd863cc969a283",
+        "tests/bad.md": "f99672000b7f388b03e5ed0e039725e639c79f8eb209c5c6a52f59676c51e40a",
+        "tests/converted.md": "92d6ea9e3805278357944e47dc4cc060daafd14e14c7d7f933077ae95763c67b",
+        "tests/good-frontmatter.md": "1edf5cc26f591201170eb8999726707e8edbebe71b87f5e1e15036cfe9036a26",
+        "tests/good.md": "da22a246ebf1cef3d12cfa3234059fb8e4b2ef6e5aeac57dd52257e0761bb764"
+      },
+      "notes": "SKILL.md is about 1,100 lines, over twice the spec's recommended ceiling. The house uses its validate_md.py on house documentation."
+    },
+    {
+      "id": "linguistics-onomastics-expert",
+      "name": "Linguistics & Onomastics Expert",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Analyzes, traces, diagnoses and invents names: pronunciation, origins, sound symbolism, cast naming, conlang systems, product names.",
+      "path": "skills/linguistics-onomastics-expert",
+      "version": null,
+      "license": "Founder-owned; adapts methods from MIT-licensed skills credited at the end of SKILL.md",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'linguistics-onomastics-expert', skills/linguistics-onomastics-expert/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'linguistics-onomastics-expert'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "78ee1ff94496a9a902cdb6b47b8c7af6b43e8f16f71350c530c52e4d2ac44554",
+        "references/borrowing.md": "445303c9b99b420c5a32ef97cba92b0c942a85899799ea6caf68e64a5e1b1171",
+        "references/commercial-names.md": "778ce2b8b49e730527e212705aa0c3dd9de48fafc4a83ba085a0f80dba5b29f3",
+        "references/evaluation.md": "1c1ac10e2fa9598c9b3b78e1c0e14d207358ef8c9b636e33aa6d0f4c70214f6d",
+        "references/failure-modes.md": "cc973d93a05129fd006ca61256fd0214729029acafaac2c74685e387631f6f6c",
+        "references/generation-methods.md": "ae5dd8ed928fe897b9e140311e4eb1b2d3ee6ed658499f4decaff5bcd48acd90",
+        "references/sound-symbolism.md": "6708d46d077df369f8d4a40dfa87326a7da8ae383cda2c1ca6a45006297e126a",
+        "scripts/cast_check.py": "a61f7806c64653afcb78d8a1b49888816eb38f2c9e8afa8ecac068a43454b7fd",
+        "scripts/ling_lookup.py": "fbf30835aefe33f8d778d1548e8bf925016ebbbbe913b69e60558171b8f1f735",
+        "scripts/name_audit.py": "d0aceb858ad4de7f84256355827b58335652b812657390bbd0cc6eab164378b6",
+        "scripts/phonology_gen.py": "054ee468f8175612c1da98b13775042ae6372edd0ce94afabf8203076846d77b"
+      },
+      "notes": "Mature, multi-phase lineage (dossier, spec, Phase 3 package, December 2026 upgrade). The natural subject for the first Laboratory pilot."
+    },
+    {
+      "id": "multi-file-synthesis",
+      "name": "Multi-File Synthesis",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Cross-references, reconciles, compares and synthesizes two or more files, documents or datasets into one coherent result.",
+      "path": "skills/multi-file-synthesis",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'multi-file-synthesis', skills/multi-file-synthesis/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'multi-file-synthesis'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "19568bcc05fc6ca72fd60a595a3b091a5c8737bfa92b5703dcec2651efbb77e9"
+      }
+    },
+    {
+      "id": "mux-directory",
+      "name": "Mux",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Keeper of the Local Plug-In Directory in Notion; says which plug-in to use for what and records changes.",
+      "path": "skills/mux-directory",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "mux",
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'mux-directory', skills/mux-directory/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'mux-directory'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "e3cf8c801a2506f996e836d3e6e10597bc9408a1e4bcfa009ade44c2128c78fc"
+      },
+      "notes": "Mux's Notion registry overlaps with this inventory. See docs/decisions.md D-006 for how the two divide the work."
+    },
+    {
+      "id": "novel-building-templates",
+      "name": "Novel-Building Templates",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "About a hundred fiction-development templates filled from the founder's canon, plus new or remade templates on request.",
+      "path": "skills/novel-building-templates",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'novel-building-templates', skills/novel-building-templates/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'novel-building-templates'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "c203c7dbb7d710b002df476eb0e1faac940901bbfbf9ec5147a52fe8cdd2b3f2"
+      },
+      "notes": "SKILL.md is about 625 lines."
+    },
+    {
+      "id": "organize-folders",
+      "name": "Adaptive Folder Organizer",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Reads a project folder or ZIP, designs folders and names from the contents, and returns a verified reorganized ZIP that remembers its layout.",
+      "path": "skills/organize-folders",
+      "version": "0.4.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'adaptive-folder-organizer', skills/organize-folders/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'adaptive-folder-organizer'",
+          "version": "0.4.0",
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "7e0d9046d338053f60768e61705c53ba0bd1c2f693a0ef6df0fcf49ce3f43b1d",
+        "references/decisions-format.md": "2e92a15facbe26fe5fd0e4dc0d21b98b87600bc9f9f6f3cafe3654a986f02864",
+        "references/naming-craft.md": "9e6a9c8f1fae179973ce99131e7f9ab6fbd1b1a5d5e72d6661486d3da6b719b3",
+        "scripts/organizer.py": "61ec211839da833a4f63e550a93c03b75eeb2d2758fe4d6589abebb21c9957a1"
+      },
+      "notes": "Plugin manifest names sonomaserena/adaptive-intelligent-folder-organizer as its repository; that repository was not reachable from this session, so whether it or this copy is the master is unknown."
+    },
+    {
+      "id": "source-first-research",
+      "name": "Source-First Research",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Research-before-answering discipline: gather and vet sources, open the actual pages, corroborate, then answer with citations.",
+      "path": "skills/source-first-research",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'source-first-research', skills/source-first-research/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'source-first-research'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "84a7b712122e741319f7b16997d9d69aa081b357318e7622d64e10329797e808"
+      }
+    },
+    {
+      "id": "the-naming-room",
+      "name": "The Naming Room",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Finds and builds names from reading: The Stacks gathers name seeds, the linguistics expert shapes and audits them.",
+      "path": "skills/the-naming-room",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'the-naming-room', skills/the-naming-room/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'the-naming-room'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [
+        "the-stacks",
+        "linguistics-onomastics-expert"
+      ],
+      "files": {
+        "SKILL.md": "fec75028b7605293f870fa48d91df25caaac073678f32f976d8cb69d51a41024"
+      },
+      "notes": "Composite skill. Calls scripts that live in linguistics-onomastics-expert; installs must include both dependencies."
+    },
+    {
+      "id": "the-stacks",
+      "name": "The Stacks",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Creative partner with a working library of public-domain fiction, folklore, myth, Southern and Black American voices and old newspapers.",
+      "path": "skills/the-stacks",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "the-stacks",
+      "source": {
+        "kind": "claude-plugin-sync",
+        "locator": "Claude account plugin, synced copy read in a Claude Code cloud session: plugin 'the-stacks', skills/the-stacks/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Copied byte-for-byte; plugin manifest kept in registry/manifests/. This is the deployed copy; the authoring master, if separate, has not been located."
+      },
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "claude.ai plugin 'the-stacks'",
+          "version": null,
+          "observed": "2026-12-13",
+          "evidence": "observed"
+        }
+      ],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "230e5e0f544c36e5a2b56ca6e3d839b5585b4dff4afe820476132286f67bdb3d"
+      },
+      "notes": "Mux marks a 2026-11-02 source-registry update as staged; this copy may or may not include it."
+    },
+    {
+      "id": "casey-calder",
+      "name": "Casey Calder",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Engineers, audits, upgrades and versions AI persona specifications with preserved identity and testable contracts.",
+      "path": null,
+      "version": "2.0.0-rc.3",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "casey-calder",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Casey Calder'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Casey Calder.zip; Claude edition built 2026-10-24",
+          "version": "2.0.0-rc.3",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "constraint-architect",
+      "name": "Constraint Architect",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Designs task-specific operational constraint systems, audits their failure modes, and executes them under guard.",
+      "path": null,
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "constraint-architect",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Constraint Architect'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6adb043f54dc81918910f2e03fc076ba",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
+    },
+    {
+      "id": "continuity-fix",
+      "name": "Continuity Fix",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Finds cross-file continuity conflicts and applies author-grounded, verified repairs.",
+      "path": null,
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "continuity-fix",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Continuity Fix'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6aeb87b03464819194663959bb33e3c2",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
+    },
+    {
+      "id": "everett-ransom-sloane",
+      "name": "Everett Ransom Sloane, Keeper of SMEN",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Turns fragmented material into evidence-aware Structured Modular Engineering Notes and handoff documentation.",
+      "path": null,
+      "version": "0.1.2",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "everett-ransom-sloane",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Everett Ransom Sloane, Keeper of SMEN'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6adca5063f888191a76afc346f11a74c",
+          "version": "0.1.2",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
+    },
+    {
+      "id": "github-flavored-markdown-converter",
+      "name": "GitHub Flavored Markdown Converter",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Creates, converts, checks and conservatively repairs source-faithful GitHub Flavored Markdown.",
+      "path": null,
+      "version": "1.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "github-flavored-markdown-converter",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'GitHub Flavored Markdown Converter'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin plugins_6add4eb5f11481919c8e5515934151ab",
+          "version": "1.1.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house. Overlaps clean-markdown."
+    },
+    {
+      "id": "inner-workshop",
+      "name": "The Inner Workshop",
+      "kind": "agent-system",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Six-specialist reflective society (Observer, Imaginist, Humanist, Challenger, Architect, Chronicler) with bounded Whisper, Conversation and Deep Reflection modes.",
+      "path": null,
+      "version": "roster 1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/-the-fiction-workshop@1273de02d4beeecb6c533ce1ce78eca43ef2dd9e:inner-workshop/",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "The uploaded The_Inner_Workshop_Runtime.zip (sha256 e261f462efaeda3278f292231a3e4cc98971a8c999452dc839f4548347b40103) holds only a Codex app pointer (.app.json, .codex-plugin/plugin.json), not the runtime."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Codex/ChatGPT app asdk_app_6adf51d030a081919c21df5f7f3612a3 ('The Inner Workshop Runtime')",
+          "version": "1.0.0",
+          "observed": "2026-12-13",
+          "evidence": "inferred"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Stays in The Fiction Workshop, which governs it. The house borrows its role-question and execution-integrity patterns (docs/decisions.md D-007)."
+    },
+    {
+      "id": "integration-guide-bea",
+      "name": "Integration Guide with Bea",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Guides MCP and API integration setup and troubleshooting, leaving a checkpoint to resume from.",
+      "path": null,
+      "version": "1.1.0-rc2 / 1.0.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "integration-guide-bea",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Integration Guide with Bea'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT owned plugin 1.0.1; Claude edition candidate 1.1.0-rc2",
+          "version": "1.1.0-rc2 / 1.0.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Conflict). Files not yet supplied to the house. Version lineage unresolved."
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Turns an uncertain decision into a testable model with one feasible test, a decision rule and one next action.",
+      "path": null,
+      "version": "1.2.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "kepler",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Kepler'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Kepler.zip; Claude edition kepler.plugin built 2026-10-24",
+          "version": "1.2.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house."
+    },
+    {
+      "id": "master-constraint-generator",
+      "name": "Master Constraint Generator",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Builds proportionate constraint-driven prompts with explicit decision and failure criteria.",
+      "path": null,
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "master-constraint-generator",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Master Constraint Generator'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-375f389ba86dd14592314e422ed86293",
+          "version": null,
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "pandoc-gold-standard-converter",
+      "name": "Pandoc Gold Standard Converter",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Converts DOCX, Markdown, HTML or PDF to canonical Pandoc Markdown while preserving structure and semantics.",
+      "path": null,
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "pandoc-gold-standard-converter",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Pandoc Gold Standard Converter'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-14dd8c4eca2a3f7fbef7e937296e91c0",
+          "version": null,
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "pfs",
+      "name": "Prompt Foundry System",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Preserves strong prompt architecture while applying proportionate repairs, evaluation and regression review.",
+      "path": null,
+      "version": "1.3.0 candidate",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "pfs",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Prompt Foundry System'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "Classic GPT skill gpt-a7194f5989da127bf6dfb9ca81db3ab7",
+          "version": "1.3.0 candidate",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "plia",
+      "name": "PLIA",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Designs, diagnoses, rewrites and evaluates LLM instructions, prompts and agent specs (PLIA Core v5.1.1).",
+      "path": null,
+      "version": "1.0.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "plia",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'PLIA'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package PLIA.zip; Claude edition plia.plugin built 2026-10-24",
+          "version": "1.0.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "plugin-intelligence-agent",
+      "name": "Plugin Intelligence Agent",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Evaluates submitted plugin sources, scores quality and registers evidence-linked reports.",
+      "path": null,
+      "version": "1.1.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "plugin-intelligence-agent",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Plugin Intelligence Agent'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT plugin (release metadata per Mux)",
+          "version": "1.1.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Current). Files not yet supplied to the house. Overlaps the house Evaluator and Anatomist roles; compare before building either further."
+    },
+    {
+      "id": "research-architect",
+      "name": "Research Architect",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Staged scholarly research: sharpen the question, find and rank sources, verify citations, map gaps, synthesize.",
+      "path": null,
+      "version": "1.2.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "research-architect",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Research Architect'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Research Architect.zip; Claude edition built 2026-10-24",
+          "version": "1.2.0",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    },
+    {
+      "id": "serena-o",
+      "name": "Serena O.",
+      "kind": "plugin",
+      "status": "discovered",
+      "owner": "founder",
+      "summary": "Author-centered editorial and worldbuilding partner that protects canon and the author's voice.",
+      "path": null,
+      "version": "2.0.0-rc.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": "serena-o",
+      "source": {
+        "kind": "mux-registry",
+        "locator": "Mux Plug-In Registry (Notion collection 0ba40c21-4593-41ed-a686-5eb65b2f4342), row 'Serena O.'",
+        "retrieved": "2026-12-13",
+        "evidence": "user-reported"
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT package Serena O..zip; Claude edition built 2026-10-24",
+          "version": "2.0.0-rc.1",
+          "observed": "2026-10-24",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Known only from the Mux registry (review status: Needs review). Files not yet supplied to the house."
+    }
+  ]
+}
