@@ -24,6 +24,7 @@ The current state of the house and the exact next step. Update it before ending 
 - `python3 -m unittest discover -s tests`: 29 tests pass, 9 of them new for the evidence checker. The full suite ran once because the checker is shared tooling.
 - The previous and upgraded checkers were run on the same four records without the new fields (passing, pending, malformed, wrong hash). Output and exit codes are byte-identical.
 - The record template's JSON example parses.
+- GitHub Actions: the Validate workflow passed on `acef521` on `main` (run 49075980584) and the session branch (run 49075980650).
 - clean-markdown's checker on every Markdown file changed: 0 errors.
 - The dossier's line references were checked against the source at the pinned revision after writing, and two were corrected.
 - **Not checked:** whether the upgraded creator makes better skills than 1.0.0. That needs model runs. Nothing from the studied source was executed.
