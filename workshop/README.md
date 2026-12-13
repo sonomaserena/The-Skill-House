@@ -2,6 +2,10 @@
 
 The Workshop is where outside methods and existing skills get taken apart and turned into candidate skills. It holds research leads, capability dossiers and candidate proposals. Nothing in here is a working skill yet; that lives in `skills/`.
 
+## Start from a problem
+
+Use [Skill Research & Development](research/README.md) when an idea or failure needs investigation. The [Self-Correction pilot](research/self-correction.md) connects a paper, an inventory comparison and a [candidate](candidates/self-correction.md) to a frozen experiment. For a single implementation, follow the protocol below.
+
 ## The Capability Mining Protocol
 
 Every study of a source follows the same seven steps. The Anatomist owns steps 1 to 6, the Architect builds in step 7, and the Evaluator tests what the Architect builds.

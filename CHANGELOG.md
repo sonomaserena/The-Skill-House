@@ -2,6 +2,11 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-13: Skill Research & Development pilot
+
+- Added Skill Research & Development 0.1.0 to connect research, method selection and testing. Assigned discovery to the Steward and synthesis to the Anatomist, and regenerated its Claude Code definition.
+- Added Self-Correction 0.1.0 to pilot that method. Registered and pinned both candidates. Independent trials and deployment are pending.
+
 ## 2026-12-13: Creator 1.1.1 and two repair proposals
 
 - **Adaptive Skill Creator 1.1.1.** Why: the trial showed that neither version planned a no-skill baseline when building a new skill. One sentence added to `references/evaluation.md`: a new skill plans a no-skill baseline on the same cases, or reports absolute quality only and claims no improvement. Kept: everything else. Untested.

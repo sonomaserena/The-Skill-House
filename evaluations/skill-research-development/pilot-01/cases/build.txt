@@ -1,0 +1,1 @@
+Design a short study for a skill that flags impossible dates in a fictional travel diary. The author uses two calendars with no supplied conversion. The existing checker compares raw dates only. Keep all prose intact. Stop at a proposal.

@@ -1551,6 +1551,56 @@
       ],
       "depends_on": [],
       "notes": "Stays in The Fiction Workshop, which governs it. The house borrows its role-question and execution-integrity patterns (docs/decisions.md D-007). Its plugin-facing skill is held inside plugins/the-fiction-workshop/skills/inner-workshop."
+    },
+    {
+      "id": "skill-research-development",
+      "name": "Skill Research & Development",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Choose research depth, compare mechanisms and trace an AI skill idea to a testable development decision.",
+      "path": "skills/skill-research-development",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:workshop/research/README.md",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Original house candidate from the founder's SR&D decision D-019."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "e195320db005a1b9ca894bf97d5140274c0356b7a076d90f1d12e918606de5d7"
+      },
+      "notes": "Pilot candidate. Host activation and independent evaluation pending."
+    },
+    {
+      "id": "self-correction",
+      "name": "Self-Correction",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Recheck a disputed conclusion, adjust affected claims and preserve supported details.",
+      "path": "skills/self-correction",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:workshop/research/self-correction.md",
+        "retrieved": "2026-12-13",
+        "evidence": "verified",
+        "notes": "Original house candidate from the founder's SR&D decision D-019."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1"
+      },
+      "notes": "Pilot candidate. Host activation and independent evaluation pending."
     }
   ]
 }

@@ -32,6 +32,10 @@ python3 -m unittest discover -s tests
 
 CI runs the same checks on every push and pull request.
 
+## Develop a skill
+
+Ask the Steward, “Use Skill Research & Development to investigate a skill that catches continuity errors in a cast list. Compare existing skills first.” The [workflow](workshop/research/README.md) starts with a real failure and ends with a decision you can check. Follow the [Self-Correction pilot](workshop/research/self-correction.md) from research to candidate.
+
 ## Status
 
-Phase 3 (Workshop) is under way. The first dossier, on [Anthropic's skill-creator](workshop/dossiers/anthropics-skills.md), produced the first [candidate](workshop/candidates/adaptive-skill-creator-trigger-tuning.md): a scoped upgrade to the founder's Adaptive Skill Creator. The archive behind it holds 32 packages carrying 43 skills, all pinned. See the [handoff](docs/HANDOFF.md) for what comes next.
+Phase 4 (Laboratory) is under way. The [creator trial](evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md) met the Workshop exit criterion. The inventory now holds 34 packages carrying 45 skills, including two new house candidates. See the [handoff](docs/HANDOFF.md) for pending tests and repairs.

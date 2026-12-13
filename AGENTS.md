@@ -18,6 +18,10 @@ If you can't reach the repository, say so and hand off the exact paths, revision
 - Never force-push, rewrite `main`'s history, or merge work that fails validation. Releases to any platform still need the founder's approval.
 - Phases end at their exit criteria in the [master plan](docs/master-plan.md), with a handoff update before the next begins.
 
+## Skill Research & Development
+
+For a new capability or an uncertain repair, the Steward starts with the [research workflow](workshop/research/README.md) and selects a depth using the [SR&D skill](skills/skill-research-development/SKILL.md). Cover source discovery as Research Scientist. Give the Anatomist the Methodologist duty when several findings need synthesis. Use the existing roles in-session first. Record what could change the build decision and stop when the evidence settles it.
+
 ## Skills
 
 - A skill's folder name equals its `name`, and its frontmatter passes the [Agent Skills specification](https://agentskills.io/specification).

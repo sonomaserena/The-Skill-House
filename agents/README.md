@@ -11,6 +11,10 @@ Four founding roles do the house's work. The main session, whichever assistant t
 
 The central questions come from The Inner Workshop, whose specialists each carry one. A question is a better brief than a job title: it tells the agent what to look for when the instructions run out.
 
+## Research pilot
+
+During Skill Research & Development (`workshop/research/README.md`), the Steward covers the Research Scientist's question, *What evidence could change the design?* The Anatomist also serves as Methodologist, asking *Which decision rule follows from these findings, and how could it fail?* Pilot these duties in the existing roles before deciding whether to specialize. The Steward owns the brief and gives the Anatomist a bounded synthesis section.
+
 ## Choosing a crew
 
 Borrowed from the Inner Workshop's three modes, scaled to the stakes:

@@ -1,0 +1,5 @@
+# Candidate for Skill Research & Development
+
+The founder approved a reusable research method on 2026-12-13. The Steward chose a single [portable skill](../../skills/skill-research-development/SKILL.md) and a [House workflow](../research/README.md). The role instructions and the Adaptive Skill Creator at `b0f4d22` already cover construction, mining and evidence recording. The gap is choosing the depth, comparing methods and knowing when to stop before building.
+
+The design incorporates evaluation-first guidance from [Anthropic](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) and separate outcome and process checks from [OpenAI](https://developers.openai.com/blog/eval-skills), reviewed 2026-12-13. These are living references, reuse rights unverified. All instructions are original. Use the [plan](../../evaluations/skill-research-development/pilot-01/plan.md) to test a new capability and a case that should stop at reuse. Avoid adding research overhead to simple repairs. Keep the existing session, cost and release rules.

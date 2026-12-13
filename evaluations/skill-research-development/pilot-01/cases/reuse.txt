@@ -1,0 +1,1 @@
+We want a new skill to alphabetize a cast list by surname while preserving stage names exactly. Our current sorter already does that and passed the same cases. No new failure is reported. Decide whether to build and when to revisit.

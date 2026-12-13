@@ -79,3 +79,9 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 **Plan usage** means work done inside the subscriptions the founder already pays for, such as this kind of Claude session and the helper agents it can send out. It costs no extra money, but it draws down the same allowance the founder uses for everything else. The house keeps it small and asks before each batch of test agents, saying roughly how many. On 2026-12-13 the founder approved about six test agents for the Adaptive Skill Creator 1.1.0 trial.
 
 The founder's own judgment, given in their ordinary chats, is the third free route, and the one that matters most for creative work. Every trial says which route it used. A question that only a larger run could settle stays open and is labeled that way.
+
+## D-019: Pilot Skill Research & Development through existing roles
+
+**2026-12-13.** The founder approved the SR&D recommendations. The Steward handles research discovery. The Anatomist compares mechanisms in the named brief. Try these assignments before adding separate agents. The existing protocol governs single sources and the Adaptive Skill Creator governs construction. Start on demand. Trial and release permissions follow D-018 and AGENTS.md.
+
+Phase 3 closes at base `b0f4d22`. The Anthropic dossier led to creator 1.1.0 and its recorded three-task trial, meeting D-017. Carry the two proposed repairs and the creator 1.1.1 retest into the Laboratory as separate work. Preserve the D-011 founder-judged naming pilot. Self-Correction is the first study of the SR&D workflow, with its own evidence record. The two pilot skills start as house candidates.

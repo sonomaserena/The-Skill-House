@@ -5,9 +5,13 @@ The current state of the house and the exact next step. Update it before ending 
 ## Where things stand
 
 - **Date:** 2026-12-13
-- **Branch:** work lands on `main`, per the [merge protocol](../AGENTS.md#how-work-moves) ([D-014](decisions.md#d-014-validated-work-merges-to-main-without-asking)). The session branch `claude/skill-house-review-setup-heepl5` is kept level with `main`.
-- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first candidate is built and evaluated, which meets the condition D-017 set for closing the phase. The Steward will close Phase 3 once the follow-ups below are triaged.
-- **Active work item:** none in progress. Next item below.
+- **Branch:** SR&D work starts at `b0f4d22` on `codex/skill-house-srd-pilot` and lands on `main` under D-014. Fetch current main before continuing.
+- **Phase:** Phase 4 (Laboratory). D-019 closes Phase 3 on the creator 1.1.0 trial. D-011 still governs the naming pilot.
+- **Active work item:** [SR&D pilot](../workshop/research/README.md). The Steward covers research discovery and the Anatomist compares methods. The [two candidate plans](../evaluations/skill-research-development/pilot-01/plan.md) start with an in-session walkthrough. Run the [Self-Correction cases](../evaluations/self-correction/pilot-01/plan.md) only after the freeze commit. Use a new run for independent trials.
+
+## Earlier session record
+
+The following checks and next actions describe the previous session. Carry its repair proposals and naming work forward separately.
 
 ## What the fourth session did
 
