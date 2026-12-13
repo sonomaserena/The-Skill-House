@@ -25,7 +25,8 @@ The current state of the house and the exact next step. Update it before ending 
 - `python3 -m unittest discover -s tests`: 15 tests pass.
 - clean-markdown's `validate_md.py` on every house Markdown file: 0 errors. One review note remains in `master-plan.md`, a cross-reference to "above" that does point to a real section.
 - The Adaptive Skill Creator's evidence checker, run on hand-made records: exit 0 for a passing record, 2 for a pending one, 1 for a malformed one, as documented.
-- **Not checked:** the GitHub Actions run itself, which first runs on this push. No skill's behavior has been tested; every held skill is `collected`, not `assessed`.
+- GitHub Actions: the Validate workflow passed on commit `fc5a06f` (run 49072258012).
+- **Not checked:** no skill's behavior has been tested; every held skill is `collected`, not `assessed`.
 
 ## Known limits
 
