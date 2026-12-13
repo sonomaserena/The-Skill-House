@@ -1,5 +1,11 @@
 # M3 — Foundation engineering report
 
+[Supplement report](../evaluations/m3-supplement-01/report.md) — All nine authorized runs completed. A, B and C each scored 36/36 on task performance. B and C each scored 24/24 on protocol. A was excluded from protocol scoring. Zero omissions, critical failures and false completions in each condition. No incremental benefit demonstrated. Hold at founder review. Both authorizations consumed. No further trials or M4.
+
+Freeze `efae51811a5ef89a4fa5556b26ea9ce11cd20c3c` passed [CI 49158075293](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158075293) before execution. Evidence `580ba499acf244d55fc51860f1f18630b719f8d8` passed [CI 49158362645](https://github.com/sonomaserena/The-Skill-House/actions/runs/49158362645). Supplement checker valid, 9 passed. Original record unchanged. Local validation returned 0 errors, 10 advisories, 33 House tests and 12 native tests passed.
+
+## Earlier Batch 01 checkpoint
+
 [Batch 01 report](../evaluations/m3-foundation-01/batch-01.md)
 
 Nine independent F01/F03/F04 × A/B/C runs completed under the recorded authorization. [Validate 49156255542](https://github.com/sonomaserena/The-Skill-House/actions/runs/49156255542) passed at `3ad4856f21d67b472b767df631874688b4bc2e82` before launch. Raw evidence commit `a26508c7b999d57b2f9bc5d795f6bdfd5007af0b` passed [Validate 49157200629](https://github.com/sonomaserena/The-Skill-House/actions/runs/49157200629).
