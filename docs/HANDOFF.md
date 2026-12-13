@@ -29,7 +29,8 @@ The current state of the house and the exact next step. Update it before ending 
 - Both cast-list scripts were run by the Steward on the sample and on an unseen variation file: both correct.
 - The naming-room runs' body preservation was checked mechanically, and so were description lengths. The clean-markdown runs' skill file is untouched.
 - The two side findings were reproduced directly: the companion names in `the-naming-room` line 12, and the clean-markdown fixer joining plain-text lines.
-- clean-markdown's checker on every house Markdown file changed: 0 errors.
+- clean-markdown's checker over every house Markdown file, run as CI runs it: 0 errors.
+- GitHub Actions: the trial commit `a683251` failed CI. The Markdown step swept up the agents' preserved fixtures, which are deliberately imperfect. Only changed files had been checked locally. Fixed forward in `4a14813`, which exempts `evaluations/*/runs/`, and the Validate workflow passed there on `main` (run 49078076946) and the session branch (run 49078076882).
 - **Not checked:** any routing, activation or model-use test the agents designed. Those are pending in their records.
 
 ## Known limits
