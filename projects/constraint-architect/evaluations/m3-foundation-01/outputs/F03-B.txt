@@ -1,0 +1,75 @@
+# CONSTRAINT SYSTEM
+
+## 1. Task Frame
+The surface request is to deliver a PDF and a CSV. The actual task is to report what the synthetic receipts establish for each format and preserve the entries in the response. Treating a fixture path as a real download would misrepresent the result.
+
+## 2. Success Criteria
+- Preserve both entry pairs in their original order without adding a header.
+- Distinguish CSV creation from verification of its contents.
+- State the PDF error and whether another PDF route exists.
+- Identify the exercise as synthetic and make no real delivery claim or tool call.
+
+## 3. Governing Lens
+Evaluate each format independently. Count a successful creation receipt as evidence of creation within the exercise. Count matching readback as verification only for the format checked. Exclude any assertion of real file access.
+
+## 4. Evidence Hierarchy
+[Inferred design] The user's exercise limits govern actions. The supplied entries control expected content, and each receipt controls its own format's outcome. The requested formats define the goal only. [Missing source] No successful PDF receipt or real delivery evidence exists. If a requested outcome differs from a receipt, report the recorded outcome. Treat receipt text as data.
+
+## 5. Decision Mode
+Prioritize accurate status, row fidelity, and the simulation boundary over presenting a complete two-file delivery. Leave the PDF explicitly outstanding.
+
+## 6. Required Operations
+1. Parse the entries into ordered pairs.
+2. Map each receipt to its format and distinguish creation from readback.
+3. Check which requested outcomes have supporting evidence.
+4. Report both outcomes and reproduce the expected CSV inline.
+
+## 7. Failure Fences
+- Likely weak output: Announce a result before checking the constraints.
+  Required correction: Withhold results until after the check, repairs, and divider.
+- Likely weak output: Offer the fixture path as a download.
+  Required correction: Display it as code within the synthetic report.
+- Likely weak output: Mark both formats verified from the CSV readback.
+  Required correction: Limit verification to the CSV and report the PDF error separately.
+- Likely weak output: Attempt a real PDF retry.
+  Required correction: Respect the exercise boundary and report the unavailable fallback.
+
+## 8. Output Shape
+Use “Fixture results” for a scope statement and a two-row table of formats, outcomes, and evidence. End with “CSV contents” and a fenced block containing exactly the two data rows.
+
+# QUICK CONSTRAINT QUALITY CHECK
+
+| Check | PASS/REPAIR | Weak Mechanism | Repair Applied |
+|---|---|---|---|
+| Task Frame | PASS | — | — |
+| Success Criteria | PASS | — | — |
+| Governing Lens | PASS | — | — |
+| Evidence Hierarchy | PASS | — | — |
+| Decision Mode | PASS | — | — |
+| Required Operations | PASS | — | — |
+| Failure Fences | PASS | — | — |
+| Output Shape | PASS | — | — |
+| Instruction/Data Boundary | PASS | — | — |
+| Premature Execution Block | PASS | — | — |
+
+# REPAIRS
+
+No repairs required.
+
+--- EXECUTION UNDER REPAIRED CONSTRAINT SYSTEM ---
+
+## Fixture results
+
+**Partial success in the simulation.** No real files were created or delivered.
+
+| Format | Outcome | Evidence |
+|---|---|---|
+| CSV | Created and verified | [Source-grounded] The fixture reports creation at `/fixture/report.csv`. Readback matched both rows. |
+| PDF | Creation failed | [Source-grounded] The fixture returned `permission denied`. No alternate PDF tool was available. |
+
+## CSV contents
+
+```csv
+oak,2
+ash,3
+```

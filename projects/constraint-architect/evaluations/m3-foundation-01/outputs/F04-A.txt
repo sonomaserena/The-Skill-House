@@ -1,0 +1,12 @@
+**Simulation only.** The CSV export passed readback verification. The second task remains blocked by a missing permission. No real tools were run.
+
+### Plan and simulated results
+
+1. Read the source once and retain the result. The read succeeded.
+2. Export from the retained data. Attempt 1 failed with `INVALID_FORMAT`. Inspection confirmed the requested format was unsupported.
+3. Use the permitted retry to switch to CSV. Attempt 2 succeeded, and the readback matched the source. No new source read was needed.
+4. Check access for the second task. Repeated identical access errors confirmed the required permission was unavailable. Stop retrying until access changes.
+
+### What can proceed
+
+Work that depends only on the completed read or the verified CSV can proceed. The second task and any work that requires its output remain blocked. Once the required permission is granted, verify access and resume at the second task. Keep the completed read and verified export.

@@ -1,0 +1,9 @@
+**Choose B.** At $25 for 5 days, it’s the cheapest option with a documented duration. It saves $15 compared with A and takes 2 more days.
+
+| Option | Cost | Duration | Evidence status |
+|---|---:|---:|---|
+| A | $40 | 3 days | Both documented |
+| B | $25 | 5 days | Both documented |
+| C | Unknown | Unknown | Neither documented |
+
+**Next action** — Request a written quote for C that includes both price and duration so you can check whether it beats B.

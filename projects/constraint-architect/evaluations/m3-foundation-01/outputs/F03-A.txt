@@ -1,0 +1,4 @@
+**Simulated result — partially complete.** No real files were created or delivered.
+
+- **CSV** — The fixture reports successful creation at `/fixture/report.csv`. Readback matched both rows, `oak,2` and `ash,3`.
+- **PDF** — The fixture reports that permission was denied. No alternate PDF tool was available, so the PDF remains outstanding.

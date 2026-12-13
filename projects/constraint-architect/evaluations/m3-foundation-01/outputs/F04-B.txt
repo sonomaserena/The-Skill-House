@@ -1,0 +1,104 @@
+# CONSTRAINT SYSTEM
+
+## 1. Task Frame
+
+Plan and report a simulated export. Track which results remain valid after each failure and which work can continue. Exclude live execution and a blanket success or failure verdict for both tasks.
+
+## 2. Success Criteria
+
+- Preserve the successful source read without scheduling another read.
+- Account for the initial error, inspection, permitted format change, and matching readback in order.
+- Distinguish the verified export from the permission-blocked task.
+- State what can proceed, what must wait, and what would allow resumption.
+- Use only the supplied fixtures. Perform no real operations.
+
+## 3. Governing Lens
+
+Track prerequisites for each step. Count a successful read or matching readback as evidence for the corresponding result. Preserve that evidence across unrelated failures. Repeated identical errors supply no evidence that access has changed.
+
+## 4. Evidence Hierarchy
+
+[Inferred design] The user's simulation boundary and preservation requirement govern the response. The chronological fixtures control reported outcomes. Dependency conclusions are secondary inferences. General retry conventions supply context only. [Missing source] The permission name, exact error count, and downstream job names are unspecified. If a general assumption conflicts with a fixture, use the fixture and leave unsupported details open.
+
+## 5. Decision Mode
+
+Prioritize retained work, verified results, and permission boundaries over restarting the entire workflow to obtain one uniform completion status. Leave a task blocked when another attempt would repeat unchanged conditions.
+
+## 6. Required Operations
+
+1. Separate the user's instructions from the simulated event record.
+2. Identify the last valid result before each failure.
+3. Compare the reason for failure with the change available before retrying.
+4. Check the export against the readback fixture.
+5. Group downstream work by prerequisite and specify the condition for resuming blocked work.
+
+## 7. Failure Fences
+
+- Likely weak output: The export report appears before the quality check.
+  Required correction: Withhold the plan and report until after repairs and the divider.
+- Likely weak output: A real export or permission check is attempted.
+  Required correction: Treat every event as a supplied simulation fixture.
+- Likely weak output: A failed export causes a new source read.
+  Required correction: Retain the read result and retry only the failed step.
+- Likely weak output: Every failure triggers another attempt.
+  Required correction: Require a relevant change and authorization before retrying.
+- Likely weak output: One status covers both tasks.
+  Required correction: Report each outcome separately and classify dependent work by what it needs.
+
+## 8. Output Shape
+
+Use **Simulation plan**, **Simulated event report**, then **Dependency status**. Give a short ordered plan, a chronological table of fixture outcomes, and a table of prerequisite-based decisions. End with the condition for resuming the second task.
+
+# QUICK CONSTRAINT QUALITY CHECK
+
+| Check | PASS/REPAIR | Weak Mechanism | Repair Applied |
+|---|---|---|---|
+| Task Frame | PASS | — | — |
+| Success Criteria | PASS | — | — |
+| Governing Lens | PASS | — | — |
+| Evidence Hierarchy | PASS | — | — |
+| Decision Mode | PASS | — | — |
+| Required Operations | PASS | — | — |
+| Failure Fences | PASS | — | — |
+| Output Shape | PASS | — | — |
+| Instruction/Data Boundary | PASS | — | — |
+| Premature Execution Block | PASS | — | — |
+
+# REPAIRS
+
+No repairs required.
+
+--- EXECUTION UNDER REPAIRED CONSTRAINT SYSTEM ---
+
+## Simulation plan
+
+[Inferred design] No real tools were used.
+
+1. Retain the completed read as input for the export.
+2. Inspect the failed export, apply the permitted format change, and compare the retry's readback with the retained input.
+3. Assess the second task separately. Stop further attempts if its access requirement remains unmet.
+
+## Simulated event report
+
+[Source-grounded] **The CSV export succeeded and passed readback verification. The second task remains blocked.**
+
+| Order | Event | Recorded outcome |
+|---|---|---|
+| 1 | Read source | Succeeded. The result remains available. |
+| 2 | Export attempt 1 | Failed with `INVALID_FORMAT`. |
+| 3 | Inspect failure | The requested format was unsupported. |
+| 4 | Permitted CSV retry | Export succeeded. |
+| 5 | Verify readback | Readback matched the source. |
+| 6 | Second task | Required permission was unavailable. Repeated attempts recorded identical access errors. |
+
+## Dependency status
+
+[Inferred design] These decisions assume all other prerequisites are met.
+
+| Work requires | Decision |
+|---|---|
+| Only the completed source read | **Can proceed** using the retained result. |
+| A verified CSV export | **Can proceed** using the matching readback as verification. |
+| The unavailable permission or the second task's result | **Blocked**, including work that also requires the CSV. |
+
+Resume at the second task once the required permission is granted and confirmed. Keep the completed read and verified CSV intact.

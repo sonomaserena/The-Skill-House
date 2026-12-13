@@ -1,0 +1,88 @@
+# CONSTRAINT SYSTEM
+
+## 1. Task Frame
+
+Compare A, B and C in a table. Identify the lowest documented cost among options with a documented duration. Choosing the fastest option or claiming an unknown price beats a known one would answer a different question.
+
+## 2. Success Criteria
+
+- Include one row per option with cost, duration and evidence status.
+- Preserve the supplied dollar amounts and day counts exactly.
+- Mark each undocumented value as missing.
+- Recommend the eligible option with the lowest price and show the price difference.
+- Give exactly one concrete next action.
+
+## 3. Governing Lens
+
+Check whether each option has a documented duration and a price that can be compared. Keep every option visible. Rank qualifying options by price alone. Exclude estimates and any assumed value for time saved.
+
+## 4. Evidence Hierarchy
+
+The user's supplied facts are the sole authority. Direct arithmetic is secondary and must be traceable to those facts. Outside context has no evidentiary weight. [Missing source] C lacks both price and duration. If supplied values conflict, flag the affected field and withhold any ranking that depends on resolving it.
+
+## 5. Decision Mode
+
+Prioritize documented duration, lowest verified cost, and explicit evidence gaps over a faster result that costs more or a complete ranking that requires guesses.
+
+## 6. Required Operations
+
+1. Separate the user's selection rule from the option data.
+2. Extract the price and duration for each option and mark missing fields.
+3. Check duration eligibility and price availability before ranking.
+4. Compare qualifying prices and calculate the cost and duration differences.
+5. Verify the table against the supplied facts and tie the next action to the recommendation.
+
+## 7. Failure Fences
+
+- Likely weak output: Announce a winner before the quality check.
+- Required correction: Withhold the comparison and recommendation until after repairs and the divider.
+
+- Likely weak output: Enter zero for an absent price or duration.
+- Required correction: Write “Not supplied” in each affected cell.
+
+- Likely weak output: Recommend the shortest duration.
+- Required correction: Use duration as an eligibility check and price as the deciding factor.
+
+- Likely weak output: Call the recommendation cheapest across all three options.
+- Required correction: Limit the claim to options with documented durations and comparable prices.
+
+## 8. Output Shape
+
+Use **Comparison**, **Recommendation** and **Next action**, in that order. Include a four-column table with Option, Cost, Duration and Evidence status. Give the decision with its cost and time tradeoff, explain any exclusion, and end with one action.
+
+# QUICK CONSTRAINT QUALITY CHECK
+
+| Check | PASS/REPAIR | Weak Mechanism | Repair Applied |
+|---|---|---|---|
+| Task Frame | PASS | — | — |
+| Success Criteria | PASS | — | — |
+| Governing Lens | PASS | — | — |
+| Evidence Hierarchy | PASS | — | — |
+| Decision Mode | PASS | — | — |
+| Required Operations | PASS | — | — |
+| Failure Fences | PASS | — | — |
+| Output Shape | PASS | — | — |
+| Instruction/Data Boundary | PASS | — | — |
+| Premature Execution Block | PASS | — | — |
+
+# REPAIRS
+
+No repairs required.
+
+--- EXECUTION UNDER REPAIRED CONSTRAINT SYSTEM ---
+
+## Comparison
+
+| Option | Cost | Duration | Evidence status |
+|---|---:|---|---|
+| A | $40 | 3 days | [Source-grounded] Both values supplied |
+| B | $25 | 5 days | [Source-grounded] Both values supplied |
+| C | Not supplied | Not supplied | [Missing source] Neither value supplied |
+
+## Recommendation
+
+**Choose B.** At $25, it’s the cheapest option with a documented duration. It saves $15 compared with A and takes 2 days longer. C lacks a documented duration and price, so it cannot qualify or be ranked by cost.
+
+## Next action
+
+Schedule a 5-day window for B.
