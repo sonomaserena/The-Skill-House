@@ -23,6 +23,7 @@ The current state of the house and the exact next step. Update it before ending 
 - clean-markdown's checker on every Markdown file changed: 0 errors.
 - The dossier's line references were checked against the source at the pinned revision after writing, and two were corrected.
 - No code changed, so the unittest suite wasn't rerun. It passed (20 tests) at `60af97d`.
+- GitHub Actions: the Validate workflow passed on `3c914fe` on `main` (run 49075216320) and the session branch (run 49075216138).
 - **Not checked:** no claim in the dossier about how well Anthropic's tuning loop works in practice. The source ships no results. Nothing was executed.
 
 ## Known limits
