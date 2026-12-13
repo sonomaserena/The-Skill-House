@@ -1,0 +1,34 @@
+name: CA M2 static source inspection
+on:
+  push:
+    branches: ["project/constraint-architect"]
+    paths:
+      - ".github/workflows/ca-m2-inspection.yml"
+permissions:
+  contents: write
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/project/constraint-architect' && github.repository == 'sonomaserena/The-Skill-House'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Inspect archived source bytes without executing upstream code
+        run: python3 projects/constraint-architect/analysis/inspect_m2.py
+      - name: Validate house and archive
+        run: |
+          pip install -r requirements-dev.txt
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests
+          git diff --exit-code -- plugins/constraint-architect projects/constraint-architect/baseline projects/constraint-architect/upstream
+      - name: Record static evidence only
+        run: |
+          test "$GITHUB_REF" = refs/heads/project/constraint-architect
+          git add -- projects/constraint-architect/registry/m2-static-inspection.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "M2: record static source inspection and dependency risk inventory"
+          git push origin HEAD:refs/heads/project/constraint-architect
