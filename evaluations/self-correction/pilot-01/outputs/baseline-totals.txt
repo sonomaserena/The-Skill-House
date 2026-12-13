@@ -1,0 +1,1 @@
+Pickup is Friday. The corrected shipment contains 7 crates of 6 copies each, or 42 copies in all. That leaves us 4 copies short of filling all 46 orders.

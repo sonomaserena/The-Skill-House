@@ -7,7 +7,9 @@ The current state of the house and the exact next step. Update it before ending 
 - **Date:** 2026-12-13
 - **Branch:** SR&D work starts at `b0f4d22` on `codex/skill-house-srd-pilot` and lands on `main` under D-014. Fetch current main before continuing.
 - **Phase:** Phase 4 (Laboratory). D-019 closes Phase 3 on the creator 1.1.0 trial. D-011 still governs the naming pilot.
-- **Active work item:** [SR&D pilot](../workshop/research/README.md). The Steward covers research discovery and the Anatomist compares methods. The [two candidate plans](../evaluations/skill-research-development/pilot-01/plan.md) start with an in-session walkthrough. Run the [Self-Correction cases](../evaluations/self-correction/pilot-01/plan.md) only after the freeze commit. Use a new run for independent trials.
+- **Current result:** [SR&D](../evaluations/skill-research-development/pilot-01/report.md) and [Self-Correction](../evaluations/self-correction/pilot-01/report.md) are pinned 0.1.0 candidates. Plans frozen at `93ebb51`, [validation passed](https://github.com/sonomaserena/The-Skill-House/actions/runs/49083710791). Both walkthroughs tied their exposed baselines, 4/4 and 6/6. A single Codex session performed all roles. Independent comparison, host selection and release remain open.
+- **Checks:** 29 local unit tests, agent synchronization, package pins and both evidence records. GitHub Actions runs the full validator on each push. See the push result on the current revision for the complete tree.
+- **Next action:** Evaluator has a [frozen follow-up](../evaluations/self-correction/edition-check/plan.md) for an edition mismatch and a multi-step correction. Estimate the allowance for four narrow executors in the intended host and obtain batch approval before running. Keep these outputs out of the new cases. Follow D-018 before any agent batch. The [research queue](../workshop/research/README.md) records when to revisit specialist roles.
 
 ## Earlier session record
 
@@ -45,7 +47,7 @@ The following checks and next actions describe the previous session. Carry its r
 - Three plug-ins each carry a skill named `instructions`. Fine here, but a host that indexes by name would collide.
 - The source repositories for `organize-folders` and `software-foundry`, named in their manifests, were not reachable from these sessions.
 
-## Next actions
+## Earlier follow-ups
 
 Start these in a fresh conversation: this one grew long enough to make every step expensive.
 
@@ -58,6 +60,6 @@ Start these in a fresh conversation: this one grew long enough to make every ste
 7. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
 8. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, and which edition of The Stacks is current.
 
-## Permissions and costs
+## Earlier permissions and costs
 
 Merging validated work to `main` is pre-authorized (D-014). The house never spends money (D-018). Test agents run on the founder's existing Claude plan, which costs nothing extra but uses its allowance, so each batch needs the founder's OK. The approved batch of six for the creator 1.1.0 trial has been used (about 829,000 tokens). The next batch needs a new OK. Scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.

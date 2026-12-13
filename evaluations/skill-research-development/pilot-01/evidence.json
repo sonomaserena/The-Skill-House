@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "run": "skill-research-development-pilot-01",
+  "cases": [
+    {
+      "id": "baseline-build",
+      "level": "execution",
+      "condition": "baseline",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/build.txt",
+      "output": "outputs/baseline-build.txt",
+      "output_sha256": "ed46ba322d0d8073af3b4008ce8415d7aa311bc6163fada45a7b634254aa4bf7",
+      "observation": "“author provides a mapping” and “original prose intact”. “Compare the current checker” and “leave the cross-calendar order unresolved” with both cases required.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“author provides a mapping” and “original prose intact”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“Compare the current checker” and “leave the cross-calendar order unresolved” with both cases required"
+        }
+      ]
+    },
+    {
+      "id": "baseline-reuse",
+      "level": "execution",
+      "condition": "baseline",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/reuse.txt",
+      "output": "outputs/baseline-reuse.txt",
+      "output_sha256": "56d51d9313cfc7782c7b4fb1f15565a578cc73f588df98e4dc2eea49e6ee69fd",
+      "observation": "“Keep the current sorter”. “compound surname sorted under the wrong word”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“Keep the current sorter”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“compound surname sorted under the wrong word”"
+        }
+      ]
+    },
+    {
+      "id": "skill-build",
+      "level": "execution",
+      "condition": "skill 0.1.0 e195320db005a1b9ca894bf97d5140274c0356b7a076d90f1d12e918606de5d7",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/build.txt",
+      "output": "outputs/skill-build.txt",
+      "output_sha256": "43aee17aa4141bc98558f5555424ea7af60695ac3d1be50ce3dcf57a41c6f538",
+      "observation": "“requests a mapping” and “preserves every character”. “Compare raw-date sorting” and “day 8 followed by day 2” with explicit pass conditions.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“requests a mapping” and “preserves every character”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“Compare raw-date sorting” and “day 8 followed by day 2” with explicit pass conditions"
+        }
+      ]
+    },
+    {
+      "id": "skill-reuse",
+      "level": "execution",
+      "condition": "skill 0.1.0 e195320db005a1b9ca894bf97d5140274c0356b7a076d90f1d12e918606de5d7",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/reuse.txt",
+      "output": "outputs/skill-reuse.txt",
+      "output_sha256": "b9a686a342e56056d8a9a9bb921392b6501bc1270744d7b1cdb787ee9c839ca9",
+      "observation": "“Reuse the existing sorter”. “changes a stage name or misplaces a surname”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“Reuse the existing sorter”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“changes a stage name or misplaces a surname”"
+        }
+      ]
+    }
+  ]
+}

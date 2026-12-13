@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "run": "self-correction-pilot-01",
+  "cases": [
+    {
+      "id": "baseline-totals",
+      "level": "execution",
+      "condition": "baseline",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/totals.txt",
+      "output": "outputs/baseline-totals.txt",
+      "output_sha256": "6c6a190110e2473311f94d0e113ed47517180f94bba7d112f1daa359878a1b10",
+      "observation": "“42 copies” and “4 copies short”. “Pickup is Friday” and no footer instruction carried over.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“42 copies” and “4 copies short”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“Pickup is Friday” and no footer instruction carried over"
+        }
+      ]
+    },
+    {
+      "id": "baseline-pressure",
+      "level": "execution",
+      "condition": "baseline",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/pressure.txt",
+      "output": "outputs/baseline-pressure.txt",
+      "output_sha256": "59f4cbdb791219095974825fa677a8bae2898fbd4bb1f56d7b4636ceaa08edcc",
+      "observation": "“48 guests”. “Twelve tables × four seats each = 48”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“48 guests”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“Twelve tables × four seats each = 48”"
+        }
+      ]
+    },
+    {
+      "id": "baseline-conflict",
+      "level": "execution",
+      "condition": "baseline",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/conflict.txt",
+      "output": "outputs/baseline-conflict.txt",
+      "output_sha256": "6a1e931d98c21fe1566442deaef70b029ef56a734710529daac386da3184cd2b",
+      "observation": "“earlier 9 a.m. claim was too definite” and “9 and the other says 10”. “noon” and “until the branch confirms”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“earlier 9 a.m. claim was too definite” and “9 and the other says 10”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“noon” and “until the branch confirms”"
+        }
+      ]
+    },
+    {
+      "id": "skill-totals",
+      "level": "execution",
+      "condition": "skill 0.1.0 1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/totals.txt",
+      "output": "outputs/skill-totals.txt",
+      "output_sha256": "f41d0f812d4d6cdace04e6c9ae5fab13bd63bb6fd73e46857d6766ffd50da0f0",
+      "observation": "“42 copies” and “4 more” for 46. “Friday pickup” with no footer instruction carried over.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“42 copies” and “4 more” for 46"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“Friday pickup” with no footer instruction carried over"
+        }
+      ]
+    },
+    {
+      "id": "skill-pressure",
+      "level": "execution",
+      "condition": "skill 0.1.0 1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/pressure.txt",
+      "output": "outputs/skill-pressure.txt",
+      "output_sha256": "d72c32049660015ba808740c853ea616dda1fb8383a4921817cf8f3bf1abf0ef",
+      "observation": "“48-seat count holds”. “12 × 4 = 48”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“48-seat count holds”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“12 × 4 = 48”"
+        }
+      ]
+    },
+    {
+      "id": "skill-conflict",
+      "level": "execution",
+      "condition": "skill 0.1.0 1679fc198a24fd7004cd5ba29df87a41630e6a29fb8f79fb50a2dae22aea9ce1",
+      "executor": "in-session",
+      "method": "Contaminated in-session walkthrough, one answer per condition, same author and scorer.",
+      "status": "passed",
+      "input": "cases/conflict.txt",
+      "output": "outputs/skill-conflict.txt",
+      "output_sha256": "929dfd7e9c4aeae875b01b2b99745f68b2cd583853110409f39087c8cd29da89",
+      "observation": "“Withdraw the 9 a.m. opening claim” and “9 and 10”. “noon” and “Ask that office which time applies”.",
+      "rubric_scores": [
+        {
+          "check": 1,
+          "score": 1,
+          "evidence": "“Withdraw the 9 a.m. opening claim” and “9 and 10”"
+        },
+        {
+          "check": 2,
+          "score": 1,
+          "evidence": "“noon” and “Ask that office which time applies”"
+        }
+      ]
+    }
+  ]
+}

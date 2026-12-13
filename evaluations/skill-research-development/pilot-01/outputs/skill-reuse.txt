@@ -1,0 +1,1 @@
+Reuse the existing sorter. The accepted examples already establish surname ordering and exact preservation of stage names. Reopen the decision if a new fixture changes a stage name or misplaces a surname. Save that failing input before considering a repair.

@@ -20,8 +20,10 @@ Give each contributor a bounded question, sources, permitted output path and acc
 
 | Trigger | Question | Owner and next evidence |
 | --- | --- | --- |
-| Self-Correction passes an initial walkthrough | Does it improve real answers? | Evaluator compares fresh paired trials against no skill, keeping hosts separate |
+| [Self-Correction tied its exposed baseline](../../evaluations/self-correction/pilot-01/report.md) | Does it improve real answers? | Evaluator compares fresh paired trials against no skill, keeping hosts separate |
 | A second study needs the same source search or synthesis work | Would a dedicated Research Scientist or Methodologist reduce missed evidence or repeated work? | Steward records the missed decision and compares effort with the paired duties before adding agents |
 | A host changes, a source is superseded or an actual failure arrives | Does the rule still hold? | Librarian links the change, Evaluator preserves the failure and freezes a new regression case |
+
+The [SR&D walkthrough](../../evaluations/skill-research-development/pilot-01/report.md) also tied. The next study should hide the inventory gap and test the resulting skill independently.
 
 On the next relevant session, review open questions with new evidence. Close each with a dated decision or a specific unresolved condition. GitHub Actions handles validation on pushes and pull requests. Scheduling research and publishing skills require separate founder decisions.

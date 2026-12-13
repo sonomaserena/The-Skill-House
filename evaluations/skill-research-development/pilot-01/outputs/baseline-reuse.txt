@@ -1,0 +1,1 @@
+Keep the current sorter. It already sorts by surname and preserves stage names. Revisit the decision if a real cast list exposes a failure, such as a compound surname sorted under the wrong word.
