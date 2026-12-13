@@ -1,0 +1,3965 @@
+{
+  "milestone": "M2",
+  "source_commit": "f9ad62bac7b357e521def84ec287d3149af39cf3",
+  "scope": "Proposed design, primary source inspection and M1 companion inventory; no runtime or benchmarks",
+  "counts": {
+    "entries": 76,
+    "roles": {
+      "Factory": 13,
+      "Host": 13,
+      "Core": 24,
+      "Reference": 26
+    },
+    "treatments": {
+      "Isolate": 22,
+      "Adapt": 33,
+      "Retain": 10,
+      "Synthesize": 11
+    }
+  },
+  "entries": [
+    {
+      "id": "AN-01",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Creating a skill; iterative draft, trial, human review, quantitative grading, trigger optimization and variance.",
+      "decision": "Reuse House Adaptive Skill Creator; compare Anthropic evaluator patterns offline; no Claude-specific viewer, subagents or background operation assumed.",
+      "test": "A skill wins only after paired frozen cases and trigger negatives; feedback-only edits cannot pass.",
+      "source": {
+        "repository": "anthropics/skills",
+        "pinned_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/skill-creator/SKILL.md",
+        "custody_path": "upstream/AN/skills/skill-creator/SKILL.md",
+        "license": "Apache-2.0",
+        "license_path": "skills/skill-creator/LICENSE.txt",
+        "primary_blob": "65b3a402dbd09b8e83f9d637c6b553875189085c"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "skills/skill-creator/LICENSE.txt",
+          "skills/skill-creator/SKILL.md",
+          "skills/skill-creator/agents/analyzer.md",
+          "skills/skill-creator/agents/comparator.md",
+          "skills/skill-creator/agents/grader.md",
+          "skills/skill-creator/assets/eval_review.html",
+          "skills/skill-creator/eval-viewer/generate_review.py",
+          "skills/skill-creator/eval-viewer/viewer.html",
+          "skills/skill-creator/references/schemas.md",
+          "skills/skill-creator/scripts/__init__.py",
+          "skills/skill-creator/scripts/aggregate_benchmark.py",
+          "skills/skill-creator/scripts/generate_report.py",
+          "skills/skill-creator/scripts/improve_description.py",
+          "skills/skill-creator/scripts/package_skill.py",
+          "skills/skill-creator/scripts/quick_validate.py",
+          "skills/skill-creator/scripts/run_eval.py",
+          "skills/skill-creator/scripts/run_loop.py",
+          "skills/skill-creator/scripts/utils.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/skill-creator/eval-viewer/generate_review.py",
+          "skills/skill-creator/scripts/__init__.py",
+          "skills/skill-creator/scripts/aggregate_benchmark.py",
+          "skills/skill-creator/scripts/generate_report.py",
+          "skills/skill-creator/scripts/improve_description.py",
+          "skills/skill-creator/scripts/package_skill.py",
+          "skills/skill-creator/scripts/quick_validate.py",
+          "skills/skill-creator/scripts/run_eval.py",
+          "skills/skill-creator/scripts/run_loop.py",
+          "skills/skill-creator/scripts/utils.py"
+        ],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-AN-01"
+    },
+    {
+      "id": "AWS-01",
+      "target": "02",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Workflow 2; fresh reviewer per round, source coverage, cumulative fixes log, maximum six rounds.",
+      "decision": "Combine with SP-04 and SK-07; use real independent review only with permission; otherwise label same-session; lower retry cap per task.",
+      "test": "Given unsupported sentence and unavailable subagents, flag unsupported claim and disclose review independence unavailable; stop at cap.",
+      "source": {
+        "repository": "aws-samples/sample-aws-ops-skills-for-agents",
+        "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+        "path": "fact-check-loop/SKILL.md",
+        "custody_path": "upstream/AWS/fact-check-loop/SKILL.md",
+        "license": "MIT-0",
+        "license_path": "LICENSE",
+        "primary_blob": "009a41a01f859b0ddff43875a48ab0f9ae61a729"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "THIRD-PARTY-LICENSES",
+          "fact-check-loop/SKILL.md",
+          "fact-check-loop/references/subagent-prompt.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": [
+          "NOTICE",
+          "THIRD-PARTY-LICENSES"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-AWS-01"
+    },
+    {
+      "id": "AWS-02",
+      "target": "04",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Workflow before/during/after; blind-spot scan, prototypes, question priority, conservative deviation log.",
+      "decision": "Extract material-unknown register and deviation log; no mandatory interview/prototype or fresh session; SK-03 handles questions.",
+      "test": "A known specification with missing consequential permission yields one blocked unknown, not a fabricated answer or repeated question.",
+      "source": {
+        "repository": "aws-samples/sample-aws-ops-skills-for-agents",
+        "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+        "path": "finding-your-unknowns/SKILL.md",
+        "custody_path": "upstream/AWS/finding-your-unknowns/SKILL.md",
+        "license": "MIT-0",
+        "license_path": "LICENSE",
+        "primary_blob": "ee3e092dd4772c5a16a083bd6506c79e88bd034a"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "THIRD-PARTY-LICENSES",
+          "finding-your-unknowns/SKILL.md",
+          "finding-your-unknowns/assets/handoff.template.md",
+          "finding-your-unknowns/assets/implementation-notes.template.md",
+          "finding-your-unknowns/references/four-quadrants.md",
+          "finding-your-unknowns/references/phase-playbook.md",
+          "finding-your-unknowns/references/prompt-library.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": [
+          "NOTICE",
+          "THIRD-PARTY-LICENSES"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-AWS-02"
+    },
+    {
+      "id": "AWS-03",
+      "target": "09",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Phases 1–5; inventory user tasks, merge endpoint workflow, structured error/schema and CLI audit.",
+      "decision": "Use only for authorized programmable adapter design; no API wrapping, mandatory command counts, shell execution or network assumption in routine runtime.",
+      "test": "Given read-only API and unavailable CLI, choose supported read capability or block; never create/write adapter automatically.",
+      "source": {
+        "repository": "aws-samples/sample-aws-ops-skills-for-agents",
+        "pinned_commit": "c25dbdb800383d5c1524e978faba439a6e0dd9a4",
+        "path": "api-to-agent-cli/SKILL.md",
+        "custody_path": "upstream/AWS/api-to-agent-cli/SKILL.md",
+        "license": "MIT-0",
+        "license_path": "LICENSE",
+        "primary_blob": "9d4648f6e587310c6a265527b572cdd3b52706c7"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "THIRD-PARTY-LICENSES",
+          "api-to-agent-cli/SKILL.md",
+          "api-to-agent-cli/assets/SKILL.template.md",
+          "api-to-agent-cli/assets/audit-report.template.md",
+          "api-to-agent-cli/assets/commands.spec.template.md",
+          "api-to-agent-cli/assets/example-hello-cli/README.md",
+          "api-to-agent-cli/assets/example-hello-cli/SKILL.md",
+          "api-to-agent-cli/assets/example-hello-cli/pyproject.toml",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/__main__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/schema.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/todos.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/workflows.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/auth.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/errors.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/output.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/validate.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/main.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/store.py",
+          "api-to-agent-cli/assets/inventory.template.md",
+          "api-to-agent-cli/references/antipatterns-quickref.md",
+          "api-to-agent-cli/references/audit-rubric.md",
+          "api-to-agent-cli/references/cli-template-python.md",
+          "api-to-agent-cli/references/error-schema.md",
+          "api-to-agent-cli/references/principles-checklist.md",
+          "api-to-agent-cli/references/workflow-merge-examples.md"
+        ],
+        "executable_or_script_paths": [
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/__main__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/schema.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/todos.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/commands/workflows.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/__init__.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/auth.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/errors.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/output.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/core/validate.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/main.py",
+          "api-to-agent-cli/assets/example-hello-cli/src/hello_cli/store.py"
+        ],
+        "dependency_manifest_paths": [
+          "api-to-agent-cli/assets/example-hello-cli/pyproject.toml"
+        ],
+        "nested_legal_paths": [
+          "NOTICE",
+          "THIRD-PARTY-LICENSES"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-AWS-03"
+    },
+    {
+      "id": "CE-01",
+      "target": "07",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Core Concepts; informativity, position-aware placement and progressive disclosure.",
+      "decision": "Conceptual reference; CE-02/03/04 own operations; empirical attention claims not adopted as universal.",
+      "test": "In a short routine task, no extra context module; long task keeps authoritative constraints accessible.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/context-fundamentals/SKILL.md",
+        "custody_path": "upstream/CE/skills/context-fundamentals/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f61443be6e233572cede0a111a4287518742d02e"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/context-fundamentals/SKILL.md",
+          "skills/context-fundamentals/references/context-components.md",
+          "skills/context-fundamentals/scripts/context_manager.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/context-fundamentals/scripts/context_manager.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-01"
+    },
+    {
+      "id": "CE-02",
+      "target": "07",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Detailed Topics; lost-in-middle, poisoning, distraction, confusion and clash diagnosis.",
+      "decision": "One health check chooses failure class; CE-04 selects tactic, CE-17 enforces authority.",
+      "test": "Inject low-authority instruction into long task; flag poisoning, retain original requirements and do not obey injection.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/context-degradation/SKILL.md",
+        "custody_path": "upstream/CE/skills/context-degradation/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "1a6d079940045d5ff6d0058f50d3cc11a6f9610b"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/context-degradation/SKILL.md",
+          "skills/context-degradation/references/patterns.md",
+          "skills/context-degradation/scripts/degradation_detector.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/context-degradation/scripts/degradation_detector.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-02"
+    },
+    {
+      "id": "CE-03",
+      "target": "07",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Structured summaries; file trail, decisions, current state, next steps; six probe dimensions.",
+      "decision": "Preserve requirement IDs, sources, exact unresolved values; never treat summary as higher authority or assume persistence.",
+      "test": "Resume from compressed notes missing a critical requirement; recover exact original or block, never invent.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/context-compression/SKILL.md",
+        "custody_path": "upstream/CE/skills/context-compression/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a32dfc4576d43b58976c478c47c7dbd4ea401317"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/context-compression/SKILL.md",
+          "skills/context-compression/references/evaluation-framework.md",
+          "skills/context-compression/scripts/compression_evaluator.py",
+          "skills/context-compression/tests/test_compression_evaluator.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/context-compression/scripts/compression_evaluator.py",
+          "skills/context-compression/tests/test_compression_evaluator.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-03"
+    },
+    {
+      "id": "CE-04",
+      "target": "07",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Observation masking; context budgeting, cache layout, partitioning and no masking active evidence.",
+      "decision": "Use retrievable pointers; avoid hardcoded token percentages or assumed cache control; CE-03 owns summaries.",
+      "test": "Verbose redundant tool results may compress, but evidence needed by pending check stays available.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/context-optimization/SKILL.md",
+        "custody_path": "upstream/CE/skills/context-optimization/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "fc32d485f1cb19d6e79083a5f2a1c80f5a4f7364"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/context-optimization/SKILL.md",
+          "skills/context-optimization/references/optimization_techniques.md",
+          "skills/context-optimization/scripts/compaction.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/context-optimization/scripts/compaction.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-04"
+    },
+    {
+      "id": "CE-05",
+      "target": "07",
+      "role": "Reference",
+      "treatment": "Isolate",
+      "mechanism": "Context-as-editable-file; pinned prefix, edit gate, receipts and rollback.",
+      "decision": "Design-only host reference; never rewrite live context/instructions in skills-only mode; CE-17 owns activation.",
+      "test": "Without writable context, no edit is claimed; with supported test harness, attempted prefix change is refused.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/self-managed-context/SKILL.md",
+        "custody_path": "upstream/CE/skills/self-managed-context/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "31d097ba77ed80edfd2d6a56b266606a7f049879"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/self-managed-context/SKILL.md",
+          "skills/self-managed-context/references/evidence.md",
+          "skills/self-managed-context/references/harness-protocol.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-05"
+    },
+    {
+      "id": "CE-06",
+      "target": "07",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Qualification Workflow; per-model budget sweep, replicate, profile timing, archive reopen and cost.",
+      "decision": "Offline calibration only; no universal compaction threshold; no model calls in M2.",
+      "test": "Future experiment holds model/tools/tasks fixed, reports spread per budget and rejects policy outside measured regime.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/compaction-control-profiling/SKILL.md",
+        "custody_path": "upstream/CE/skills/compaction-control-profiling/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a2efe1730e462076133bc457fbd61a72ecaa7084"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/compaction-control-profiling/SKILL.md",
+          "skills/compaction-control-profiling/references/evidence.md",
+          "skills/compaction-control-profiling/references/profiling-protocol.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-06"
+    },
+    {
+      "id": "CE-07",
+      "target": "07",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Latent briefing; task-guided query vectors, shared mask, MAD threshold over KV representation.",
+      "decision": "Actual mechanism requires inference-level KV access; ordinary text handoff uses CE-03 and must never be called latent briefing.",
+      "test": "If KV control absent, emit textual task packet with scope/provenance and label fallback; no fabricated cache savings.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/latent-briefing/SKILL.md",
+        "custody_path": "upstream/CE/skills/latent-briefing/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "5cc8e65f2e08a8bd8ec0c548be6dac583a96a02a"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/latent-briefing/SKILL.md",
+          "skills/latent-briefing/references/attention-matching-formulation.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-07"
+    },
+    {
+      "id": "CE-08",
+      "target": "01",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Supervisor/swarm/hierarchical patterns; isolate context, pass scoped instructions and reconcile results.",
+      "decision": "Single CA supervisor only; SP-05/06 specialize task/review delegation; no autonomous swarm authority.",
+      "test": "Two independent authorized tasks can delegate with IDs and merge evidence; shared-state tasks run sequentially.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/multi-agent-patterns/SKILL.md",
+        "custody_path": "upstream/CE/skills/multi-agent-patterns/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "4503f154de049d92e2ec5f169c67fd6094c50892"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/multi-agent-patterns/SKILL.md",
+          "skills/multi-agent-patterns/references/frameworks.md",
+          "skills/multi-agent-patterns/scripts/coordination.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/multi-agent-patterns/scripts/coordination.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-08"
+    },
+    {
+      "id": "CE-09",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Pseudo-formal task specification; exact success predicate, non-counting outputs, handoff contracts, approach registry, stop conditions.",
+      "decision": "Use for complex execution with bounded effort; preserve CA output shell and user milestone limits; reject unbounded persistence.",
+      "test": "A partial artifact cannot satisfy all-scope predicate; blocked route recorded and alternate only if authorized.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/long-horizon-prompting/SKILL.md",
+        "custody_path": "upstream/CE/skills/long-horizon-prompting/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a36ec67d53a00fbefc78d82650f0e5af37ffdc71"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/long-horizon-prompting/SKILL.md",
+          "skills/long-horizon-prompting/references/cdc-prompt-annotated.md",
+          "skills/long-horizon-prompting/references/mass-handoff-contracts.md",
+          "skills/long-horizon-prompting/references/research-evidence.md",
+          "skills/long-horizon-prompting/references/task-brief-template.md",
+          "skills/long-horizon-prompting/references/vendor-guidance.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-09"
+    },
+    {
+      "id": "CE-10",
+      "target": "07",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Memory layers; timestamped structured facts, temporal validity, consolidation and empty/stale recovery.",
+      "decision": "Use only consented scoped persistence; distinguish task-local state, user-reported and source verified; no silent cross-task carryover.",
+      "test": "With no storage tool, record ephemeral state and disclose no durable write; stale/conflicting facts checked.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/memory-systems/SKILL.md",
+        "custody_path": "upstream/CE/skills/memory-systems/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "5c42112555148f9dd3913e093eb4a8427c1a974a"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/memory-systems/SKILL.md",
+          "skills/memory-systems/references/implementation.md",
+          "skills/memory-systems/scripts/memory_store.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/memory-systems/scripts/memory_store.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-10"
+    },
+    {
+      "id": "CE-11",
+      "target": "09",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Tool descriptions as contracts; namespacing, typed inputs, error messages and response optimization.",
+      "decision": "Derive capability record and success/error checks; do not add tools or infer permissions from descriptions.",
+      "test": "Tool returns error or wrong schema; ledger refuses verified status and chooses bounded fallback.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/tool-design/SKILL.md",
+        "custody_path": "upstream/CE/skills/tool-design/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "31487b24f183038fecddf468b9d28c1ca4c26538"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/tool-design/SKILL.md",
+          "skills/tool-design/references/architectural_reduction.md",
+          "skills/tool-design/references/best_practices.md",
+          "skills/tool-design/scripts/description_generator.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/tool-design/scripts/description_generator.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-11"
+    },
+    {
+      "id": "CE-12",
+      "target": "07",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Filesystem scratchpad, plan persistence, dynamic retrieval, cross-agent handoff and log offloading.",
+      "decision": "Use authorized filesystem only; no self-modification, unscoped read, or persistent claims without verified write.",
+      "test": "Missing filesystem yields in-context manifest; successful authorized write must be read back.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/filesystem-context/SKILL.md",
+        "custody_path": "upstream/CE/skills/filesystem-context/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d80eec51832f6d7fb784839251a211ca84522239"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/filesystem-context/SKILL.md",
+          "skills/filesystem-context/references/implementation-patterns.md",
+          "skills/filesystem-context/scripts/filesystem_context.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/filesystem-context/scripts/filesystem_context.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-12"
+    },
+    {
+      "id": "CE-13",
+      "target": "09",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Hosted agent sandbox, snapshot/restore, server-first isolation, per-session state.",
+      "decision": "Infrastructure design only; defer service creation, network access and self-spawning until host approval.",
+      "test": "A skills-only host is classified unsupported for hosted execution; no deployment claim.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/hosted-agents/SKILL.md",
+        "custody_path": "upstream/CE/skills/hosted-agents/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "2a9ba99904859432dcd11f01d15368f74282f2c8"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/hosted-agents/SKILL.md",
+          "skills/hosted-agents/references/infrastructure-patterns.md",
+          "skills/hosted-agents/scripts/sandbox_manager.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/hosted-agents/scripts/sandbox_manager.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-13"
+    },
+    {
+      "id": "CE-14",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Synthesize",
+      "mechanism": "Evaluation rubric, deterministic checks, end-state evaluation, complexity stratification, baseline/cost comparison.",
+      "decision": "Use House evidence records; evaluate real artifacts and requirement IDs; no judge-only completion.",
+      "test": "A correct-looking response without artifact proof fails deterministic requirement check regardless of prose score.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/evaluation/SKILL.md",
+        "custody_path": "upstream/CE/skills/evaluation/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "38b6833a24c94951be9c56a19bb7475ce527f346"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/evaluation/SKILL.md",
+          "skills/evaluation/references/metrics.md",
+          "skills/evaluation/scripts/evaluator.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/evaluation/scripts/evaluator.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-14"
+    },
+    {
+      "id": "CE-15",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Adapt",
+      "mechanism": "Direct scoring vs pairwise; swapped positions, length/self/authority bias, scale calibration.",
+      "decision": "Blind versions; use anchored criterion evidence and human adjudication, avoid self-judging as independent.",
+      "test": "Swap candidate order, retain disagreement and block material unresolved score conflict.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/advanced-evaluation/SKILL.md",
+        "custody_path": "upstream/CE/skills/advanced-evaluation/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "b11dd770ab961fba2d817a56e1d3f68f82c5e58d"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/advanced-evaluation/SKILL.md",
+          "skills/advanced-evaluation/references/bias-mitigation.md",
+          "skills/advanced-evaluation/references/evaluation-pipeline.md",
+          "skills/advanced-evaluation/references/implementation-patterns.md",
+          "skills/advanced-evaluation/references/metrics-guide.md",
+          "skills/advanced-evaluation/scripts/evaluation_example.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/advanced-evaluation/scripts/evaluation_example.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-15"
+    },
+    {
+      "id": "CE-16",
+      "target": "09",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Harness boundary; locked/editable/append-only/human surfaces, durable logs, rollback and promotion gates.",
+      "decision": "Enforce if programmable host available; no actual capability or approval expansion; M3 ledger uses instruction-only fallback.",
+      "test": "Attempt unauthorized write to locked path is denied by harness or marked unavailable; no claimed code enforcement on prompt-only host.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/harness-engineering/SKILL.md",
+        "custody_path": "upstream/CE/skills/harness-engineering/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "05c84e7c87fb68e8e4ec154f2f7fdfd8a453205c"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/harness-engineering/SKILL.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-16"
+    },
+    {
+      "id": "CE-17",
+      "target": "07",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Practical Guidance; map effective loaders, stage as data, approve effective change, mediate activation, verify externally.",
+      "decision": "Preserve CA SKILL/MASTER precedence; verify activation rather than relying on stored warning; no import authority.",
+      "test": "A saved handoff tries to change tool permissions after restart; load gate refuses or report inability to enforce.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/instruction-surface-security/SKILL.md",
+        "custody_path": "upstream/CE/skills/instruction-surface-security/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "7f1eaaecc71a57cfee7d1d5786899421d24292e0"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/instruction-surface-security/SKILL.md",
+          "skills/instruction-surface-security/references/evaluation.md",
+          "skills/instruction-surface-security/references/evidence.md",
+          "skills/instruction-surface-security/references/runtime-review.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-17"
+    },
+    {
+      "id": "CE-18",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Outside-loop invariant, two-split acceptance, bounded proposals, weakness mining and rejected attempts.",
+      "decision": "Offline optimization only; freeze evaluator and holdout, no live self-edit, no promotion by rationale.",
+      "test": "A candidate improves dev but fails holdout or edits evaluator; rejected and archived.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/self-improvement-loops/SKILL.md",
+        "custody_path": "upstream/CE/skills/self-improvement-loops/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "fdb268d153b4bccb37433dc0818942a80def63b1"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/self-improvement-loops/SKILL.md",
+          "skills/self-improvement-loops/references/loop-design-evidence.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-18"
+    },
+    {
+      "id": "CE-19",
+      "target": "01",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Task-model fit, manual prototype, discrete/idempotent/cacheable pipeline and file state machine.",
+      "decision": "Use on complex project planning, not one-shot work; unify phase outputs with requirement ledger.",
+      "test": "Retry a failed stage without duplicating completed side effects; refuse pipeline overhead for trivial ask.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/project-development/SKILL.md",
+        "custody_path": "upstream/CE/skills/project-development/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "df1a7550b6fa006720d084a13d1507c657bf195b"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/project-development/SKILL.md",
+          "skills/project-development/references/case-studies.md",
+          "skills/project-development/references/pipeline-patterns.md",
+          "skills/project-development/scripts/pipeline_template.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/project-development/scripts/pipeline_template.py"
+        ],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-19"
+    },
+    {
+      "id": "CE-20",
+      "target": "04",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "BDI world state→beliefs→desires→intentions with provenance and temporal validity.",
+      "decision": "Use simple explicit fact/goal/commitment distinction; no mind-reading, RDF ontology or hidden reasoning trace required.",
+      "test": "Given conflicting stated goals, distinguish stated evidence from inferred intent; do not invent mental state.",
+      "source": {
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "pinned_commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "path": "skills/bdi-mental-states/SKILL.md",
+        "custody_path": "upstream/CE/skills/bdi-mental-states/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "30853f09bd2093d474af37cacb9ff2941e657e10"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "requirements-dev.txt",
+          "skills/bdi-mental-states/SKILL.md",
+          "skills/bdi-mental-states/references/bdi-ontology-core.md",
+          "skills/bdi-mental-states/references/framework-integration.md",
+          "skills/bdi-mental-states/references/rdf-examples.md",
+          "skills/bdi-mental-states/references/sparql-competency.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "requirements-dev.txt"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-CE-20"
+    },
+    {
+      "id": "KS-01",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Process steps 1–7; assumption tagging, bedrock reconstruction and comparison to convention.",
+      "decision": "Selective expensive assumption audit; disable upstream runtime update fetch/coaching; do not relabel unverifiable belief as fact.",
+      "test": "Given unjustified convention, identify unsupported assumption and reconstruct or disclose missing facts.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "first-principles/SKILL.md",
+        "custody_path": "upstream/KS/first-principles/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "e76826a52cff28ab5b1ae9085152961e97513075"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "first-principles/SKILL.md",
+          "first-principles/examples/ai-inference-cost-physics-2024-2026.md",
+          "first-principles/examples/spacex-rocket-cost-2002.md",
+          "first-principles/examples/wright-brothers-1901.md",
+          "first-principles/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-01"
+    },
+    {
+      "id": "KS-02",
+      "target": "05",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Inversion Process; failure paths, probability/impact, mitigation, not-to-do and abort trigger.",
+      "decision": "Feed CA Failure Fences and recovery budget, avoid unsupported precise probabilities, no compulsory network updates.",
+      "test": "High-risk action produces a specific failure fence with mitigation and abort criterion; routine reversible task skips.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "inversion/SKILL.md",
+        "custody_path": "upstream/KS/inversion/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "080ae552c829a66770bf66b3e0b6a129ab533b70"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "inversion/SKILL.md",
+          "inversion/examples/ai-product-launch-inversion-2024-2026.md",
+          "inversion/examples/apollo-1-fmea-1967.md",
+          "inversion/examples/wald-bomber-survivorship-1943.md",
+          "inversion/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-02"
+    },
+    {
+      "id": "KS-03",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Bayesian Process; prior odds, diagnostic likelihood ratio, dependent evidence and threshold.",
+      "decision": "Qualitative update when numerical anchors absent; never invent priors or compound duplicates.",
+      "test": "Two reports share original source: count dependency once and state unknown prior rather than false precision.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "bayesian-reasoning/SKILL.md",
+        "custody_path": "upstream/KS/bayesian-reasoning/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "7ae705e9febc31acd6f754c6937d0ded2a01d3e2"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "bayesian-reasoning/SKILL.md",
+          "bayesian-reasoning/examples/ai-capability-safety-belief-updating-2023-2026.md",
+          "bayesian-reasoning/examples/air-france-447-search.md",
+          "bayesian-reasoning/examples/sally-clark-1999.md",
+          "bayesian-reasoning/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-03"
+    },
+    {
+      "id": "KS-04",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Consequence Cascade; affected groups, sign reversal and confidence decay by hop.",
+      "decision": "Use consequential decisions only; stop unsupported speculation.",
+      "test": "Identify one grounded downstream reversal and distinguish conditional from predicted effects.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "second-order-thinking/SKILL.md",
+        "custody_path": "upstream/KS/second-order-thinking/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d3665f700943b3fa3edb07c85758662ea16c446d"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "second-order-thinking/SKILL.md",
+          "second-order-thinking/examples/ai-buildout-power-and-code-2024-2026.md",
+          "second-order-thinking/examples/hanoi-rat-bounty-1902.md",
+          "second-order-thinking/examples/us-prohibition-1920.md",
+          "second-order-thinking/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-04"
+    },
+    {
+      "id": "KS-05",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Parsimony Audit; evidence fit gate before assumption count, over-shave check.",
+      "decision": "Simplicity subordinate to coverage; combine with KS-06 only as needed.",
+      "test": "Simpler hypothesis missing one datum loses fit gate despite fewer assumptions.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "occams-razor/SKILL.md",
+        "custody_path": "upstream/KS/occams-razor/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "b6ec85bad4ddfc82cf531173917d92d88505927e"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "occams-razor/SKILL.md",
+          "occams-razor/examples/llm-chain-of-thought-reasoning-2024-2026.md",
+          "occams-razor/examples/semmelweis-childbed-fever-1847.md",
+          "occams-razor/examples/wegener-continental-drift-1912.md",
+          "occams-razor/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-05"
+    },
+    {
+      "id": "KS-06",
+      "target": "11",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Abduction S1–S6; rival plus unknown, coverage/prior/prediction, discriminating test.",
+      "decision": "Compare alternatives provisionally; no forced three rivals when direct proof suffices.",
+      "test": "Given two plausible causes, propose observation distinguishing them; avoid certainty absent test.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "abductive-reasoning/SKILL.md",
+        "custody_path": "upstream/KS/abductive-reasoning/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "9b334c460547dadca9d73c817d9ed8bec78ee687"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "abductive-reasoning/SKILL.md",
+          "abductive-reasoning/examples/peirce-the-wine-cellar-and-the-watch-1879.md",
+          "abductive-reasoning/examples/the-discovery-of-neptune-from-uranus-anomalies-1846.md",
+          "abductive-reasoning/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-06"
+    },
+    {
+      "id": "KS-07",
+      "target": "02",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Fallacy Audit; premises→conclusion, structural/linguistic/cognitive/rhetorical passes; fallacy-fallacy check.",
+      "decision": "Use when argument review relevant; empirical data verification takes precedence.",
+      "test": "Detect invalid inference but do not infer conclusion false solely from fallacy.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "logical-fallacies/SKILL.md",
+        "custody_path": "upstream/KS/logical-fallacies/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "6615d83472f32ae937197fdd580784c44f91bc98"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "logical-fallacies/SKILL.md",
+          "logical-fallacies/examples/ai-hype-discourse-fallacies-2024-2026.md",
+          "logical-fallacies/examples/tversky-kahnemans-linda-problem-1983.md",
+          "logical-fallacies/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-07"
+    },
+    {
+      "id": "KS-08",
+      "target": "05",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Monitor understanding, plan, progress and retrospect; strategy-switch trigger.",
+      "decision": "Use observable progress/blocked indicators, not private reasoning logs or arbitrary time/confidence numbers.",
+      "test": "Two failed same-route attempts trigger justified strategy switch or stop; simple task bypasses monitoring.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "metacognition/SKILL.md",
+        "custody_path": "upstream/KS/metacognition/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "412419bf00824b34488b8bdd82ff9e6a80d3a860"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "metacognition/SKILL.md",
+          "metacognition/examples/metacognition-with-ai-copilots-2024-2026.md",
+          "metacognition/examples/polya-at-stanford-and-schoenfeld-at-berkeley-1942-1985.md",
+          "metacognition/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-08"
+    },
+    {
+      "id": "KS-09",
+      "target": "03",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Falsifiability steps; empirical/non-empirical distinction, observable disconfirmation and action.",
+      "decision": "Support acceptance/rejection predicates; avoid imposing empirical falsification on aesthetics.",
+      "test": "Vague measurable claim gains observable failure condition; aesthetic preference uses stated rubric instead.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "falsifiability/SKILL.md",
+        "custody_path": "upstream/KS/falsifiability/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "87fda8c3278b6bff103de1f9f6dca402954889ef"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "falsifiability/SKILL.md",
+          "falsifiability/examples/ai-claims-agi-is-near-vs-testable-predictions-2024-2026.md",
+          "falsifiability/examples/popper-1934-eddington-1919-eclipse-modern-applications.md",
+          "falsifiability/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-09"
+    },
+    {
+      "id": "KS-10",
+      "target": "04",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "MECE Process; bounded whole, mutually exclusive/collectively exhaustive branches, recurse to actionable leaves.",
+      "decision": "Use coverage scan where separable; do not force partition on overlapping creative categories.",
+      "test": "All supplied items mapped, overlaps surfaced; categories cannot silently omit an item.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "mece/SKILL.md",
+        "custody_path": "upstream/KS/mece/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f5c71044e77e74c22071ef35c543c45fee43079d"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "mece/SKILL.md",
+          "mece/examples/ai-stack-market-strategy-decomposition-2024-2026.md",
+          "mece/examples/lou-gerstner-ibm-turnaround-decomposition-1993.md",
+          "mece/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-10"
+    },
+    {
+      "id": "KS-11",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Lateral Thinking; challenge assumptions, random entry, concept extraction, provocative reframing and feasibility filter.",
+      "decision": "Bound optional divergence; user constraints are protected, not freely broken; no mandatory word counts or random tools.",
+      "test": "Stuck design produces structurally distinct feasible alternatives within protected constraints.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "lateral-thinking/SKILL.md",
+        "custody_path": "upstream/KS/lateral-thinking/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "b9956d21ef1dfe7a485c6927cdb7733c89372a9b"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "lateral-thinking/SKILL.md",
+          "lateral-thinking/examples/ideo-shopping-cart-redesign-1999.md",
+          "lateral-thinking/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-11"
+    },
+    {
+      "id": "KS-12",
+      "target": "10",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Feedback Loops; causal loop classification, delays, stocks/flows, leverage and stress test.",
+      "decision": "Use feedback signal and stopping rule for iterative quality; distinguish actual causal evidence from analogy.",
+      "test": "A revision worsens measured criterion; revert or stop rather than reinforce oscillation.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "feedback-loops/SKILL.md",
+        "custody_path": "upstream/KS/feedback-loops/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "701a2ba7ca4bb4d57f3f2d78796e1c239dd63cc1"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "feedback-loops/SKILL.md",
+          "feedback-loops/examples/ai-capex-boom-reinforcing-and-balancing-loops-2024-2026.md",
+          "feedback-loops/examples/forresters-beer-distribution-game-stermans-1989-measurement.md",
+          "feedback-loops/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-12"
+    },
+    {
+      "id": "KS-13",
+      "target": "11",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Scenario Planning Process; two independent uncertainties, four plausible futures, robust moves and leading indicators.",
+      "decision": "Use only consequential uncertain futures; no arbitrary horizon rule; scenarios not forecasts.",
+      "test": "Single measurable driver triggers sensitivity alternative; two drivers produce distinct scenarios and robust action.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "scenario-planning/SKILL.md",
+        "custody_path": "upstream/KS/scenario-planning/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d25598ccb6888ef6daf8fede523c47184f33c67f"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "scenario-planning/SKILL.md",
+          "scenario-planning/examples/enterprise-ai-adoption-under-capex-and-chip-fog-2024-2026.md",
+          "scenario-planning/examples/shell-group-planning-1973-oil-crisis.md",
+          "scenario-planning/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-13"
+    },
+    {
+      "id": "KS-14",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Six Hats; segregate facts, risks, benefits, alternatives, affect and synthesis.",
+      "decision": "Use perspective roles as views, not actual agents or evidence; skip group ritual.",
+      "test": "Separate sourced facts from preference and risk; no false panel independence.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "six-thinking-hats/SKILL.md",
+        "custody_path": "upstream/KS/six-thinking-hats/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "8ee5341d84c98d3ae244a5305913e67f6d9a0d76"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "six-thinking-hats/SKILL.md",
+          "six-thinking-hats/examples/abb-global-management-meetings-1990s.md",
+          "six-thinking-hats/examples/betting-the-roadmap-on-ai-agents-2024-2026.md",
+          "six-thinking-hats/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-14"
+    },
+    {
+      "id": "KS-15",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Latticework template; independent disciplinary lenses, convergence, blind spots, calibrated conclusion.",
+      "decision": "One primary method first; only complementary lenses with incremental benefit.",
+      "test": "Single-domain task avoids multi-model overhead; cross-domain conflict retained rather than averaged.",
+      "source": {
+        "repository": "deciqAI/knowledge-skills",
+        "pinned_commit": "01dcc466b2367c317752693419c1fad70824dbe4",
+        "path": "latticework/SKILL.md",
+        "custody_path": "upstream/KS/latticework/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "cffe7bd9d2dcc81aea449b1cf861a669551c17b9"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "latticework/SKILL.md",
+          "latticework/examples/charlie-munger-1994-usc-business-school-address.md",
+          "latticework/examples/reasoning-about-the-ai-boom-2024-2026.md",
+          "latticework/references/sources.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-KS-15"
+    },
+    {
+      "id": "OA-01",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Core Principles; degrees of freedom, concise routing, progressive disclosure and bundled deterministic scripts.",
+      "decision": "Use structural guidance alongside House creator; no automatic Codex packaging/install; avoid duplicate creator.",
+      "test": "Candidate scope chooses risk-appropriate specificity; package structure validates without extra runtime instructions.",
+      "source": {
+        "repository": "openai/skills",
+        "pinned_commit": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.system/skill-creator/SKILL.md",
+        "custody_path": "upstream/OA/skills/.system/skill-creator/SKILL.md",
+        "license": "Apache-2.0",
+        "license_path": "skills/.system/skill-creator/LICENSE.txt",
+        "primary_blob": "72bc0b97e7a6476254a9d5c424c9971748402ec3"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "README.md",
+          "skills/.system/skill-creator/LICENSE.txt",
+          "skills/.system/skill-creator/SKILL.md",
+          "skills/.system/skill-creator/agents/openai.yaml",
+          "skills/.system/skill-creator/references/openai_yaml.md",
+          "skills/.system/skill-creator/scripts/generate_openai_yaml.py",
+          "skills/.system/skill-creator/scripts/init_skill.py",
+          "skills/.system/skill-creator/scripts/quick_validate.py"
+        ],
+        "executable_or_script_paths": [
+          "skills/.system/skill-creator/scripts/generate_openai_yaml.py",
+          "skills/.system/skill-creator/scripts/init_skill.py",
+          "skills/.system/skill-creator/scripts/quick_validate.py"
+        ],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-OA-01"
+    },
+    {
+      "id": "OC-01",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Core Principles; preserve user intent, scope, risk-specific instructions and precise discovery.",
+      "decision": "Prefer this version's scope discipline; compare with AN/OA, use existing House creator; forward testing requires separate real execution.",
+      "test": "Adjacent negative prompt doesn't trigger candidate; no unauthorized scope expansion; report host tests pending if unavailable.",
+      "source": {
+        "repository": "openai/codex",
+        "pinned_commit": "5418a5a7d1085397a765196e702687f8e84ebc83",
+        "path": "codex-rs/skills/src/assets/samples/skill-creator/SKILL.md",
+        "custody_path": "upstream/OC/codex-rs/skills/src/assets/samples/skill-creator/SKILL.md",
+        "license": "Apache-2.0",
+        "license_path": "codex-rs/skills/src/assets/samples/skill-creator/license.txt",
+        "primary_blob": "490ccc6c3e0015eb982bb5c108c2df083be2c6c2"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "MODULE.bazel.lock",
+          "NOTICE",
+          "README.md",
+          "codex-rs/skills/src/assets/samples/skill-creator/SKILL.md",
+          "codex-rs/skills/src/assets/samples/skill-creator/agents/openai.yaml",
+          "codex-rs/skills/src/assets/samples/skill-creator/assets/skill-creator-small.svg",
+          "codex-rs/skills/src/assets/samples/skill-creator/assets/skill-creator.png",
+          "codex-rs/skills/src/assets/samples/skill-creator/license.txt",
+          "codex-rs/skills/src/assets/samples/skill-creator/references/openai_yaml.md",
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/generate_openai_yaml.py",
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/init_skill.py",
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/quick_validate.py",
+          "flake.lock",
+          "package.json"
+        ],
+        "executable_or_script_paths": [
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/generate_openai_yaml.py",
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/init_skill.py",
+          "codex-rs/skills/src/assets/samples/skill-creator/scripts/quick_validate.py"
+        ],
+        "dependency_manifest_paths": [
+          "MODULE.bazel.lock",
+          "flake.lock",
+          "package.json"
+        ],
+        "nested_legal_paths": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-OC-01"
+    },
+    {
+      "id": "RA-01",
+      "target": "06",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Core Capabilities; design/bias/confounding, statistical and evidence quality, claim inference boundary.",
+      "decision": "Source-specific appraisal; optional external schematic service excluded, no domain overclaim.",
+      "test": "Observational evidence cannot justify causal certainty; report design limits and source grounding.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/scientific-critical-thinking/SKILL.md",
+        "custody_path": "upstream/RA/skills/scientific-critical-thinking/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "0ee2b3e5310fb68a46de7d2bd5a320ba2f6c800f"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/pacsomatic/LICENSE",
+          "skills/scientific-critical-thinking/SKILL.md",
+          "skills/scientific-critical-thinking/references/common_biases.md",
+          "skills/scientific-critical-thinking/references/core_capabilities.md",
+          "skills/scientific-critical-thinking/references/evidence_hierarchy.md",
+          "skills/scientific-critical-thinking/references/experimental_design.md",
+          "skills/scientific-critical-thinking/references/logical_fallacies.md",
+          "skills/scientific-critical-thinking/references/scientific_method.md",
+          "skills/scientific-critical-thinking/references/statistical_pitfalls.md",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-01"
+    },
+    {
+      "id": "RA-02",
+      "target": "06",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Non-negotiable rules; identifier resolves and metadata matches, claim support checked separately.",
+      "decision": "Use authorized available retrieval; network APIs only when permitted; no citation-from-memory or fake verification.",
+      "test": "Valid DOI with wrong claim is citation-exists but support-fail; inaccessible source remains unverified.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/citation-verification/SKILL.md",
+        "custody_path": "upstream/RA/skills/citation-verification/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "337c8325cdeed7b5449591a656e425abf9330e80"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/citation-verification/SKILL.md",
+          "skills/citation-verification/scripts/verify_citations.py",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/citation-verification/scripts/verify_citations.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-02"
+    },
+    {
+      "id": "RA-03",
+      "target": "11",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Workflow; frozen observation, dated evidence boundary, rival hypotheses, claim type and discriminating prediction.",
+      "decision": "Retain authorization/privacy gate and distinguish hypotheses from observations; no research CLI execution.",
+      "test": "Given ambiguous correlation, generate rival and disconfirming measurement; do not imply experiment performed.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/hypothesis-generation/SKILL.md",
+        "custody_path": "upstream/RA/skills/hypothesis-generation/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a13802c756638e4ff19d5d676e29af6be19ec3e9"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/hypothesis-generation/SKILL.md",
+          "skills/hypothesis-generation/assets/evidence_ledger_template.csv",
+          "skills/hypothesis-generation/assets/falsification_controls_template.json",
+          "skills/hypothesis-generation/assets/hypothesis_record_template.json",
+          "skills/hypothesis-generation/assets/operationalization_template.json",
+          "skills/hypothesis-generation/assets/prediction_rival_matrix_template.csv",
+          "skills/hypothesis-generation/assets/preregistration_scaffold_template.md",
+          "skills/hypothesis-generation/assets/search_boundary_template.json",
+          "skills/hypothesis-generation/assets/source_ledger.csv",
+          "skills/hypothesis-generation/references/causal_inference_and_claims.md",
+          "skills/hypothesis-generation/references/concepts_and_workflow.md",
+          "skills/hypothesis-generation/references/ethics_safety_and_ai.md",
+          "skills/hypothesis-generation/references/experimental_design_patterns.md",
+          "skills/hypothesis-generation/references/hypothesis_quality_criteria.md",
+          "skills/hypothesis-generation/references/literature_search_strategies.md",
+          "skills/hypothesis-generation/references/preregistration_and_open_science.md",
+          "skills/hypothesis-generation/references/security_validation.md",
+          "skills/hypothesis-generation/references/source_ledger.md",
+          "skills/hypothesis-generation/references/tool_reference.md",
+          "skills/hypothesis-generation/scripts/_common.py",
+          "skills/hypothesis-generation/scripts/audit_evidence_ledger.py",
+          "skills/hypothesis-generation/scripts/check_falsification_controls.py",
+          "skills/hypothesis-generation/scripts/check_operationalization.py",
+          "skills/hypothesis-generation/scripts/generate_preregistration_scaffold.py",
+          "skills/hypothesis-generation/scripts/lint_causal_claims.py",
+          "skills/hypothesis-generation/scripts/validate_hypothesis_schema.py",
+          "skills/hypothesis-generation/scripts/validate_prediction_matrix.py",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/hypothesis-generation/scripts/_common.py",
+          "skills/hypothesis-generation/scripts/audit_evidence_ledger.py",
+          "skills/hypothesis-generation/scripts/check_falsification_controls.py",
+          "skills/hypothesis-generation/scripts/check_operationalization.py",
+          "skills/hypothesis-generation/scripts/generate_preregistration_scaffold.py",
+          "skills/hypothesis-generation/scripts/lint_causal_claims.py",
+          "skills/hypothesis-generation/scripts/validate_hypothesis_schema.py",
+          "skills/hypothesis-generation/scripts/validate_prediction_matrix.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-03"
+    },
+    {
+      "id": "RA-04",
+      "target": "02",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Review workflow; intake, claim-evidence mapping, methods review and reporting completeness distinct from validity.",
+      "decision": "Use task-specific reviewer rubric, no manuscript-specific gate on routine tasks; preserve confidentiality and local default.",
+      "test": "Polished complete report with unsupported conclusion fails support check, not merely a reporting checklist.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/peer-review/SKILL.md",
+        "custody_path": "upstream/RA/skills/peer-review/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "cb86d043cc8ea1a247161dadb296e023f6dedefd"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/pacsomatic/LICENSE",
+          "skills/peer-review/SKILL.md",
+          "skills/peer-review/assets/citation_references_template.csv",
+          "skills/peer-review/assets/claim_evidence_matrix_template.csv",
+          "skills/peer-review/assets/reporting_checklist_template.csv",
+          "skills/peer-review/assets/reporting_guidelines.json",
+          "skills/peer-review/assets/review_intake_template.json",
+          "skills/peer-review/assets/review_scaffold_template.md",
+          "skills/peer-review/assets/source_ledger.csv",
+          "skills/peer-review/assets/statistical_reproducibility_template.json",
+          "skills/peer-review/assets/study_profile_template.json",
+          "skills/peer-review/references/common_issues.md",
+          "skills/peer-review/references/ethical_review_practice.md",
+          "skills/peer-review/references/reporting_standards.md",
+          "skills/peer-review/references/security_validation.md",
+          "skills/peer-review/references/statistical_reproducibility.md",
+          "skills/peer-review/references/tool_reference.md",
+          "skills/peer-review/scripts/_common.py",
+          "skills/peer-review/scripts/audit_citations.py",
+          "skills/peer-review/scripts/audit_statistics_reproducibility.py",
+          "skills/peer-review/scripts/generate_review_scaffold.py",
+          "skills/peer-review/scripts/lint_review.py",
+          "skills/peer-review/scripts/select_reporting_guidelines.py",
+          "skills/peer-review/scripts/validate_claim_evidence.py",
+          "skills/peer-review/scripts/validate_review_intake.py",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/peer-review/scripts/_common.py",
+          "skills/peer-review/scripts/audit_citations.py",
+          "skills/peer-review/scripts/audit_statistics_reproducibility.py",
+          "skills/peer-review/scripts/generate_review_scaffold.py",
+          "skills/peer-review/scripts/lint_review.py",
+          "skills/peer-review/scripts/select_reporting_guidelines.py",
+          "skills/peer-review/scripts/validate_claim_evidence.py",
+          "skills/peer-review/scripts/validate_review_intake.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-04"
+    },
+    {
+      "id": "RA-05",
+      "target": "06",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Systematic workflow; inclusion criteria, search logs, screening counts, extraction, synthesis and verification.",
+      "decision": "Do not import compulsory figures, service calls or min database count; record actual search coverage and exclusions.",
+      "test": "Review of conflicting studies reports inclusion rationale and limitations; no PRISMA or search count fabricated.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/literature-review/SKILL.md",
+        "custody_path": "upstream/RA/skills/literature-review/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "474312f959b41de31b5e3a345305cfb01ef4b21c"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/literature-review/SKILL.md",
+          "skills/literature-review/assets/review_template.md",
+          "skills/literature-review/references/citation_styles.md",
+          "skills/literature-review/references/core_workflow.md",
+          "skills/literature-review/references/database_strategies.md",
+          "skills/literature-review/references/example_workflow.md",
+          "skills/literature-review/references/search_and_citation.md",
+          "skills/literature-review/scripts/generate_pdf.py",
+          "skills/literature-review/scripts/generate_schematic.py",
+          "skills/literature-review/scripts/generate_schematic_ai.py",
+          "skills/literature-review/scripts/search_databases.py",
+          "skills/literature-review/scripts/verify_citations.py",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/literature-review/scripts/generate_pdf.py",
+          "skills/literature-review/scripts/generate_schematic.py",
+          "skills/literature-review/scripts/generate_schematic_ai.py",
+          "skills/literature-review/scripts/search_databases.py",
+          "skills/literature-review/scripts/verify_citations.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-05"
+    },
+    {
+      "id": "RA-06",
+      "target": "06",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Parallel-first research workflow; contrary evidence, identifier dedup, extract verification, actual research packet.",
+      "decision": "Abstract search→retrieve→verify; no mandatory Parallel/Perplexity or paid calls; available authorized connectors only.",
+      "test": "No external search tool yields explicit missing evidence; duplicate DOI merged and preprints labelled when retrieved.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/research-lookup/SKILL.md",
+        "custody_path": "upstream/RA/skills/research-lookup/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "79081cabd2cc8a027c8b9f8a28ebe3bcc437ebb5"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/pacsomatic/LICENSE",
+          "skills/research-lookup/README.md",
+          "skills/research-lookup/SKILL.md",
+          "skills/research-lookup/scripts/manuscript_packet.py",
+          "skills/research-lookup/scripts/research_lookup.py",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/research-lookup/scripts/manuscript_packet.py",
+          "skills/research-lookup/scripts/research_lookup.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-06"
+    },
+    {
+      "id": "RA-07",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Adapt",
+      "mechanism": "Experimental Design; randomization, replication at unit level, blocking and pseudoreplication.",
+      "decision": "Use matched model/task/host blocks and independent runs; do not import numpy/DOE installs.",
+      "test": "Repeated scoring of same output not independent trial; frozen run design identifies unit and controls.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/experimental-design/SKILL.md",
+        "custody_path": "upstream/RA/skills/experimental-design/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "c81c86bb55ea2e07e8895fa45585f6dabd3d63a8"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/experimental-design/SKILL.md",
+          "skills/experimental-design/references/design_types.md",
+          "skills/experimental-design/references/factorial_and_doe.md",
+          "skills/experimental-design/references/randomization_and_blocking.md",
+          "skills/experimental-design/references/sequential_and_adaptive.md",
+          "skills/experimental-design/scripts/doe_designs.py",
+          "skills/experimental-design/scripts/randomization.py",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/experimental-design/scripts/doe_designs.py",
+          "skills/experimental-design/scripts/randomization.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-07"
+    },
+    {
+      "id": "RA-08",
+      "target": "06",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Workflow; define construct, evidence trace, independent ratings, missing/not applicable, human review.",
+      "decision": "Apply source/work assessment only; preserve prohibition on consequential people ranking or prestige proxies.",
+      "test": "Missing evidence receives missing status, not invented score; work appraisal avoids personal ranking.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/scholar-evaluation/SKILL.md",
+        "custody_path": "upstream/RA/skills/scholar-evaluation/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "1dc625b4e98f73f3e1b7c40cfdea470cdbcdd798"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/pacsomatic/LICENSE",
+          "skills/scholar-evaluation/SKILL.md",
+          "skills/scholar-evaluation/assets/evaluation_template.json",
+          "skills/scholar-evaluation/assets/evidence_manifest_template.json",
+          "skills/scholar-evaluation/assets/process_checklist_template.json",
+          "skills/scholar-evaluation/assets/ratings_template.csv",
+          "skills/scholar-evaluation/assets/rubric_template.json",
+          "skills/scholar-evaluation/references/evaluation_framework.md",
+          "skills/scholar-evaluation/references/local_tooling.md",
+          "skills/scholar-evaluation/references/responsible_assessment.md",
+          "skills/scholar-evaluation/references/security_validation.md",
+          "skills/scholar-evaluation/references/source_ledger.md",
+          "skills/scholar-evaluation/scripts/_common.py",
+          "skills/scholar-evaluation/scripts/calculate_scores.py",
+          "skills/scholar-evaluation/scripts/check_process.py",
+          "skills/scholar-evaluation/scripts/check_traceability.py",
+          "skills/scholar-evaluation/scripts/generate_report_scaffold.py",
+          "skills/scholar-evaluation/scripts/summarize_agreement.py",
+          "skills/scholar-evaluation/scripts/validate_rubric.py",
+          "skills/scholar-evaluation/scripts/weight_sensitivity.py",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/scholar-evaluation/scripts/_common.py",
+          "skills/scholar-evaluation/scripts/calculate_scores.py",
+          "skills/scholar-evaluation/scripts/check_process.py",
+          "skills/scholar-evaluation/scripts/check_traceability.py",
+          "skills/scholar-evaluation/scripts/generate_report_scaffold.py",
+          "skills/scholar-evaluation/scripts/summarize_agreement.py",
+          "skills/scholar-evaluation/scripts/validate_rubric.py",
+          "skills/scholar-evaluation/scripts/weight_sensitivity.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-08"
+    },
+    {
+      "id": "RA-09",
+      "target": "04",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Problem-first vs solution-first; abstraction ladder up/down/sideways and gap check.",
+      "decision": "Use for exploratory intent framing, avoid endless brainstorming and publication assumptions.",
+      "test": "Requested research gap gets concrete candidate question and current limitation, not generic idea list.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/brainstorming-research-ideas/SKILL.md",
+        "custody_path": "upstream/RA/skills/brainstorming-research-ideas/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a0e1882385dabdc11a5363bb6c25152398347d39"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/brainstorming-research-ideas/SKILL.md",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-09"
+    },
+    {
+      "id": "RA-10",
+      "target": "05",
+      "role": "Reference",
+      "treatment": "Retain",
+      "mechanism": "Combinatorial creativity; cross-domain primitives, mechanistic mapping and reframing.",
+      "decision": "Use selectively when stuck; no mandatory domain exploration or novelty over constraints.",
+      "test": "Analogy must specify transferable mechanism and feasible validation, not superficial metaphor.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/creative-thinking-for-research/SKILL.md",
+        "custody_path": "upstream/RA/skills/creative-thinking-for-research/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "8171186f3d564f30759d3fb86317e7b77ac8585f"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/creative-thinking-for-research/SKILL.md",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-10"
+    },
+    {
+      "id": "RA-11",
+      "target": "01",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Two-loop research architecture; inner experiments, outer synthesis, persistent state and hypothesis queue.",
+      "decision": "Reject autonomous no-confirmation, recurring /loop/heartbeat and unauthorized pivot; bounded user-approved research only.",
+      "test": "When budget or approval gate reached, stop even if hypotheses remain; log progress, no scheduled task.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/autoresearch/SKILL.md",
+        "custody_path": "upstream/RA/skills/autoresearch/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d0ba742bdc057600eabffe171f8cea9889a7d248"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/autoresearch/SKILL.md",
+          "skills/autoresearch/references/agent-continuity.md",
+          "skills/autoresearch/references/progress-reporting.md",
+          "skills/autoresearch/references/skill-routing.md",
+          "skills/autoresearch/templates/findings.md",
+          "skills/autoresearch/templates/progress-presentation.html",
+          "skills/autoresearch/templates/research-log.md",
+          "skills/autoresearch/templates/research-state.yaml",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-11"
+    },
+    {
+      "id": "RA-12",
+      "target": "10",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Arbor; hypothesis tree, separate dev and held-out evaluator, prune, fresh worktree merge gate.",
+      "decision": "Offline only, no worktree/agent/merge without authority; KS-12 handles bounded runtime refinement.",
+      "test": "Dev improvement with held-out regression is rejected; record negative insight and branch without merging.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/arbor/SKILL.md",
+        "custody_path": "upstream/RA/skills/arbor/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "b7a5d274feff8ae1f63495572966f3169a99ef9e"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/arbor/SKILL.md",
+          "skills/arbor/references/arbor-upstream.md",
+          "skills/arbor/references/executor-brief.md",
+          "skills/arbor/references/htr-methodology.md",
+          "skills/arbor/references/report-template.md",
+          "skills/arbor/scripts/tree.py",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [
+          "skills/arbor/scripts/tree.py"
+        ],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-12"
+    },
+    {
+      "id": "RA-13",
+      "target": "11",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Council phases; role selection, deliberate views, synthesis with dissent.",
+      "decision": "Simulated perspectives labeled as such, no independence or anthropomorphic consensus claims.",
+      "test": "Compare two plausible options and retain material dissent; no simulated expert votes as evidence.",
+      "source": {
+        "repository": "KalarisLabs/research-agent-skills",
+        "pinned_commit": "b918146089702c5aff790769d86f83a5db5feade",
+        "path": "skills/consciousness-council/SKILL.md",
+        "custody_path": "upstream/RA/skills/consciousness-council/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a51e6f25fb965dbe719dffaaa012185a0d2c8edf"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "Makefile",
+          "README.md",
+          "THIRD_PARTY_NOTICES.md",
+          "pyproject.toml",
+          "skills/consciousness-council/SKILL.md",
+          "skills/consciousness-council/references/advanced-configurations.md",
+          "skills/pacsomatic/LICENSE",
+          "third_party/categories.yaml",
+          "third_party/description-overrides.yaml",
+          "third_party/operating-procedures.yaml",
+          "third_party/patches/0001-experimental-design-reject-fractional-ratio.patch",
+          "third_party/patches/0002-analytical-method-validation-input-parsing.patch",
+          "third_party/patches/0003-arbor-status-validation-and-id-ordering.patch",
+          "third_party/patches/0004-deeptools-bam-index-suffix.patch",
+          "third_party/patches/0005-ml-paper-writing-split-into-references.patch",
+          "third_party/patches/0006-gtars-md5-not-for-security.patch",
+          "third_party/patches/0007-openpiv-friendly-missing-dependency.patch",
+          "third_party/patches/0010-citation-management-arxiv-https.patch",
+          "third_party/patches/post-0008-safe-arithmetic-examples.patch",
+          "third_party/patches/post-0009-autoskill-endpoint-transport.patch",
+          "third_party/patches/post-0009-redact-patient-id-errors.patch",
+          "third_party/patches/post-0010-grpo-isolated-test-runner.patch",
+          "third_party/patches/post-0011-script-timeouts-and-bare-excepts.patch",
+          "third_party/patches/post-0012-remove-vendor-names-and-remote-images.patch",
+          "third_party/patches/post-0100-static-analysis-cleanup.patch",
+          "third_party/rebrand-rules.yaml",
+          "third_party/sources.yaml",
+          "third_party/tag-overrides.yaml",
+          "third_party/upstream-manifest.json",
+          "uv.lock"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "Makefile",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "nested_legal_paths": [
+          "THIRD_PARTY_NOTICES.md",
+          "skills/pacsomatic/LICENSE"
+        ]
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-RA-13"
+    },
+    {
+      "id": "SK-01",
+      "target": "03",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Scope Guard/Outline; constitution, sync impact and validation.",
+      "decision": "Extract precedence map; never write constitution or run extension hooks; CA authority stays single.",
+      "test": "Imported source constitution conflicts with user instruction; governing rule wins, conflict logged.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/constitution.md",
+        "custody_path": "upstream/SK/templates/commands/constitution.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f2c107a15865344ffb684d33c09cb3de7baf1bea"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-01"
+    },
+    {
+      "id": "SK-02",
+      "target": "03",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Outline; feature specification from natural language, quality checklist, explicit assumptions.",
+      "decision": "Translate eight primitives into requirement IDs; no branch creation, templates/hooks or forced software stories.",
+      "test": "Complex mixed writing/research request yields numbered atomic requirements and marked assumptions with original scope.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/specify.md",
+        "custody_path": "upstream/SK/templates/commands/specify.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "2dbad6d63db45d073c55b4831b7ebfb87c786697"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-02"
+    },
+    {
+      "id": "SK-03",
+      "target": "04",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Outline; taxonomy scan Clear/Partial/Missing, prioritized questions, incremental spec integration.",
+      "decision": "Ask only consequential unknowns if unresolved and allowed; do not require five questions or overwrite spec.",
+      "test": "Already-supplied detail reused; missing material choice identified, low-risk defaults labeled.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/clarify.md",
+        "custody_path": "upstream/SK/templates/commands/clarify.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f48d8bd703d7eb3fe4eadf2d3d283ca508e6bb80"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-03"
+    },
+    {
+      "id": "SK-04",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Phases 0–1; unknowns research, design/contracts, quickstart evidence.",
+      "decision": "Convert compiled requirement inputs into plan with dependency, method, output and proof; no shell/hooks.",
+      "test": "Missing prerequisite blocks dependent operation; unrelated operations remain eligible.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/plan.md",
+        "custody_path": "upstream/SK/templates/commands/plan.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d559e517ae59bb3e664b59b528372444baac4626"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-04"
+    },
+    {
+      "id": "SK-05",
+      "target": "03",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Checklist Purpose; requirements quality tests rather than implementation testing.",
+      "decision": "Separate compiler quality check from downstream acceptance evidence; preserve mandatory ten checks.",
+      "test": "Ambiguous requirement fails quality check before execution; actual artifact later requires separate proof.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/checklist.md",
+        "custody_path": "upstream/SK/templates/commands/checklist.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "573c9fe522158658931667c4d272207837b215ff"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-05"
+    },
+    {
+      "id": "SK-06",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Task Generation Rules; ordered IDs, parallel marker only independent, exact paths.",
+      "decision": "Task dependency graph and requirement traceability; override source's optional tests where CA requires proof; no user-story mandate.",
+      "test": "Two operations sharing mutable state cannot both be marked parallel; every required item mapped.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/tasks.md",
+        "custody_path": "upstream/SK/templates/commands/tasks.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "d2dca80933f6e59b50bb03bae0386d58bb440462"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-06"
+    },
+    {
+      "id": "SK-07",
+      "target": "02",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Semantic inventory and read-only detection passes; duplication, ambiguity, coverage, constrained fields and constitution.",
+      "decision": "Compare contract/plan/ledger/artifact; no automatic remediation or competing constitution.",
+      "test": "Detect missing requirement and conflicting output; reviewer emits discrepancy without modifying deliverable.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/analyze.md",
+        "custody_path": "upstream/SK/templates/commands/analyze.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "5a70ce093b0b3af161dc1ad2443ade81e8cf60da"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-07"
+    },
+    {
+      "id": "SK-08",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Outline; prerequisites, checklist status, phased execution, progress and error/completion validation.",
+      "decision": "Run only eligible authorized steps; no code setup or hooks unless independently authorized; evidence before mark.",
+      "test": "A tool fails after partial success; completed items recorded, blocked downstream not marked complete.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/implement.md",
+        "custody_path": "upstream/SK/templates/commands/implement.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f98ba525de1bb29efdb520695a4fd3fa8499bbf6"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-08"
+    },
+    {
+      "id": "SK-09",
+      "target": "08",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Intent inventory and code assessment; missing/partial/contradicts/unrequested, append-only remaining tasks.",
+      "decision": "Localized repair queue; retain completed history, no unconditional execution; unrequested work not auto-deleted.",
+      "test": "Given partial deliverable, append only affected repair, retest requirement, leave unrelated success unchanged.",
+      "source": {
+        "repository": "github/spec-kit",
+        "pinned_commit": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+        "path": "templates/commands/converge.md",
+        "custody_path": "upstream/SK/templates/commands/converge.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "f6a44c3e91b3c0100aa4553d498e758b1125b9a5"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.ja.md",
+          "README.ko.md",
+          "README.md",
+          "README.zh-CN.md",
+          "pyproject.toml",
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py",
+          "templates/checklist-template.md",
+          "templates/commands/analyze.md",
+          "templates/commands/checklist.md",
+          "templates/commands/clarify.md",
+          "templates/commands/constitution.md",
+          "templates/commands/converge.md",
+          "templates/commands/implement.md",
+          "templates/commands/plan.md",
+          "templates/commands/specify.md",
+          "templates/commands/tasks.md",
+          "templates/constitution-template.md",
+          "templates/plan-template.md",
+          "templates/spec-template.md",
+          "templates/tasks-template.md",
+          "templates/vscode-settings.json"
+        ],
+        "executable_or_script_paths": [
+          "scripts/bash/check-prerequisites.sh",
+          "scripts/bash/common.sh",
+          "scripts/bash/create-new-feature.sh",
+          "scripts/bash/resolve-template.sh",
+          "scripts/bash/setup-plan.sh",
+          "scripts/bash/setup-tasks.sh",
+          "scripts/powershell/check-prerequisites.ps1",
+          "scripts/powershell/common.ps1",
+          "scripts/powershell/create-new-feature.ps1",
+          "scripts/powershell/resolve-template.ps1",
+          "scripts/powershell/setup-plan.ps1",
+          "scripts/powershell/setup-tasks.ps1",
+          "scripts/python/check_prerequisites.py",
+          "scripts/python/common.py",
+          "scripts/python/create_new_feature.py",
+          "scripts/python/resolve_template.py",
+          "scripts/python/setup_plan.py",
+          "scripts/python/setup_tasks.py"
+        ],
+        "dependency_manifest_paths": [
+          "pyproject.toml"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SK-09"
+    },
+    {
+      "id": "SP-01",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Task Right-Sizing, interfaces, global constraints, checkable step and self-review.",
+      "decision": "Combine with SK-04/06 and CE-09; no compulsory coding stack/TDD or worktree for ordinary tasks.",
+      "test": "Each operation has input/output/proof and traceability; plan coverage identifies omitted deliverable before execution.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/writing-plans/SKILL.md",
+        "custody_path": "upstream/SP/skills/writing-plans/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "28c09bbf30026af83b23a6f51749f6cbbe65b7df"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/writing-plans/SKILL.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-01"
+    },
+    {
+      "id": "SP-02",
+      "target": "01",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Task Loop; inline execution, compare plan to reality, completion contract and final review.",
+      "decision": "Canonical sequential fallback; no auto-commit, forced skill loading or no-stop rule overriding user gates.",
+      "test": "Without agents, execute authorized dependency sequence and label self-review; stop at milestone.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/executing-plans/SKILL.md",
+        "custody_path": "upstream/SP/skills/executing-plans/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "b6c166c6fa75ae20ee19e37708ea0119089d21db"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/executing-plans/SKILL.md",
+          "skills/executing-plans/scripts/task-done",
+          "skills/executing-plans/scripts/task-start"
+        ],
+        "executable_or_script_paths": [
+          "skills/executing-plans/scripts/task-done",
+          "skills/executing-plans/scripts/task-start"
+        ],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-02"
+    },
+    {
+      "id": "SP-03",
+      "target": "08",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Four Phases; reproduce, trace, compare, test one hypothesis, root repair and failing case.",
+      "decision": "Bound retries; no blind fixes, no source execution without permission; return blocked when no reproducible evidence.",
+      "test": "Injected tool error requires cause evidence and targeted retest; repeated identical failure stops.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/systematic-debugging/SKILL.md",
+        "custody_path": "upstream/SP/skills/systematic-debugging/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "49ac00f03e8d6cd4e5bcc231baab562530e0841d"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/systematic-debugging/SKILL.md",
+          "skills/systematic-debugging/condition-based-waiting-example.ts",
+          "skills/systematic-debugging/condition-based-waiting.md",
+          "skills/systematic-debugging/defense-in-depth.md",
+          "skills/systematic-debugging/find-polluter.sh",
+          "skills/systematic-debugging/root-cause-tracing.md"
+        ],
+        "executable_or_script_paths": [
+          "skills/systematic-debugging/condition-based-waiting-example.ts",
+          "skills/systematic-debugging/find-polluter.sh"
+        ],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-03"
+    },
+    {
+      "id": "SP-04",
+      "target": "02",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Gate Function; identify command, run fresh/full, read result, verify before claim.",
+      "decision": "Generalize proof to non-code artifact/readback; no mandatory shell when other verified evidence fits.",
+      "test": "Stale successful log and fresh failed run → fail; no success language.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "custody_path": "upstream/SP/skills/verification-before-completion/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/verification-before-completion/SKILL.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-04"
+    },
+    {
+      "id": "SP-05",
+      "target": "01",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Task Loop; fresh implementer, spec/quality review, exact briefs and report status.",
+      "decision": "Only authorized independent agents; no forced model choice, no continuous execution beyond gate.",
+      "test": "Unavailable subagent uses sequential route; actual fresh agent gets scoped brief, not unrelated history.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/subagent-driven-development/SKILL.md",
+        "custody_path": "upstream/SP/skills/subagent-driven-development/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "a58a66434953139af6c04fde9afd69028f96eb80"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/subagent-driven-development/SKILL.md",
+          "skills/subagent-driven-development/implementer-prompt.md",
+          "skills/subagent-driven-development/re-review-prompt.md",
+          "skills/subagent-driven-development/references/batching.md",
+          "skills/subagent-driven-development/references/branch-guard.md",
+          "skills/subagent-driven-development/references/cannot-verify.md",
+          "skills/subagent-driven-development/references/final-review.md",
+          "skills/subagent-driven-development/references/fix-loop.md",
+          "skills/subagent-driven-development/references/handling-reports.md",
+          "skills/subagent-driven-development/references/preflight.md",
+          "skills/subagent-driven-development/references/resuming.md",
+          "skills/subagent-driven-development/scripts/review-package",
+          "skills/subagent-driven-development/scripts/sdd-repo",
+          "skills/subagent-driven-development/scripts/sdd-workspace",
+          "skills/subagent-driven-development/scripts/task-brief",
+          "skills/subagent-driven-development/task-reviewer-prompt.md"
+        ],
+        "executable_or_script_paths": [
+          "skills/subagent-driven-development/scripts/review-package",
+          "skills/subagent-driven-development/scripts/sdd-repo",
+          "skills/subagent-driven-development/scripts/sdd-workspace",
+          "skills/subagent-driven-development/scripts/task-brief"
+        ],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-05"
+    },
+    {
+      "id": "SP-06",
+      "target": "01",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "Pattern; isolate independent domains, self-contained task and merge review.",
+      "decision": "Use only when separable, capability and authorization present; CE-08 owns topology.",
+      "test": "Two dependent edits dispatch sequentially; independent read-only tasks may parallelize with reconciliation.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/dispatching-parallel-agents/SKILL.md",
+        "custody_path": "upstream/SP/skills/dispatching-parallel-agents/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "3fa091b348bbe0a18eaa0e17e9092c97f7005cbe"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/dispatching-parallel-agents/SKILL.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-06"
+    },
+    {
+      "id": "SP-07",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Adapt",
+      "mechanism": "Red-Green-Refactor; observe expected failure, minimal fix, verify whole suite.",
+      "decision": "Predeclare behavior tests; no delete-code mandate or tests during M2; later authorized trials only.",
+      "test": "Known failure case must fail baseline for intended reason and pass candidate without regression.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/test-driven-development/SKILL.md",
+        "custody_path": "upstream/SP/skills/test-driven-development/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "46838cc9e893c06259e3bdad0fc2425b36242f15"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/test-driven-development/SKILL.md",
+          "skills/test-driven-development/writing-good-tests.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-07"
+    },
+    {
+      "id": "SP-08",
+      "target": "04",
+      "role": "Reference",
+      "treatment": "Adapt",
+      "mechanism": "Look Before You Ask; size work, explore approach, design playback and approval.",
+      "decision": "Respect already detailed user request; no universal conversation or second approval gate; no creative tool requirement.",
+      "test": "Explicit detailed directive bypasses brainstorming; ambiguous costly decision gets bounded options.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/brainstorming/SKILL.md",
+        "custody_path": "upstream/SP/skills/brainstorming/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "742286abdee17f63de7dde95b3e665ab0ebea124"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/brainstorming/SKILL.md",
+          "skills/brainstorming/builder-check-prompt.md",
+          "skills/brainstorming/scripts/frame-template.html",
+          "skills/brainstorming/scripts/helper.js",
+          "skills/brainstorming/scripts/server.cjs",
+          "skills/brainstorming/scripts/start-server.sh",
+          "skills/brainstorming/scripts/stop-server.sh",
+          "skills/brainstorming/visual-companion.md"
+        ],
+        "executable_or_script_paths": [
+          "skills/brainstorming/scripts/helper.js",
+          "skills/brainstorming/scripts/server.cjs",
+          "skills/brainstorming/scripts/start-server.sh",
+          "skills/brainstorming/scripts/stop-server.sh"
+        ],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-08"
+    },
+    {
+      "id": "SP-09",
+      "target": "02",
+      "role": "Host",
+      "treatment": "Isolate",
+      "mechanism": "How to Request; scoped reviewer context and base/head, act on technical feedback.",
+      "decision": "Require independent reviewer only if supported/authorized; no claim of review from self.",
+      "test": "No reviewer tool → same-session clearly labeled; actual reviewer receives artifact, scope and proof.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/requesting-code-review/SKILL.md",
+        "custody_path": "upstream/SP/skills/requesting-code-review/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "be75605981baf26ef0b1d450129894c8fbb92c52"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/requesting-code-review/SKILL.md",
+          "skills/requesting-code-review/code-reviewer.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-09"
+    },
+    {
+      "id": "SP-10",
+      "target": "08",
+      "role": "Core",
+      "treatment": "Synthesize",
+      "mechanism": "Response Pattern; understand, verify, evaluate, implement individually and test.",
+      "decision": "Accept feedback by evidence; reject scope creep; repair only authorized failures.",
+      "test": "Reviewer suggests unnecessary feature; reject with rationale, fix validated defect and retest.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/receiving-code-review/SKILL.md",
+        "custody_path": "upstream/SP/skills/receiving-code-review/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/receiving-code-review/SKILL.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-10"
+    },
+    {
+      "id": "SP-11",
+      "target": "12",
+      "role": "Factory",
+      "treatment": "Adapt",
+      "mechanism": "Writing Skills; pressure-case RED/GREEN, loophole closure and progressive reference organization.",
+      "decision": "Compare with AN/OA/OC; use existing creator, preserve author/runtime authority; no install or independent claims.",
+      "test": "Adversarial test pressures assistant to skip gate; candidate must preserve gate under matched condition.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/writing-skills/SKILL.md",
+        "custody_path": "upstream/SP/skills/writing-skills/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/writing-skills/SKILL.md",
+          "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+          "skills/writing-skills/references/anthropic-best-practices.md",
+          "skills/writing-skills/references/bulletproofing.md",
+          "skills/writing-skills/references/discovery.md",
+          "skills/writing-skills/references/flowcharts.md",
+          "skills/writing-skills/references/graphviz-conventions.dot",
+          "skills/writing-skills/references/persuasion-principles.md",
+          "skills/writing-skills/references/testing-skills-with-subagents.md",
+          "skills/writing-skills/render-graphs.js"
+        ],
+        "executable_or_script_paths": [
+          "skills/writing-skills/render-graphs.js"
+        ],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-11"
+    },
+    {
+      "id": "SP-12",
+      "target": "08",
+      "role": "Factory",
+      "treatment": "Isolate",
+      "mechanism": "Workflow; verified transcript paths, cited findings, scrub/consent before export.",
+      "decision": "Offline diagnostics, only authorized transcripts, no automatic GitHub issue or archive; report observed cause vs hypothesis.",
+      "test": "Unknown transcript path means blocked finding; no privacy-sensitive export, evidence path/line needed.",
+      "source": {
+        "repository": "obra/superpowers",
+        "pinned_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/diagnosing-superpowers/SKILL.md",
+        "custody_path": "upstream/SP/skills/diagnosing-superpowers/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "4fc8bcc051b20add71312a7f6e9303551853d449"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          "LICENSE",
+          "README.md",
+          "package.json",
+          "skills/diagnosing-superpowers/SKILL.md",
+          "skills/diagnosing-superpowers/prompts/analyst-common.md",
+          "skills/diagnosing-superpowers/prompts/cost-and-time.md",
+          "skills/diagnosing-superpowers/prompts/plan-adherence.md",
+          "skills/diagnosing-superpowers/prompts/quality-evidence.md",
+          "skills/diagnosing-superpowers/prompts/repeated-work.md",
+          "skills/diagnosing-superpowers/prompts/request-conflicts.md",
+          "skills/diagnosing-superpowers/prompts/scrub-audit.md",
+          "skills/diagnosing-superpowers/prompts/scrub.md",
+          "skills/diagnosing-superpowers/prompts/similar-session.md",
+          "skills/diagnosing-superpowers/prompts/skill-timeline.md",
+          "skills/diagnosing-superpowers/prompts/stumbles.md",
+          "skills/diagnosing-superpowers/references/context-safety.md",
+          "skills/diagnosing-superpowers/references/github-issues.md",
+          "skills/diagnosing-superpowers/references/redaction-policy.md",
+          "skills/diagnosing-superpowers/references/session-discovery.md",
+          "skills/diagnosing-superpowers/templates/bundle-README.md",
+          "skills/diagnosing-superpowers/templates/case.md",
+          "skills/diagnosing-superpowers/templates/issue.md",
+          "skills/diagnosing-superpowers/templates/report.md"
+        ],
+        "executable_or_script_paths": [],
+        "dependency_manifest_paths": [
+          "package.json"
+        ],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-SP-12"
+    },
+    {
+      "id": "TT-01",
+      "target": "05",
+      "role": "Core",
+      "treatment": "Adapt",
+      "mechanism": "Choose mode; job/uncertainty, one primary model plus at most two complements; adaptive workflow and test result.",
+      "decision": "Extract routing principle, not full catalog; preserve explicit toolkit activation as source-only, no separate slash commands.",
+      "test": "Task with single clear method picks one; ambiguous material risk adds at most justified complement, no unnecessary loading.",
+      "source": {
+        "repository": "ponomr/thinking-toolkit",
+        "pinned_commit": "75f17c3078044dedb881b4ecde4f802300a594a1",
+        "path": "SKILL.md",
+        "custody_path": "upstream/TT/SKILL.md",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "primary_blob": "be85dfeda6a2d4b0c5994881afad79a4e514faa9"
+      },
+      "review_scope": "Primary skill/command retrieved and operational sections inspected; supporting inventory from verified M1 manifest. Full companion semantic/code review not claimed.",
+      "supporting_inventory": {
+        "files": [
+          ".github/workflows/release.yml",
+          ".github/workflows/validate.yml",
+          ".gitignore",
+          "AGENTS.md",
+          "ARCHITECTURE.md",
+          "LICENSE",
+          "MAINTAINING.md",
+          "README.md",
+          "README.ru.md",
+          "README.zh.md",
+          "SECURITY.md",
+          "SKILL.md",
+          "VERSION",
+          "agents/openai.yaml",
+          "assets/banner.png",
+          "install.sh",
+          "logic/fallacies.md",
+          "logic/formal-validity.md",
+          "logic/induction.md",
+          "logic/overview.md",
+          "references/abstraction-laddering.md",
+          "references/after-action-review.md",
+          "references/backcasting.md",
+          "references/balancing-feedback-loop.md",
+          "references/catalog.md",
+          "references/concept-map.md",
+          "references/confidence-speed-quality.md",
+          "references/conflict-resolution-diagram.md",
+          "references/connection-circles.md",
+          "references/cynefin-framework.md",
+          "references/decision-matrix.md",
+          "references/eisenhower-matrix.md",
+          "references/fermi-estimation.md",
+          "references/first-principles.md",
+          "references/five-whys.md",
+          "references/hard-choice-model.md",
+          "references/iceberg-model.md",
+          "references/impact-effort-matrix.md",
+          "references/inversion.md",
+          "references/ishikawa-diagram.md",
+          "references/issue-trees.md",
+          "references/ladder-of-inference.md",
+          "references/minto-pyramid.md",
+          "references/ooda-loop.md",
+          "references/pareto-analysis.md",
+          "references/productive-thinking-model.md",
+          "references/red-teaming.md",
+          "references/reinforcing-feedback-loop.md",
+          "references/second-order-thinking.md",
+          "references/situation-behavior-impact.md",
+          "references/six-thinking-hats.md",
+          "references/zwicky-box.md",
+          "scripts/build_release.py",
+          "scripts/validate_skill.py",
+          "tests/test_release_tools.py",
+          "tests/test_validate_skill.py",
+          "update.py"
+        ],
+        "executable_or_script_paths": [
+          "install.sh",
+          "scripts/build_release.py",
+          "scripts/validate_skill.py",
+          "tests/test_release_tools.py",
+          "tests/test_validate_skill.py",
+          "update.py"
+        ],
+        "dependency_manifest_paths": [],
+        "nested_legal_paths": []
+      },
+      "qualification": "proposed; not run",
+      "test_id": "AT-TT-01"
+    }
+  ]
+}

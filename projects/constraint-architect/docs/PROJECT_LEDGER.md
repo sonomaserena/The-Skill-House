@@ -1,10 +1,10 @@
-# Project ledger — M1
+# Project ledger — M2
 
 Date: 2026-12-13. Executor: in-session ChatGPT with GitHub connector and local archive inspection. No subagents or model benchmark runs.
 
 ## Scope and authority
 
-M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
+M0 and M1 approved; M2 mechanism engineering only. Preserve 1.0.0 and the eight-part architecture (Task Frame, Success Criteria, Governing Lens, Evidence Hierarchy, Decision Mode, Required Operations, Failure Fences, Output Shape), ten-check quality table, repairs, exact execution divider and ordinary mode routing. Preserve the authority map and T01–T10 regression pack. The Skill House is the engineering environment; Constraint Architect is the runtime authority; current user and host instructions prevail. The three companion source documents govern project scope and are proposals until tested. See source-manifest.json for hashes and extracted text.
 
 ## Requirement ledger
 
@@ -31,8 +31,8 @@ M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part archi
 | Milestone | Status / gate |
 | --- | --- |
 | M0 Initialization | Approved by founder; final ledger CI 49149096458 passed. |
-| M1 Acquisition | 76 acquired, 0 partial, 0 blocked; remediation CI passed; founder approval pending. |
-| M2 Mechanism engineering | Locked. Per-entry disposition, overlap/conflict review, mapped mechanisms and acceptance tests. |
+| M1 Acquisition | Approved; 76 acquired, 539 verified files, final CI 49150726537 passed. |
+| M2 Mechanism engineering | Primary-source analysis delivered: 76/76 dispositions, 12 targets, 88 proposed cases. Companion semantic/code review gap remains; founder review pending. |
 | M3 Foundation | Locked. 03, 01, 02, 08, offline 12; paired trials and no critical regressions. |
 | M4 Intelligence | Locked. 04, 05, 06, 07, 09, 11; routing, conflicts, host checks. |
 | M5 Optimization | Locked. 10, measurable benefit and cost. |
@@ -41,7 +41,7 @@ M0 approved; M1 source acquisition only. Preserve 1.0.0 and the eight-part archi
 
 ## Next authorization
 
-Founder reviews completed remediation and final CI, then may explicitly approve M1 and authorize M2 only. No upstream code execution, integration, candidate implementation or M2 work authorized.
+Founder reviews M2 primary analysis and companion inspection gap; authorize further M2 review or explicitly accept bounded scope before any separately approved M3. No upstream execution or implementation.
 
 ## M1 execution checkpoint
 
@@ -68,3 +68,10 @@ Founder approved M0 and authorized M1 only on 2026-12-13. Final M0 ledger CI pas
 - Remediation implementation commit: `7f860304bd2ea8155468b7baebbda037facdaaee`; [Validate run 49150649523](https://github.com/sonomaserena/The-Skill-House/actions/runs/49150649523) completed successfully. House validator: 0 errors, 10 existing advisories. All 33 unit tests passed, including all four new custody/security tests. House Markdown validation passed.
 - Independent remote tree reconciliation: 539/539 stored files matched pinned upstream Git blob hashes, 11,338,870 bytes. Original and frozen baseline tree SHA remains `2fba37c3225ff00899741ceb6c29384e112007fd`. Main remains `e5699dd69bd51cc72381d571c39d0db6d602cdd3`.
 - All three historical quarantine exceptions resolved. Branch-only validator change must not be promoted to main without separate authorization. No M2 work, external execution, production or release action. Founder may approve M1 and explicitly authorize M2 only after checking this documentation-only closeout commit CI.
+
+## M2 execution checkpoint
+
+- Founder approved M1 and authorized M2 only; final M1 CI [49150726537](https://github.com/sonomaserena/The-Skill-House/actions/runs/49150726537) passed before work.
+- All 76 pinned primary files/templates retrieved and operative sections inspected; 76 entry-specific treatments, source references, constraints and tests recorded. Role counts {"Factory":13,"Host":13,"Core":24,"Reference":26}. Twelve capability interfaces, overlap rulings and 88 proposed acceptance cases are documented. No trials executed.
+- M1 manifest supplied companion-path inventory. Full semantic review of all companion scripts, nested licenses and network/credential behavior remains incomplete; no code reuse or execution cleared. Do not claim complete companion review. See M2_REPORT.md for limits. The next authorized scope remains M2 review only until founder decision. No M3 candidate or runtime changes.
+- M2 branch commit and CI to be checked after push; no main merge or deployment.

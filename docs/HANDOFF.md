@@ -2,7 +2,7 @@
 
 ## Isolated Constraint Architect project (branch-only addendum, 2026-12-13)
 
-M0 is approved. M1 remediation only was authorized after prior CI passed. Three quarantined supporting files were identified as public NIST URL false positives and recovered unchanged; the branch-only validator exception is bound to exact path, digest, line and reviewed match, with regression tests. All 76 entries are acquired; remediation CI 49150649523 passed with zero errors and 33 tests. Remote tree matched all 539 original source blobs. Founder review and final documentation-only CI remain pending. See [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md) and [M1 report](../projects/constraint-architect/docs/M1_REPORT.md). D-014 remains suspended; no M2, main merge, installation or release without explicit authorization. Existing House Phase 4 work below remains separate.
+M0 and M1 approved; M2 only authorized after final M1 CI passed. All 76 pinned primary sources inspected and dispositions, twelve target contracts and 88 proposed tests recorded. Full companion semantic/code review remains incomplete; review the [M2 report](../projects/constraint-architect/docs/M2_REPORT.md) and [project ledger](../projects/constraint-architect/docs/PROJECT_LEDGER.md). M3 locked pending founder decision. D-014 remains suspended; no merge, install or release. Existing House Phase 4 work below remains separate.
 
 The current state of the house and the exact next step. Update it before ending any session.
 
