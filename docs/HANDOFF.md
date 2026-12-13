@@ -6,7 +6,7 @@ The current state of the house and the exact next step. Update it before ending 
 
 - **Date:** 2026-12-13
 - **Branch:** work lands on `main`, per the [merge protocol](../AGENTS.md#how-work-moves) ([D-014](decisions.md#d-014-validated-work-merges-to-main-without-asking)). The session branch `claude/skill-house-review-setup-heepl5` is kept level with `main`.
-- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first candidate is built. The phase closes when its behavior has been tested, which needs the founder's budget decision.
+- **Phase:** Phase 3 (Workshop) is under way. The house is a workshop first ([D-017](decisions.md#d-017-the-house-is-a-workshop-first)). The first candidate is built. The phase closes when its behavior has been tested by the free routes in D-018.
 - **Active work item:** none in progress. Next item below.
 
 ## What the fourth session did
@@ -38,12 +38,12 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## Next actions
 
-1. **Founder decision, with a recommendation:** a small budget for model runs, so the Evaluator can test the upgraded creator against 1.0.0 on three skill-building tasks, plus one description-tuning run on clean-markdown. The default is to wait: the upgrade stays `collected` and nothing is spent.
-2. **Evaluator:** freeze that behavior plan in `evaluations/adaptive-skill-creator/`, and the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)). Writing the plans costs nothing. Running them waits for item 1.
+1. **No money for evaluation ([D-018](decisions.md#d-018-no-money-for-evaluation)).** Behavior tests of creator 1.1.0 use free routes only: a few fresh-subagent trials inside the founder's existing Claude plan if the founder agrees to spend that usage, and the founder trying it in their own chats. Until one of those happens, the upgrade stays `collected`.
+2. **Evaluator:** freeze a small behavior plan for creator 1.1.0 in `evaluations/adaptive-skill-creator/`, sized for free routes, and the naming pilot plan ([D-011](decisions.md#d-011-the-first-pilot-tests-the-naming-skills-the-founder-already-has)), where the founder judges the names.
 3. **Anatomist:** the second dossier, on the founder's own Plugin Intelligence Agent. Then the document skills and `mcp-builder` in `anthropics/skills`, for how they bundle scripts.
 4. **Librarian:** move held packages from `collected` to `assessed`, starting with the prompt-design cluster.
 5. **Founder, low urgency:** the Claude editions noted in the gap report, the twelve missing Mux rows, which edition of The Stacks is current, and whether to install creator 1.1.0 in place of the 1.0.0 deployment once it's tested.
 
 ## Permissions and budget
 
-Merging validated work to `main` is pre-authorized (D-014). Paid services, model-driven evaluation runs, scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.
+Merging validated work to `main` is pre-authorized (D-014). The money budget for evaluation is zero (D-018). Paid services, model-driven evaluation runs, scheduled jobs, Notion writes, external plugin changes and platform releases still need the founder. To roll back the collection, revert the collection commits on `main`.

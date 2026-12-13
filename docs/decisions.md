@@ -69,3 +69,7 @@ Short records of decisions actually made. Newest last. Status is **Accepted** un
 ## D-017: The house is a workshop first
 
 **2026-12-13.** The founder's priority, restated today: the Skill House exists to engineer skills. That means researching methods, reverse-engineering what it's allowed to study, and building and developing new skills, often with agents. Storage is secondary. The archive built in Phase 2 stays, because the workshop needs the real files to work from, but from here the house's effort goes into dossiers, candidates, builds and tests. Phase 3's exit criterion in the master plan is one source decomposed into a traceable candidate. The first dossier meets it, but the phase stays open until that candidate is built and tested, because a workshop that only writes proposals isn't what the founder asked for.
+
+## D-018: No money for evaluation
+
+**2026-12-13.** The founder has no budget for paid model runs. The house spends no money on evaluation: no API keys, no pay-per-call services. Testing uses only what the founder already has: this kind of session under the Claude plan they already pay for, their existing ChatGPT and Claude chats, and their own judgment as the human tester. Each trial says which it was, under the evidence vocabulary. A test that only paid runs could settle is recorded as pending, not assumed. Results from free routes are smaller and weaker, and they're labeled that way, not dressed up.
