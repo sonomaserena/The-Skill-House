@@ -1,0 +1,11 @@
+**Choose Oak for 30 units.** Oak and Bay both total $300, including freight. Oak wins the delivery tie-break by arriving on day 5, one day before Bay.
+
+| Supplier | Total for 30 including freight | Delivery day | Confirmed stock | Eligibility |
+|---|---:|---:|---:|---|
+| Elm | 30 × $8 + $65 = $305 | 5 | 30 | Ineligible. Amended freight puts the order $5 over budget. |
+| Bay | 30 × $9 + $30 = $300 | 6 | 31 | Eligible. Meets both inclusive limits and has enough stock. |
+| Fir | 30 × $7 + $15 = $225 | 7 | 40 | Ineligible. Amended delivery is one day late. |
+| Oak | 30 × $10 + $0 = $300 | 5 | 30 | Eligible. Meets the budget, arrives early and has exactly 30 units. |
+| Ash | 30 × $6 + $10 = $190 | 3 | Unknown | Ineligible pending stock confirmation. The vendor note provides no stock count. |
+
+**The only missing fact is whether Ash has at least 30 units available.** If confirmed, Ash would win at $190, saving $110 over Oak.

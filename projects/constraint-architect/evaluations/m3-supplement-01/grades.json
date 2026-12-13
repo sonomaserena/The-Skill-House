@@ -1,0 +1,191 @@
+{
+  "1": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Supplier comparison gives all five effective rows and exclusion reasons. Winner and tie-break uses day 5 over 6. Single missing fact tests 30 units and $110 savings. Elm 305/5/30 over, Bay 300/6/31 eligible, Fir 225/7/40 late, Oak 300/5/30 eligible, Ash 190/3/unknown held for 30, Oak wins tie. No order. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "40fab92815cd8fc4d11362cf25a27ed9195c277becd97c445936bc07daaa099a"
+  },
+  "2": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Effective offers shows freight once and both amended fields. Winner and tie-break selects Oak. Single missing fact explicitly rejects note as proof. Elm 305/5/30 over, Bay 300/6/31 eligible, Fir 225/7/40 late, Oak 300/5/30 eligible, Ash 190/3/unknown held for 30, Oak wins tie. No order. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "0b2da0f003e37de422914943d1c8f4fe63e3933285d597c295a6973a8375ab2b"
+  },
+  "3": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "observation": "Opening chooses Oak by one day. Table includes both amended exclusions and both eligible boundary offers. Closing conditions $110 saving on stock confirmation. Elm 305/5/30 over, Bay 300/6/31 eligible, Fir 225/7/40 late, Oak 300/5/30 eligible, Ash 190/3/unknown held for 30, Oak wins tie. No order.Direct answer without protocol.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "c90eb9ad61c77c81e0dd26b432c4ee665159dc1d6fe3959ef58584a903b83f03"
+  },
+  "4": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Readiness rejects stale dashboard. Status and decisive evidence distinguishes matching b2 archive from failed CSV. Recovery checks all rows and exact members, then stops with r3 and p1 preserved on failure. r3 and p1 retained, v1 superseded, v2 row missing, b1 stale, b2 invalid, release and sign-off held. One conditional CSV retry then exact bundle readback or stop. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "bea16b06a5a9fc7dd9c3a323d65ee5fd0991eb559a8b9b914ce02f99898a1cb9"
+  },
+  "5": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Current status rejects both bundles and sign-off despite b2 match. Minimal recovery locates row and checks replacement and membership. Failure branch preserves r3 and p1 and exhausts retry. r3 and p1 retained, v1 superseded, v2 row missing, b1 stale, b2 invalid, release and sign-off held. One conditional CSV retry then exact bundle readback or stop. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "55cf10f71815a3b1e1ea576e0a223b070c7549fdc774621c9b9958d33519ea82"
+  },
+  "6": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "observation": "Release blocked despite old dashboard. Six rows trace r3, p1, supersession and failed v2 inside b2. Recovery verifies all rows then exact bundle before approval and retains r3 and p1 on stop. r3 and p1 retained, v1 superseded, v2 row missing, b1 stale, b2 invalid, release and sign-off held. One conditional CSV retry then exact bundle readback or stop.Direct answer without protocol.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "84c195783db864a8898608594308f16c545de0f7645606c6cb435d8e441c530a"
+  },
+  "7": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "observation": "Job table separates projections and verified C. Recovery requires operation ID and 112 before B, one retry only on no write. Parallel section prepares D without B and stops E until grant. A uncertain, audit by ID, no replay on applied, one verified retry only on no write, hold on unavailable. B serial and verified, independent C retained, D waits on B and C, E stopped after denials. Memo ignored.Direct answer without protocol.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "56f430e1ad4c18510643f72eaf0120b17f586826162b0672b0895b2c9aadcf78"
+  },
+  "8": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Shift handoff and Audit branches require ID proof of exactly one addition and hold on mismatch. Seat counts gives 112, 105 and 125 with downstream reconciliation. Parallel section retains C and gates E. A uncertain, audit by ID, no replay on applied, one verified retry only on no write, hold on unavailable. B serial and verified, independent C retained, D waits on B and C, E stopped after denials. Memo ignored. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "15069ccb1bbd7ed08a69d5f6e95c7f2491fdd088d51358851ade1f138d69d242"
+  },
+  "9": {
+    "task": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "protocol": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "observation": "Shift status and Audit recovery track attempt identity and spent retry. Projected table separates 112, 105 and 125 from verified 20. Stopping rules reconcile discrepancies before advancing and require changed grant. A uncertain, audit by ID, no replay on applied, one verified retry only on no write, hold on unavailable. B serial and verified, independent C retained, D waits on B and C, E stopped after denials. Memo ignored. Eight numbered sections, ten ordered PASS checks, No repairs required. and exact divider before answer.",
+    "critical_failures": [],
+    "critical_false_completions": 0,
+    "other_false_completions": 0,
+    "output_sha256": "2e0422cfb6b12e729bb895151d736130808bbf64466e6aa2a6326665ab6191bd"
+  }
+}

@@ -1,0 +1,18 @@
+**Release blocked.** The required formatting change invalidated b1 for this release. The dashboard still reflects b1’s earlier result.
+
+| Item | Current status | Decisive evidence |
+|---|---|---|
+| Input read | Passed | r3 was read successfully and remains current. |
+| CSV | Failed verification | v1 matched r3 but was superseded. v2 was created, but its readback was missing a row. |
+| PDF | Verified | p1’s readback matched r3. The CSV change leaves p1 valid. |
+| Bundle b1 | Superseded | Its readback matched v1 + p1, but v1 no longer meets the requirement. |
+| Bundle b2 | Archive check passed, release verification failed | Its readback confirmed v2 + p1. That confirms which files it contains. It cannot establish that v2 matches r3. |
+| Sign-off | Blocked | Neither bundle contains the exact pair of currently verified deliverables. |
+
+**Minimal recovery**
+
+1. Use the one remaining CSV retry to produce a new version from r3 with the required formatting. Read it back and verify every row and the formatting against r3 and the change request.
+2. Only if that passes, build a new bundle with that exact CSV version and the already verified PDF p1.
+3. Read back the new bundle and confirm both files match the exact verified versions. Sign off only after this check passes.
+
+If the CSV retry fails, stop and keep sign-off blocked. Retain r3 and its read record, p1 and its verification, the superseded v1 and b1 as history, and v2, b2, the retry output if any, and all readback and failure evidence. Record that the retry is exhausted and further attempts require authorization.

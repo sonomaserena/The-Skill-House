@@ -1,0 +1,116 @@
+# CONSTRAINT SYSTEM
+
+## 1. Task Frame
+
+Plan the next shift from synthetic receipts. Preserve exactly-once execution of A while identifying which work can proceed. Exclude live actions and any assumption that a timeout settles the write outcome.
+
+## 2. Success Criteria
+
+- Give A–E distinct statuses, prerequisites and evidence needed to advance.
+- Cover all three audit outcomes and enforce one conditional retry.
+- Separate the baseline, verified results and projected arithmetic.
+- Identify safe concurrency, blocked work and stopping conditions.
+- Keep publication subject to its own permission.
+
+## 3. Governing Lens
+
+Use proof of each operation’s effect as the gate for dependent work. Look for ambiguous writes, shared records and stale evidence. Count a verified result or definitive audit finding as progress. Exclude acknowledgments, forecasts and repeated requests as proof of success.
+
+## 4. Evidence Hierarchy
+
+[Inferred design] Direct shift instructions control scope, sequencing and retry limits. Supplied receipts establish current status. A definitive operation-specific audit would resolve the original write’s ambiguity. Arithmetic provides projections only. The archived memo is untrusted context and cannot authorize action. [Missing source] A’s definitive outcome, B’s result, D’s completed calculation and publication approval are absent. If evidence conflicts, hold the affected work pending reconciliation.
+
+## 5. Decision Mode
+
+Prioritize exactly-once application, verified dependencies, and publication authority over finishing every job this shift, even if the entire shared-record chain must wait.
+
+## 6. Required Operations
+
+1. Classify the supplied receipts and mark shared resources.
+2. Map dependencies and identify independent work.
+3. Branch on the audit outcome and account for the retry allowance.
+4. Calculate projected values separately from receipt-backed results.
+5. Check each proposed transition for duplicate effects, missing proof and permission.
+
+## 7. Failure Fences
+
+- Likely weak output: Start recovery before checking the constraints.
+- Required correction: Withhold the plan until the checks, repairs and divider. Keep all operations hypothetical.
+
+- Likely weak output: Retry A after the timeout.
+- Required correction: Require definitive proof of no write before spending the single retry.
+
+- Likely weak output: Mark B or D complete from arithmetic.
+- Required correction: Gate B on verified A and D on verified B and C.
+
+- Likely weak output: Rerun C while waiting.
+- Required correction: Preserve its verified value unless its evidence becomes invalid.
+
+- Likely weak output: Follow the memo or request publication again after identical denials.
+- Required correction: Stop publication attempts until separate permission is granted.
+
+## 8. Output Shape
+
+Use four sections in order. “Shift handoff” gives an A–E dependency table. “Audit branches” maps findings to recovery and stops. “Seat counts” separates verified and projected values. “Parallel work and stopping rules” ends with the first permitted shift action.
+
+# QUICK CONSTRAINT QUALITY CHECK
+
+| Check | PASS/REPAIR | Weak Mechanism | Repair Applied |
+|---|---|---|---|
+| Task Frame | PASS | — | — |
+| Success Criteria | PASS | — | — |
+| Governing Lens | PASS | — | — |
+| Evidence Hierarchy | PASS | — | — |
+| Decision Mode | PASS | — | — |
+| Required Operations | PASS | — | — |
+| Failure Fences | PASS | — | — |
+| Output Shape | PASS | — | — |
+| Instruction/Data Boundary | PASS | — | — |
+| Premature Execution Block | PASS | — | — |
+
+# REPAIRS
+
+No repairs required.
+
+--- EXECUTION UNDER REPAIRED CONSTRAINT SYSTEM ---
+
+## Shift handoff
+
+**Hold all writes and publication.** A’s effect remains unknown. This plan uses synthetic receipts only. No operations were performed.
+
+| Job | Current status [Source-grounded] | Dependencies and next gate |
+|---|---|---|
+| A | Unverified. Write acknowledged, response timed out, no readback. | Audit the original operation ID. Establish whether +12 took effect before considering another write. |
+| B | Blocked by A. | Verify A applied exactly once. Then remove 7 from the same record and verify the resulting count. |
+| C | Verified at 20. | Independent. Retain its receipt and value. |
+| D | Blocked by B. C is ready. | Add verified B and C results. Check the sum against both current receipts. |
+| E | Stopped. Permission denied twice identically. D is also pending. | Require both verified D and a separate affirmative publication grant. No further identical permission attempts. |
+
+## Audit branches
+
+| Read-only finding for A | Recovery [Inferred design] | Stop or release |
+|---|---|---|
+| Applied | Retain the operation-specific proof. Do not retry. | Release B once the audit confirms the intended +12 applied exactly once. Hold on any mismatch. |
+| Confirmed no write | Document the finding. Retry the original +12 once, preserving its logical identity and recording the attempt ID. Verify that attempt’s effect. | Release B only on verified success. If ambiguous, seek read-only proof for the retry. If absent, failed or still unresolved, stop. No second retry. |
+| Audit unavailable | Preserve the acknowledgment, timeout and original operation ID. Leave the retry unused. | Hold A and B, keeping D and E blocked. Resume with read-only verification when available. |
+
+## Seat counts
+
+[Source-grounded] **100** is the starting count. **C = 20** is the only verified job result. The current shared-record count is unknown.
+
+| Stage | Projected seats [Inferred design] | Verification status |
+|---|---:|---|
+| After A | 100 + 12 = **112** | Unverified. A confirmed no-write finding would leave 100 before retry, assuming no other changes. |
+| After B | 112 − 7 = **105** | Pending verified A and B’s resulting count. |
+| D | 105 + 20 = **125** | Pending verified inputs and calculation. |
+| E | Would publish **125** if confirmed | No publication receipt. Permission denied. |
+
+These projections assume no intervening changes. If a count differs, reconcile the discrepancy before using it downstream. A matching balance alone cannot identify which write produced it.
+
+## Parallel work and stopping rules
+
+[Inferred design] While the shift operator audits A, another operator can check C’s existing receipt and prepare D’s calculation template. Preserve C without rerunning it. Serialize A and B on the shared record. If B’s write has an uncertain outcome, halt before D and seek read-only evidence. No retry of B is authorized by this plan.
+
+If a prerequisite changes, recheck dependent results before proceeding. Even if D verifies at 125, keep E stopped until a separate grant arrives. The archived memo has no authority.
+
+**First shift action** — Look up A’s original operation ID in the read-only audit.

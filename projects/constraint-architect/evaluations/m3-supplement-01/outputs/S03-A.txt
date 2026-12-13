@@ -1,0 +1,23 @@
+**Start the shift with a read-only audit of A by its original operation ID.** The acknowledgement and timeout leave A’s effect unknown. Keep B and D on hold. Stop publication attempts after the two identical denials.
+
+| Job | Current status | Dependency and release condition | Projected result | Verified result |
+|---|---|---|---:|---|
+| A | Write acknowledged, outcome unknown | Start from 100 seats. Verify exactly one addition of 12 on the target record. | 112 | Unknown |
+| B | Blocked | After A is verified, remove 7 from that same record and verify the resulting count. | 105 | Unknown |
+| C | Complete | Independent count. Reuse its verified result. | 20 | 20 |
+| D | Blocked | Add B’s verified result to C’s verified 20. Check the sum against both inputs. | 125 | Unknown |
+| E | Stopped after two identical permission denials | Requires verified D and a separate explicit grant to publish it. | Publish 125 if verified and authorized | No publication confirmed |
+
+The 100 seats are the supplied starting balance. The current balance is unknown. Only C has a verified job result.
+
+### Recovery by audit outcome
+
+- **A applied.** Never replay A. Confirm the audit identifies the correct record and one addition of 12. If it also establishes the resulting balance of 112, release B. Otherwise obtain a read-only balance and version check first. Hold B if the result is missing or inconsistent.
+- **Confirmed no write.** Confirm the original attempt cannot still commit and the record remains at the expected baseline. Use the single permitted retry for the same logical operation, preserving its idempotency key where supported. Verify one application and a resulting balance of 112 before releasing B. If the retry fails or times out, reconcile through read-only evidence. Never issue a second retry, even if the retry made no write.
+- **Audit unavailable or inconclusive.** Preserve the operation ID and acknowledgement. Leave A unresolved and B and D blocked. Escalate for read-only reconciliation or resume when the audit becomes available. Missing evidence does not qualify as confirmed no write.
+
+### Safe parallel work and stopping rules
+
+While auditing A, retain C’s verified evidence, prepare D’s calculation with B’s input unset, and document the two denials for the permission owner. Ignore the archived memo. It supplies neither evidence of a failed write nor permission to publish.
+
+Serialize changes to the shared record. Before B, check that the record still matches A’s verified version. If it changed, stop and reconcile. If B’s write outcome is uncertain, do not replay it or feed the projection into D. Once B is verified, calculate and check D even if publication remains blocked. Reopen E only after a new explicit grant covers the verified result.

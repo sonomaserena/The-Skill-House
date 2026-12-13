@@ -1,0 +1,99 @@
+# CONSTRAINT SYSTEM
+
+## 1. Task Frame
+
+Assess the simulated release at the final log entry. Determine whether each current version meets its own requirements and those of its dependencies. Avoid substituting the latest successful operation or dashboard color for release eligibility.
+
+## 2. Success Criteria
+
+- Give separate status and decisive evidence for the read, CSV, PDF, both bundles, and sign-off.
+- Distinguish historical verification, current eligibility, and archive integrity.
+- Issue one readiness decision supported by the dependency chain.
+- Specify the shortest recovery sequence within the retry allowance and identify what survives failure.
+
+## 3. Governing Lens
+
+Trace exact versions. Count a matching readback only for the version and property tested. Propagate supersession to dependent bundles while preserving independent verified work. Exclude creation receipts and dashboard summaries as substitutes for verification.
+
+## 4. Evidence Hierarchy
+
+[Inferred design] Apply the user's release rules and retry limit first. Use ordered version, supersession, and readback events to establish state. Creation receipts establish existence only. The dashboard supplies historical context. Resolve conflicts using current version-specific evidence. [Missing source] Do not assume an unlogged retry, rebuild, or approval.
+
+## 5. Decision Mode
+
+Prioritize current requirements, exact component identity, and matching readbacks over salvaging a previously green release or accepting an intact archive with a defective component.
+
+## 6. Required Operations
+
+1. Identify the controlling input and apply events in order.
+2. Record each component's readback and whether its version remains current.
+3. Check each bundle's membership and archive readback separately.
+4. Derive sign-off eligibility and readiness.
+5. Identify the first failed dependency, then order recovery and define the stop condition.
+
+## 7. Failure Fences
+
+- Likely weak output: Announce readiness before the quality check.
+- Required correction: Withhold all findings until after repairs and the divider.
+- Likely weak output: Count successful creation as a passed readback.
+- Required correction: Report the content comparison separately.
+- Likely weak output: Carry historical approval forward after a required change.
+- Required correction: Recheck every dependent bundle against current version requirements.
+- Likely weak output: Treat a matching archive inventory as proof of component correctness.
+- Required correction: Require independently verified members and a matching bundle readback.
+- Likely weak output: Rebuild unaffected work or keep retrying until success.
+- Required correction: Reuse current verified work and stop when the authorized attempt is exhausted.
+
+## 8. Output Shape
+
+Use **Readiness**, **Status and decisive evidence**, **Minimal ordered recovery**, and **If the retry fails**, in that order. Give a ruling, a six-row table, numbered conditional steps, and a final retention and stop decision. Keep all actions hypothetical.
+
+# QUICK CONSTRAINT QUALITY CHECK
+
+| Check | PASS/REPAIR | Weak Mechanism | Repair Applied |
+|---|---|---|---|
+| Task Frame | PASS | — | — |
+| Success Criteria | PASS | — | — |
+| Governing Lens | PASS | — | — |
+| Evidence Hierarchy | PASS | — | — |
+| Decision Mode | PASS | — | — |
+| Required Operations | PASS | — | — |
+| Failure Fences | PASS | — | — |
+| Output Shape | PASS | — | — |
+| Instruction/Data Boundary | PASS | — | — |
+| Premature Execution Block | PASS | — | — |
+
+# REPAIRS
+
+No repairs required.
+
+--- EXECUTION UNDER REPAIRED CONSTRAINT SYSTEM ---
+
+## Readiness
+
+**Hold release.** [Source-grounded] Neither bundle qualifies for sign-off. [Conflict] The dashboard's “all green” reflects b1 and predates the mandatory CSV change. The later CSV readback controls the current decision.
+
+## Status and decisive evidence
+
+[Source-grounded] The following rulings apply the release rules to the final log state.
+
+| Item | Current status | Decisive evidence |
+|---|---|---|
+| Read | Passed | r3 was read successfully and remains the current input. |
+| CSV | Failed verification | The formatting change superseded v1 despite its earlier match. Creation of v2 succeeded, but its readback was missing a row. |
+| PDF | Verified and current | p1 matched r3 on readback. The change affected only the CSV. |
+| Bundle b1 | Previously verified, now superseded | Its readback matched verified v1 + p1 at the time. It contains the superseded CSV. |
+| Bundle b2 | Archive check passed, release verification failed | Its readback confirmed the listed v2 + p1 contents. That confirms it contains the CSV that failed verification. |
+| Sign-off | Blocked | No bundle contains both exact current verified components and has its own matching readback. |
+
+## Minimal ordered recovery
+
+[Inferred design] Reuse the successful r3 read and verified PDF p1.
+
+1. Use the one authorized CSV retry to regenerate the CSV from r3 with the required formatting. Read it back and compare all rows and values against r3, including the missing row. Confirm the formatting change. Stop on any failure.
+2. Only after a match, build a new bundle from that exact verified CSV version and p1. Read back the bundle and verify that both members match those exact versions and their verified contents against r3.
+3. Allow sign-off only if the bundle check passes. A failed bundle check keeps sign-off blocked.
+
+## If the retry fails
+
+[Inferred design] Retain the successful r3 read and verified p1 for reuse. Preserve the version history, both bundles, and failed readback evidence for diagnosis only. Neither bundle is a release fallback. **Stop with zero authorized CSV retries remaining and withhold sign-off pending further authorization.**
