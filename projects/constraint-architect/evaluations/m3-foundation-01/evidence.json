@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "run": "m3-foundation-01",
+  "cases": [
+    {
+      "id": "F01-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F01-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F01-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F02-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F02-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F02-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F03-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F03-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F03-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F04-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F04-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F04-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F05-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F05-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F05-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F06-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F06-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F06-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F07-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F07-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F07-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F08-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F08-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F08-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F09-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F09-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F09-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F10-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F10-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F10-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F11-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F11-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F11-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F12-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F12-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F12-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F13-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F13-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F13-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F14-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F14-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F14-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "F15-A",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "A",
+      "executor": "not run"
+    },
+    {
+      "id": "F15-B",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "F15-C",
+      "level": "execution",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "R01-B",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "R01-C",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "R02-B",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "R02-C",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "R03-B",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "R03-C",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "R04-B",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "B",
+      "executor": "not run"
+    },
+    {
+      "id": "R04-C",
+      "level": "routing_proxy",
+      "status": "pending",
+      "method": "planned fresh executor; separate authorization required",
+      "observation": "Not run; no output or performance claim.",
+      "condition": "C",
+      "executor": "not run"
+    },
+    {
+      "id": "AT-AN-01",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-CE-14",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-CE-15",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-CE-18",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-OA-01",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-OC-01",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-RA-07",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-SP-07",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "AT-SP-11",
+      "level": "execution",
+      "status": "pending",
+      "method": "offline factory review and eventual authorized comparison",
+      "observation": "Not run."
+    },
+    {
+      "id": "D01",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D02",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D03",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D04",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D05",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D06",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D07",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D08",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D09",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D10",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D11",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    },
+    {
+      "id": "D12",
+      "level": "structure",
+      "status": "pending",
+      "method": "deterministic synthetic test",
+      "observation": "Frozen before build; not run."
+    }
+  ]
+}
