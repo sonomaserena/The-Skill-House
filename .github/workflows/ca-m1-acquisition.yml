@@ -1,0 +1,38 @@
+name: CA M1 one-shot source acquisition
+on:
+  push:
+    branches: ["project/constraint-architect"]
+    paths:
+      - ".github/workflows/ca-m1-acquisition.yml"
+permissions:
+  contents: write
+concurrency:
+  group: ca-m1-source-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    if: github.ref == 'refs/heads/project/constraint-architect' && github.repository == 'sonomaserena/The-Skill-House'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Acquire pinned source bytes without running upstream code
+        run: python3 projects/constraint-architect/registry/acquire_m1.py
+      - name: Validate existing house and frozen baseline
+        run: |
+          pip install -r requirements-dev.txt
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests
+          git diff --exit-code -- plugins/constraint-architect projects/constraint-architect/baseline
+      - name: Commit only project-local evidence and inert custody
+        run: |
+          test "$GITHUB_REF" = refs/heads/project/constraint-architect
+          git add -f -- projects/constraint-architect/upstream projects/constraint-architect/registry/m1-acquisition.json projects/constraint-architect/docs/M1_REPORT.md projects/constraint-architect/docs/PROJECT_LEDGER.md
+          git diff --cached --name-only | python3 -c 'import sys; assert all(x.startswith("projects/constraint-architect/") for x in sys.stdin.read().splitlines())'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "M1: preserve pinned external source custody and reconcile 76 entries"
+          git push origin HEAD:refs/heads/project/constraint-architect
