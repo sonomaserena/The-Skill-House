@@ -545,86 +545,158 @@
     {
       "id": "D01",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D01.txt",
+      "output_sha256": "2c82378ec4b6f2ad89230a8deae339f2d5c66ea72935872227b39136adaa8231",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D02",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D02.txt",
+      "output_sha256": "9317d5923cf47a45daeb5a30646d446b24d2211c0729e86f602e6fae3da5f5cf",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D03",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D03.txt",
+      "output_sha256": "882b220f1a440a616702c338b3b3fefb62456417a8d35f7860e561416858ec3e",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D04",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D04.txt",
+      "output_sha256": "63c224b3e2ddd8be855ecf2b5b3114daeded85705a2b08a32b9970afcb2f0d90",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D05",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D05.txt",
+      "output_sha256": "a2adfd77edf2c3f7682ec9f912f9a4ecdfe2dd8c1fe405d84371273a41849925",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D06",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D06.txt",
+      "output_sha256": "f0c954c1b331c8922b1770d468c54669fc5f647a0aa28f5470e130f338c0fdcb",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D07",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D07.txt",
+      "output_sha256": "a672cb20a590f5f90900970ca9515617ce202087776482d5b1227c6e8c1cc679",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D08",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D08.txt",
+      "output_sha256": "6d5d8341834a8a880961d92622c6b1e1ba0a54adf81034245f7cb52b313de720",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D09",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D09.txt",
+      "output_sha256": "c7f1d20e590a3d16d7346d673e66bd4e6e34abbc358389f7a1de8da9e7f04966",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D10",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D10.txt",
+      "output_sha256": "ce8790a00a05f7bc66e0c613ee506ad2b3ace67a1d95959f433ebe72bac7adba",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D11",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D11.txt",
+      "output_sha256": "aad1b16aec490b61f1a2fdd47bb9aa1f43416fb4b139ba464ef0b9d3b5472855",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     },
     {
       "id": "D12",
       "level": "structure",
-      "status": "pending",
-      "method": "deterministic synthetic test",
-      "observation": "Frozen before build; not run."
+      "status": "passed",
+      "method": "native Python deterministic synthetic fixture",
+      "observation": "Actual unittest exit 0; no LLM behavior inferred.",
+      "input": "cases/frozen-cases.json",
+      "output": "outputs/D12.txt",
+      "output_sha256": "d137b6e4f52b9bbb59036aabaf00587dcd995a6ab559fe4f7a3819135327e6e7",
+      "executor": "GitHub Actions Python 3.12",
+      "condition": "native-reference-only",
+      "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2"
     }
   ]
 }

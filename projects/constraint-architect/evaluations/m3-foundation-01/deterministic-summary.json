@@ -1,0 +1,56 @@
+{
+  "candidate_commit": "d28cc4a097b942e25d707c82cbbac1ffe50993b2",
+  "results": [
+    {
+      "id": "D01",
+      "exit": 0
+    },
+    {
+      "id": "D02",
+      "exit": 0
+    },
+    {
+      "id": "D03",
+      "exit": 0
+    },
+    {
+      "id": "D04",
+      "exit": 0
+    },
+    {
+      "id": "D05",
+      "exit": 0
+    },
+    {
+      "id": "D06",
+      "exit": 0
+    },
+    {
+      "id": "D07",
+      "exit": 0
+    },
+    {
+      "id": "D08",
+      "exit": 0
+    },
+    {
+      "id": "D09",
+      "exit": 0
+    },
+    {
+      "id": "D10",
+      "exit": 0
+    },
+    {
+      "id": "D11",
+      "exit": 0
+    },
+    {
+      "id": "D12",
+      "exit": 0
+    }
+  ],
+  "passed": 12,
+  "failed": 0,
+  "limits": "Synthetic deterministic checks only. Model behavior, independent review, host activation and installation not tested."
+}

@@ -1,0 +1,6 @@
+test_D04 (test_foundation.Foundation.test_D04) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
