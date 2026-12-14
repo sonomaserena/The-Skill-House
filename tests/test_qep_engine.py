@@ -106,3 +106,18 @@ class QualificationTests(unittest.TestCase):
         self.assertIsNone(s.current(self.db,"plugin"))
         self.assertEqual(self.db.execute("SELECT reason FROM qep_gate WHERE release_id='plugin'").fetchone()[0],"profile_inspection_required")
         self.assertEqual(s.resolve_profile(self.db,"plugin","mcp_enabled_plugin",NOW)["state"],"blocked")
+
+    def test_raw_forged_qualification_rejected(self):
+        plan=self.begin()
+        rev,case=s.current(self.db,"release")
+        forged=dict(case,state="qualified",score=100,classification="distinguished",disposition="eligible",
+                    independent_assessment=True,assessor_id="judge",missing_evidence=[],ratings=self.ratings(plan),updated_at=LATER)
+        with self.assertRaises(sqlite3.IntegrityError):
+            s.append_case(self.db,rev+1,forged)
+    def test_resume_keeps_plan(self):
+        plan=self.begin()
+        self.finish({})
+        self.assertEqual(s.resume(self.db,"release",LATER),plan)
+        for ev in self.observations(plan):
+            s.add_evidence(self.db,ev)
+        self.assertEqual(self.finish(self.ratings(plan))["state"],"qualified")

@@ -68,3 +68,16 @@ def finalize(db, release, ratings, **kwargs):
         result=assess(case,plan,evidence,findings,ratings,**kwargs)
         append_case(db,rev+1,result)
         return result
+
+def resume(db, release, timestamp):
+    """Resume a blocked assessment with its original frozen checks; preserve negative evidence."""
+    with db:
+        rev,case=current(db,release)
+        if case["state"]!="blocked" or case["critical_failure"]:
+            raise ValueError("only noncritical blocked cases can resume")
+        row=db.execute("SELECT record FROM qep_plan WHERE case_id=?",(case["id"],)).fetchone()
+        if not row:
+            raise ValueError("start a frozen plan first")
+        append_case(db,rev+1,dict(case,state="pending",disposition="pending",updated_at=timestamp))
+        append_case(db,rev+2,dict(case,state="assessing",disposition="pending",updated_at=timestamp))
+        return json.loads(row[0])
