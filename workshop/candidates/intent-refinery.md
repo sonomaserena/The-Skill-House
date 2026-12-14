@@ -37,6 +37,7 @@ The founder approved these on 2026-12-14. Where an amendment and the specificati
 | D32 | Pages 15 and 18 | **The host is a founder decision (settled by D34):** ChatGPT, Claude or both. It decides how the five commands are registered and where the metadata lives. M2's method can be written host-neutrally, but packaging waits for the answer. |
 | D33 | Page 9, source custody | **Correction of fact.** The Validate workflow passed on the PR #1 merge commit `d4dbda0` on `main`. This was checked through the GitHub API on 2026-12-14. |
 | D34 | D32 | **Both hosts, two editions** (founder, 2026-12-14; [D-023](../../docs/decisions.md#d-023-intent-refinery-ships-in-two-editions)). The ChatGPT edition is a self-contained plugin. The Claude edition is a standalone skill that carries its core method and hands work to installed house skills only when they are present, saying so when one is missing. Packaging details, such as how the five commands are registered on each host, are settled at M4. |
+| D35 | D28 | **Prompts come later, unseen by the builder** (founder, 2026-12-14). The founder withdrew the first five prompts, which were removed from the repository, and will supply new ones before the comparison. They no longer have to exist before M2: what matters is that the builder never sees them, and prompts written after the build guarantee that. The method in the [release qualification plan](../../evaluations/intent-refinery/release-qualification/plan.md) stands, and its per-case checks are written when the prompts arrive. |
 
 ## Shape
 
@@ -44,7 +45,7 @@ One plugin with one governing skill, per page 15 as amended by D25 and D31. The 
 
 ## How we'll know it works
 
-The baseline is MCG 0.2.1. The tasks are the five frozen founder prompts (D28). The founder judges each pair of downstream outputs blind to version. The acceptance criteria are those on page 18, and the package must be measurably smaller than 0.2.1. The trial report will say how it was executed, and one model writing both versions is not an independent comparison. One focused batch, then retests only of affected cases (D-018).
+The baseline is MCG 0.2.1. The tasks are five founder prompts, supplied before the run and never seen by the builder (D35). The founder judges each pair of downstream outputs blind to version. The acceptance criteria are those on page 18, and the package must be measurably smaller than 0.2.1. The trial report will say how it was executed, and one model writing both versions is not an independent comparison. One focused batch, then retests only of affected cases (D-018).
 
 ## Risks and costs
 
@@ -55,4 +56,4 @@ The baseline is MCG 0.2.1. The tasks are the five frozen founder prompts (D28). 
 
 ## Decision
 
-Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete. The founder's five prompts were frozen on 2026-12-14 with the [release qualification plan](../../evaluations/intent-refinery/release-qualification/plan.md) (D28), and the host is settled (D34). Next is M2, built in a fresh conversation that doesn't open `evaluations/intent-refinery/`.
+Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete: the host is settled (D34) and the [release qualification method](../../evaluations/intent-refinery/release-qualification/plan.md) is set. The test prompts come from the founder before the comparison, not before the build (D35). Next is M2, which can start now.

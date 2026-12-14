@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery test prompts withdrawn
+
+- At the founder's request, removed the five test prompts, their source document and the category key from `evaluations/intent-refinery/release-qualification/`. The plan keeps its method and pass rule. Its per-case checks quoted the prompts, so they were removed too and will be written when new prompts arrive. The old files remain in Git history.
+
 ## 2026-12-14: Intent Refinery qualification prompts frozen
 
 - Froze the founder's five test prompts and the release qualification plan in `evaluations/intent-refinery/release-qualification/`, with the category labels held apart from the cases. No skill changed, and no trial has run: 2.0 isn't built yet.

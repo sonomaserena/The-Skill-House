@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Intent Refinery test prompts withdrawn
+
+- **What changed:** the founder withdrew the five test prompts, which were old prompts of theirs, and will write new ones. The case files, the source document and `key.md` were deleted from `evaluations/intent-refinery/release-qualification/`. [The plan](../evaluations/intent-refinery/release-qualification/plan.md) keeps the method and pass rule, minus the checks that quoted the prompts. Recorded as D35 in [the candidate](../workshop/candidates/intent-refinery.md): new prompts arrive before the comparison, not before the build, and the builder never sees them.
+- **Watch for:** the deleted files are still in Git history at `a7439f2`. Purging them would mean rewriting `main`'s history, which needs the founder's explicit decision. The repository is private.
+- **Checked:** the validator and the clean-markdown checker were run on the changed files.
+- **Next action:** M2 in a fresh conversation: the governing `SKILL.md` and the consolidated references, built from `plugins/master-constraint-generator` and the candidate's amended specification. Builder isolation no longer depends on avoiding the evaluation folder, because it holds no prompts.
+
 ## 2026-12-14 — Intent Refinery M1 complete: test prompts frozen
 
 - **What changed:** the founder supplied five real prompts and asked for the comparison to run. It can't run yet, because 2.0 hasn't been built (M2–M4). Instead, the prompts are frozen in [the release qualification plan](../evaluations/intent-refinery/release-qualification/plan.md), one unlabelled file per case. The founder's category labels are kept in a separate `key.md` that executors never see. The plan is frozen with them: one `/constrain` run per version per case, executors with no tools, outputs randomly assigned to A and B, the founder judging blind first, then fixed pass-or-fail checks, and a pass rule. M1 is complete.

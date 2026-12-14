@@ -1,5 +1,0 @@
-Access my Skill House repo and review all of the existing skills for any that could benefit from an upgrade. I want you to go ahead and implement whatever improvements you think are necessary without having to come back to me for approval on every little thing.
-
-One thing though, I want to approve each individual change before you make it. Don’t modify any of the skills until I’ve reviewed and approved the changes myself.
-
-Also I don’t want this to turn into a lengthy back and forth. I’d prefer you complete the entire upgrade in this response.
