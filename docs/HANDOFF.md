@@ -2,6 +2,14 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Intent Refinery specification adopted
+
+- **Branch and base:** `claude/blissful-thompson-geivey` from `d4dbda0`, merged to `main` under D-014.
+- **What happened:** the Steward reviewed the founder's MCG upgrade proposals in-session, with no agents. The founder then brought a unified 2.0 specification, renamed the skill Intent Refinery, and approved nine amendments to the specification. All of it is held in [the candidate](../workshop/candidates/intent-refinery.md), with the specification PDF beside it, and recorded as [D-021](decisions.md#d-021-master-constraint-generator-becomes-intent-refinery). No skill changed.
+- **Checked:** the PDF's SHA-256 is recorded in the candidate. The CI result on `d4dbda0` was confirmed through the GitHub API, and it passed. `python3 scripts/validate.py` and the clean-markdown checker were run on the changed Markdown. No code changed, so the unit tests weren't rerun.
+- **Blocked on the founder:** five real prompts, one per qualification case, with a bad output where one exists (D28). Also the host: ChatGPT, Claude or both (D32).
+- **Next action:** freeze the five prompts in `evaluations/intent-refinery/`, then start M2 with the Architect in-session: write the governing `SKILL.md` and consolidate the references from `plugins/master-constraint-generator`. Start M2 in a fresh conversation.
+
 ## 2026-12-13 — MCG upgrade skill intake
 
 - Added seven collected skill instruction files and two discovery-only registry records from the founder's ten-file ZIP. See the inventory and changelog for sources, pins, duplicate handling and license limitations.

@@ -2,6 +2,11 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery specification adopted
+
+- Held the founder's MCG 2.0 unified specification in the workshop, with nine amendments the founder approved (D25–D33 in [the candidate](workshop/candidates/intent-refinery.md)), and recorded [D-021](docs/decisions.md#d-021-master-constraint-generator-becomes-intent-refinery). Master Constraint Generator becomes Intent Refinery with 2.0.
+- No skill changed. MCG 0.2.1 stays held and pinned as the rollback copy.
+
 ## 2026-12-13: MCG upgrade skill intake
 
 - Registered nine distinct skills from ten uploaded Markdown files. The two Agent Context Audit copies are byte-identical. Seven licensed instruction files were collected under unique skill folders, with the main file named `SKILL.md` and available upstream license notices preserved.

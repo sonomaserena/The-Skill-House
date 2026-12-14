@@ -1,0 +1,57 @@
+# Candidate: Intent Refinery (formerly Master Constraint Generator)
+
+- **Proposed id:** `intent-refinery`
+- **Kind:** scoped rebuild of an existing founder skill, Master Constraint Generator 0.2.1, as version 2.0 under a new name
+- **Proposed by and date:** the founder, 2026-12-13. Name chosen 2026-12-14.
+- **Provenance:** the baseline is `plugins/master-constraint-generator`, pinned in the [inventory](../../registry/inventory.json) at archive SHA-256 `2bbb9fd2…7274`. The governing design is the founder-approved [unified specification v1.0](intent-refinery/MCG_2.0_Unified_Master_Specification.pdf), 19 pages, SHA-256 `89623a62bd5f4d001595bf6ac5cb1c439bcf1b860ff1136e8e3f04a23ff61baf`, with the amendments below. Source skills were collected in PR #1, merged at `d4dbda0`. Method lessons come from the [Agent Skills Harness dossier](../dossiers/agent-skills-harness.md).
+
+## The job
+
+Intent Refinery reads a prompt and decides which instructions change what the model does, and how strongly each should govern. Every constraint gets one of three strengths: Must, Default or Open. It tightens what needs tightening and gives room back where a prompt is fencing in work that should breathe. When a prompt already works, it leaves the prompt alone.
+
+Example request: "This worldbuilding prompt keeps getting me stiff, dutiful scenes. `/loosen` it, but keep the canon about the mill family."
+
+## When it should and shouldn't activate
+
+Should: "This prompt is too rigid, what's choking it?" and "Here's a scene I loved, give me a prompt that gets more like it."
+
+Shouldn't: "Make me a prompt for a cover letter", which is general prompt creation and belongs to Prompt Foundry Nexus. Also "Run `/architect` on this task", which belongs to Constraint Architect.
+
+## What must be preserved
+
+Specification decisions D01–D05: the eight capabilities as functions, the conditional CEH modules, the gold corpus with its provenance, the One-Lever Intervention Map, and the authority boundaries. Explicit user requirements are never silently demoted. The existing commands `/constrain`, `/constrain-light` and `/constrain-audit` keep working.
+
+## Amendments to the specification
+
+The founder approved these on 2026-12-14. Where an amendment and the specification disagree, the amendment governs. Numbering continues the specification's own register.
+
+| ID | Amends | Decision |
+| --- | --- | --- |
+| D25 | D22, pages 1, 15 and 16 | **Rename now.** The 2.0 release is Intent Refinery. This reverses D22. The skill id, plugin folder and frontmatter `name` are `intent-refinery`, replacing `master-constraint-generator` in the folder tree and naming rule on page 15. The title, the diagram on page 16 and the ownership table read Intent Refinery. |
+| D26 | Description and triggering | **Keep the jobs apart in the description.** It leads with constraint strength, loosening and prompts that are over-rigid or drifting, and it includes "formerly Master Constraint Generator". It does not claim general prompt creation or intent routing, which the ownership table gives to PFN. The founder kept the word "intent" in the name, so the description carries the distinction. |
+| D27 | Baseline custody | **Two folders, one lineage.** MCG 0.2.1 stays at `plugins/master-constraint-generator` unchanged, as the rollback copy. The 2.0 build gets its own folder and inventory entry, added when it is built and marked as superseding 0.2.1. |
+| D28 | M1, M5 | **Freeze the founder's prompts first.** During M1 the founder supplies five real prompts, one per qualification case on page 18, with a bad output where the founder has one. They are frozen in `evaluations/intent-refinery/` before M2 begins, so the build can't be tuned to the cases that will judge it. |
+| D29 | Source adoption, pages 8 and 19 | **Agent Context Audit doesn't block anything.** `/loosen` is built from that source's functional goals, Prompt Improving and the house's own reasoning, with no text copied. The build doesn't wait for its rights to clear. |
+| D30 | Pages 8–9 | **The fourteen sources are a menu, not an obligation.** A source is used only where it supplies a behaviour the package lacks, and each behaviour still has one owner. Continuity Fix and Source-First Research are expected to add little now that Conflict Patterns and Requirements Analysis are collected. That is an expectation, not a finding. |
+| D31 | Page 15 | **Test fixtures stay outside the package.** `evaluation-corpus.md` moves out of `references/` into `evaluations/intent-refinery/`. The shipped package has four references. |
+| D32 | Pages 15 and 18 | **The host is an open founder decision:** ChatGPT, Claude or both. It decides how the five commands are registered and where the metadata lives. M2's method can be written host-neutrally, but packaging waits for the answer. |
+| D33 | Page 9, source custody | **Correction of fact.** The Validate workflow passed on the PR #1 merge commit `d4dbda0` on `main`. This was checked through the GitHub API on 2026-12-14. |
+
+## Shape
+
+One plugin with one governing skill, per page 15 as amended by D25 and D31. The references are `constraint-compiler.md`, `conditional-modules.md`, `conflicts-and-dependencies.md` and `gold-corpus.md`. There are five commands: `/constrain`, `/constrain-light`, `/constrain-audit`, `/constrain-from-example` and `/loosen`. The reference budget is about 123 KB, against 369.5 KB today. That is a target, not a cap.
+
+## How we'll know it works
+
+The baseline is MCG 0.2.1. The tasks are the five frozen founder prompts (D28). The founder judges each pair of downstream outputs blind to version. The acceptance criteria are those on page 18, and the package must be measurably smaller than 0.2.1. The trial report will say how it was executed, and one model writing both versions is not an independent comparison. One focused batch, then retests only of affected cases (D-018).
+
+## Risks and costs
+
+- **Rights:** Agent Context Audit and Compress Prompt have unverified redistribution rights. Their functional goals may be used, but not their text.
+- **Overlap:** PFN already holds an MCG-derived constraint engine and failure diagnosis. Proven methods may move there later, under a separate decision (D24).
+- **Plan usage:** building happens in-session. The qualification batch needs the founder's OK before it runs.
+- **Triggering:** "intent" overlaps PFN's vocabulary (D26).
+
+## Decision
+
+Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete apart from two inputs only the founder can give: the five prompts (D28) and the host (D32). M2 starts when the prompts are frozen.
