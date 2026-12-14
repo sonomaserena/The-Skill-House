@@ -33,18 +33,28 @@ def timestamp(value):
         raise ValueError("timezone required")
     return d
 
+def status_statement(*, namespace, scope, source_id, edition, release_key):
+    """Single snapshot, suitable for read-only D1 or SQLite transport."""
+    return dict(sql="""SELECT r.id,r.observed_at,c.revision,c.record,a.current_release_key,
+      EXISTS(SELECT 1 FROM qep_gate g WHERE g.release_id=r.id),
+      COALESCE((SELECT json_group_array(json(d.record)) FROM qep_release_decision d
+      WHERE d.case_id=c.case_id AND d.case_revision=c.revision AND d.release_id=r.id),'[]')
+      FROM sentinel_artifact a JOIN sentinel_release r ON r.artifact_id=a.id
+      LEFT JOIN qep_current_case c ON c.release_id=r.id
+      WHERE a.source_namespace=? AND a.scope=? AND a.source_id=? AND a.edition=? AND r.immutable_release_id=?""",
+      params=[namespace,scope,source_id,edition,release_key])
+
 def read_status(db, *, namespace, scope, source_id, edition, release_key, now):
     """Mux read-only status; exact stable identity + immutable release, never name match."""
-    rows=db.execute("""SELECT r.id,r.observed_at,c.revision,c.record,a.current_release_key
-    FROM sentinel_artifact a JOIN sentinel_release r ON r.artifact_id=a.id
-    LEFT JOIN qep_current_case c ON c.release_id=r.id
-    WHERE a.source_namespace=? AND a.scope=? AND a.source_id=? AND a.edition=? AND r.immutable_release_id=?""",
-    (namespace,scope,source_id,edition,release_key)).fetchall()
+    st=status_statement(namespace=namespace,scope=scope,source_id=source_id,edition=edition,release_key=release_key)
+    rows=db.execute(st["sql"],st["params"]).fetchall()
+    return project_status(rows,release_key=release_key,now=now)
+
+def project_status(rows, *, release_key, now):
     if len(rows)!=1:
         return dict(qualification="unknown",release_allowed=False,reason="exact release unavailable")
-    rid,observed,rev,raw,current=rows[0]
+    rid,observed,rev,raw,current,gate,decision_json=rows[0]
     if raw is None:
-        gate=db.execute("SELECT status FROM qep_gate WHERE release_id=?",(rid,)).fetchone()
         return dict(qualification="blocked" if gate else "unassessed",release_allowed=False,reason="profile/evidence pending or historical baseline")
     case=validate(json.loads(raw))
     result=dict(qualification=case["state"],score=case["score"],release_allowed=False,
@@ -55,7 +65,7 @@ def read_status(db, *, namespace, scope, source_id, edition, release_key, now):
     if case["critical_failure"] or case["missing_evidence"] or not case["independent_assessment"] or case["score"] is None:
         result["reason"]="critical or unsupported qualification"
         return result
-    decisions=[json.loads(x[0]) for x in db.execute("SELECT record FROM qep_release_decision WHERE case_id=? AND case_revision=? AND release_id=?",(case["id"],rev,rid))]
+    decisions=[validate(x) for x in json.loads(decision_json)]
     if not decisions:
         return result
     latest=max(decisions,key=lambda d:(timestamp(d["created_at"]), d["decision_type"] in ("withdraw","reject"),d["id"]))
@@ -81,3 +91,11 @@ def record_decision(db, decision, *, authenticated_owner, case_revision, release
     validate(decision)
     with db:
         db.execute("INSERT INTO qep_release_decision VALUES(?,?,?,?,?)",(decision["id"],decision["case_id"],case_revision,release_id,json.dumps(decision)))
+
+def require_release(status, *, preflight_static_verdict):
+    """Fail closed before a real release; structural pass and owner approval are separate."""
+    if preflight_static_verdict!="STATIC PASS":
+        raise PermissionError("structural preflight has not passed")
+    if status.get("release_allowed") is not True:
+        raise PermissionError("QEP release blocked: "+status.get("reason","unverified"))
+    return status

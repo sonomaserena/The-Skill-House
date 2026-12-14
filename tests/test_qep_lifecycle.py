@@ -110,3 +110,14 @@ class LifecycleTests(unittest.TestCase):
                 self.assertEqual(detector.changes(head,head),([],[]))
             finally:
                 os.chdir(prior)
+
+    def test_structural_gate_and_read_projection(self):
+        c=self.finish()
+        self.save(c,"release_approval")
+        result=self.status()
+        self.assertTrue(l.require_release(result,preflight_static_verdict="STATIC PASS")["release_allowed"])
+        with self.assertRaises(PermissionError):
+            l.require_release(result,preflight_static_verdict="CONDITIONAL PASS")
+        with self.assertRaises(PermissionError):
+            l.require_release(self.status(key="missing"),preflight_static_verdict="STATIC PASS")
+        self.assertFalse(l.project_status([],release_key="missing",now=LATER)["release_allowed"])
