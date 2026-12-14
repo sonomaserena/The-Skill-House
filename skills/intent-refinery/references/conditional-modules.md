@@ -12,15 +12,18 @@ Protections that switch on only when the task calls for them, the routing lanes,
 
 ## Routing
 
-There is one routing decision, made silently. An explicit command wins over an inferred lane. Diagnosis comes before rewriting unless the person asks for direct execution. If the request mixes lanes, settle system or file design first, then the prompt, and settle an evaluation before a rewrite unless the person asks for the rewrite.
+There is one routing decision. An explicit command wins over an inferred lane. Without one, the order of precedence for reading the request is in [the governing skill](../SKILL.md#choosing-the-mode): what the person brought counts before what they said. The decision is silent, except that an inferred mode is named in a line when another reading was plausible. Diagnosis comes before rewriting unless the person asks for direct execution. If the request mixes lanes, settle system or file design first, then the prompt, and settle an evaluation or a diagnosis before a rewrite unless the person asks for the rewrite.
 
 | What the person brings or asks | Lane | Depth and output |
 | --- | --- | --- |
-| A prompt with `/constrain`, or "improve this" | Calibration | Diagnosis, calibrated prompt, strength map. |
-| A prompt with `/constrain-light`, or "tighten", "make this shorter" | Light repair | Smallest edits in place, or none. |
+| A prompt with `/constrain`, "improve this", or a request to tighten one part and loosen another | Calibration | Diagnosis, calibrated prompt, strength map. Moves in either direction. |
+| A prompt with `/constrain-light`, or "fix", "tighten", "make this shorter" | Light repair | Smallest edits in place, or none. |
 | A prompt with `/constrain-audit`, or "what's wrong with this?" | Audit | Strength map, conflicts and gaps. No rewrite. |
+| An output that went wrong, with or without its prompt | Output diagnosis | Observed failures kept apart from suspected causes, with confidence and the smallest fix for each root cause. An audit unless the person asks for the fix, then the lightest repair that reaches the cause. See [the compiler](constraint-compiler.md#diagnosing-a-supplied-output). |
 | "Is this prompt working?", or two versions to compare | Evaluation | Verdict, gates, evidence, one fix. See [the compiler](constraint-compiler.md#evaluating-a-prompt). |
-| "It's too rigid", "loosen it", "it keeps coming back stiff" | Calibration aimed at restraint | Look first for instructions to soften, delegate or remove. Propose changes to explicit requirements. |
+| `/loosen`, "it's too rigid", "loosen it", "it keeps coming back stiff", or a stiff output | Loosening | Proposals to narrow, soften, delegate or remove, the loosened prompt as a proposal, and nothing tightened. Explicit requirements wait for the person. See [the compiler](constraint-compiler.md#loosening). |
+| `/constrain-from-example`, or a sample the person loved with "more like this" | Example extraction | Observed qualities with evidence and confidence, inferred constraints, and a usable prompt with the sample's content left behind. See [the compiler](constraint-compiler.md#example-extraction). |
+| A change to a requirement the person already gave | Change propagation | Apply it, trace it through its dependents and show what moved, inside whatever lane is running. See [conflicts and dependencies](conflicts-and-dependencies.md#when-the-person-changes-a-requirement). |
 | Fragments, notes, a half-formed idea | Intake | Best bounded draft with gaps marked. See [fragmentary requests](constraint-compiler.md#fragmentary-requests). |
 | "Turn this into a reusable template" | Template | Placeholders, conditional parts marked conditional, nothing so general it could apply to anything. |
 | "Use these files" or a pasted source set | Source-grounded | Source role map first, then the calibration. |
@@ -69,6 +72,9 @@ When the lane is ambiguous, default to the lightest calibration that works: iden
 | The gold corpus suggests a module the visible prompt doesn't trigger | Leave it out. |
 | The person's examples contradict their stated goal | Keep the goal. Flag the example conflict. |
 | An exact count conflicts with quality | Keep the count in force and propose relaxing it, naming the tradeoff. |
+| `/loosen` is asked for, and the stiffness comes from an explicit requirement | Keep it in force and propose the relaxation, saying what it would gain. |
+| A loosening would remove a protection another constraint relied on | Keep the protection in a narrower form, and show the change. |
+| The person wants a prompt that reproduces a sample exactly | Extract its transferable qualities, leave its content behind, and say that indistinguishable imitation isn't the aim. |
 | Missing source status affects factual or canon risk | Label it `Unknown / Not provided`. |
 | A request to install a file with no authority order | Give a patch proposal. Don't claim it's installed. |
 

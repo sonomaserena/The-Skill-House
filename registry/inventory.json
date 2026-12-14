@@ -488,7 +488,7 @@
       "owner": "founder",
       "summary": "Calibrates which prompt instructions govern and how strongly (Must, Default, Open): tightens drifting prompts, loosens over-rigid ones, leaves working ones alone. Formerly Master Constraint Generator.",
       "path": "skills/intent-refinery",
-      "version": "2.0.0-m2",
+      "version": "2.0.0-m3",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -501,13 +501,13 @@
       "deployments": [],
       "depends_on": [],
       "files": {
-        "SKILL.md": "dc207b082b32f0e30cbb6aa692acce44ea6badd552fe78247260b82b709c4630",
-        "references/conditional-modules.md": "02a4ffb228cc4dcdd6454a90d0b370d116d7e4ee17947d835f2ff3b7211717e6",
-        "references/conflicts-and-dependencies.md": "51ed43b79477215d443ab779987a60e76449c60002878e229e261f3ee8f86eea",
-        "references/constraint-compiler.md": "8e6d6386133ecc3265ca8b0436645b21d7805c2e0e98fd922fd73bc7ab85a9ee",
+        "SKILL.md": "021863bb2942814bfedfc6588de04982ff4c886b33ac273fe8715cbd97274bd9",
+        "references/conditional-modules.md": "ffcc554eb22b6d6dbaee9c84c48b3ac478be7c2b476b4a1877b4ab6333bf47cc",
+        "references/conflicts-and-dependencies.md": "75b9227c1b164da8bdd795699fad3c5a9126887fa269f7ef65f96f880aba6ac9",
+        "references/constraint-compiler.md": "3619691f65d2eb92a6316c64702b39b81828c7eea06d5ec0893c599339b26e2f",
         "references/gold-corpus.md": "8ee46d007ac460c26ade353346b9c2b5281a4a09ab3624ac39d807b7134f4410"
       },
-      "notes": "Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Claude edition and shared method (D34); the ChatGPT plugin edition gets its own entry at M4. Milestone M2 build: governing SKILL.md and four references. /constrain-from-example and /loosen are M3. Not behaviour-tested and not installation-ready; qualification is M5."
+      "notes": "Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Claude edition and shared method (D34); the ChatGPT plugin edition gets its own entry at M4. Milestone M3 build: functionally complete candidate with all five commands (/constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen), bad-output diagnosis, visible change propagation and mode selection, in the governing SKILL.md and four references. Not behaviour-tested and not installation-ready; packaging is M4 and qualification is M5."
     },
     {
       "id": "mux",

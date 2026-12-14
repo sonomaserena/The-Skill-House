@@ -2,6 +2,11 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery 2.0, milestone M3
+
+- **`skills/intent-refinery` 2.0.0-m2 to 2.0.0-m3.** Why: milestone M3 of the founder-approved specification, command modernization. Changed: all five commands are registered with distinct contracts, and each states how far it may intervene. `/constrain-from-example` extracts transferable qualities from a valued sample, adapted from Writing Voice Skill's method. `/loosen` proposes narrowing, softening, delegation and removal, and never tightens. `/constrain-audit` diagnoses a supplied bad output, keeping what was observed apart from what probably caused it. Requirement-change propagation is shown to the person. Mode selection covers all five commands. Kept: the three existing commands' behaviour, including audit-only and smallest repair, the protection rule for explicit requirements, the authority boundaries and the gold corpus, byte for byte. No file was added. The references grew from 210,436 to 232,291 bytes. Re-pinned. Not behaviour-tested.
+- Recorded [D-025](docs/decisions.md#d-025-how-intent-refinerys-m3-build-was-shaped) and updated the [migration map](workshop/candidates/intent-refinery/migration-map.md#what-m3-added).
+
 ## 2026-12-14: Intent Refinery 2.0, milestone M2
 
 - **New skill, `skills/intent-refinery` 2.0.0-m2.** Why: milestone M2 of the founder-approved specification. It is the governing `SKILL.md` with Must, Default and Open strengths, separate constraint attributes, four mechanisms, an internal eight-component checklist, and the three existing commands. Four references: `constraint-compiler.md`, `conditional-modules.md`, `conflicts-and-dependencies.md` and `gold-corpus.md`. It consolidates the 19 references of Master Constraint Generator 0.2.1 into 4, cutting their size from 369,466 to 210,436 bytes. The gold corpus keeps the founder's text whole. Registered as a candidate and pinned. Not behaviour-tested.

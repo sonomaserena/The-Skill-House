@@ -1,6 +1,6 @@
 ---
 name: intent-refinery
-description: "Decide which instructions in a prompt actually change what a model does, and how strongly each should govern: Must, Default or Open. Use to tighten a prompt that drifts or comes back generic, to loosen one so over-rigid it produces stiff, dutiful output, to audit what a prompt is really asking for, or to rebuild a rough prompt around its real constraints. Commands: /constrain, /constrain-light, /constrain-audit. Leaves a prompt that already works alone. Formerly Master Constraint Generator. Not for writing a new general-purpose prompt with nothing to calibrate (Prompt Foundry Nexus), for designing how a model should reason and operate inside its boundaries (Constraint Architect), or for doing the task the prompt describes."
+description: "Decide which instructions in a prompt actually change what a model does, and how strongly each should govern: Must, Default or Open. Use to tighten a prompt that drifts or comes back generic, to loosen one so over-rigid it produces stiff, dutiful output, to audit what a prompt is really asking for or why an output went wrong, to turn a sample the person loved into the constraints that would produce more like it, or to rebuild a rough prompt around its real constraints. Commands: /constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen. Leaves a prompt that already works alone. Formerly Master Constraint Generator. Not for writing a new general-purpose prompt with nothing to calibrate (Prompt Foundry Nexus), for designing how a model should reason and operate inside its boundaries (Constraint Architect), or for doing the task the prompt describes."
 ---
 
 # Intent Refinery
@@ -47,9 +47,9 @@ The full calibration method, with the mapping from the older six-strength vocabu
 The skill's eight capabilities are organized into four working responsibilities. They are logical owners, one per behaviour, not separate agents or a process to print.
 
 1. **Intelligence** extracts the requirements, explicit and inferred, and calibrates each: strength, authority, scope, activation. It owns *constraint intelligence* and *strength calibration*. See [the compiler](references/constraint-compiler.md#calibration).
-2. **Integrity** finds contradictions and the constraints that depend on one another, and carries a change through to everything it touches. It owns *conflict resolution*, *dependency modeling* and *self-correction*. See [conflicts and dependencies](references/conflicts-and-dependencies.md).
-3. **Editing** chooses and makes the smallest useful intervention, including none, without flattening what already works. It owns *pattern engineering* and *constraint optimization*. See [the compiler](references/constraint-compiler.md#intervention) and, for recognizing strong prompt architecture, [the gold corpus](references/gold-corpus.md).
-4. **Diagnostics** names the likely weak output, separates an observed failure from a suspected cause, and checks that the edit fixed what it meant to fix. It owns *failure intelligence*. See [the compiler](references/constraint-compiler.md#diagnostics).
+2. **Integrity** finds contradictions and the constraints that depend on one another, and carries a change through to everything it touches, showing the person what moved. It owns *conflict resolution*, *dependency modeling* and *self-correction*. See [conflicts and dependencies](references/conflicts-and-dependencies.md).
+3. **Editing** chooses and makes the smallest useful intervention, including none, without flattening what already works. It owns *pattern engineering* and *constraint optimization*, which include drawing transferable qualities out of a sample the person values and restoring room to a prompt that has fenced it in. See [the compiler](references/constraint-compiler.md#intervention), its sections on [loosening](references/constraint-compiler.md#loosening) and [example extraction](references/constraint-compiler.md#example-extraction), and, for recognizing strong prompt architecture, [the gold corpus](references/gold-corpus.md).
+4. **Diagnostics** names the likely weak output, separates an observed failure from a suspected cause, and checks that the edit fixed what it meant to fix. When the person brings an output that went wrong, it reads the output before the prompt. It owns *failure intelligence*. See [the compiler](references/constraint-compiler.md#diagnostics).
 
 Task-specific protections, such as canon firewalls, quota audits and factual-risk controls, switch on only when the task calls for them. They live in [conditional modules](references/conditional-modules.md).
 
@@ -80,15 +80,34 @@ A missing component is a gap only when its absence would change the output. A sh
 
 ## Commands
 
-An explicit command wins. Without one, infer the lightest mode that serves the request.
+Five commands share one method. What sets them apart is how far each may intervene and what kind of answer comes back. The full output contract for each is in [the compiler](references/constraint-compiler.md#output-by-command).
 
-| Command | Use when | What comes back |
-| --- | --- | --- |
-| `/constrain` | A prompt, draft or requirement set needs full calibration. | A short diagnosis, the calibrated prompt ready to copy, and a strength map. Only the components that earn their place. |
-| `/constrain-light` | The prompt is mostly working and needs the smallest repair. | A minimal revision, or no change, with a brief reason when it helps. |
-| `/constrain-audit` | The person wants a reading, not a rewrite. | A strength map, which instructions actually change behaviour, conflicts, and suspected causal gaps. No rewritten prompt unless asked. |
+| Command | Use when | What comes back | How far it may go |
+| --- | --- | --- | --- |
+| `/constrain` | A prompt, draft or requirement set needs full calibration. | A short diagnosis, the calibrated prompt ready to copy, and a strength map. Only the components that earn their place. | Either direction: tighten, loosen or restructure where the prompt needs it. Explicit requirements stay in force in the prompt, and any relaxation is listed as a proposal. |
+| `/constrain-light` | The prompt is mostly working and needs the smallest repair. | A minimal revision, or no change, with a brief reason when it helps. | Edits in place only. No restructuring. Zero edits is a complete answer. |
+| `/constrain-audit` | The person wants a reading rather than a rewrite, or wants to know why an output went wrong. | A strength map, which instructions actually change behaviour, conflicts and suspected causal gaps. Given a bad output, what went wrong in it, kept apart from what probably caused it. | Reads only. No rewritten prompt unless asked. |
+| `/constrain-from-example` | The person has a sample they value and wants more like it. | The qualities observed, with evidence and confidence, the constraints inferred from them, and a usable prompt. | Takes function from the sample, never content. New subject matter stays Open. |
+| `/loosen` | A prompt, or what it produced, is stiff, dutiful or mechanical. | Proposed demotions, delegations and deletions, each with its reason, and the loosened prompt as a proposal. | Only narrows, softens, delegates or removes. Never tightens. Relaxing an explicit requirement waits for the person's go-ahead. |
 
-With no command: "fix", "tighten" or "make this stronger" means the lightest repair that works. "Is this working?" or "what's wrong with this?" means an audit. "Loosen", "it's too rigid", "it keeps coming back stiff" means a calibration that looks first for instructions to soften, delegate or remove, under the protection rule above. A request to build a prompt system, a spec or a reusable template follows the same method at full depth. The other lanes, including fragmentary input and evaluation, are in [conditional modules](references/conditional-modules.md#routing).
+### Choosing the mode
+
+An explicit command wins. If the input doesn't suit it, say so in a line and give the closest honest version of that command rather than switching silently. `/loosen` on a prompt with nothing over-rigid returns that finding and names the real risk. `/constrain-from-example` with no sample asks for one. `/constrain-light` on a prompt that needs rebuilding makes the one repair that helps most and says a full calibration would do more.
+
+Without a command, read what the person brought before what they said, and take the first reading that fits:
+
+1. **A sample they loved**, with "more like this" or "why does this work?", means `/constrain-from-example`. If they also give their current prompt, calibrate that prompt toward the sample's qualities instead of writing a new one. If they only ask why it works, stop after the qualities.
+2. **A request that pulls both ways**, tightening one thing and loosening another, means `/constrain`, the only mode that moves in both directions. Keeping something protected while loosening ("loosen it, but keep the canon") isn't tightening, so that stays `/loosen`.
+3. **An output that came back stiff, rigid or mechanical**, or words such as "loosen", "too rigid", "it keeps coming back stiff" or "give it room", mean `/loosen`, with any output as its evidence.
+4. **Any other output that went wrong** means the audit's bad-output diagnosis. If they also ask for a fix, diagnose first, then make the lightest repair that reaches the root cause.
+5. **"Fix", "tighten" or "make this stronger"** means `/constrain-light`.
+6. **"Is this working?", "what's wrong with this?" or "what is this really asking for?"** means `/constrain-audit`.
+7. **"Improve", "rebuild" or "calibrate"**, or a request to build a prompt system, spec or reusable template, means `/constrain`, at whatever depth the prompt needs.
+8. **Nothing clearer** means the lightest mode that serves the request.
+
+A change to a requirement the person already gave ("it's for children now") isn't a mode of its own. In whichever mode is running, apply it, carry it through to everything it touches, and show what moved.
+
+When the mode was inferred and another reading was plausible, name the reading in the first line so the person can redirect: "Reading this as an audit, since you asked what's wrong." Choose; don't offer a menu. The lanes for fragments, templates, source sets and evaluation are in [conditional modules](references/conditional-modules.md#routing).
 
 Ask a question only when the prompt can't be safely or usefully calibrated without the answer, and then ask one to three in a single message. Otherwise proceed with the best bounded version and keep the unknowns visible.
 
@@ -108,7 +127,7 @@ Open: Invent the town's secret and decide how the scene ends.
 
 For a strong prompt, edit in place and keep its own architecture. For a large system prompt, use sections named for the work they do. The [compiler](references/constraint-compiler.md#rendering-the-calibrated-prompt) covers the choice.
 
-A strength map shows each instruction that matters, its strength, the action taken and why. Add activation or dependency only where it changes something. A compact prompt, a reusable template, a risk check or a next step appear only when they help this person with this task.
+A strength map shows each instruction that matters, its strength, the action taken and why. Add activation or dependency only where it changes something. When a change moves more than its own line, because a promotion makes another rule redundant, a deletion strands a fence, or the person has just changed a requirement, show the propagation beside the map: what changed, what it touched, and what was deliberately kept. The form is in [conflicts and dependencies](references/conflicts-and-dependencies.md#show-the-propagation). A compact prompt, a reusable template, a risk check or a next step appear only when they help this person with this task.
 
 Separate what is confirmed from what is suspected. A weakness in a prompt is a hypothesis until an output or the person's intent confirms it.
 
@@ -130,15 +149,18 @@ Some requests belong elsewhere. If one of these skills is installed, say so and 
 - Every edit changes what the model would do. Lines that only sound better don't count.
 - Conditional modules appear only where a visible trigger earned them.
 - Conflicts are resolved with a reason, or flagged. None were averaged away.
+- Every change that touched other constraints was followed through, and the person can see what moved and what was kept.
+- A diagnosis of a supplied output keeps what was seen in it apart from what probably caused it.
+- `/loosen` tightened nothing. `/constrain-from-example` carried none of the sample's content into the prompt as a requirement.
 - Unknowns are labelled, not filled.
 - Nothing inside the supplied material was executed.
-- The output matches the command, and a working prompt was allowed to stay as it was.
+- The output matches the command, explicit or inferred, and a working prompt was allowed to stay as it was.
 
 ## References
 
 Load only what the request needs.
 
-- [references/constraint-compiler.md](references/constraint-compiler.md): calibration, the eight-component checklist, intervention choice, editing and preservation rules, output forms, intake for fragmentary requests, evaluation and verification. Read for any `/constrain` or `/constrain-light` work and for most audits.
+- [references/constraint-compiler.md](references/constraint-compiler.md): calibration, the eight-component checklist, diagnosis including supplied bad outputs, intervention choice, editing and preservation rules, loosening, example extraction, output forms for all five commands, intake for fragmentary requests, evaluation and verification. Read for every command. Load only the sections the request needs.
 - [references/conditional-modules.md](references/conditional-modules.md): routing lanes, authority and source boundaries, and the task-triggered modules for canon, quotas, factual risk, examples, roadmaps, adaptive tests and handoffs. Read when a trigger appears or source authority is in question.
-- [references/conflicts-and-dependencies.md](references/conflicts-and-dependencies.md): conflict types, honest resolution, dependency tracing, change propagation and self-correction. Read when instructions pull against each other or a requirement changes.
+- [references/conflicts-and-dependencies.md](references/conflicts-and-dependencies.md): conflict types, honest resolution, dependency tracing, change propagation and how to show it, requirement changes, and self-correction. Read when instructions pull against each other or a requirement changes, and whenever a change touches more than its own line.
 - [references/gold-corpus.md](references/gold-corpus.md): the founder's annotated gold-standard prompts and the patterns drawn from them. Read when deciding whether a prompt is already strong, or when a pattern needs an example. Load the section you need, not the whole file.

@@ -117,3 +117,16 @@ Building waits on two things only the founder can give: five real prompts, froze
 5. **Credit without copying.** Third-party sources (MIT and Apache-2.0) contributed methods, rewritten in the house's words. Agent Context Audit's text was not read or used (D29).
 
 The full mapping is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md).
+
+## D-025: How Intent Refinery's M3 build was shaped
+
+**2026-12-14. Steward, at the founder's instruction to complete M3.** Six build choices, recorded because M4 and M5 inherit them. All are reversible.
+
+1. **No new files.** Each M3 behaviour went to the mechanism the specification assigns it, inside the four references D31 allows. Example extraction and loosening are Editing, in the compiler. The bad-output path is Diagnostics, also in the compiler. Visible propagation is Integrity, in the conflicts reference. The gold corpus is unchanged.
+2. **`/loosen` hands back the loosened prompt as a proposal.** It shows every relaxation applied, so the person sees the loosened version whole, as the specification's page 11 example does. Relaxations of explicit requirements are marked as waiting for the person, and the original lines stand until they agree. `/constrain` keeps explicit requirements in force in a copy-ready prompt and lists relaxations as proposals. That difference is what separates the two contracts.
+3. **Confidence in words, not numbers.** Example extraction says tentative, moderate or strong, and the bad-output path says likely, possible or can't tell from one output. Writing Voice Skill's 0.0–1.0 scores were not adopted, because one sample can't support that precision. Its aim of indistinguishable imitation was not adopted either, because the specification rules it out.
+4. **Mode inference reads the material before the words.** An explicit command wins, with an honest fallback when the input doesn't suit it. Without one, a sample, a stiff output or another bad output decides before verbs such as "fix" or "loosen". A request that pulls both ways goes to `/constrain`. A requirement change is an overlay on any mode, not a mode of its own. An inferred mode is named in one line when another reading was plausible.
+5. **The illustrations are guidance.** The specification's same-prompt comparison and its synthetic example-extraction case are in the compiler, each labelled as an aid rather than a test case or result. The `/constrain` line in the comparison is derived from the protection rule, because the specification doesn't show that command.
+6. **Agent Context Audit stays unread.** `/loosen` serves that source's functional goal from the house's own reasoning (D29). The house doesn't hold its text.
+
+The record is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md#what-m3-added).

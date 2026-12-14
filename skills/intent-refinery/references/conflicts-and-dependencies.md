@@ -9,7 +9,9 @@ The Integrity mechanism: finding instructions that pull against each other, trac
 3. [Resolve honestly](#resolve-honestly)
 4. [Model the dependencies](#model-the-dependencies)
 5. [Propagate a change](#propagate-a-change)
-6. [Reconsider when evidence changes](#reconsider-when-evidence-changes)
+6. [Show the propagation](#show-the-propagation)
+7. [When the person changes a requirement](#when-the-person-changes-a-requirement)
+8. [Reconsider when evidence changes](#reconsider-when-evidence-changes)
 
 ## Find the conflicts
 
@@ -75,10 +77,35 @@ When a constraint's strength or scope changes, follow the change outward before 
 2. **Find everything that touches it**, including dependent implications worded differently. Here: any permission to use secondary sources, any fence that already guarded evidence quality, and the output section that cites sources.
 3. **Bring each one into line.** Secondary sources might become discovery only, if that's compatible with the person's intent. A fence that now duplicates the Must can go, but only if no protection is lost.
 4. **Respect protected material.** If secondary sources were themselves an explicit requirement, don't silently change their role. Flag the conflict instead.
-5. **Record it.** List the changed clauses and the restrictions that were deliberately kept in the strength map.
+5. **Record it.** Show the changed clauses and the restrictions deliberately kept, as in [the next section](#show-the-propagation).
 6. **Recheck.** Read the affected parts again against the new rule. Re-run the same check on the revised prompt to confirm there's nothing left to change. A clean second pass is the sign the propagation is complete.
 
-Give each affected item a clear disposition: changed, kept deliberately, needs the person's decision, or blocked. Never harmonize away a deliberate exception or an ambiguity the person wants preserved.
+Give each affected item a clear disposition: changed, kept deliberately, removed, needs the person's decision, or blocked. Never harmonize away a deliberate exception or an ambiguity the person wants preserved.
+
+Propagation runs whenever a constraint's strength, scope or activation changes, or a constraint is merged or removed, in any command. That includes every deletion `/loosen` proposes and every change the person makes to a requirement. Under `/constrain-audit` it can run on a hypothetical change, traced and shown but not applied.
+
+## Show the propagation
+
+When a change touches more than its own line, the person sees what moved. Put the change in a sentence, then a short table of what it touched, beneath the strength map. This is the specification's illustrative case:
+
+Change: "Use only primary sources" promoted from Default to Must, at the person's request.
+
+| Affected instruction | Was | Now | Disposition | Why |
+| --- | --- | --- | --- | --- |
+| "Secondary sources are fine for background" | Default | Discovery only | Changed | Compatible with the new Must, and never required as evidence |
+| "Don't speculate beyond the evidence" | Must | Must | Kept | Guards inference, which the new rule doesn't cover |
+| Fence: "cite every claim to a source" | Default | None | Removed | Duplicates the new Must. No protection lost |
+| "Include the Smith review", a secondary source the person named | Must, explicit | Must, explicit | Needs your decision | An explicit requirement the change conflicts with. It stays as written until the person says |
+
+Keep the table to what moved or was deliberately held. Leave out the instructions the change didn't reach. A removal says what the removed line protected and why nothing is lost. A change that touches nothing else needs no table, and under `/constrain-light` one sentence usually does the job.
+
+## When the person changes a requirement
+
+A change the person makes mid-conversation, such as "it's for twelve-year-olds now", "the founding date isn't fixed any more" or "make primary sources a hard rule", is an authorized change to that requirement. It is a new instruction, not evidence that the earlier calibration was wrong, so apply it without relitigating it. Then propagate it, because what depended on the old requirement may now be wrong, redundant or newly in conflict.
+
+Look where changes usually reach. A change of audience reaches register, vocabulary, length, content fences and examples. A change to a canon fact reaches every scene detail, timeline and character that leaned on it. A change in evidence standard reaches source permissions, citation rules and claim labels. A change of output format reaches every section and field built for the old one.
+
+The new instruction authorizes what it plainly covers and nothing more. If it collides with another of the person's explicit requirements, such as a battle scene they asked to see in detail for what is now a young audience, keep both visible and ask with one short question. Don't resolve it for them. Show the result as in [show the propagation](#show-the-propagation).
 
 ## Reconsider when evidence changes
 
