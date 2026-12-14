@@ -1,10 +1,10 @@
 # QEP progress register
 
-Date: 2026-12-14. M0 implementation candidate; close only after repository validation and remote confirmation. M1 pilot evidence is recorded without advancing the implementation sequence.
+Date: 2026-12-14. M0 acceptance criteria satisfied on validated candidate; main integration follows house D-014. M1 pilot evidence is recorded without advancing the implementation sequence.
 
 | Milestone | Disposition |
 | --- | --- |
-| M0 | Foundation authored; acceptance validation pending |
+| M0 | Complete — specification and contract validated |
 | M1 | Existing pilot; partial evidence, remaining implementation pending |
 | M2–M6 | Planned |
 
@@ -43,6 +43,12 @@ This is pilot feasibility evidence only. No assessment scores, live private regi
 
 - Follow-up `6449953`: structural validation passed; added documentation test exposed spacing in the roadmap and changelog. Corrected heading/list spacing and paragraph breaks; no policy changes.
 
+- Candidate `b58535d`: GitHub Validate run 49258246040 passed all steps, including house structural validation, 38 unit tests (four QEP tests), house Markdown and QEP Markdown/link checks. M0 acceptance criteria met; no runtime capability claimed.
+
+## Milestone closeout
+
+M0 / 2026-12-14: Complete. Evidence: validated candidate `b58535d` and [CI run](https://github.com/sonomaserena/The-Skill-House/actions/runs/49258246040). Remaining limitations: no live registry, no assessment engine, physical Factory migration remains separate; M1 pilot is partial. Next: M1 remaining discovery, storage and deduplication work.
+
 ## Next action
 
-After M0 acceptance and merge, reconcile M1.01 and M1.03/M1.06 evidence, choose and authorize private storage, establish the skill source and durable checkpoint/dedupe, then verify exception handling and controlled live detection. No duplicate automation. Any externally mutating test requires owner authorization as applicable.
+After main integration, reconcile M1.01 and M1.03/M1.06 evidence, choose and authorize private storage, establish the skill source and durable checkpoint/dedupe, then verify exception handling and controlled live detection. No duplicate automation. Any externally mutating test requires owner authorization as applicable.
