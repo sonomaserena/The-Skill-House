@@ -232,6 +232,26 @@ class TestM2(unittest.TestCase):
         self.assertTrue(json.loads(r.stdout)["record_valid"])
         with self.assertRaises(lab.Rejected):w.export()
 
+    def test_exact_non_synthetic_condition_package_binding(self):
+        data=b"authored skill bytes"
+        h=lab.digest(data)
+        p=pair("p1","ordinary")
+        p["conditions"]={"baseline":lab.NO_SKILL,"candidate":h}
+        d=plan_draft(self.ds,[p],mode="fresh-external")
+        d["runtime"]="manual test runtime label"
+        d["settings"]["model"]="declared test model"
+        plan=lab.freeze_plan(self.ds,d)
+        w=lab.Laboratory(lab.initialize(self.ds,plan,self.source,self.root/"without"))
+        self.assertTrue(w.packet("p1","baseline")["no_skill"])
+        with self.assertRaises(lab.Rejected):w.packet("p1","candidate")
+        packages=self.root/"package-source";packages.mkdir()
+        (packages/(h+".bin")).write_bytes(data)
+        w=lab.Laboratory(lab.initialize(self.ds,plan,self.source,self.root/"with",packages))
+        packet=w.packet("p1","candidate")
+        self.assertEqual(lab.artifact(w.root,packet["condition_package"]),data)
+        (w.root/packet["condition_package"]["path"]).write_bytes(b"tampered")
+        with self.assertRaises(lab.Rejected):w.packet("p1","candidate")
+
     def test_isolation_cli_and_input_tamper(self):
         plan=lab.freeze_plan(self.ds,plan_draft(self.ds))
         with self.assertRaises(lab.Rejected):lab.initialize(self.ds,plan,self.source,ROOT/"new-lab")

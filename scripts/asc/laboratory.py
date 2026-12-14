@@ -171,7 +171,7 @@ def artifact(root, record):
     return data
 
 
-def initialize(dataset, plan, input_dir, output):
+def initialize(dataset, plan, input_dir, output, package_dir=None):
     validate_plan(dataset, plan)
     src = core.no_links(input_dir)
     out = core.new_destination(output, src, core.ROOT)
@@ -182,13 +182,30 @@ def initialize(dataset, plan, input_dir, output):
         require(data and digest(data) == p["input_hash"], "frozen input hash mismatch")
         core.scan_bytes(data)
         inputs[p["case_id"]] = data
+    packages = {}
+    if package_dir is not None:
+        src_packages = core.no_links(package_dir)
+        require(src_packages.is_dir(), "package source directory missing")
+        out = core.new_destination(output, src, src_packages, core.ROOT)
+        for p in plan["pairs"]:
+            if p["stage"] == "downstream":
+                continue
+            for h in p["conditions"].values():
+                if h == NO_SKILL or h in packages:
+                    continue
+                data = read_regular(src_packages / (h + ".bin"))
+                require(digest(data) == h and data, "condition package hash mismatch")
+                core.scan_bytes(data)
+                packages[h] = data
     out.mkdir()
-    for name in ("inputs", "runs", "reviews", "blind", "comparisons", "analysis"):
+    for name in ("inputs", "packages", "runs", "reviews", "blind", "comparisons", "analysis"):
         (out / name).mkdir()
     write(out / "dataset.json", dataset)
     write(out / "plan.json", plan)
     for ident, data in inputs.items():
         raw_write(out / "inputs" / (ident + ".txt"), data)
+    for h, data in packages.items():
+        raw_write(out / "packages" / (h + ".bin"), data)
     return out
 
 
@@ -200,7 +217,7 @@ class Laboratory:
         self.plan = validate_plan(self.dataset, load(self.root / "plan.json"))
         self.pairs = {p["id"]: p for p in self.plan["pairs"]}
         self.cases = {c["id"]: c for c in self.dataset["cases"]}
-        for name in ("inputs", "runs", "reviews", "blind", "comparisons", "analysis"):
+        for name in ("inputs", "packages", "runs", "reviews", "blind", "comparisons", "analysis"):
             require(core.no_links(self.root / name).is_dir(), "workspace folder missing")
         for p in self.plan["pairs"]:
             self.input(p)
@@ -234,9 +251,20 @@ class Laboratory:
     def packet(self, pair, side):
         p = self.pair(pair)
         candidate = self.candidate(pair, side)
+        package_ref = None
+        if candidate != NO_SKILL:
+            if p["stage"] == "downstream":
+                package_ref = self.capture_record(p["parent_pair"], side)["generated_package"]
+            else:
+                package_path = "packages/" + candidate + ".bin"
+                if (self.root / package_path).exists():
+                    package_ref = {"path": package_path, "sha256": candidate}
+                    artifact(self.root, package_ref)
+            if self.plan["mode"] != "synthetic" and package_ref is None:
+                raise Rejected("exact condition package bytes unavailable; block execution")
         # No rubric, expected answers, other condition, or grading key.
         return {"schema_version": 1, "pair_id": pair, "case_id": p["case_id"], "stage": p["stage"],
-                "attempt": p["attempt"], "candidate_hash": candidate, "no_skill": candidate == NO_SKILL,
+                "attempt": p["attempt"], "candidate_hash": candidate, "no_skill": candidate == NO_SKILL, "condition_package": package_ref,
                 "input": self.input(p).decode("utf-8"), "prompt": self.cases[p["case_id"]]["prompt"],
                 "runtime": self.plan["runtime"], "settings": self.plan["settings"],
                 "permissions": self.plan["permissions"], "budget": self.plan["budget"],
@@ -277,6 +305,8 @@ class Laboratory:
         for key in ("cost", "duration_ms", "tokens"):
             number(metadata[key])
         require(metadata["cost"] in {None, 0}, "paid execution outside current scope")
+        if metadata["mode"] != "synthetic":
+            require(metadata["runtime"] != "unavailable" and metadata["settings"]["model"] not in {"none","unknown","unavailable"}, "actual runtime and model must be frozen before capture")
         if metadata["mode"] == "fresh-external":
             require(metadata["executor"] not in {"same-session", "synthetic"}, "fresh execution attestation inconsistent")
         require((generated is not None) == (p["stage"] == "creator"), "creator stage requires actual generated artifact")
@@ -312,7 +342,11 @@ class Laboratory:
         require(r["input"] == {"path": "inputs/" + p["case_id"] + ".txt", "sha256": p["input_hash"]}, "capture input changed")
         artifact(self.root, r["input"])
         if r["state"] == "captured":
-            require(r["candidate_hash"] == self.candidate(pair, side), "candidate identity changed")
+            require(r["candidate_hash"] == self.packet(pair, side)["candidate_hash"], "candidate identity changed")
+            for key in ("cost", "duration_ms", "tokens"):
+                number(r[key])
+            require(r["cost"] in {None, 0}, "paid execution outside current scope")
+            text(r["authorization"]); text(r["executor"])
             for key, filename in (("output", "output.bin"), ("transcript", "transcript.bin"), ("generated_package", "generated-package.bin")):
                 if key == "generated_package" and p["stage"] != "creator":
                     require(r[key] is None, "unexpected generated package")
@@ -424,7 +458,11 @@ class Laboratory:
         for side in CONDITIONS:
             self.capture_record(pair, side)
             require(key["capture_hashes"][side] == digest(read_regular(self.run_path(pair,side)/"capture.json")), "capture changed after blind packet")
+        require(set(key["mapping"]) == {"A","B"} and set(key["mapping"].values()) == set(CONDITIONS), "invalid blind mapping")
+        for label, side in key["mapping"].items():
+            require(packet["outputs"][label].encode() == artifact(self.root, self.capture_record(pair,side)["output"]), "blind output binding changed")
         winner = review["review"]["winner"]
+        require(winner in {"A","B","tie","inconclusive"}, "invalid comparison winner")
         return {"winner": key["mapping"].get(winner, winner), "mapping":key["mapping"], "comparison":review}
 
     def analyze(self, pair):
@@ -566,6 +604,7 @@ def main(argv=None):
             p.add_argument("dataset",type=Path);p.add_argument("draft",type=Path);p.add_argument("output",type=Path)
         elif name=="initialize":
             for key in ("dataset","plan","inputs","workspace"):p.add_argument(key,type=Path)
+            p.add_argument("--packages",type=Path)
         elif name!="probe":
             p.add_argument("workspace",type=Path)
             if name not in {"aggregate","export"}:p.add_argument("pair")
@@ -585,7 +624,7 @@ def main(argv=None):
         elif a.op=="freeze-plan":
             value=freeze_plan(load(a.dataset),load(a.draft));write(core.new_destination(a.output,core.ROOT),value)
         elif a.op=="initialize":
-            value={"workspace":str(initialize(load(a.dataset),load(a.plan),a.inputs,a.workspace))}
+            value={"workspace":str(initialize(load(a.dataset),load(a.plan),a.inputs,a.workspace,a.packages))}
         else:
             lab=Laboratory(a.workspace)
             if a.op=="packet":value=lab.packet(a.pair,a.side)
