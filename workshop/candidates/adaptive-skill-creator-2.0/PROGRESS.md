@@ -1,6 +1,6 @@
 # ASC 2.0 — progress register
 
-Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06201cb9aae052d54847c7ee74526e5a8`. Base existing Validate runs 49299485385 and 49299400966 passed. First candidate 5ffa736 passed structure (0 errors, 11 existing advisories) and all 76 tests, including six ASC tests; existing Validate run 49304618057 failed only on an extra blank line in the handoff Markdown. The formatting issue is corrected, with no change to the original specification or frozen cases. Second candidate 2054d04 also passed the validator and all 76 tests; run 49304930647 failed Markdown on a literal Python filename in the new adoption map. It is now formatted as code. Full Validate on the corrected candidate is required before main. Do not advance to M1 in this assignment.
+Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06201cb9aae052d54847c7ee74526e5a8`. Base existing Validate runs 49299485385 and 49299400966 passed. First candidate 5ffa736 passed structure (0 errors, 11 existing advisories) and all 76 tests, including six ASC tests; existing Validate run 49304618057 failed only on an extra blank line in the handoff Markdown. The formatting issue is corrected, with no change to the original specification or frozen cases. Second candidate 2054d04 also passed the validator and all 76 tests; run 49304930647 failed Markdown on a literal Python filename in the new adoption map. It is now formatted as code. Corrected candidate 9800e7f passed the complete Validate workflow ([run 49305162443](https://github.com/sonomaserena/The-Skill-House/actions/runs/49305162443)), including all 76 unit tests (six ASC M0), zero structural errors, 11 pre-existing advisories and Markdown. Comparison against the pinned House base shows no changes to skills, plugins, qualification, registry or workflows. Engineering acceptance is demonstrated; this closeout record must pass the existing workflow before integration. Do not advance to M1 in this assignment.
 
 | Acceptance requirement | Evidence at candidate creation |
 | --- | --- |
@@ -17,7 +17,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 
 | Milestone | Disposition |
 | --- | --- |
-| ASC M0 Architecture & Preservation | Engineering evidence passed; full corrected-candidate CI gate pending |
+| ASC M0 Architecture & Preservation | Engineering gate passed; closeout and main integration subject to existing Validate |
 | ASC M1 Unified Construction Engine | Planned; not started |
 | ASC M2 Empirical Evaluation Laboratory | Planned; actual runtime authorization separate |
 | ASC M3 Activation & Repair Optimization | Planned |
@@ -27,4 +27,4 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | ASC M7 Skill House Integration | Live integration blocked by existing QEP stop |
 | ASC M8 Comparative Qualification | Planned; independent assessment and owner gate required |
 
-No upstream scripts executed, no current canonical skill changes, no new automation, no private QEP mutation or M1 implementation. Full publisher release distribution provenance and installed-package byte parity are not inferred. M0 records evidence and unknowns; actual new runtime behavior, semantic contract implementation, source code reuse clearance, native host activation and comparative performance belong to later milestones.
+All six installed textual resources exposed to this session (entrypoint, four references and checker) were compared with the historical source and match after trimming trailing whitespace and the tool resource-list wrapper. YAML and icon are not exposed by the installed read tool, so full installed-package parity remains unverified. No upstream scripts executed, no current canonical skill changes, no new automation, no private QEP mutation or M1 implementation. Full publisher release distribution provenance and installed-package byte parity are not inferred. M0 records evidence and unknowns; actual new runtime behavior, semantic contract implementation, source code reuse clearance, native host activation and comparative performance belong to later milestones.
