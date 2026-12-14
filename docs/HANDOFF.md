@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Adaptive Skill Creator 2.0 M2 evaluation laboratory
+
+- Owner authorized ASC M2 only. Base 81b152b, branch asc/m2-empirical-evaluation. [Laboratory manual](../workshop/candidates/adaptive-skill-creator-2.0/M2-LABORATORY.md), [frozen plan](../evaluations/adaptive-skill-creator/2.0-m2/plan.md), [closeout](../evaluations/adaptive-skill-creator/2.0-m2/report.md), [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md).
+- M2 plan frozen at 8cad642; candidates 220f3cc, d1c3103 and 52e32b6 passed existing Validate 49319284104, 49319528188 and 49320158188. Latest 105 tests, 14 M2 methods, zero structural errors, 11 existing advisories. Implemented local normalized capture/review, blind comparison, paired aggregation, two-stage lineage, legacy checker and exact M1 pilot preparation.
+- Engineering verified; actual fresh empirical gate blocked. No authorized runtime, no model outputs; two planned pairs/four blocked sides, zero model executions. Preserve this limitation on integration. Original ASC, QEP and frozen earlier evidence untouched. No new agents, paid calls, automations or M3. Next: owner-authorized fresh matched pilot with preserved outputs/transcripts and review, then operational M2 closeout; M3 remains stopped.
+
 ## 2026-12-14 — Adaptive Skill Creator 2.0 M1 construction engine
 
 - Owner authorized ASC M1 only. Base 7b6e45c; branch asc/m1-unified-construction. [Construction manual](../workshop/candidates/adaptive-skill-creator-2.0/M1-CONSTRUCTION.md), [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md), [verification plan](../evaluations/adaptive-skill-creator/2.0-m1/plan.md).

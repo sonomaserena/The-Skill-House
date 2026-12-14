@@ -18,8 +18,8 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | Milestone | Disposition |
 | --- | --- |
 | ASC M0 Architecture & Preservation | Complete — merged at 7b6e45c, main Validate 49305546294 passed |
-| ASC M1 Unified Construction Engine | Engineering verified — closeout recorded, merge subject to final Validate |
-| ASC M2 Empirical Evaluation Laboratory | Planned; actual runtime authorization separate |
+| ASC M1 Unified Construction Engine | Complete — merged at 81b152b, main Validate 49311329069 passed |
+| ASC M2 Empirical Evaluation Laboratory | Engineering verified; empirical acceptance blocked on authorized fresh execution |
 | ASC M3 Activation & Repair Optimization | Planned |
 | ASC M4 Knowledge & Reverse Engineering | Planned |
 | ASC M5 Cross-Platform Compilation | Planned |
@@ -34,3 +34,9 @@ All six installed textual resources exposed to this session (entrypoint, four re
 Owner authorized M1 only. Main base 7b6e45c; existing main Validate 49305546294 passed. Initial candidate 0f8ae58 passed [Validate 49309930450](https://github.com/sonomaserena/The-Skill-House/actions/runs/49309930450) with 90 tests, zero structural errors, 11 existing advisories. All 14 new M1 tests passed. Hardening adds destination isolation, active SVG pattern and nested archive rejection, schema-shaped success results and a future-safe historical preservation test. Hardened candidate 2c4a077 passed Validate 49310654885 with 91 tests; documented candidate 0e50a65 passed [Validate 49310882400](https://github.com/sonomaserena/The-Skill-House/actions/runs/49310882400). Exact comparison to M0 shows no changes to held skills, plugins, registry, qualification, workflows or frozen M0 evaluation files. Both retained license blob IDs match the upstream pins. All M1 engineering acceptance criteria are met within the structural scope; [closeout](../../../evaluations/adaptive-skill-creator/2.0-m1/report.md) and [observed hashes](../../../evaluations/adaptive-skill-creator/2.0-m1/observations.json) record the actual evidence. Final closeout commit must pass existing CI before integration. See [construction manual](M1-CONSTRUCTION.md) and [verification plan](../../../evaluations/adaptive-skill-creator/2.0-m1/plan.md).
 
 No new model calls, native installation, independent agents, additional automations, QEP mutation or M2 implementation. Structural proof is distinct from behavioral testing; the frozen M0 behavioral cases remain unrun.
+
+## M2 — Empirical Evaluation Laboratory
+
+Owner authorized M2 only. Base 81b152b; main Validate 49311329069 passed. Frozen M2 verification and pilot plan committed before implementation at 8cad642. Initial candidate 220f3cc passed Validate 49319284104 (103 tests); hardened candidate d1c3103 passed 49319528188 (104 tests); documented candidate 52e32b6 passed [Validate 49320158188](https://github.com/sonomaserena/The-Skill-House/actions/runs/49320158188) (105 tests, 14 new M2 methods, zero structural errors, 11 pre-existing advisories). Source notices match pinned blobs. Exact diff leaves held skill packages, registry, qualification, prior M0/M1 evaluation folders and workflows untouched. [Closeout](../../../evaluations/adaptive-skill-creator/2.0-m2/report.md) and [observed pilot hashes](../../../evaluations/adaptive-skill-creator/2.0-m2/observations.json) retain evidence; [Laboratory manual](M2-LABORATORY.md) explains operation.
+
+M2 engineering gate passes. The fresh empirical gate is blocked: no Claude/Codex CLI or authorized fresh model endpoint in this session; no new agents or paid calls. The actual deterministic pilot preparation reproduced the M1 skill archive, froze a two-pair no-skill comparison, and recorded four blocked assignments without outputs or scores. Zero fresh model executions. No creator performance claim. Preserve the block, complete the fresh matched trial with actual captures and review before M2 operational closeout; do not start M3. Final closeout commit is subject to existing CI prior to integration. QEP remains suspended; no new automation, independent agent, paid call, installed modification or live QEP write.

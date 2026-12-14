@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "milestone": "ASC M2",
+  "validated_commit": "52e32b6319b609a44cac87d54f5e1fe796bb682e",
+  "base": "81b152b274edcf25bef0909c1cd9ab318bb8e1dd",
+  "engineering_status": "verified",
+  "operational_status": "blocked",
+  "workflow_runs": [
+    {
+      "id": 49319284104,
+      "commit": "220f3cc86bae7c2ee24507cf34f0aa1c7c2c0ca6",
+      "tests": 103,
+      "conclusion": "success"
+    },
+    {
+      "id": 49319528188,
+      "commit": "d1c3103050f68b64102f0748e37e93a521c5e247",
+      "tests": 104,
+      "conclusion": "success"
+    },
+    {
+      "id": 49320158188,
+      "commit": "52e32b6319b609a44cac87d54f5e1fe796bb682e",
+      "tests": 105,
+      "conclusion": "success"
+    }
+  ],
+  "pilot": {
+    "type": "no-skill versus exact M1 generated skill; not creator comparison",
+    "source": "GitHub Actions 49320158188, job 151760886776 actual emitted pilot preparation hashes",
+    "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+    "blocked_plan_hash": "02ef4baa9fbfec6dd9f34deddc70c3a3dd8ce33ebc60017b10e6a167649fc192",
+    "candidate_archive_sha256": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+    "baseline_no_skill_hash": "73b803c560a695253f33ad159293699b85558c48a95c64bef22e934f5732e709",
+    "planned_pairs": 2,
+    "planned_sides": 4,
+    "blocked_sides": 4,
+    "actual_model_executions": 0,
+    "completed_pairs": 0,
+    "mean_paired_delta_pp": null,
+    "cost": null,
+    "duration_ms": null,
+    "reason": "No authorized fresh model runtime available. Claude and Codex executables absent in session; no explicit model-provider credential variables present; no independent agents or paid calls authorized.",
+    "artifact_retention": "Temporary CI workspaces; reproduce locally via m2_pilot. No actual model output exists.",
+    "next_action": "Founder-authorized fresh matched runtime, exact frozen configuration, actual four captures, review, and closeout; no M3 progression across operational gate."
+  },
+  "license_blobs": {
+    "superpowers": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+    "magnus": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7"
+  },
+  "restrictions": "No QEP changes, agents, automations, installation, model calls or M3 work. No private data."
+}
