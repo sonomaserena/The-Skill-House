@@ -156,7 +156,6 @@ The record is in [the migration map](../workshop/candidates/intent-refinery/migr
 4. **The M4 defaults ship:** the 0.2.1 icon, the author without an email address, and three starter prompts. The Mux row still needs the founder's OK.
 5. **Released means installed.** Status moves to `released` only when an install, a use and a rollback are checked on a named host. Master Constraint Generator 0.2.1 stays unchanged as the rollback copy.
 
-
 ## D-028: QEP foundation and Factory consolidation
 
 **2026-12-14.** Founder approved QEP Master Implementation Work Plan v1.0. [QEP decisions](../qualification/DECISIONS.md) record the governing architecture and implementation defaults. Master Skill Factory is to be absorbed, with physical migration subject to preservation and validation. Existing house decisions, including D-018, D-022 and D-027, remain intact. QEP is release-specific and does not replace the house inventory or imply previous qualification. The repository is currently public; private QEP records must remain outside it.

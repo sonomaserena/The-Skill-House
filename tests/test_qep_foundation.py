@@ -1,5 +1,8 @@
 """M0 contract checks; synthetic records only."""
 import json
+import re
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
@@ -19,6 +22,16 @@ class QEPFoundationTests(unittest.TestCase):
         for band in ("95–100", "85–94", "75–84", "60–74", "0–59"):
             self.assertIn(band, rubric)
         self.assertEqual(set(SCHEMA["$defs"]["case"]["properties"]["ratings"]["anyOf"][0]["properties"]), set(WEIGHTS))
+
+    def test_documentation(self):
+        repo = ROOT.parent
+        for path in ROOT.rglob("*.md"):
+            with self.subTest(path=path.name):
+                text = path.read_text()
+                for link in re.findall(r"\[[^\]]+\]\(([^)]+)\)", text):
+                    if "://" not in link and not link.startswith("#"):
+                        self.assertTrue((path.parent / link.split("#")[0]).exists(), link)
+                subprocess.run([sys.executable, "-I", str(repo / "skills/clean-markdown/scripts/validate_md.py"), str(path)], check=True)
 
     def test_release_identity(self):
         release = dict(kind="release", id="synthetic-release", created_at="2026-12-14T00:00:00Z",

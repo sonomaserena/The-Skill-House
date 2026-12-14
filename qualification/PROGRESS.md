@@ -37,6 +37,10 @@ Date: 2026-12-14. M0 implementation candidate; close only after repository valid
 
 This is pilot feasibility evidence only. No assessment scores, live private registry, remediation routing, native creation webhook or delivery guarantee established.
 
+## Validation history
+
+- Candidate `a8c9477`: GitHub Validate run 49258023548 passed structural validation (0 errors, 11 existing advisories) and all 37 tests, including three M0 contract tests. Markdown failed on an extra blank line in the house decision register; corrected in follow-up. Added QEP-specific Markdown/link checks to the existing unit-test suite.
+
 ## Next action
 
 After M0 acceptance and merge, reconcile M1.01 and M1.03/M1.06 evidence, choose and authorize private storage, establish the skill source and durable checkpoint/dedupe, then verify exception handling and controlled live detection. No duplicate automation. Any externally mutating test requires owner authorization as applicable.
