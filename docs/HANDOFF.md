@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — ASC M2 closed; M3 engineering verified, empirical gates open
+
+- Branch claude/quirky-fermi-5q9pz3 from main c67f70a. The founder confirmed custody of the private M2 bundle, and M2 is closed (ASC-D26). Every further model execution now needs its own founder authorization naming the experiment, plan hash, ceiling, protocol, zero charge and reviewer (ASC-D27).
+- M3 plan frozen at eb13680 before any code. New [activation](../scripts/asc/activation.py) and [repair](../scripts/asc/repair.py) tools and a [pilot preparer](../scripts/asc/m3_pilot.py). See the [closeout](../evaluations/adaptive-skill-creator/2.0-m3/report.md), [manual](../workshop/candidates/adaptive-skill-creator-2.0/M3-ACTIVATION-REPAIR.md), [source review](../workshop/candidates/adaptive-skill-creator-2.0/provenance/M3-SOURCE-REVIEW.md) and ASC-D28/D29. The validator reported no structural errors and 122 tests passed locally (17 new), with four planted defects caught.
+- Open: R1 routing experiment (plan `fed43dbe…b290`, at most 84 executions) and R2 reproduce-and-retest of the M2 boundary failure (case `6bc1010f…4b5d`, at most 18). Both are prepared with zero executions and need separate founder authorization. Native host selection is unverified.
+- Next: the founder decides on ASC-D29. The recommendation is R2 first. Without authorization both gates stay open. M4 has not started. QEP suspension unchanged. No model calls, agents, automations, installs or QEP writes.
+
 ## 2026-12-14 — ASC M2 fresh pilot executed; operational gate met
 
 - Branch claude/quirky-fermi-5q9pz3 from main 2f8974f. Under the founder's limited authorization, exactly four isolated executions ran: headless Claude Code CLI subprocesses on the subscription token, one call each, with no tools, no retries and no overage. The plan was frozen and pushed at 52903c7 before dispatch; the dataset and rubric hash is unchanged. See the [fresh pilot closeout](../evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md), [observations](../evaluations/adaptive-skill-creator/2.0-m2/fresh-observations.json), and ASC-D24/D25.

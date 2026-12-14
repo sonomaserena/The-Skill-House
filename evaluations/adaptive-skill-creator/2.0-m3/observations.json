@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "milestone": "ASC M3",
+  "plan": {
+    "commit": "eb136807daf15153e61fb541222bfbda5654b9a4",
+    "sha256": "8b402600c4712bd8260eb9f75a2316af80793b640bfca1b92eaf7613f1bfc785"
+  },
+  "engineering_status": "verified",
+  "empirical_status": "open: separate founder authorization pending under ASC-D27",
+  "model_executions": 0,
+  "local_checks": {
+    "validator": "0 structural errors",
+    "tests_total": 122,
+    "tests_m3": 17,
+    "planted_defects_caught": [
+      "invalid reply counted as exclusion",
+      "final results accepted before selection",
+      "cycle limit raised to three",
+      "pending retest result allowed to resolve"
+    ],
+    "frozen_plan_alignment": "first draft refused pending retest results; corrected to A08 (pending or blocked makes the cycle blocked) before closeout"
+  },
+  "pilots": {
+    "R1": {
+      "experiment": "asc-m3-r1-routing",
+      "dataset_hash": "a2824847e2bb55662421c664a42120d539bb3e8c88f46cbcaa6be216a31f8e79",
+      "plan_hash": "fed43dbefa7c57c9648a82dcfc2da250062825a50e0c58cbef2b40f9d114b290",
+      "m0_cases_sha256": "ae8fdf756e04fd0af95367fce85f2e5892a17170744f9753a1d4e3a8a769ccb9",
+      "incumbent_skill_sha256": "c269c9da6b402ca89abf37c1ca1084ea388c1866dfc222cf3c1e3471ccdc3643",
+      "queries": 12,
+      "candidates": ["incumbent"],
+      "max_executions": 84,
+      "executions_recorded": 0,
+      "authorization": "pending"
+    },
+    "R2": {
+      "case": "asc-m3-r2-meeting-notes",
+      "case_hash": "6bc1010fdc7f65fd97453c3456e378f233af5085aa04f0779d66bcaf1d074b5d",
+      "failed_case": "m2-downstream-pilot-fresh.boundary",
+      "parent_release": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+      "successor_version": "0.1.1",
+      "successor_sha256": "9820098bee57bbd1f11838183e11913572d2bc88596c115ef48951bc4a29070e",
+      "diff_sha256": "96ffccbe0b1375d32dbb7d5819891014521f818290f2ef23243d68c1ff40c805",
+      "disposition": "proposed",
+      "reproduction": "not yet run",
+      "lab_dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+      "max_executions": 18,
+      "authorization": "pending"
+    }
+  },
+  "native_host_selection": "unverified",
+  "restrictions": "No model calls, agents, automations, paid calls, installation, QEP writes or M4 work. No private data."
+}

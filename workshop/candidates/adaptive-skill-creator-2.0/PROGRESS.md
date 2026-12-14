@@ -20,7 +20,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | ASC M0 Architecture & Preservation | Complete — merged at 7b6e45c, main Validate 49305546294 passed |
 | ASC M1 Unified Construction Engine | Complete — merged at 81b152b, main Validate 49311329069 passed |
 | ASC M2 Empirical Evaluation Laboratory | Complete: closed 2026-12-14 on founder confirmation of bundle custody (ASC-D26) |
-| ASC M3 Activation & Repair Optimization | In progress: founder authorized 2026-12-14; plan frozen before implementation |
+| ASC M3 Activation & Repair Optimization | Engineering verified 2026-12-14; routing experiment and repair retest open pending separate authorization (ASC-D29) |
 | ASC M4 Knowledge & Reverse Engineering | Planned |
 | ASC M5 Cross-Platform Compilation | Planned |
 | ASC M6 Evaluation Studio | Planned |
@@ -48,3 +48,9 @@ Main c12e5a9 passed Validate 49320599872. The [empirical review](../../../evalua
 ### M2 fresh pilot, 2026-12-14
 
 The founder authorized four isolated executions. The [fresh pilot closeout](../../../evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md) and [observation record](../../../evaluations/adaptive-skill-creator/2.0-m2/fresh-observations.json) record the outcome. The plan `d393d53d…a4a1` was frozen and pushed at `52903c7` before dispatch, with the dataset and rubric unchanged. Four headless CLI executions ran, one call each, with no retries, no tools and no overage. Captures were imported, reviewed same-session against blind packets, compared, revealed, analyzed and aggregated. Results: ordinary 6/6 against 6/6, boundary 5/6 against 5/6, mean paired difference 0.0 points, no vetoes. Both boundary outputs filed the unconfirmed draft under Decisions. The v1 checker reports a valid record with 2 passed and 2 failed. M2's operational gate is met as honestly labeled, non-independent review; the milestone is eligible for closure once the founder holds the private bundle. No gain or superiority is claimed. M3 is not started and the QEP suspension is unchanged.
+
+## M3 — Activation & Repair Optimization
+
+Founder authorized M3 on 2026-12-14 with M2 closed (ASC-D26) and every further execution requiring its own authorization (ASC-D27). The [plan](../../../evaluations/adaptive-skill-creator/2.0-m3/plan.md) was frozen at eb13680 before any M3 code. The [closeout](../../../evaluations/adaptive-skill-creator/2.0-m3/report.md), [observations](../../../evaluations/adaptive-skill-creator/2.0-m3/observations.json) and [operating manual](M3-ACTIVATION-REPAIR.md) record the result. The new activation and repair tools pass every engineering gate: neighbor-aware datasets with `none`, confusion metrics with null zero denominators, partition isolation and spending, bounded variants, scoped repair records, targeted retests with protected regressions, and the two-cycle stop. 122 tests pass locally, 17 of them new, and four planted defects were caught. A review against the frozen plan found the first draft refused pending retest results where A08 says they block. The code was corrected before closeout.
+
+Both empirical pilots are prepared from frozen material with zero executions. R1 runs the M0 routing seed against the 1.1.1 description (ceiling 84). R2 reproduces and retests the M2 boundary failure with a one-line body repair (ceiling 18). Both wait for founder authorization (ASC-D29). Native host selection is unverified. No model calls, agents, automations, installs or QEP writes. M4 is not started and the QEP suspension is unchanged.
