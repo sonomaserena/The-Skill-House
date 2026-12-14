@@ -121,3 +121,32 @@ class QualificationTests(unittest.TestCase):
         for ev in self.observations(plan):
             s.add_evidence(self.db,ev)
         self.assertEqual(self.finish(self.ratings(plan))["state"],"qualified")
+
+    def test_d1_bridge_batch_and_compare_and_set(self):
+        from qualification.engine import bridge
+        rev,case=s.current(self.db,"release")
+        tasks={k:dict(task="matched task" if k in ("artifact_run","baseline_run") else k,expected="expected observation") for k in e.check_matrix("standalone_skill","low")}
+        plan,batch=bridge.start_batch(rev,case,risk="low",frozen_at=NOW,builder_id="builder",judge_id="judge",
+            tasks=tasks,model="fixture",host="fixture",settings={},tools=[],budget={"calls":3},approvals=[])
+        with self.db:
+            for st in batch:
+                self.db.execute(st["sql"],st["params"])
+        rev,case=s.current(self.db,"release")
+        evidence=self.observations(plan)
+        with self.db:
+            for ev in evidence:
+                st=bridge.evidence_statement(ev)
+                self.db.execute(st["sql"],st["params"])
+        result,st=bridge.final_statement(rev,case,plan,evidence,[],self.ratings(plan),
+            assessor_id="judge",independent_attested=True,updated_at=LATER)
+        self.assertEqual(result["score"],100)
+        with self.db:
+            extra=bridge.evidence_statement(dict(evidence[0],id="new-observation"))
+            self.db.execute(extra["sql"],extra["params"])
+            self.assertEqual(self.db.execute(st["sql"],st["params"]).rowcount,0)
+        self.assertEqual(s.current(self.db,"release")[1]["state"],"assessing")
+        result,st=bridge.final_statement(rev,case,plan,evidence+[dict(evidence[0],id="new-observation")],[],self.ratings(plan),
+            assessor_id="judge",independent_attested=True,updated_at=LATER)
+        with self.db:
+            self.assertEqual(self.db.execute(st["sql"],st["params"]).rowcount,1)
+        self.assertEqual(s.current(self.db,"release")[1]["state"],"qualified")
