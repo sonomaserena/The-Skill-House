@@ -2,6 +2,14 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery 2.0.0, complete
+
+- **`skills/intent-refinery` 2.0.0-rc.1 to 2.0.0, the Claude edition.** Why: the founder declared Intent Refinery complete and waived M5's qualification batch as too costly ([D-027](docs/decisions.md#d-027-intent-refinery-is-complete-without-qualification)). Changed: `metadata.version` only. Status `candidate` to `approved`, with qualification waived. Re-pinned. Not behaviour-tested.
+- **`plugins/intent-refinery` 2.0.0-rc.1 to 2.0.0, the ChatGPT edition** (inventory id `intent-refinery-chatgpt`). Changed: both manifests' `version` and the method copy's `SKILL.md`, kept byte-identical to the Claude edition. Status `candidate` to `approved`. Re-pinned. Not behaviour-tested.
+- **New script, `scripts/build_release_zip.py`.** It builds a reproducible, install-shaped ZIP of a skill or plugin, so a recorded hash can be rebuilt from the committed files.
+- **New [release notes](workshop/candidates/intent-refinery/release-notes.md)** with both packages' hashes, install steps for each host, rollback to MCG 0.2.1 and known limits. The lifecycle's `approved` now also covers a recorded founder waiver ([architecture](docs/architecture.md#lifecycle)). The M5 plan is marked not run, with its cases and checks kept.
+- **Kept:** MCG 0.2.1 unchanged as the rollback copy, with its notes updated to name what supersedes it.
+
 ## 2026-12-14: Intent Refinery M5 qualification cases frozen
 
 - **New cases in `evaluations/intent-refinery/release-qualification/`.** Why: the founder supplied five replacement prompts for M5 (D40). Each is frozen unedited as an unlabelled case file, taken directly from the document's XML by `source/extract_cases.py`, with the source document kept byte for byte. The category mapping is in a separate `key.md` that executors never see. The plan gains the tasks table with hashes, the exact executor message, the per-case checks, name masking for the founder's judging copies, and a usage estimate. Its method and pass rule are unchanged. No skill changed and no run has started.

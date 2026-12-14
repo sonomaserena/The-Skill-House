@@ -1,6 +1,6 @@
 {
   "name": "intent-refinery",
-  "version": "2.0.0-rc.1",
+  "version": "2.0.0",
   "description": "Calibrate which instructions in a prompt govern, and how strongly: Must, Default or Open. Tighten prompts that drift, loosen ones that come back stiff, audit what a prompt really asks for or why an output went wrong, and turn a sample you love into constraints. Formerly Master Constraint Generator.",
   "author": {
     "name": "Serena Sonoma"

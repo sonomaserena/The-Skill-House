@@ -39,7 +39,7 @@ Repair candidates that came from testing rather than from a dossier:
 
 Rebuilds the founder commissioned:
 
-- [Intent Refinery, formerly Master Constraint Generator](candidates/intent-refinery.md). The founder's 2.0 specification plus approved amendments. Release candidate `2.0.0-rc.1` after milestone M4, in two editions: the Claude skill at [`skills/intent-refinery`](../skills/intent-refinery/SKILL.md) and the ChatGPT plugin at `plugins/intent-refinery`. Qualification (M5) is next.
+- [Intent Refinery, formerly Master Constraint Generator](candidates/intent-refinery.md). The founder's 2.0 specification plus approved amendments. Complete at `2.0.0`, approved by the founder with qualification waived (D-027), in two editions: the Claude skill at [`skills/intent-refinery`](../skills/intent-refinery/SKILL.md) and the ChatGPT plugin at `plugins/intent-refinery`. Install steps, package hashes and rollback are in [the release notes](candidates/intent-refinery/release-notes.md).
 
 ## Depth
 

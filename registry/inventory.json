@@ -478,17 +478,17 @@
         "skills/instructions/references/mcg_quick_intake_v1_template.md": "897a8485e7b8279afe87d53833b40a9575d8c97d3417db12288888b416d2d573",
         "skills/instructions/references/mcg_runtime_orchestrator_v1_engine.md": "a55048405967f44ad81ad8dffe3ef8204367a3f3d110c50bb1945cc1e232ecc2"
       },
-      "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux. Superseded by intent-refinery (2.0, in development); kept unchanged as its rollback copy."
+      "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux. Superseded by intent-refinery 2.0.0 (Claude) and intent-refinery-chatgpt 2.0.0 (ChatGPT); kept unchanged as their rollback copy."
     },
     {
       "id": "intent-refinery",
       "name": "Intent Refinery",
       "kind": "skill",
-      "status": "candidate",
+      "status": "approved",
       "owner": "founder",
       "summary": "Calibrates which prompt instructions govern and how strongly (Must, Default, Open): tightens drifting prompts, loosens over-rigid ones, leaves working ones alone. Formerly Master Constraint Generator.",
       "path": "skills/intent-refinery",
-      "version": "2.0.0-rc.1",
+      "version": "2.0.0",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -501,23 +501,23 @@
       "deployments": [],
       "depends_on": [],
       "files": {
-        "SKILL.md": "1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386",
+        "SKILL.md": "f05f83682a186956cf9c505e874b7ffbcf4a8d852fcaaa18c6273a5124a45073",
         "references/conditional-modules.md": "73167266ef3638572071184f7359450c33dfa96f7b88b200c0b3a88837879c5a",
         "references/conflicts-and-dependencies.md": "75b9227c1b164da8bdd795699fad3c5a9126887fa269f7ef65f96f880aba6ac9",
         "references/constraint-compiler.md": "3619691f65d2eb92a6316c64702b39b81828c7eea06d5ec0893c599339b26e2f",
         "references/gold-corpus.md": "8ee46d007ac460c26ade353346b9c2b5281a4a09ab3624ac39d807b7134f4410"
       },
-      "notes": "Claude edition and shared method (D-023, D34). Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Milestone M4 release candidate: all five commands (/constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen), portable handoffs to Prompt Foundry Nexus and Constraint Architect, and a per-command reference loading map. The ChatGPT edition, intent-refinery-chatgpt, carries a byte-identical copy of this folder, enforced by tests/test_intent_refinery_editions.py. Not behaviour-tested: qualification is M5, and release needs the founder's approval."
+      "notes": "Claude edition and shared method (D-023, D34). Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Version 2.0.0, complete: all five commands (/constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen), portable handoffs to Prompt Foundry Nexus and Constraint Architect, and a per-command reference loading map. The ChatGPT edition, intent-refinery-chatgpt, carries a byte-identical copy of this folder, enforced by tests/test_intent_refinery_editions.py. Approved by the founder with qualification waived (D-027): M5's cases and checks are frozen but no comparison ran, so it is not behaviour-tested. Not yet installed anywhere; release notes and install steps in workshop/candidates/intent-refinery/release-notes.md."
     },
     {
       "id": "intent-refinery-chatgpt",
       "name": "Intent Refinery (ChatGPT edition)",
       "kind": "plugin",
-      "status": "candidate",
+      "status": "approved",
       "owner": "founder",
       "summary": "ChatGPT plugin edition of Intent Refinery: calibrates which prompt instructions govern and how strongly (Must, Default, Open), with five commands. Formerly Master Constraint Generator.",
       "path": "plugins/intent-refinery",
-      "version": "2.0.0-rc.1",
+      "version": "2.0.0",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -532,12 +532,12 @@
         "intent-refinery"
       ],
       "depends_on": [],
-      "notes": "ChatGPT edition (D-023, D34). Self-contained: plugin.json and .codex-plugin/plugin.json in the founder's current manifest convention, agents/openai.yaml, and the icon carried byte for byte from MCG 0.2.1's assets/gpt-icon.png. Its skills/intent-refinery is a byte-identical copy of the Claude edition plus agents/openai.yaml, enforced by tests/test_intent_refinery_editions.py. Will supersede master-constraint-generator 0.2.1 on ChatGPT once released. Not behaviour-tested: qualification is M5, and release needs the founder's approval.",
+      "notes": "ChatGPT edition (D-023, D34). Self-contained: plugin.json and .codex-plugin/plugin.json in the founder's current manifest convention, agents/openai.yaml, and the icon carried byte for byte from MCG 0.2.1's assets/gpt-icon.png. Its skills/intent-refinery is a byte-identical copy of the Claude edition plus agents/openai.yaml, enforced by tests/test_intent_refinery_editions.py. Version 2.0.0, approved by the founder with qualification waived (D-027): not behaviour-tested. Supersedes master-constraint-generator 0.2.1 on ChatGPT once installed. Not yet installed anywhere; release notes and install steps in workshop/candidates/intent-refinery/release-notes.md.",
       "files": {
-        ".codex-plugin/plugin.json": "a86f51357233c2fa14f9620eca54c3526ace33bb043fc8489f6388b40a5aef17",
+        ".codex-plugin/plugin.json": "a9fea732317e46fabd9a26116241ab14c42598e6a399e2c577cf7061043ed77b",
         "assets/intent-refinery-icon.png": "d72b39549551507263e98c6fc9f7c3dbfb6fe377a0f614e1537ec968d54e8e77",
-        "plugin.json": "4ebb55c1ec0420aa45299a14d540391066d5f0811b40cbf7e257ccc34ccefb7e",
-        "skills/intent-refinery/SKILL.md": "1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386",
+        "plugin.json": "c4e05a024c6c235a313e28573f459c4f231b630b7a5180dd4743c18fe096916c",
+        "skills/intent-refinery/SKILL.md": "f05f83682a186956cf9c505e874b7ffbcf4a8d852fcaaa18c6273a5124a45073",
         "skills/intent-refinery/agents/openai.yaml": "8cf9c9553d3046918753cdfae03447bdc1a1184ed880291a8bdf793b7edf421d",
         "skills/intent-refinery/references/conditional-modules.md": "73167266ef3638572071184f7359450c33dfa96f7b88b200c0b3a88837879c5a",
         "skills/intent-refinery/references/conflicts-and-dependencies.md": "75b9227c1b164da8bdd795699fad3c5a9126887fa269f7ef65f96f880aba6ac9",

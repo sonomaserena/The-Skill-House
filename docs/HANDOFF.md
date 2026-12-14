@@ -2,6 +2,16 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Intent Refinery 2.0.0 complete
+
+- **Branch and base:** `claude/relaxed-edison-ctxi9o` from `4a153ed`. Merge and CI details follow below once pushed.
+- **Founder decision:** the founder declined M5's batch of ten agents as too costly, declared Intent Refinery complete, and asked for it to be prepared for both ChatGPT plugin and Claude skill development. Recorded as [D-027](decisions.md#d-027-intent-refinery-is-complete-without-qualification) and D41 in [the candidate](../workshop/candidates/intent-refinery.md). No agent ran in this session.
+- **What changed:** both editions are `2.0.0` and `approved`, with qualification waived. Only the version strings changed in the skill and the manifests, and both entries were re-pinned. `docs/architecture.md` now lets `approved` cover a recorded founder waiver, so the status doesn't claim a test. New `scripts/build_release_zip.py` builds reproducible install-shaped ZIPs. New [release notes](../workshop/candidates/intent-refinery/release-notes.md) cover both packages' hashes, install steps, rollback to MCG 0.2.1 and known limits. The M5 plan is marked not run, with its cases and checks kept for a later run. The workshop index, `CHANGELOG.md` and MCG's inventory notes were updated.
+- **Checked:** `python3 scripts/validate.py` gives 0 errors and the same 11 advisories, now with the house's strict checks applied to both approved entries. `python3 -m unittest discover -s tests` passes, including the editions test. Both ZIPs were built twice and gave the same hashes. Their layouts match M4's, with both manifests at `2.0.0`, no traversal and no corrupt entries. The clean-markdown checker passes every changed Markdown file.
+- **Not checked:** behaviour, and whether either host accepts its package. Nothing was installed.
+- **Defaults that shipped:** the 0.2.1 icon, the author without an email address, three ChatGPT starter prompts. The Mux row for Intent Refinery still needs the founder's OK, because it's a Notion write.
+- **Next action:** none for Intent Refinery unless the founder installs it. After an install, record the deployment, and move the status to `released` once install, use and rollback are checked on that host. The frozen M5 cases can be run later if the founder ever wants evidence.
+
 ## 2026-12-14 — Intent Refinery M5: cases frozen, batch awaiting the founder's OK
 
 - **Branch and base:** `claude/relaxed-edison-ctxi9o` from `7ed6b63`, fast-forwarded to `main` at `e52297b` under D-014. The remote SHA was confirmed. The Validate workflow passed on `main` (run 49241499137) and on the branch (run 49241494661).

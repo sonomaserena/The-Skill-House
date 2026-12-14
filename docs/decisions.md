@@ -145,3 +145,13 @@ The record is in [the migration map](../workshop/candidates/intent-refinery/migr
 8. **Evidence limits.** The `openai.yaml` rules come from the OpenAI skill creator's `references/openai_yaml.md` (Apache-2.0), read from its public upstream because the house copy lacks it. The `agent-plugins.org` manifest schema couldn't be reached from this session, so the manifests were checked against the founder's working ones.
 
 The record is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md#what-m4-added).
+
+## D-027: Intent Refinery is complete without qualification
+
+**2026-12-14. Founder instruction.** The founder declined M5's comparison batch, ten agents estimated at 450,000–600,000 tokens, as too costly. Instead the founder declared Intent Refinery complete and asked for it to be prepared for both ChatGPT plugin and Claude skill development. This is the founder's authorization to close the project. What followed:
+
+1. **Both editions are version `2.0.0` and status `approved`.** The lifecycle defined `approved` as passing a frozen plan. Intent Refinery didn't run one, so the definition in [architecture](architecture.md#lifecycle) now also allows a founder sign-off with qualification explicitly waived and recorded as a decision. The inventory notes say it isn't behaviour-tested, so the status claims a sign-off, not a test result.
+2. **M5 is closed, not run.** The frozen cases, key and checks stay in `evaluations/intent-refinery/release-qualification/`, and can be run later without rewriting them. No result is claimed.
+3. **Install-shaped packages are reproducible.** `scripts/build_release_zip.py` builds both ZIPs with a fixed timestamp and order, so a hash in the [release notes](../workshop/candidates/intent-refinery/release-notes.md) can be rebuilt from the committed files. The ZIPs themselves aren't committed.
+4. **The M4 defaults ship:** the 0.2.1 icon, the author without an email address, and three starter prompts. The Mux row still needs the founder's OK.
+5. **Released means installed.** Status moves to `released` only when an install, a use and a rollback are checked on a named host. Master Constraint Generator 0.2.1 stays unchanged as the rollback copy.

@@ -1,5 +1,7 @@
 # Evaluation plan: intent-refinery, release-qualification
 
+**Not run: qualification waived by the founder, 2026-12-14 ([D-027](../../../docs/decisions.md#d-027-intent-refinery-is-complete-without-qualification)).** The founder declined the batch of ten agents as too costly and approved Intent Refinery 2.0.0 without it. The cases, key and checks below are kept as frozen, and can be run later against the released version. No result is claimed. Case-5's follow-up was never settled.
+
 **Inputs frozen 2026-12-14. Checks written the same day, before any run.** The founder supplied five replacement prompts for M5. They are frozen below by hash, unedited, and the per-case checks were written from them before any executor started. One founder answer is still open: whether case-5 gets a follow-up message that changes a requirement (see [Case-5's follow-up](#case-5s-follow-up)). Once it's settled, the answer and any message's hash are recorded here, and the plan is frozen. No case, check or pass rule may change after the first run starts.
 
 - **Skill and version:** Intent Refinery `2.0.0-rc.1`, the Claude edition, held at `skills/intent-refinery` and delivered by M4 on 2026-12-14. Its `SKILL.md` SHA-256 is `1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386`, and the inventory pins its references. If a later fix changes the skill before the run, record the new hash here first.

@@ -34,7 +34,7 @@ discovered -> collected -> assessed -> candidate -> evaluated -> approved -> rel
 - **assessed:** reviewed: frontmatter, structure, licensing, overlaps and known defects recorded.
 - **candidate:** a new or revised package ready for testing.
 - **evaluated:** at least one frozen-plan run recorded, whatever the result.
-- **approved:** passed its plan with no critical failures; the founder or Steward signed off.
+- **approved:** passed its plan with no critical failures; the founder or Steward signed off. Or the founder signed off with qualification explicitly waived, recorded as a decision, with the entry's notes saying it isn't behaviour-tested.
 - **released:** exported to a named platform with install, use and rollback checked.
 
 A skill can be installed and in daily use while still `collected`. Where it runs is recorded in `deployments`; status only tracks what the house has verified.

@@ -3,7 +3,7 @@ name: intent-refinery
 description: "Decide which instructions in a prompt actually change what a model does, and how strongly each should govern: Must, Default or Open. Use to tighten a prompt that drifts or comes back generic, to loosen one so over-rigid it produces stiff, dutiful output, to audit what a prompt is really asking for or why an output went wrong, to turn a sample the person loved into the constraints that would produce more like it, or to rebuild a rough prompt around its real constraints. Commands: /constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen. Leaves a prompt that already works alone. Formerly Master Constraint Generator. Not for writing a new general-purpose prompt with nothing to calibrate (Prompt Foundry Nexus), for designing how a model should reason and operate inside its boundaries (Constraint Architect), or for doing the task the prompt describes."
 license: "Founder-owned; all rights reserved"
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0"
 ---
 
 # Intent Refinery
