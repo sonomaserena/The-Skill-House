@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP M1 Sentinel core implemented
+
+- Branch qep/m1-sentinel, base cab2e144. Candidate 407f13c passed Validate run 49262234736. Private authenticated registry provisioned, 33 plugin baseline identities verified and 14 founder-owned skill entries persisted.
+- Direct controlled synthetic tests verified new and changed releases, dedupe, checkpoint retention on failure, stale-write rejection, and one-time outbox claim. The existing Sentinel task was updated in place; no new schedule or scheduled test run.
+- See [QEP progress](../qualification/PROGRESS.md), [decisions](../qualification/DECISIONS.md) and [runbook](../qualification/sentinel/README.md). M1 implementation may merge after validation; full acceptance remains open for automatic real-change detection, scheduled backend access and notification delivery. No M2 work begun.
+- Next: direct discovery on demand; obtain outstanding operational evidence without duplicating the task. No public registry data or monitored assets changed.
+
 ## 2026-12-14 — QEP M0 foundation complete
 
 - Branch `qep/m0-foundation`, base `a00a1c7`. See [QEP progress](../qualification/PROGRESS.md) for task traceability and acceptance.

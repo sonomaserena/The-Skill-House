@@ -26,3 +26,14 @@
 | QEP-D015 | Formalize severity, state transitions and access matrix in linked standards; substantive governance changes require owner approval. |
 
 These decisions implement the approved plan and do not alter the approved weights, thresholds, component assignments or roadmap.
+
+## M1 implementation decisions (Steward, reversible)
+
+| ID | Decision and rationale |
+| --- | --- |
+| QEP-D016 | Use a dedicated account-private D1 registry via authenticated connector; no public endpoint, no live records or identifiers in Git. Account permissions are the current boundary; service-role isolation and backup/retention review remain open. |
+| QEP-D017 | Reuse the existing hourly Sentinel in place, with shared on-demand procedure; no additional schedule or scheduled test run. |
+| QEP-D018 | Identify founder-owned standalone skill releases by immutable package Git tree SHA, personal plugins by native current release ID. Keep catalog and installed identities distinct; no version-label inference. |
+| QEP-D019 | Use a single atomic database trigger, compare-and-set revision, unique release/outbox keys and explicit coverage gaps. First baseline is historical; profile unresolved for personal plugins until inspection. Intake is not an assessment case. |
+| QEP-D020 | Use synthetic scope for direct controlled detection tests; do not mutate real packages for tests. Keep operational acceptance open until automatic real-change detection and delivery evidence exists. |
+| QEP-D021 | Record notification attempts separately from confirmed delivery; no exactly-once delivery claim. Suppress repeated claims, retain unresolved attempts for explicit reconciliation. |

@@ -1,11 +1,11 @@
 # QEP progress register
 
-Date: 2026-12-14. M0 acceptance criteria satisfied on validated candidate; main integration follows house D-014. M1 pilot evidence is recorded without advancing the implementation sequence.
+Date: 2026-12-14. M0 complete. M1 core implemented and directly validated; operational acceptance remains open for automatic changed-artifact discovery and scheduled access to the new backend.
 
 | Milestone | Disposition |
 | --- | --- |
 | M0 | Complete — specification and contract validated |
-| M1 | Existing pilot; partial evidence, remaining implementation pending |
+| M1 | Core implemented and validated; operational acceptance evidence outstanding |
 | M2–M6 | Planned |
 
 ## M0 deliverable traceability
@@ -49,6 +49,25 @@ This is pilot feasibility evidence only. No assessment scores, live private regi
 
 M0 / 2026-12-14: Complete. Evidence: validated candidate `b58535d` and [CI run](https://github.com/sonomaserena/The-Skill-House/actions/runs/49258246040). Remaining limitations: no live registry, no assessment engine, physical Factory migration remains separate; M1 pilot is partial. Next: M1 remaining discovery, storage and deduplication work.
 
+## M1 implementation and direct verification — 2026-12-14
+
+Private D1 registry provisioned in the authorized account; no public endpoint and no live records in Git. Imported the original pilot baseline and independently compared all 33 personal plugin IDs/releases (33 matched). Integrated 14 founder-owned standalone skills from a pinned main commit and complete Git tree. Direct repeat snapshots yielded zero new/changed items and zero live notifications. Registry checkpoints persisted across separate calls (plugin revision 3, skill revision 2). Existing hourly task updated in place to use the same runbook; schedule preserved and no run triggered.
+
+| Task | Disposition and evidence |
+| --- | --- |
+| M1.01 | Verified — 33/33 pilot releases matched direct personal enumeration; private baseline persisted. |
+| M1.02 | Verified — 14 founder-owned standalone skills ingested; Git tree SHA identifies each package revision. |
+| M1.03 | Verified configuration and prior recorded run; existing task updated, cadence unchanged. |
+| M1.04 | Verified directly — isolated synthetic creation and same-version release change generated one new and one changed result. |
+| M1.05 | Verified directly — repeated snapshot produced zero new/changed events, two unique release outbox rows, durable checkpoint and rejected stale write. |
+| M1.06 | Partial — original scheduled personal access evidenced; new D1/GitHub scheduled access unverified. Workspace and uncatalogued skills excluded. |
+| M1.07 | Partial — blocked run retained checkpoint, repeated failure produced one outbox row, atomic claim yielded 1 then 0; external delivery unverified. |
+| M1.08 | Partial — controlled synthetic changes verified directly and automatically exercised by existing push CI; no real changed artifact witnessed by automatic monitoring. |
+
+Branch implementation candidate 407f13c: [Validate run 49262234736](https://github.com/sonomaserena/The-Skill-House/actions/runs/49262234736) passed house validation, unit tests and Markdown checks. Private D1 schema executed successfully, including migration to bind creation to the unique run ID; same-timestamp replay yielded zero changes. No plugin, real skill package, schedule or release modified.
+
+M1 core is suitable for integration under D-014. Formal M1 completion criterion remains open: automatic discovery of a real controlled change with repeat notification suppression, authenticated scheduled access to the new backend, and observed exception delivery. M2 intake promotion, full schema-qualified assessment records, and profile inspection are not implemented. Private account authentication verified; service-role isolation, backup and retention review remain open.
+
 ## Next action
 
-After main integration, reconcile M1.01 and M1.03/M1.06 evidence, choose and authorize private storage, establish the skill source and durable checkpoint/dedupe, then verify exception handling and controlled live detection. No duplicate automation. Any externally mutating test requires owner authorization as applicable.
+Use the [Sentinel runbook](sentinel/README.md) for direct discovery whenever requested. Do not add or depend on scheduled runs to advance implementation. Obtain automatic changed-artifact and delivery evidence through an authorized normal development event and/or the existing pilot when available; record the exact evidence before declaring M1 complete. Do not start M2 in this session.
