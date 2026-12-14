@@ -7,7 +7,8 @@ Date: 2026-12-14. M0 complete. M1 core implemented with operational evidence out
 | M0 | Complete — specification and contract validated |
 | M1 | Core implemented and validated; operational acceptance evidence outstanding |
 | M2 | Core candidate validated; automatic blocked intake verified in private D1; live qualification integration outstanding |
-| M3–M6 | Planned |
+| M3 | Core candidate validated; automatic synthetic remediation dossier verified in private D1; live collaboration and targeted repair outstanding |
+| M4–M6 | Planned |
 
 ## M0 deliverable traceability
 
@@ -96,3 +97,25 @@ Engineering acceptance demonstrated for controlled automatic blocked intake. Ful
 ## M2 continuation
 
 Use the engine runbook for authorized exact-release assessments. Next development milestone is M3 remediation, subject to owner direction; retain both M1 and M2 operational evidence gaps for qualification and M5.
+
+## M3 implementation and direct verification — 2026-12-14
+
+Owner authorized M3 while preserving M1 and M2 operational acceptance requirements. [Remediation engine](remediation/README.md) adds transactional deficiency routing, reviewed generic resource mappings, private four-part dossiers, immutable scoped directives, explicit repair approval and same-artifact successor links. A Common Place's public-safe qualification discovery route was added on main at a4fe0af. No real artifact changed, no independent agents, and no new automation.
+
+| Task | Disposition and evidence |
+| --- | --- |
+| M3.01 | Implemented — public-safe qualification discovery route in A Common Place, taxonomy-only adapter and progressive primary-source retrieval protocol. Public catalog documentation/link verified; no applicable push CI on the documentation branch. |
+| M3.02 | Verified — deficient, critical and evidence-acquisition routes, severity precedence, unsupported diagnosis and qualified-release exclusion. |
+| M3.03 | Verified — all nine rubric criteria mapped to relevant candidate mechanisms; resource prescription requires a finding with supported failed evidence. |
+| M3.04 | Verified for initial mapping — inspected five Superpowers primary skill entrypoints and archived MIT LICENSE at immutable A Common Place snapshot 68842e8. Exact paths, provenance, mechanism, compatibility and verification recorded. No efficacy claim or upstream execution. |
+| M3.05 | Candidate integration — reviewed actual PFN and Intent Refinery instruction contracts; deterministic draft and frozen scope implement preserve, approval, Must/Default/Open and bounded change. Installed collaborators not invoked or modified. |
+| M3.06 | Verified — automatic four-part private dossier, schema-compatible remediation reference, one dossier per final case revision; immutable directive scope and approval. |
+| M3.07 | Candidate verified — targeted retest/carry-candidate planner and same-artifact successor guard; no score carry, required independent successor evidence remains. Actual owner-approved repair, carry-forward evidence adjudication and final reassessment remain open. |
+
+Candidate 1a55523 passed Validate run 49268150766. Candidate 2da8fb3 passed [Validate run 49268960910](https://github.com/sonomaserena/The-Skill-House/actions/runs/49268960910), including the new nine remediation tests. Private D1 migrations succeeded. A synthetic 80-point deficient case automatically produced a proposed targeted-patch dossier with one MIT-licensed reviewed method, exact source path and four required sections. Replay produced no changes or duplicate dossier. Unapproved successor link and approval without frozen scope rejected. An isolated synthetic approval and frozen scope linked a subsequently observed new release of the same artifact; new case remained blocked with null score; duplicate link rejected. Zero live dossiers. Synthetic fixture judgments and approvals are not genuine independent assessments or owner decisions.
+
+M3 engineering acceptance demonstrated by automatic synthetic deficient-case dossier in the actual private registry. Full operational acceptance remains open for a live evidence-supported deficient artifact, actual PFN/Intent Refinery collaboration, authorized substantive repair, targeted successor assessment and evidence-grounded result. M1 and M2 outstanding acceptance requirements remain unchanged. No platform release, no historical bulk assessment, no paid calls or scheduled executions. Service-role isolation and backup/retention review remain open.
+
+## M3 continuation
+
+Next development milestone M4 is subject to owner direction. Preserve outstanding operational requirements for M1–M3; M5 remains the end-to-end release gate.

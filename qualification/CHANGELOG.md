@@ -14,3 +14,7 @@ Implemented private registry discovery, immutable release comparison, source che
 ## 2026-12-14 — M2 qualification engine candidate
 
 Added private case/evidence storage, automated blocked intake, profile/risk matrix, evidence-bound scoring, critical veto, independent matched comparator contract, pinned Preflight adapter and D1 statement bridge. Synthetic CI and private blocked-intake verification passed. Installed PIA unchanged; actual Preflight execution, live independent assessment and scored production write verification remain open.
+
+## 2026-12-14 — M3 remediation engine candidate
+
+Added automatic private dossiers, reviewed resource mapping and A Common Place discovery route, PFN/Intent Refinery contract draft, immutable directive scope, explicit approval and successor planning. Synthetic CI and private D1 verification passed. Actual collaborator invocation, approved repair and independent requalification remain open.

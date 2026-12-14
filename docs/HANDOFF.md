@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP M3 remediation engine candidate
+
+- Branch qep/m3-remediation-engine from 7c89822; validated candidate 2da8fb3, Validate run 49268960910. See [QEP progress](../qualification/PROGRESS.md) and [remediation runbook](../qualification/remediation/README.md).
+- Added private automatic dossier, severity/evidence routing, five source-backed methods mapped to nine criteria, frozen directive scope, approval and successor guards; nine synthetic tests. A Common Place qualification discovery documentation merged at a4fe0af.
+- Direct D1 synthetic 80-point case produced one proposed dossier, replay deduped, unapproved successor and unscoped approval rejected, scoped synthetic approval linked new blocked release with null score, duplicate link rejected. Zero live dossiers. No agents, paid calls, new schedules or live package changes.
+- Next: M4 only at owner direction. M1/M2 operational requirements preserved; actual collaborator invocation, authorized repair and independent reassessment remain M3/M5 evidence. No operational release.
+
 ## 2026-12-14 — QEP M2 qualification engine candidate
 
 - Branch qep/m2-qualification-engine from a19d3e4; validated candidate df84673 (run 49266264717). See [QEP progress](../qualification/PROGRESS.md) and [engine runbook](../qualification/engine/README.md).

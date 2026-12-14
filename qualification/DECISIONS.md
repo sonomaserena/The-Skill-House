@@ -49,3 +49,15 @@ These decisions implement the approved plan and do not alter the approved weight
 | QEP-D026 | Freeze matched comparator task, model/settings/tools and independent judge; missing evidence is blocked, and critical findings override numeric bands. |
 | QEP-D027 | Store case revisions, plans, evidence and findings privately in D1; use shared SQLite-compatible guards and validated parameterized statement bridge. Do not hand-write production scores or claim independent identity from an attestation alone. |
 | QEP-D028 | Calibrate on synthetic fixtures only; no real package changes, agent batch, historical assessment, new automation or release. Actual Preflight execution and live independent assessment remain open. |
+
+## M3 implementation decisions (Steward, reversible)
+
+| ID | Decision and rationale |
+| --- | --- |
+| QEP-D029 | Owner authorized M3 while M1 and M2 operational acceptance remains open; preserve the outstanding requirements. |
+| QEP-D030 | Extend A Common Place through a public-safe taxonomy-only discovery route; private cases, evidence, scopes and dossiers remain in D1. |
+| QEP-D031 | Seed nine criterion-specific method mappings from five inspected Superpowers primary sources and their archived MIT license at a pinned commit. Treat adaptations as hypotheses until tested; no third-party execution. |
+| QEP-D032 | Automatically materialize an immutable dossier in the final assessment transaction. Evidence-only blocks receive acquisition tasks; unsupported diagnosis blocks prescription; critical findings take precedence. |
+| QEP-D033 | Use repository-side PFN and Intent Refinery contract adapters; freeze exact target paths, root cause, preserve list, rollback, acceptance and impact scope before explicit owner repair approval. No installed plugin modification. |
+| QEP-D034 | Keep assessment records immutable and link separately recorded remediation lifecycle and successor. Same artifact, new release after approval, no prior score transfer; unchanged-scope proof produces only a carry candidate pending independent validation. |
+| QEP-D035 | Direct synthetic database and CI tests establish engineering evidence; actual collaborator calls, live repair and targeted independent reassessment remain open. No agents, schedules or paid calls. |

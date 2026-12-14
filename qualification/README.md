@@ -18,3 +18,5 @@ This repository is publicly visible at M0 inspection. Only public-safe standards
 Resume with “Resume QEP development”; read the progress register and house handoff before acting.
 
 - [M2 Qualification Engine candidate](engine/README.md): deterministic scoring, evidence gates and private intake.
+
+- [M3 Remediation Engine candidate](remediation/README.md): evidence-grounded resource routes, private dossiers and approval-bound reassessment.
