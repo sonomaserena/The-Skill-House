@@ -15,7 +15,7 @@ WEIGHTS = dict(functional_effectiveness=20, instruction_architecture=15, reliabi
 PROFILES = {"standalone_skill", "skills_only_plugin", "mcp_enabled_plugin"}
 BASE = {
     "structure":"instruction_architecture", "core":"functional_effectiveness", "failure":"reliability_error_handling",
-    "comparison":"demonstrated_added_value", "budget":"efficiency_resource_consumption", "changed":"adaptability_judgment",
+    "comparison":"demonstrated_added_value", "artifact_run":"demonstrated_added_value", "baseline_run":"demonstrated_added_value", "budget":"efficiency_resource_consumption", "changed":"adaptability_judgment",
     "handoff":"integration_interoperability", "permissions":"security_permission_boundaries",
     "provenance":"maintainability_documentation"
 }
@@ -66,6 +66,8 @@ def freeze_plan(case, *, risk, frozen_at, builder_id, judge_id, tasks, model, ho
     matrix=check_matrix(case["profile"],risk)
     if set(tasks)!=set(matrix):
         raise ValueError("every mandatory check must be frozen")
+    if tasks["artifact_run"]["task"]!=tasks["baseline_run"]["task"]:
+        raise ValueError("comparison tasks must match")
     checks=[]
     for key,criterion in matrix.items():
         task=tasks[key]
@@ -76,7 +78,7 @@ def freeze_plan(case, *, risk, frozen_at, builder_id, judge_id, tasks, model, ho
     # settings and tool allowance; only the assessed artifact is omitted.
     return dict(case_id=case["id"],release_id=case["release_id"],profile=case["profile"],risk=risk,
                 frozen_at=frozen_at,builder_id=builder_id,judge_id=judge_id,model=model,host=host,settings=settings,
-                tools=tools,budget=budget,approvals=approvals,checks=checks,baseline=dict(task_id="comparison",
+                tools=tools,budget=budget,approvals=approvals,checks=checks,baseline=dict(task_id="baseline_run",
                 model=model,host=host,settings=settings,tools=tools,artifact_enabled=False))
 
 def assess(case, plan, evidence, findings, ratings, *, assessor_id, independent_attested, updated_at):
@@ -88,7 +90,7 @@ def assess(case, plan, evidence, findings, ratings, *, assessor_id, independent_
     if {c["id"]:c["criterion"] for c in plan["checks"]}!=matrix:
         raise ValueError("invalid check matrix")
     expected_baseline=dict(task_id="comparison",model=plan["model"],host=plan["host"],settings=plan["settings"],tools=plan["tools"],artifact_enabled=False)
-    if plan.get("baseline")!=expected_baseline:
+    if plan.get("baseline")!=expected_baseline or next(c["task"] for c in plan["checks"] if c["id"]=="artifact_run")!=next(c["task"] for c in plan["checks"] if c["id"]=="baseline_run"):
         raise ValueError("unmatched comparator")
     byid={}
     for e in evidence:
@@ -119,6 +121,7 @@ def assess(case, plan, evidence, findings, ratings, *, assessor_id, independent_
             out_ratings[criterion]=dict(rating=None,evidence_ids=[],rationale="Evidence not supplied")
             missing.append("rating:"+criterion)
             continue
+        VALIDATOR.evolve(schema=VALIDATOR.schema["$defs"]["rating"]).validate(r)
         ids=r["evidence_ids"]
         if any(i not in byid or matrix[byid[i]["check_id"]]!=criterion for i in ids):
             raise ValueError("rating evidence is not bound to criterion")
