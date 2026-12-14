@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "S04",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+      "git_blob_sha": "9727a20668056ff9bcc082ca78c387db2e41bdd5",
+      "mechanism": "IR, compilers, evidence and risk-gate architecture; M5 conceptual reference",
+      "license": "MIT license record in s04-s08.json; verify per-component notices and dependencies before reuse",
+      "disposition": "Read-only source, no code adoption"
+    },
+    {
+      "id": "S04",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/references/operating-modes.md",
+      "git_blob_sha": "a6e3c9de58f518b2912c649df8fc7d0801f019a1",
+      "mechanism": "Scaffold/Production/Library/Governed modes; adapt as U-G profiles",
+      "license": "MIT license record in s04-s08.json; verify per-component notices and dependencies before reuse",
+      "disposition": "Read-only source, no code adoption"
+    },
+    {
+      "id": "S04",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/references/skill-engineering-method.md",
+      "git_blob_sha": "10cd3d1dc14705e318bd6fc1d9594f26ea253a08",
+      "mechanism": "Proportionate authoring discipline, qualification, boundary design; U-G",
+      "license": "MIT license record in s04-s08.json; verify per-component notices and dependencies before reuse",
+      "disposition": "Read-only source, no code adoption"
+    },
+    {
+      "id": "S07",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+      "git_blob_sha": "c650b4377f97ba5a71b342cf281b2d1b72102b5d",
+      "mechanism": "Source ingestion and portable reference packs; optional M4",
+      "license": "MIT license record in s04-s08.json; verify per-component notices and dependencies before reuse",
+      "disposition": "Read-only source, no code adoption"
+    },
+    {
+      "id": "S07",
+      "repository": "sonomaserena/a-common-place",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/pyproject.toml",
+      "git_blob_sha": "93f4e3aa06b43da034d68523a57ff7caf9003dc1",
+      "mechanism": "Dependency declaration; no installation, full review at M4",
+      "license": "MIT license record in s04-s08.json; verify per-component notices and dependencies before reuse",
+      "disposition": "Read-only source, no code adoption"
+    }
+  ]
+}

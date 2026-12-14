@@ -1,6 +1,6 @@
 # ASC 2.0 — progress register
 
-Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06201cb9aae052d54847c7ee74526e5a8`. Base existing Validate runs 49299485385 and 49299400966 passed. M0 engineering acceptance requires readback and successful existing Validate on the new exact candidate. Do not advance to M1 in this assignment.
+Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06201cb9aae052d54847c7ee74526e5a8`. Base existing Validate runs 49299485385 and 49299400966 passed. First candidate 5ffa736 passed structure (0 errors, 11 existing advisories) and all 76 tests, including six ASC tests; existing Validate run 49304618057 failed only on an extra blank line in the handoff Markdown. The formatting issue is corrected, with no change to the original specification or frozen cases. Full Validate on the corrected candidate is required before main. Do not advance to M1 in this assignment.
 
 | Acceptance requirement | Evidence at candidate creation |
 | --- | --- |
@@ -17,7 +17,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 
 | Milestone | Disposition |
 | --- | --- |
-| ASC M0 Architecture & Preservation | Candidate; deterministic repository gate pending |
+| ASC M0 Architecture & Preservation | Engineering evidence passed; full corrected-candidate CI gate pending |
 | ASC M1 Unified Construction Engine | Planned; not started |
 | ASC M2 Empirical Evaluation Laboratory | Planned; actual runtime authorization separate |
 | ASC M3 Activation & Repair Optimization | Planned |
