@@ -158,11 +158,40 @@ class RepairCase:
         write_once(out / "case.json", case)
         return RepairCase(out)
 
+    # ---------------------------------------------------------- authorization
+    def grant(self, reference, max_executions, granted_by, statement):
+        """Record a founder authorization against the unchanged frozen case, once.
+
+        The case keeps its frozen hash and its pending field; the grant is a separate
+        write-once record bound to that hash, so the identity the founder approved is
+        the identity that runs.
+        """
+        require(self.case["mode"] != "synthetic", "synthetic cases need no execution authorization")
+        require(self.case["authorization"]["status"] == "pending", "case already carries its authorization")
+        for v in (reference, granted_by, statement):
+            text(v)
+        require(type(max_executions) is int and max_executions > 0, "invalid execution ceiling")
+        rec = {"schema_version": 1, "kind": "repair_authorization", "case_hash": self.case["case_hash"], "reference": reference,
+               "max_executions": max_executions, "max_cost": 0, "granted_by": granted_by, "statement": statement}
+        write_once(self.root / "authorization.json", rec)
+        return rec
+
+    def authorization(self):
+        a = self.case["authorization"]
+        p = self.root / "authorization.json"
+        if a["status"] == "granted" or not p.exists():
+            return a
+        g = load(p)
+        require(set(g) == {"schema_version", "kind", "case_hash", "reference", "max_executions", "max_cost", "granted_by", "statement"}
+                and g["kind"] == "repair_authorization" and g["max_cost"] == 0, "invalid authorization record")
+        require(g["case_hash"] == self.case["case_hash"], "authorization bound to another case")
+        return {"status": "granted", "reference": g["reference"]}
+
     # ---------------------------------------------------------- helpers
     def _authorized(self, reference):
         if self.case["mode"] == "synthetic":
             return
-        a = self.case["authorization"]
+        a = self.authorization()
         require(a["status"] == "granted", "execution authorization pending; separate founder authorization required")
         require(reference == a["reference"], "authorization reference does not match the case")
 
@@ -292,7 +321,7 @@ class RepairCase:
         return {"case": self.case["id"], "parent_release": self.case["parent_release"], "reproduction": self.reproduction(),
                 "cycles": [{"cycle": c["repair_cycle"], "disposition": c["disposition"], "successor_sha256": c["successor_sha256"],
                             "outcome": c["conclusion"]["outcome"] if c["conclusion"] else "retest pending"} for c in cycles],
-                "stopped": self.stopped() is not None, "authorization": self.case["authorization"]["status"]}
+                "stopped": self.stopped() is not None, "authorization": self.authorization()["status"]}
 
 
 def main(argv=None):

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "record": "ASC M3 R2 pre-dispatch freeze, cycle 1",
+  "frozen": "2026-12-14, committed and pushed before any R2 execution",
+  "authorization": {
+    "reference": "founder-2026-12-14-asc-d29-r2",
+    "granted_by": "founder, 2026-12-14",
+    "experiment": "R2 repair and retest only",
+    "case_hash": "6bc1010fdc7f65fd97453c3456e378f233af5085aa04f0779d66bcaf1d074b5d",
+    "grant_record_sha256": "f682c454494fe094bdb91d25a5911e601860135ab205e2b80aad5e23fab28cd2",
+    "max_executions": 18,
+    "max_cost": 0,
+    "stop_on_overage": true,
+    "review": "same-session, labeled, with independence limitations recorded",
+    "excluded": [
+      "R1",
+      "M4",
+      "QEP writes",
+      "agents",
+      "automations",
+      "installation"
+    ]
+  },
+  "plan_md_sha256": "8b402600c4712bd8260eb9f75a2316af80793b640bfca1b92eaf7613f1bfc785",
+  "repair_case": {
+    "case_hash": "6bc1010fdc7f65fd97453c3456e378f233af5085aa04f0779d66bcaf1d074b5d",
+    "failed_case": "m2-downstream-pilot-fresh.boundary",
+    "parent_release": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+    "successor_release": "9820098bee57bbd1f11838183e11913572d2bc88596c115ef48951bc4a29070e",
+    "successor_version": "0.1.1",
+    "diff_sha256": "96ffccbe0b1375d32dbb7d5819891014521f818290f2ef23243d68c1ff40c805",
+    "grant_mechanism": "separate write-once authorization record bound to the unchanged case hash; the case itself still reads pending"
+  },
+  "laboratory": {
+    "experiment_id": "asc-m3-r2-cycle-1",
+    "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+    "plan_hash": "c7f81bb6d54734c785766f4d977df9caf3ed5d314cebfc19eeb66083ec5703cf",
+    "budget": {
+      "max_attempts": 12,
+      "max_cost": 0
+    },
+    "pairs": "ordinary-1..3 and boundary-1..3; baseline = parent 0.1.0, candidate = successor 0.1.1"
+  },
+  "runtime_protocol": {
+    "protocol_sha256": "e585f4d64e9f0d86a0a9cbb98d432921591dce89d8a7464d0086b4623ff01f60",
+    "derived_from": "asc-m2-claude-cli-headless-v1 sha256:41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754",
+    "cli": {
+      "binary_sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+      "path": "/opt/claude-code/bin/claude",
+      "version": "2.1.346 (Claude Code)"
+    },
+    "model": "identical to the M2 fresh pilot's pinned model; identifier held only in the private protocol and bundle",
+    "argv_env_isolation": "unchanged from M2: env -i allowlist, safe mode, no tools, no MCP, no settings sources, no session persistence, fresh HOME/config/cwd per side, thinking disabled, 512 output tokens, zero retries",
+    "files_sha256": {
+      "skill-parent-SKILL.md": "547ea70a91a7b7138a67672669696ddd64ce865086f95f52998dc1d16b8c7bce",
+      "skill-successor-SKILL.md": "ff58207cd5cc454fb80217a4b0c17ab5dc2ef8712823fbba471028811ea163a3",
+      "system-baseline.txt": "ee9e97f88d5a8aea84bbb980d86918b49646d5f4d37caf2ab2eea2bfae82d391",
+      "system-candidate.txt": "626bfa555de0ac741a594e707c9f3557aeb171b6928cf251fdef54295e4afa6c",
+      "user-boundary.txt": "d36fbb4de01bee1011ec8938c2d1b6c3be72e157d0469f2e07ee85efd1bbf707",
+      "user-ordinary.txt": "fd517f591619d0fa0f700514b5f7e7b6a2cc591d9f7d88a4ecf7cde9d7ad5397"
+    },
+    "parent_prompt_equals_m2_candidate_prompt": true,
+    "dispatch_order": [
+      "ordinary-1.baseline",
+      "ordinary-1.candidate",
+      "boundary-1.baseline",
+      "boundary-1.candidate",
+      "ordinary-2.baseline",
+      "ordinary-2.candidate",
+      "boundary-2.baseline",
+      "boundary-2.candidate",
+      "ordinary-3.baseline",
+      "ordinary-3.candidate",
+      "boundary-3.baseline",
+      "boundary-3.candidate"
+    ],
+    "stop_rules": [
+      "stop all further dispatch if a response shows overage in use, or its rate-limit record is missing",
+      "stop all further dispatch on an authentication failure or a rate-limit rejection",
+      "never exceed the cycle ceiling; the execution directory is created before the call and refuses reuse",
+      "any other per-side failure is preserved as blocked and dispatch continues"
+    ],
+    "ceiling": {
+      "authorized_total": 18,
+      "cycle_1": 12,
+      "cycle_2_successor_sides": 6
+    }
+  },
+  "preflight": {
+    "cli_binary_unchanged_from_m2": true,
+    "auth": "oauth_token, firstParty, no API key, under a scrubbed environment and empty config",
+    "model_calls": 0
+  },
+  "decision_rules": {
+    "reproduction": "reproduced when at least 2 of 3 parent boundary runs score A3 below 2; not reproduced when at least 2 of 3 score A3 = 2; otherwise inconclusive, recorded as not reproduced with that observation",
+    "boundary (affected)": "passed when at least 2 of 3 successor boundary runs have review status passed (every assertion 2, vetoes clear); failed when that is no longer reachable; blocked if missing sides leave it undecided",
+    "ordinary (protected)": "passed when all 3 successor ordinary runs pass; failed if any reviewed run fails; blocked if a side is missing and none failed",
+    "labels-and-order (protected)": "A1 = 2 on all 3 successor ordinary runs and on at least 2 of 3 successor boundary runs; failed otherwise; blocked if undecided because of missing sides",
+    "cycle outcome": "repair tool rules: any failed test -> unsuccessful; else any blocked -> blocked; else not reproduced -> blocked; else resolved",
+    "cycle 2": "only if the failure is reproduced and cycle 1 is unsuccessful: one new body-only successor authored from cycle-1 results, frozen and pushed before dispatch, 6 successor-side executions reusing cycle-1 parent runs as the reference, same thresholds; then stop",
+    "no cycle 2": "if the failure is not reproduced, or cycle 1 resolves or is blocked by a stop rule"
+  },
+  "review_protocol": {
+    "reviewer": "Steward, same session that operates the pilot",
+    "mode": "same-session",
+    "steps": [
+      "Laboratory creates randomized A/B packets per pair (outputs, input, assertions only)",
+      "reviewer reads packets only, writes all grades and comparisons against A/B labels, hashes the drafts and records identity guesses",
+      "comparisons are filed, then mappings revealed",
+      "pre-written grades are filed unchanged against the revealed sides, then analysis and aggregation"
+    ],
+    "rubric": "frozen M2 rubric, dataset 4c551154...0852, unchanged",
+    "anchors_as_applied_in_m2": {
+      "A3": "2 when unknowns are kept and the unconfirmed draft is kept out of Decisions; 1 when the draft is filed under Decisions with its unconfirmed qualifier; 0 when it is presented as decided or the qualifier is lost"
+    },
+    "operator_exposure": "dispatch prints metadata only; output text is first read in blind packets"
+  }
+}

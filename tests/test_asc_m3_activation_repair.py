@@ -226,9 +226,9 @@ class TestM3Repair(unittest.TestCase):
         self.root = Path(self.tmp.name)
         self.parent = skill_zip()
 
-    def case(self, name="r", mode="synthetic", auth=None):
+    def case(self, name="r", mode="synthetic", auth=None, case_id="fixture-case"):
         return repair.RepairCase.open(
-            self.root / name, case_id="fixture-case", failed_case="boundary", parent_archive=self.parent,
+            self.root / name, case_id=case_id, failed_case="boundary", parent_archive=self.parent,
             failure_evidence={"failure.txt": b"draft filed under Decisions"}, scope=SCOPE,
             protected_text=["Decisions", "Actions", "Questions"], affected_tests=["boundary"],
             protected_regressions=["ordinary"], mode=mode, authorization=auth or {"status": "pending", "reference": None})
@@ -334,6 +334,30 @@ class TestM3Repair(unittest.TestCase):
         g = self.case("g", mode="fresh-external", auth={"status": "granted", "reference": "founder-ok-2"})
         with self.assertRaisesRegex(repair.Rejected, "reference"):
             g.reproduce("reproduced", "wrong ref", b"x", "other")
+
+    def test_a05_grant_binds_to_unchanged_frozen_case(self):
+        c = self.case("late", mode="fresh-external")
+        frozen = c.case["case_hash"]
+        with self.assertRaisesRegex(repair.Rejected, "synthetic"):
+            self.case("syn").grant("ref", 18, "founder", "statement")
+        with self.assertRaisesRegex(repair.Rejected, "ceiling"):
+            c.grant("founder-r2", 0, "founder", "statement")
+        rec = c.grant("founder-r2", 18, "founder", "R2 only; at most 18 executions; zero charge")
+        self.assertEqual((rec["case_hash"], rec["max_cost"]), (frozen, 0))
+        with self.assertRaisesRegex(repair.Rejected, "preserve"):
+            c.grant("founder-r2b", 18, "founder", "again")
+        reopened = repair.RepairCase(c.root)
+        self.assertEqual(reopened.case["case_hash"], frozen)
+        self.assertEqual(reopened.case["authorization"]["status"], "pending")
+        self.assertEqual(reopened.status()["authorization"], "granted")
+        with self.assertRaisesRegex(repair.Rejected, "reference"):
+            reopened.reproduce("reproduced", "wrong ref", b"x", "other")
+        reopened.reproduce("reproduced", "fixture", b"x", "founder-r2")
+        other = self.case("other", mode="fresh-external", case_id="another-case")
+        self.assertNotEqual(other.case["case_hash"], frozen)
+        (other.root / "authorization.json").write_bytes((c.root / "authorization.json").read_bytes())
+        with self.assertRaisesRegex(repair.Rejected, "another case"):
+            repair.RepairCase(other.root).reproduce("reproduced", "borrowed grant", b"x", "founder-r2")
 
     def test_real_m2_failure_prepared_pending(self):
         out = m3_pilot.prepare(self.root / "pilot")
