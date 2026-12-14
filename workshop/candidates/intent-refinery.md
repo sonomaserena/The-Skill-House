@@ -56,4 +56,10 @@ The baseline is MCG 0.2.1. The tasks are five founder prompts, supplied before t
 
 ## Decision
 
-Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete: the host is settled (D34) and the [release qualification method](../../evaluations/intent-refinery/release-qualification/plan.md) is set. The test prompts come from the founder before the comparison, not before the build (D35). Next is M2, which can start now.
+Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete: the host is settled (D34) and the [release qualification method](../../evaluations/intent-refinery/release-qualification/plan.md) is set. The test prompts come from the founder before the comparison, not before the build (D35).
+
+## Build status
+
+**M2 complete, 2026-12-14.** The governing skill is at [`skills/intent-refinery`](../../skills/intent-refinery/SKILL.md), version `2.0.0-m2`, built in-session by the Steward as Architect, with no agents. It implements Must, Default and Open with authority, scope, activation, priority, dependencies and failure consequence kept as separate attributes. It also carries the four mechanisms, the eight-component internal checklist, one compiler, one routing mechanism, and the four references this page names. The three existing commands work on the new method. Every file of 0.2.1 is accounted for in [the migration map](intent-refinery/migration-map.md), and the choices that shaped the build are [D-024](../../docs/decisions.md#d-024-how-intent-refinerys-m2-build-was-shaped). Nothing has been behaviour-tested.
+
+**M3 next:** register `/constrain-from-example` and `/loosen` with distinct contracts; give `/constrain-audit` the bad-output diagnosis path; make dependency propagation and autonomy restoration visible in command output; and settle mode inference across all five commands.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -478,7 +478,36 @@
         "skills/instructions/references/mcg_quick_intake_v1_template.md": "897a8485e7b8279afe87d53833b40a9575d8c97d3417db12288888b416d2d573",
         "skills/instructions/references/mcg_runtime_orchestrator_v1_engine.md": "a55048405967f44ad81ad8dffe3ef8204367a3f3d110c50bb1945cc1e232ecc2"
       },
-      "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux."
+      "notes": "Manifest name is the GPT id gpt-375f389ba86dd14592314e422ed86293 and its skill folder is the generic 'instructions'. The house id comes from Mux. Superseded by intent-refinery (2.0, in development); kept unchanged as its rollback copy."
+    },
+    {
+      "id": "intent-refinery",
+      "name": "Intent Refinery",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Calibrates which prompt instructions govern and how strongly (Must, Default, Open): tightens drifting prompts, loosens over-rigid ones, leaves working ones alone. Formerly Master Constraint Generator.",
+      "path": "skills/intent-refinery",
+      "version": "2.0.0-m2",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:workshop/candidates/intent-refinery.md",
+        "retrieved": "2026-12-14",
+        "evidence": "verified",
+        "notes": "House build from MCG 0.2.1 (plugins/master-constraint-generator) and the founder-approved unified specification with amendments D25-D35. Migration record: workshop/candidates/intent-refinery/migration-map.md."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "dc207b082b32f0e30cbb6aa692acce44ea6badd552fe78247260b82b709c4630",
+        "references/conditional-modules.md": "02a4ffb228cc4dcdd6454a90d0b370d116d7e4ee17947d835f2ff3b7211717e6",
+        "references/conflicts-and-dependencies.md": "51ed43b79477215d443ab779987a60e76449c60002878e229e261f3ee8f86eea",
+        "references/constraint-compiler.md": "8e6d6386133ecc3265ca8b0436645b21d7805c2e0e98fd922fd73bc7ab85a9ee",
+        "references/gold-corpus.md": "8ee46d007ac460c26ade353346b9c2b5281a4a09ab3624ac39d807b7134f4410"
+      },
+      "notes": "Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Claude edition and shared method (D34); the ChatGPT plugin edition gets its own entry at M4. Milestone M2 build: governing SKILL.md and four references. /constrain-from-example and /loosen are M3. Not behaviour-tested and not installation-ready; qualification is M5."
     },
     {
       "id": "mux",

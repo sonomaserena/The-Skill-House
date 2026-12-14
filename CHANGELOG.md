@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery 2.0, milestone M2
+
+- **New skill, `skills/intent-refinery` 2.0.0-m2.** Why: milestone M2 of the founder-approved specification. It is the governing `SKILL.md` with Must, Default and Open strengths, separate constraint attributes, four mechanisms, an internal eight-component checklist, and the three existing commands. Four references: `constraint-compiler.md`, `conditional-modules.md`, `conflicts-and-dependencies.md` and `gold-corpus.md`. It consolidates the 19 references of Master Constraint Generator 0.2.1 into 4, cutting their size from 369,466 to 210,436 bytes. The gold corpus keeps the founder's text whole. Registered as a candidate and pinned. Not behaviour-tested.
+- **Kept:** MCG 0.2.1 is unchanged at `plugins/master-constraint-generator` as the rollback copy. Its inventory notes now record that it is superseded.
+- Recorded [D-024](docs/decisions.md#d-024-how-intent-refinerys-m2-build-was-shaped) and a [migration map](workshop/candidates/intent-refinery/migration-map.md).
+
 ## 2026-12-14: Intent Refinery test prompts withdrawn
 
 - At the founder's request, removed the five test prompts, their source document and the category key from `evaluations/intent-refinery/release-qualification/`. The plan keeps its method and pass rule. Its per-case checks quoted the prompts, so they were removed too and will be written when new prompts arrive. The old files remain in Git history.

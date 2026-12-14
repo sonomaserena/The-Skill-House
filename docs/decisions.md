@@ -105,3 +105,15 @@ Building waits on two things only the founder can give: five real prompts, froze
 ## D-023: Intent Refinery ships in two editions
 
 **2026-12-14.** The founder chose both hosts for Intent Refinery, which settles D32 in [the candidate](../workshop/candidates/intent-refinery.md). The ChatGPT edition is a plugin that bundles everything it needs, because there skills live inside plugins. The Claude edition is a standalone skill that carries its core method, so it works alone. It may hand work to a house skill only when that skill is installed, and it says so when it can't find one. A missing partner makes it less capable, never broken. Both share one method, and per D-015 each gets its own inventory entry when built.
+
+## D-024: How Intent Refinery's M2 build was shaped
+
+**2026-12-14. Steward, at the founder's instruction to complete M2.** Five build choices, recorded because they shape what later milestones inherit. All are reversible.
+
+1. **Where it lives.** The governing skill is `skills/intent-refinery`. That folder is both the shared method and the Claude edition (D-023). The ChatGPT plugin edition is packaged around the same method at M4 and gets its own entry then.
+2. **Commands.** In M2 the three existing commands run on the new calibration method. `/constrain-from-example` and `/loosen` are registered at M3 with their full contracts, rather than half-built now. Until then, a request to loosen a prompt is handled by the ordinary calibration method, which can already soften, delegate and remove.
+3. **The gold corpus stays whole.** The founder's prompts, annotations and both worked deliverables are kept (D03), only formatting is normalized, and exact duplicates are removed. That puts the references at about 210 KB against the specification's 123 KB target. Whether the 44.5 KB of deliverables leaves the shipped package is the founder's choice at M4.
+4. **Retired with the specification's authority.** The standalone operating persona and its Filipe Vea substrate go, and its working voice moves into `SKILL.md` (D19). The structural scorecard is replaced by behavioural evaluation (D13, D15). Runtime files that described the old Custom GPT bundle are retired, because the house registry and the migration map now carry that record.
+5. **Credit without copying.** Third-party sources (MIT and Apache-2.0) contributed methods, rewritten in the house's words. Agent Context Audit's text was not read or used (D29).
+
+The full mapping is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md).
