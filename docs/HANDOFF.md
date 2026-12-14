@@ -5,8 +5,8 @@ The current state of the house and the exact next step. Update it before ending 
 ## 2026-12-14 — Adaptive Skill Creator 2.0 M1 construction engine
 
 - Owner authorized ASC M1 only. Base 7b6e45c; branch asc/m1-unified-construction. [Construction manual](../workshop/candidates/adaptive-skill-creator-2.0/M1-CONSTRUCTION.md), [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md), [verification plan](../evaluations/adaptive-skill-creator/2.0-m1/plan.md).
-- Initial candidate 0f8ae58 passed Validate 49309930450 (90 tests, zero structural errors, 11 existing advisories). Hardened local construction adds scope and destination guards, structured adapter results and active-content checks; full candidate validation pending.
-- Original skill, inventory, qualification and existing workflows unchanged. No live QEP, installed update, new automation, independent agent or M2 work. Next: verify M1 candidate and merge only if full existing Validate passes; do not advance without owner direction.
+- Initial candidate 0f8ae58 passed Validate 49309930450 (90 tests, zero structural errors, 11 existing advisories). Hardened local construction adds scope and destination guards, structured adapter results and active-content checks; hardened candidate 2c4a077 passed Validate 49310654885 (91 tests, 15 M1 tests); documented candidate 0e50a65 passed Validate 49310882400. All structural M1 gates met; closeout records added.
+- Original skill, inventory, qualification and existing workflows unchanged. No live QEP, installed update, new automation, independent agent or M2 work. Next: integrate the validated closeout only after existing CI passes; M2 is not started and requires owner direction. Live QEP remains suspended.
 
 ## 2026-12-14 — Adaptive Skill Creator 2.0 M0 foundation
 

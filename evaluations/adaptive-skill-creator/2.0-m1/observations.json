@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "milestone": "ASC M1",
+  "kind": "deterministic_construction_observations",
+  "base": "7b6e45cde8c08585eb2e49b24a8589df0eb03330",
+  "validated_commit": "0e50a6517e1ae7637590f1733eba5fa05d8828ae",
+  "workflow_runs": [
+    {
+      "id": 49309930450,
+      "commit": "0f8ae58245a76e2ecd6f04fe26b094522e1598e9",
+      "status": "success",
+      "tests": 90
+    },
+    {
+      "id": 49310654885,
+      "commit": "2c4a07767f761bd188133a64ce7b2a59018bed1f",
+      "status": "success",
+      "tests": 91
+    },
+    {
+      "id": 49310882400,
+      "commit": "0e50a6517e1ae7637590f1733eba5fa05d8828ae",
+      "status": "success",
+      "tests": 91
+    }
+  ],
+  "fixture_runs": [
+    {
+      "fixture": "minimal",
+      "target": "generic",
+      "builds": 2,
+      "packages": 2,
+      "content_sha256": "f538cb5e68659b928cfec3f5b73b0efbf58a2cee01fa4f6c391df7bd1ec8cacf",
+      "archive_sha256": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f"
+    },
+    {
+      "fixture": "minimal",
+      "target": "codex",
+      "builds": 2,
+      "packages": 2,
+      "content_sha256": "0e08fcfb212aa82b3fa43c6eb71e526ba268e4c03309434c04f3b59953f48846",
+      "archive_sha256": "12495883743b1dc6825a75d1ab7f34b8911facde2084e736914f0711ba6a751c"
+    },
+    {
+      "fixture": "minimal",
+      "target": "claude",
+      "builds": 2,
+      "packages": 2,
+      "content_sha256": "f538cb5e68659b928cfec3f5b73b0efbf58a2cee01fa4f6c391df7bd1ec8cacf",
+      "archive_sha256": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f"
+    },
+    {
+      "fixture": "resource-rich",
+      "target": "codex",
+      "builds": 2,
+      "packages": 2,
+      "content_sha256": "ebe7b3982f8f522ccea2bf14faff40fd6f184505e37d9fdabbb696b9eb192644",
+      "archive_sha256": "592df17efcbf595ac08b823912543e1fcbbe6a0d486380f2cce5fe159d67f52d"
+    }
+  ],
+  "hash_source": "GitHub Actions run 49310654885 job log, exact hashes printed by deterministic tests; temporary artifacts not retained as distributable files",
+  "protected_tree_comparison": "Compare 7b6e45c..0e50a65: no changes in skills/, plugins/, registry/, qualification/, .github/, or M0 evaluation cases",
+  "license_blobs": {
+    "openai": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "anthropic": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+  },
+  "status": "engineering_verified",
+  "runtime_evaluation": "not run; no independent agent, paid call, native install, activation or live QEP action",
+  "notes": "Generic and Claude have identical core bytes; their target labels and archive extensions differ. Full M0 P/U/E cases remain unrun. This record is not a QEP or ASC v1 behavioral evidence record."
+}

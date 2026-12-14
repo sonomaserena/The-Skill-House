@@ -18,7 +18,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | Milestone | Disposition |
 | --- | --- |
 | ASC M0 Architecture & Preservation | Complete — merged at 7b6e45c, main Validate 49305546294 passed |
-| ASC M1 Unified Construction Engine | Engineering implementation; hardened candidate validation pending |
+| ASC M1 Unified Construction Engine | Engineering verified — closeout recorded, merge subject to final Validate |
 | ASC M2 Empirical Evaluation Laboratory | Planned; actual runtime authorization separate |
 | ASC M3 Activation & Repair Optimization | Planned |
 | ASC M4 Knowledge & Reverse Engineering | Planned |
@@ -31,6 +31,6 @@ All six installed textual resources exposed to this session (entrypoint, four re
 
 ## M1 — Unified construction engine
 
-Owner authorized M1 only. Main base 7b6e45c; existing main Validate 49305546294 passed. Initial candidate 0f8ae58 passed [Validate 49309930450](https://github.com/sonomaserena/The-Skill-House/actions/runs/49309930450) with 90 tests, zero structural errors, 11 existing advisories. All 14 new M1 tests passed. Hardening adds destination isolation, active SVG pattern and nested archive rejection, schema-shaped success results and a future-safe historical preservation test. Revalidate the exact hardened candidate before merge. See [construction manual](M1-CONSTRUCTION.md) and [verification plan](../../../evaluations/adaptive-skill-creator/2.0-m1/plan.md).
+Owner authorized M1 only. Main base 7b6e45c; existing main Validate 49305546294 passed. Initial candidate 0f8ae58 passed [Validate 49309930450](https://github.com/sonomaserena/The-Skill-House/actions/runs/49309930450) with 90 tests, zero structural errors, 11 existing advisories. All 14 new M1 tests passed. Hardening adds destination isolation, active SVG pattern and nested archive rejection, schema-shaped success results and a future-safe historical preservation test. Hardened candidate 2c4a077 passed Validate 49310654885 with 91 tests; documented candidate 0e50a65 passed [Validate 49310882400](https://github.com/sonomaserena/The-Skill-House/actions/runs/49310882400). Exact comparison to M0 shows no changes to held skills, plugins, registry, qualification, workflows or frozen M0 evaluation files. Both retained license blob IDs match the upstream pins. All M1 engineering acceptance criteria are met within the structural scope; [closeout](../../../evaluations/adaptive-skill-creator/2.0-m1/report.md) and [observed hashes](../../../evaluations/adaptive-skill-creator/2.0-m1/observations.json) record the actual evidence. Final closeout commit must pass existing CI before integration. See [construction manual](M1-CONSTRUCTION.md) and [verification plan](../../../evaluations/adaptive-skill-creator/2.0-m1/plan.md).
 
 No new model calls, native installation, independent agents, additional automations, QEP mutation or M2 implementation. Structural proof is distinct from behavioral testing; the frozen M0 behavioral cases remain unrun.
