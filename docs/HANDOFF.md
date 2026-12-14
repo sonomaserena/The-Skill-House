@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Agents need the founder's OK; Intent Refinery gets two editions
+
+- **What changed:** [D-022](decisions.md#d-022-every-agent-batch-needs-the-founders-ok) means no agent of any kind runs without the founder's OK for that batch. Each request says how many agents and the expected usage. This is recorded in AGENTS.md and CLAUDE.md, and backed in Claude Code by `.claude/settings.json` (`permissions.ask: ["Agent"]`). [D-023](decisions.md#d-023-intent-refinery-ships-in-two-editions) gives Intent Refinery a self-contained ChatGPT plugin and a standalone Claude skill. It also settles D32 in the candidate, as D34.
+- **Checked:** the JSON parses and holds the rule. The prompt itself is untested, because testing it would mean starting an agent. The first agent request in a new Claude Code session will show whether it works. The validator and the clean-markdown checker were run on the changed files.
+- **Next action:** unchanged. The founder supplies the five prompts, then M2 starts in a fresh conversation.
+
 ## 2026-12-14 — Intent Refinery specification adopted
 
 - **Branch and base:** `claude/blissful-thompson-geivey` from `d4dbda0`, merged to `main` under D-014.

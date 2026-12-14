@@ -34,8 +34,9 @@ The founder approved these on 2026-12-14. Where an amendment and the specificati
 | D29 | Source adoption, pages 8 and 19 | **Agent Context Audit doesn't block anything.** `/loosen` is built from that source's functional goals, Prompt Improving and the house's own reasoning, with no text copied. The build doesn't wait for its rights to clear. |
 | D30 | Pages 8–9 | **The fourteen sources are a menu, not an obligation.** A source is used only where it supplies a behaviour the package lacks, and each behaviour still has one owner. Continuity Fix and Source-First Research are expected to add little now that Conflict Patterns and Requirements Analysis are collected. That is an expectation, not a finding. |
 | D31 | Page 15 | **Test fixtures stay outside the package.** `evaluation-corpus.md` moves out of `references/` into `evaluations/intent-refinery/`. The shipped package has four references. |
-| D32 | Pages 15 and 18 | **The host is an open founder decision:** ChatGPT, Claude or both. It decides how the five commands are registered and where the metadata lives. M2's method can be written host-neutrally, but packaging waits for the answer. |
+| D32 | Pages 15 and 18 | **The host is a founder decision (settled by D34):** ChatGPT, Claude or both. It decides how the five commands are registered and where the metadata lives. M2's method can be written host-neutrally, but packaging waits for the answer. |
 | D33 | Page 9, source custody | **Correction of fact.** The Validate workflow passed on the PR #1 merge commit `d4dbda0` on `main`. This was checked through the GitHub API on 2026-12-14. |
+| D34 | D32 | **Both hosts, two editions** (founder, 2026-12-14; [D-023](../../docs/decisions.md#d-023-intent-refinery-ships-in-two-editions)). The ChatGPT edition is a self-contained plugin. The Claude edition is a standalone skill that carries its core method and hands work to installed house skills only when they are present, saying so when one is missing. Packaging details, such as how the five commands are registered on each host, are settled at M4. |
 
 ## Shape
 
@@ -54,4 +55,4 @@ The baseline is MCG 0.2.1. The tasks are the five frozen founder prompts (D28). 
 
 ## Decision
 
-Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete apart from two inputs only the founder can give: the five prompts (D28) and the host (D32). M2 starts when the prompts are frozen.
+Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete apart from the five prompts (D28), the one input still needed from the founder. The host is settled (D34). M2 starts when the prompts are frozen.
