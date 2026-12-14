@@ -1,15 +1,15 @@
 # QEP progress register
 
-Date: 2026-12-14. M0 complete. M1–M4 core implementations validated; operational acceptance remains open. M5 remains the operational release gate.
+Date: 2026-12-14. **Owner-directed freeze at M4.** M0 complete. M1–M4 core implementations validated; operational acceptance remains partial. M5 and M6 suspended pending owner review of the [Operational Readiness & Root Cause Audit](OPERATIONAL-READINESS-AUDIT.md).
 
 | Milestone | Disposition |
 | --- | --- |
 | M0 | Complete — specification and contract validated |
-| M1 | Core implemented and validated; operational acceptance evidence outstanding |
-| M2 | Core candidate validated; automatic blocked intake verified in private D1; live qualification integration outstanding |
+| M1 | Partial — real automatic new discovery and repeat dedupe verified; controlled provenance and notification disposition open |
+| M2 | Partial — real blocked profile-inspection intake verified; authorized consumer, profile resolution and actual assessment outstanding |
 | M3 | Core candidate validated; automatic synthetic remediation dossier verified in private D1; live collaboration and targeted repair outstanding |
 | M4 | Core candidate validated; CI event emission, private event intake and decision guards verified; automatic private delivery and installed adoption outstanding |
-| M5–M6 | Planned |
+| M5–M6 | Suspended — owner-directed progression freeze |
 
 ## M0 deliverable traceability
 
@@ -144,3 +144,11 @@ Engineering acceptance demonstrated for development-event production, direct pri
 ## M4 continuation
 
 Next development milestone M5 is subject to owner direction. Establish actual end-to-end evidence using proportionate, authorized representative artifacts before declaring QEP operational. Do not treat synthetic CI success, repository governance amendments or a candidate adapter as installed behavior. Resolve outstanding M1–M4 evidence; M5 remains the release gate.
+
+## Operational readiness intervention — 2026-12-14
+
+Owner suspended progression and authorized read-only audit only. See [audit v1.0](OPERATIONAL-READINESS-AUDIT.md) for all 29 task dispositions, ten root causes and proposed dependency-ordered R0–R6 corrective actions. Main M4 Validate run 49281265210 subsequently completed successfully. Actual scheduled reconciliation and direct private readback show 34 personal plugins and 14 standalone skills, one real new artifact detected, subsequent repeat zero new/changed, one live blocked gate awaiting profile inspection, no live case or plan, no live dossier, no live release decision and zero live development-event rows. One qualification notification claimed but delivery unknown; one earlier inventory-failure exception pending and unclaimed. Existing scheduled access to D1/GitHub/personal plugin enumeration now corroborated. Controlled creation provenance and confirmed actionable delivery remain open. M2 literal blocked outcome verified; assessment consumer and remaining tasks open.
+
+Current installed PIA instructions explicitly require separately authorized production submissions and writes, forbid autonomous portfolio discovery and exclude Charter from ordinary production assessment. Installed Preflight source script is directly readable; actual execution remains unverified. Current installed collaborator entrypoints do not contain QEP integration. M4 candidate manifest lacks authenticated consumer and release gate lacks proven source freshness and exact report binding. No actual unsafe approval observed. No code, private registry, installed plugin, schedule, permission or artifact mutation performed during audit. Historical implementation evidence remains valid within its scope.
+
+**Stop condition:** no M5/M6, substantive corrective changes, new automations, independent agents or external releases until owner reviews the audit and authorizes a bounded recovery action. Existing read-only Sentinel remains unchanged. Original acceptance criteria preserved.

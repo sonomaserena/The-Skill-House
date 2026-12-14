@@ -73,3 +73,11 @@ These decisions implement the approved plan and do not alter the approved weight
 | QEP-D040 | Use a read-only exact-release projection and fail-closed gate for supported release runners; require separately observed static pass and explicit release-specific owner decision. No native host interception, deployment, or inferred permission. |
 | QEP-D041 | Store owner decisions append-only against the current case revision; allow only time-bounded noncritical complete-evidence exceptions. Expiry, review-trigger reapproval, withdrawal, missing or critical evidence block release. Caller verifies owner identity; no historic waiver backfill. |
 | QEP-D042 | Preflight extension and Mux read contract remain repository-side candidates; use synthetic D1 and CI tests without production release decisions, new automations, agents or paid calls. |
+
+## Operational readiness intervention (owner-directed)
+
+| ID | Decision and rationale |
+| --- | --- |
+| QEP-D043 | Owner suspended milestone progression at M4 and authorized a read-only M1–M4 operational audit; M5/M6 and substantive corrections are frozen pending audit review. Preserve all original acceptance criteria and prior implementation. |
+| QEP-D044 | Distinguish live blocked outcome, synthetic component evidence, installed adoption, and operational completion. Real scheduled discovery/deduplication now evidenced; notification disposition and controlled provenance remain open. M2 real blocked intake is valid but unresolved. |
+| QEP-D045 | Record [audit v1.0](OPERATIONAL-READINESS-AUDIT.md) and R0–R6 as proposed corrective plan, not authorization to execute. No expansion of permissions, platform release, independent agent, additional automation or architectural override. Existing Sentinel remains unchanged. Owner review required before any recovery action. |

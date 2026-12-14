@@ -1,6 +1,6 @@
 # Qualification & Evolution Protocol (QEP)
 
-Canonical governance subsystem of The Skill House. Specification v1.0 is the M0 foundation; operational release is gated by M5.
+Canonical governance subsystem of The Skill House. Specification v1.0 is the M0 foundation; operational release is gated by M5. **Progression frozen at M4 by owner direction.** Review the [operational readiness audit](OPERATIONAL-READINESS-AUDIT.md) before any recovery or further development.
 
 - [Master specification](MASTER-SPECIFICATION.md)
 - [Approved work plan / roadmap](ROADMAP.md)

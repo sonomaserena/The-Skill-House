@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP owner-directed progression freeze
+
+- Read-only operational readiness audit of M1–M4 at main b728025; [audit and proposed R0–R6 recovery](../qualification/OPERATIONAL-READINESS-AUDIT.md), [progress](../qualification/PROGRESS.md), [decisions](../qualification/DECISIONS.md). Main M4 CI 49281265210 passed.
+- Real automatic discovery and repeat dedupe corroborated in scheduled history and private registry; 48 monitored artifacts, one live blocked gate with unresolved profile, zero live cases, dossiers, decisions and development events. Notification delivery unconfirmed; historical failure disposition open. PIA production permission conflict and missing executable consumer verified; Preflight script source readable; M4 transport and release evidence gaps identified.
+- M5 and M6 suspended. No implementation changes, private writes, plugin releases, schedule changes or agents. Existing discovery monitor remains unchanged. Next action: owner reviews audit and approves bounded recovery scope; do not implement substantive corrections or advance until then.
+
 ## 2026-12-14 — QEP M4 lifecycle integration candidate
 
 - Branch qep/m4-lifecycle from 78a592a; validated candidate 930a88c, Validate run 49280949183. See [QEP progress](../qualification/PROGRESS.md) and [lifecycle runbook](../qualification/lifecycle/README.md).
