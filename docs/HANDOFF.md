@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP M2 qualification engine candidate
+
+- Branch qep/m2-qualification-engine from a19d3e4; validated candidate df84673 (run 49266264717). See [QEP progress](../qualification/PROGRESS.md) and [engine runbook](../qualification/engine/README.md).
+- Added release-bound rubric service, profile checks, pinned Preflight adapter, private case/evidence storage, validated D1 statement bridge, automatic blocked intake and 11 synthetic regression tests. D1 migration verified; synthetic creation and change auto-promoted, replay deduplicated, unsupported qualification rejected. Direct live inventory unchanged (33 plugins, 14 skills).
+- Owner authorized M2 with M1 operational acceptance outstanding. No installed plugin changes, no scheduled job, no agents or production scores. Actual Preflight runtime, live independent comparison, installed PIA integration and scored D1 write/readback remain unverified. M2 core candidate passed; no operational release.
+- Next: preserve open M1/M2 evidence gaps and proceed to M3 only at owner direction. Use private exact-release intake and runbook for authorized evidence collection.
+
 ## 2026-12-14 — QEP M1 Sentinel core implemented
 
 - Branch qep/m1-sentinel, base cab2e144. Candidate 407f13c passed Validate run 49262234736. Private authenticated registry provisioned, 33 plugin baseline identities verified and 14 founder-owned skill entries persisted.

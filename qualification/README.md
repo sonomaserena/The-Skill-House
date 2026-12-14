@@ -16,3 +16,5 @@ The existing house inventory, Workshop, Laboratory and evidence vocabulary remai
 This repository is publicly visible at M0 inspection. Only public-safe standards, synthetic tests and redacted milestone summaries belong here. Actual qualification records, identifiers, source snapshots, raw reports, checkpoints and automation details must remain in an access-controlled store. M1 provides a private discovery registry and transactional monitor; operational acceptance and assessment integration remain open.
 
 Resume with “Resume QEP development”; read the progress register and house handoff before acting.
+
+- [M2 Qualification Engine candidate](engine/README.md): deterministic scoring, evidence gates and private intake.

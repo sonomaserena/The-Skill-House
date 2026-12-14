@@ -37,3 +37,15 @@ These decisions implement the approved plan and do not alter the approved weight
 | QEP-D019 | Use a single atomic database trigger, compare-and-set revision, unique release/outbox keys and explicit coverage gaps. First baseline is historical; profile unresolved for personal plugins until inspection. Intake is not an assessment case. |
 | QEP-D020 | Use synthetic scope for direct controlled detection tests; do not mutate real packages for tests. Keep operational acceptance open until automatic real-change detection and delivery evidence exists. |
 | QEP-D021 | Record notification attempts separately from confirmed delivery; no exactly-once delivery claim. Suppress repeated claims, retain unresolved attempts for explicit reconciliation. |
+
+## M2 implementation decisions (Steward, reversible)
+
+| ID | Decision and rationale |
+| --- | --- |
+| QEP-D022 | Owner authorized M2 development despite open M1 operational evidence; preserve both acceptance gates. |
+| QEP-D023 | Preserve the installed PIA and legacy registry restrictions; build a separate QEP mode candidate with existing rubric and explicit release boundary. |
+| QEP-D024 | Reuse the actual Plugin Development Preflight CLI via a separately reviewed SHA-256-pinned adapter. Use existing house validation for standalone skills; static evidence is not runtime evidence. |
+| QEP-D025 | Auto-promote discovery into a blocked case when profile is known; unresolved plugin profiles remain explicit blocked gates until exact package inspection. No fabricated rating or automatic model call. |
+| QEP-D026 | Freeze matched comparator task, model/settings/tools and independent judge; missing evidence is blocked, and critical findings override numeric bands. |
+| QEP-D027 | Store case revisions, plans, evidence and findings privately in D1; use shared SQLite-compatible guards and validated parameterized statement bridge. Do not hand-write production scores or claim independent identity from an attestation alone. |
+| QEP-D028 | Calibrate on synthetic fixtures only; no real package changes, agent batch, historical assessment, new automation or release. Actual Preflight execution and live independent assessment remain open. |

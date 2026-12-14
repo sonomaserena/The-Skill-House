@@ -1,12 +1,13 @@
 # QEP progress register
 
-Date: 2026-12-14. M0 complete. M1 core implemented and directly validated; operational acceptance remains open for automatic changed-artifact discovery and scheduled access to the new backend.
+Date: 2026-12-14. M0 complete. M1 core implemented with operational evidence outstanding. M2 core candidate implemented and validated; installed PIA, actual Preflight execution and live independent assessment remain release-gated.
 
 | Milestone | Disposition |
 | --- | --- |
 | M0 | Complete — specification and contract validated |
 | M1 | Core implemented and validated; operational acceptance evidence outstanding |
-| M2–M6 | Planned |
+| M2 | Core candidate validated; automatic blocked intake verified in private D1; live qualification integration outstanding |
+| M3–M6 | Planned |
 
 ## M0 deliverable traceability
 
@@ -70,4 +71,28 @@ M1 core is suitable for integration under D-014. Formal M1 completion criterion 
 
 ## Next action
 
-Use the [Sentinel runbook](sentinel/README.md) for direct discovery whenever requested. Do not add or depend on scheduled runs to advance implementation. Obtain automatic changed-artifact and delivery evidence through an authorized normal development event and/or the existing pilot when available; record the exact evidence before declaring M1 complete. Do not start M2 in this session.
+Use the [Sentinel runbook](sentinel/README.md) for direct discovery whenever requested. Do not add or depend on scheduled runs to advance implementation. Obtain automatic changed-artifact and delivery evidence through an authorized normal development event and/or the existing pilot when available; record the exact evidence before declaring M1 complete. M1 evidence remains open. Owner subsequently authorized proceeding to M2.
+
+## M2 implementation and direct verification — 2026-12-14
+
+Owner authorized M2 while preserving the M1 operational evidence gap. The [qualification engine candidate](engine/README.md) implements the fixed QEP rubric, profile/risk check matrix, immutable evidence, exact-release case identity, matched comparator plan, independent assessment gate, critical override, schema validation, append-only case history and private D1 storage/statement bridge. No live package was modified or rated, and no agent or scheduled task was launched.
+
+| Task | Disposition and evidence |
+| --- | --- |
+| M2.01 | Candidate integration — PIA QEP mode documented separately; installed release and existing PIA policy unchanged pending authorized release. |
+| M2.02 | Adapter verified against fixture; actual Plugin Development Preflight CLI/source inspected at exact release; archive download blocked by runtime, actual script execution remains unverified. |
+| M2.03 | Verified in synthetic tests — standalone, skills-only and MCP-risk profiles plus escalation by risk; unresolved metadata blocks classification. |
+| M2.04 | Verified in synthetic tests — evidence binding, nine ratings, score bands, independence, critical and structural veto, immutable history, blocked-case resume. D1 rejects unsupported qualification. |
+| M2.05 | Matched artifact/ordinary-model plan and independent comparison gate implemented and tested; no empirical model comparison or independent judgment run. |
+| M2.06 | Verified — initial case unique per immutable Sentinel release and standard; private evidence/plan links and optimistic revision guard. |
+| M2.07 | Verified directly in D1 — automatic intake trigger creates a blocked case for resolved profile and blocked profile-inspection gate for unknown profile. Repeat discovery produced no duplicate; historical intake backfilled without scoring. |
+
+CI candidate 1f5b822 failed five tests due to a comparator ID mismatch; corrected in 55a9719 (run 49265656473 passed). Candidate ee934e0 passed run 49265935772; added final-score storage guard and blocked-case continuation. Candidate df84673 passed [Validate run 49266264717](https://github.com/sonomaserena/The-Skill-House/actions/runs/49266264717) including 51 total unit tests, house validator and Markdown. Synthetic tests only; no scores in production.
+
+Private D1 migration succeeded. Isolated synthetic discovery: one new plugin and one changed skill, then zero on replay; two blocked gates, one known-profile case, one unresolved profile. Historical synthetic intake backfill brought total to four synthetic gates and three known-profile cases. Direct synthetic forged 100-point qualification rejected by D1; case remained blocked with null score. Direct current live inventory: 33 plugins and 14 founder-owned skills, zero new or changed, no production cases. D1 bridge verified against the same SQL locally in CI, not exercised with a scored live record.
+
+Engineering acceptance demonstrated for controlled automatic blocked intake. Full M2 operational acceptance remains open: real changed-release intake, actual pinned Preflight execution, installed PIA integration under owner release gate, authorized independent comparison, and production D1 write/readback of validated assessment. M1 operational acceptance remains open. Do not claim qualification or operational release; no historical portfolio assessment. Service-role isolation and retention/backup review remain outstanding.
+
+## M2 continuation
+
+Use the engine runbook for authorized exact-release assessments. Next development milestone is M3 remediation, subject to owner direction; retain both M1 and M2 operational evidence gaps for qualification and M5.
