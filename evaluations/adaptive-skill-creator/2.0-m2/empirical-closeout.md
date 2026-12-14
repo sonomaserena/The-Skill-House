@@ -1,5 +1,7 @@
 # ASC M2 empirical acceptance review
 
+> **Later status, 2026-12-14.** Under the founder's limited execution authorization, the fresh pilot ran and was reviewed. See the [fresh pilot closeout](fresh-pilot.md). The blocked record below is preserved unchanged as history.
+
 **2026-12-14 · Operational gate open.** The [master specification](../../../workshop/candidates/adaptive-skill-creator-2.0/MASTER-SPECIFICATION.markdown) requires at least one actual fresh matched pair with raw artifacts and review. The [frozen pilot](plan.md) calls for both seed pairs. Neither ran. The [engineering closeout](report.md) stands. M3 stays stopped.
 
 ## Runtime decision before dispatch

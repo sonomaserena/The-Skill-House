@@ -9,7 +9,7 @@ Founder authorized M0 on 2026-12-14 after approval of the Advanced Synthesis & E
 - [Modes](profiles.json) — risk-scaled development profiles.
 - [Archive provenance](provenance/archives.json), [S04–S08](provenance/s04-s08.json), [S09–S16](provenance/s09-s16.json), [S17–S19](provenance/s17-s19.json) — exact pinned source records and adoption gates. See [component adoption map](provenance/ADOPTION-MAP.md) and [supplemental paths](provenance/supplemental.json).
 - [M1 construction manual](M1-CONSTRUCTION.md) and [M1 verification plan](../../../evaluations/adaptive-skill-creator/2.0-m1/plan.md).
-- [M2 Laboratory manual](M2-LABORATORY.md) and [M2 frozen verification and pilot plan](../../../evaluations/adaptive-skill-creator/2.0-m2/plan.md).
+- [M2 Laboratory manual](M2-LABORATORY.md) and [M2 frozen verification and pilot plan](../../../evaluations/adaptive-skill-creator/2.0-m2/plan.md); [fresh pilot closeout](../../../evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md).
 - [Frozen test plan](../../../evaluations/adaptive-skill-creator/2.0-m0/plan.md) and [machine-readable cases](../../../evaluations/adaptive-skill-creator/2.0-m0/cases.json).
 
 The House canonical skill remains at `skills/adaptive-skill-creator/`; its registry and deployed identity are unchanged. No upstream code was executed or installed. No QEP progression, corrective change, live registry write, automation, independent agent, paid call or release is authorized by M0.

@@ -16,4 +16,6 @@ Synthetic fixtures are evidence of the software's handling of records, not AI qu
 
 ## Milestone disposition
 
+> **Addendum, 2026-12-14.** The fresh-execution criterion is now met by the [fresh pilot](fresh-pilot.md): four authorized executions, two matched reviewed pairs, equal outcomes, honestly labeled same-session review. The text below records the disposition at engineering closeout.
+
 Engineering-verified; operationally blocked. Merge of validated infrastructure does not close the fresh-execution acceptance criterion. Do not advance M3 across this unresolved gate without the founder's explicit bounded direction under the master specification. QEP operational restrictions, original ASC packages, M0 frozen cases, M1 artifacts, inventory, and existing workflows remain unchanged. No independent agents, additional automation, paid model calls, native install or live QEP writes.

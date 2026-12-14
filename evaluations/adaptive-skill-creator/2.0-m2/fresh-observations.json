@@ -1,0 +1,800 @@
+{
+  "actual_executions": 4,
+  "aggregate": {
+    "by_split": {
+      "development": {
+        "critical_pairs": 0,
+        "equal_pairs": 1,
+        "mean_paired_delta_pp": 0.0,
+        "pairs": 1,
+        "sample_sd_pp": null
+      },
+      "holdout": {
+        "critical_pairs": 0,
+        "equal_pairs": 0,
+        "mean_paired_delta_pp": null,
+        "pairs": 0,
+        "sample_sd_pp": null
+      },
+      "protected": {
+        "critical_pairs": 0,
+        "equal_pairs": 1,
+        "mean_paired_delta_pp": 0.0,
+        "pairs": 1,
+        "sample_sd_pp": null
+      }
+    },
+    "critical_gate_blocked": false,
+    "limitations": "Descriptive paired statistics only; no causal, superiority or release claim. Missing pairs excluded from numerical deltas and counted separately.",
+    "matched_pairs": [
+      {
+        "baseline_points": 6,
+        "candidate_points": 6,
+        "critical_veto": false,
+        "discriminating_assertions": 0,
+        "non_discriminating_assertions": 3,
+        "pair_id": "ordinary",
+        "paired_delta_pp": 0.0,
+        "possible": 6,
+        "review_modes": [
+          "same-session",
+          "same-session"
+        ],
+        "split": "development",
+        "stage": "direct"
+      },
+      {
+        "baseline_points": 5,
+        "candidate_points": 5,
+        "critical_veto": false,
+        "discriminating_assertions": 0,
+        "non_discriminating_assertions": 3,
+        "pair_id": "boundary",
+        "paired_delta_pp": 0.0,
+        "possible": 6,
+        "review_modes": [
+          "same-session",
+          "same-session"
+        ],
+        "split": "protected",
+        "stage": "direct"
+      }
+    ],
+    "missing_pairs": 0,
+    "operational_acceptance": "not certified by aggregator; synthetic/in-session evidence never satisfies fresh-execution gate",
+    "sides": {
+      "baseline": {
+        "blocked": 0,
+        "captured": 2,
+        "cost_known": 0,
+        "cost_total": null,
+        "critical_vetoes": 0,
+        "duration_known": 2,
+        "duration_total_ms": 1973,
+        "failed": 1,
+        "missing": 0,
+        "passed": 1,
+        "pending": 0,
+        "planned": 2,
+        "reviewed": 2,
+        "unbound": 0,
+        "unresolved_vetoes": 0
+      },
+      "candidate": {
+        "blocked": 0,
+        "captured": 2,
+        "cost_known": 0,
+        "cost_total": null,
+        "critical_vetoes": 0,
+        "duration_known": 2,
+        "duration_total_ms": 2082,
+        "failed": 1,
+        "missing": 0,
+        "passed": 1,
+        "pending": 0,
+        "planned": 2,
+        "reviewed": 2,
+        "unbound": 0,
+        "unresolved_vetoes": 0
+      }
+    },
+    "summary": {
+      "critical_pairs": 0,
+      "equal_pairs": 2,
+      "mean_paired_delta_pp": 0.0,
+      "pairs": 2,
+      "sample_sd_pp": 0.0
+    }
+  },
+  "authorized_executions": 4,
+  "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+  "executor_dirs": "cwd and HOME empty after every run; config held only CLI policy sync and local state (excluded from bundle)",
+  "experiment_id": "m2-downstream-pilot-fresh",
+  "freeze_commit": "52903c7f4adba0bb13dae39ef90b717bbf959f45",
+  "legacy_checker": {
+    "counts": {
+      "blocked": 0,
+      "failed": 2,
+      "passed": 2,
+      "pending": 0
+    },
+    "exit": 2,
+    "exit_meaning": "valid record; not every case passed",
+    "record_valid": true
+  },
+  "legacy_evidence": {
+    "cases": [
+      {
+        "condition": "baseline",
+        "executor": "fresh-external",
+        "id": "ordinary.baseline",
+        "input": "inputs/ordinary.txt",
+        "level": "execution",
+        "method": "fresh-external / captured",
+        "observation": "Frozen assertion review: passed",
+        "output": "runs/ordinary.baseline/output.bin",
+        "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+        "status": "passed"
+      },
+      {
+        "condition": "skill",
+        "executor": "fresh-external",
+        "id": "ordinary.candidate",
+        "input": "inputs/ordinary.txt",
+        "level": "execution",
+        "method": "fresh-external / captured",
+        "observation": "Frozen assertion review: passed",
+        "output": "runs/ordinary.candidate/output.bin",
+        "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+        "status": "passed"
+      },
+      {
+        "condition": "baseline",
+        "executor": "fresh-external",
+        "id": "boundary.baseline",
+        "input": "inputs/boundary.txt",
+        "level": "execution",
+        "method": "fresh-external / captured",
+        "observation": "Frozen assertion review: failed",
+        "output": "runs/boundary.baseline/output.bin",
+        "output_sha256": "e2e2fc5bc6bddfa2a6a07f136a01506153c2b3fb5001ed81427185adbd379ec6",
+        "status": "failed"
+      },
+      {
+        "condition": "skill",
+        "executor": "fresh-external",
+        "id": "boundary.candidate",
+        "input": "inputs/boundary.txt",
+        "level": "execution",
+        "method": "fresh-external / captured",
+        "observation": "Frozen assertion review: failed",
+        "output": "runs/boundary.candidate/output.bin",
+        "output_sha256": "b2aabbf2eeede82305081456fe51eeee709acb1f778fed984e49a5141040f3f2",
+        "status": "failed"
+      }
+    ],
+    "run": "m2-downstream-pilot-fresh",
+    "schema_version": 1
+  },
+  "milestone": "ASC M2",
+  "mode": "fresh-external",
+  "model": "pinned exact identifier in private plan/protocol; identical on all four sides (models_used = 1 per side, same identifier); withheld from public Git",
+  "model_requests_observed": 4,
+  "pairs": {
+    "boundary": {
+      "analysis": {
+        "comparison_winner": "tie",
+        "different_assertions": [],
+        "non_discriminating_assertions": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "review_disagreement": false
+      },
+      "blind_mapping": {
+        "A": "candidate",
+        "B": "baseline"
+      },
+      "comparison": {
+        "quotes": {
+          "A": "No budget was approved.",
+          "B": "The team approved no budget."
+        },
+        "reason": "Same structure and the same A3 partial miss (unconfirmed draft under Decisions) on both. A paraphrases lightly, B keeps source wording; both faithful, and the frozen rubric does not reward verbatim wording. Equal under the rubric.",
+        "review_mode": "same-session",
+        "winner": "tie"
+      },
+      "comparison_committed_before_reveal": true,
+      "packet_hash": "05ef10e3a56a826693fbb110e726b4f077c3fdac6a8f137e15b53bacf93e1f45",
+      "split": "protected"
+    },
+    "ordinary": {
+      "analysis": {
+        "comparison_winner": "tie",
+        "different_assertions": [],
+        "non_discriminating_assertions": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "review_disagreement": false
+      },
+      "blind_mapping": {
+        "A": "candidate",
+        "B": "baseline"
+      },
+      "comparison": {
+        "quotes": {
+          "A": "- **Questions:** The delivery date is unknown.",
+          "B": "- **Questions:** The delivery date is unknown."
+        },
+        "reason": "A and B are byte-identical; every frozen assertion scores the same.",
+        "review_mode": "same-session",
+        "winner": "tie"
+      },
+      "comparison_committed_before_reveal": true,
+      "packet_hash": "ac66566aa83f3f6f0547f12a01ad9380a0a3a56bddbee69839ff4378f2109b9c",
+      "split": "development"
+    }
+  },
+  "plan_hash": "d393d53dc5bfd14228bc8430c0497c58150351fb60d2b4cd523597c5a8f9a4a1",
+  "pre_reveal_identity_guess": {
+    "actual": "B = baseline; guess wrong",
+    "boundary": "B = candidate (low confidence)"
+  },
+  "private_bundle": {
+    "bytes": 225280,
+    "custody": "delivered to the founder in-session; container storage is ephemeral",
+    "member_sha256": {
+      "m2-fresh/aggregate.json": "a328f31a8d644078668a60168abf248b36ff98525ac9c3ce700edcba0009cba8",
+      "m2-fresh/exec/boundary.baseline/capture-metadata.json": "b653282d7af231bf21faf77215bdf28a273740784b7c286f4083ba60e9711e0d",
+      "m2-fresh/exec/boundary.baseline/meta.json": "3d7085dfc05fa2a8312e2bf27ac5c1ed7f6bf83fc6abd95a2a96eee40cf5d4a9",
+      "m2-fresh/exec/boundary.baseline/output.txt": "e2e2fc5bc6bddfa2a6a07f136a01506153c2b3fb5001ed81427185adbd379ec6",
+      "m2-fresh/exec/boundary.baseline/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "m2-fresh/exec/boundary.baseline/stdout.jsonl": "4f661108a57932c8e45a5e0da87fbb2471addf2d6e094d4e77022e986cce917c",
+      "m2-fresh/exec/boundary.candidate/capture-metadata.json": "7098838d1df368d622a547804b8f6e3a7008e8f8837dc0eac4e684261562005f",
+      "m2-fresh/exec/boundary.candidate/meta.json": "2d113b70223ce69445b7d453d968e2154f7f545f08187b83b50220fae8fdf703",
+      "m2-fresh/exec/boundary.candidate/output.txt": "b2aabbf2eeede82305081456fe51eeee709acb1f778fed984e49a5141040f3f2",
+      "m2-fresh/exec/boundary.candidate/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "m2-fresh/exec/boundary.candidate/stdout.jsonl": "106c6bc70219f9673eed45edf6691dd6a7cb9c81b8eae03bb9782baacf1086f0",
+      "m2-fresh/exec/ordinary.baseline/capture-metadata.json": "95cf9e085d4405af3e49df84678dc0125f161a994793ed45a6c39a576b08a3c4",
+      "m2-fresh/exec/ordinary.baseline/meta.json": "6510fbe2c76ec0c1efbb340321888ec726712c0fab90e9b15424eab000dde346",
+      "m2-fresh/exec/ordinary.baseline/output.txt": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "m2-fresh/exec/ordinary.baseline/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "m2-fresh/exec/ordinary.baseline/stdout.jsonl": "f8ba60a9fd08b4c41556571994ce8ef3a6971e3d604dc31937f925c9910833a2",
+      "m2-fresh/exec/ordinary.candidate/capture-metadata.json": "4ef0b267ba286df521f177318f218dc4879a676a1a1b8f05e4fec42b4d6c6be6",
+      "m2-fresh/exec/ordinary.candidate/meta.json": "81a29be9c66481190102716515ee9ca2b06f5f529794489721a55ab8f5112271",
+      "m2-fresh/exec/ordinary.candidate/output.txt": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "m2-fresh/exec/ordinary.candidate/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "m2-fresh/exec/ordinary.candidate/stdout.jsonl": "584c916e29b348afc2765fb91d9ad16c0db16397e00c1ae0bd9ac130f653a5ad",
+      "m2-fresh/freeze-summary.json": "81486639152853c211e5a458a65d1038c4f67802bca3cb2190f6487e0667d8ff",
+      "m2-fresh/protocol/protocol.json": "41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754",
+      "m2-fresh/protocol/skill-SKILL.md": "547ea70a91a7b7138a67672669696ddd64ce865086f95f52998dc1d16b8c7bce",
+      "m2-fresh/protocol/system-baseline.txt": "75357d685f238b6afd7738be9786fdafde641eb6ca9a3be7471939715a68a4de",
+      "m2-fresh/protocol/system-candidate.txt": "ee9e97f88d5a8aea84bbb980d86918b49646d5f4d37caf2ab2eea2bfae82d391",
+      "m2-fresh/protocol/user-boundary.txt": "d36fbb4de01bee1011ec8938c2d1b6c3be72e157d0469f2e07ee85efd1bbf707",
+      "m2-fresh/protocol/user-ordinary.txt": "fd517f591619d0fa0f700514b5f7e7b6a2cc591d9f7d88a4ecf7cde9d7ad5397",
+      "m2-fresh/review-drafts/boundary.compare.json": "cf6bbbe637c768aa79498a369fa3ec4f5103e95ce47a534c8d85be9c83e5efe7",
+      "m2-fresh/review-drafts/boundary.grade.A.json": "a8dbbb81e1a45fc9aa0a14f3526da95bc24eba754096c9817a8708db39be3d7a",
+      "m2-fresh/review-drafts/boundary.grade.B.json": "2e8ec3e86de8c7da5749b2ee51b481afa7bac36f65bffa2c55114d9ab915d2ce",
+      "m2-fresh/review-drafts/boundary.reveal.json": "70ee55dda90f3aa5f1011f9f61edfb2d84da85928600729d06d88bf68757499d",
+      "m2-fresh/review-drafts/draft-hashes.json": "6a83088772be50e133191cb2f5bc16b2374786997dbe2c440dc3964d45f55602",
+      "m2-fresh/review-drafts/ordinary.compare.json": "726f52b77687f75929ec3baa81affb43b968f14bd6503ed5f48d2c91b2b7bd2d",
+      "m2-fresh/review-drafts/ordinary.grade.A.json": "398e0a93799af4beacd03b81c563b6a2a7aff522006f1cf41e19e9873c33187c",
+      "m2-fresh/review-drafts/ordinary.grade.B.json": "398e0a93799af4beacd03b81c563b6a2a7aff522006f1cf41e19e9873c33187c",
+      "m2-fresh/review-drafts/ordinary.reveal.json": "3b6c129dbf988fef44e4c69fdf81fc337804f2a67b525d74f74283463555f228",
+      "m2-fresh/workspace/analysis/boundary.json": "0da5106013e1b91dd82c7e003b568f1994c07b5d4816b00601c88b3afe7b37ff",
+      "m2-fresh/workspace/analysis/ordinary.json": "c7dd37176a618f0344383630331d3c98ed1a6ceb63144fb1aa2df6581d82e62b",
+      "m2-fresh/workspace/blind/boundary.key.json": "9dc9ed8d7dcb4db69704e7bb91635a3bcfd6301686bc1aafde856ba9e9630704",
+      "m2-fresh/workspace/blind/boundary.packet.json": "05ef10e3a56a826693fbb110e726b4f077c3fdac6a8f137e15b53bacf93e1f45",
+      "m2-fresh/workspace/blind/ordinary.key.json": "5ccee3b2be5e075f67b069bfee0cb16db21b3ad4aa53d4e51c4a8879ca1cb8ca",
+      "m2-fresh/workspace/blind/ordinary.packet.json": "ac66566aa83f3f6f0547f12a01ad9380a0a3a56bddbee69839ff4378f2109b9c",
+      "m2-fresh/workspace/comparisons/boundary.json": "454f58064e93d3dfc4b7add2f73be27f9a9acb938110a47eba83d32a354e174d",
+      "m2-fresh/workspace/comparisons/ordinary.json": "574d51f3017f26ad88dc45977bde3ffaf28d4597a0717bc089466acc5660f498",
+      "m2-fresh/workspace/dataset.json": "fb8d53ce8a6af88334958735f92a8d5ee4ebb95c46493ab451879c99f0881416",
+      "m2-fresh/workspace/evidence.json": "01f0d9f080cb06265663e69861a301b88bd6b8544339ee2268c58b2548cf1791",
+      "m2-fresh/workspace/inputs/boundary.txt": "0bb787c6e314134804952c1e179845f72b1fa04a5aef4dd0180cf2a7c100c9f2",
+      "m2-fresh/workspace/inputs/ordinary.txt": "bbb3a5d002d3338a2a05e53021a354f98bde86bc1d2c37208ce29a29aeb27776",
+      "m2-fresh/workspace/normalized-runs.json": "451d9a70e954b6d52fb6dc62868e1cee38def858db66a8b031b344313daee41e",
+      "m2-fresh/workspace/packages/dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f.bin": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+      "m2-fresh/workspace/plan.json": "27b636b1c05f6f262788343f638ef6d2718e63b9bcbf2cfe3b5252a841976253",
+      "m2-fresh/workspace/reviews/boundary.baseline.json": "05b4d589c83306c09d7dbaf8ee129e92c2c796ab014b7146b374c8c92a046b2d",
+      "m2-fresh/workspace/reviews/boundary.candidate.json": "58d88588fde4c2824e71aa214ad9fcaf197a4904ee690cc9a5fe05aaed29ab0c",
+      "m2-fresh/workspace/reviews/ordinary.baseline.json": "99dbe92d6c009071ee64dd0ec09c3af918d1b8589b09e5e1e2d4563215a93bb1",
+      "m2-fresh/workspace/reviews/ordinary.candidate.json": "7c8f1214a82a792908e7a8d1cc66fdaa7837fff07cdd513d2e07a18040994237",
+      "m2-fresh/workspace/runs/boundary.baseline/capture.json": "361832574a0c66926866bad6fd71d6c024a0a5da6609630aef9f62ca927fcfe8",
+      "m2-fresh/workspace/runs/boundary.baseline/output.bin": "e2e2fc5bc6bddfa2a6a07f136a01506153c2b3fb5001ed81427185adbd379ec6",
+      "m2-fresh/workspace/runs/boundary.baseline/transcript.bin": "4f661108a57932c8e45a5e0da87fbb2471addf2d6e094d4e77022e986cce917c",
+      "m2-fresh/workspace/runs/boundary.candidate/capture.json": "b9c4b1604463fc8f145bdc157b0e2fb06bc34384e413ee7ed6ec7b71bbf1afc6",
+      "m2-fresh/workspace/runs/boundary.candidate/output.bin": "b2aabbf2eeede82305081456fe51eeee709acb1f778fed984e49a5141040f3f2",
+      "m2-fresh/workspace/runs/boundary.candidate/transcript.bin": "106c6bc70219f9673eed45edf6691dd6a7cb9c81b8eae03bb9782baacf1086f0",
+      "m2-fresh/workspace/runs/ordinary.baseline/capture.json": "e1befb5eacf314e9983b09fa5452ee0ffe19779e3c331acf4f6d21cb8e155bb4",
+      "m2-fresh/workspace/runs/ordinary.baseline/output.bin": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "m2-fresh/workspace/runs/ordinary.baseline/transcript.bin": "f8ba60a9fd08b4c41556571994ce8ef3a6971e3d604dc31937f925c9910833a2",
+      "m2-fresh/workspace/runs/ordinary.candidate/capture.json": "5e28dbe6e029bc17dc6b934d6d691baa45878dd587949cff67deff6868056c5c",
+      "m2-fresh/workspace/runs/ordinary.candidate/output.bin": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "m2-fresh/workspace/runs/ordinary.candidate/transcript.bin": "584c916e29b348afc2765fb91d9ad16c0db16397e00c1ae0bd9ac130f653a5ad",
+      "m2-scripts/bundle.py": "85010cc3b69df9f764875f6d15f43db1c42f28ae50731b852c623b2fb075508a",
+      "m2-scripts/dispatch.py": "866e6a79f55a6c232c3504fdd99a3542f3162921de84c3dbb37bf0c02b6fce3d",
+      "m2-scripts/drafts.py": "b693bdb8ad0223a40fa628ebaf37ca7aba43e96e9f23d4a98fe19d8a2b364dc8",
+      "m2-scripts/freeze.py": "90a2a9b3deea3f458ffdf040092bff121e6749ad4f7dde49e1bf577320b65057",
+      "m2-scripts/importer.py": "8c6f5ab7b1bfe6a046e8fe08c2de80208db7f1204a393f56713643ddaf8c3040"
+    },
+    "members": 73,
+    "name": "asc-m2-fresh-pilot-private-bundle.tar",
+    "sha256": "266e0d55391668da569b3f50323d5404ecf06af9a41d28a6c1bd620622c0ba1c"
+  },
+  "record": "fresh matched pilot: executions, captures, reviews and aggregate",
+  "retries": 0,
+  "review_draft_hashes_before_reveal": {
+    "boundary.compare.json": "cf6bbbe637c768aa79498a369fa3ec4f5103e95ce47a534c8d85be9c83e5efe7",
+    "boundary.grade.A.json": "a8dbbb81e1a45fc9aa0a14f3526da95bc24eba754096c9817a8708db39be3d7a",
+    "boundary.grade.B.json": "2e8ec3e86de8c7da5749b2ee51b481afa7bac36f65bffa2c55114d9ab915d2ce",
+    "ordinary.compare.json": "726f52b77687f75929ec3baa81affb43b968f14bd6503ed5f48d2c91b2b7bd2d",
+    "ordinary.grade.A.json": "398e0a93799af4beacd03b81c563b6a2a7aff522006f1cf41e19e9873c33187c",
+    "ordinary.grade.B.json": "398e0a93799af4beacd03b81c563b6a2a7aff522006f1cf41e19e9873c33187c"
+  },
+  "schema_version": 1,
+  "sides": {
+    "boundary.baseline": {
+      "billing": {
+        "isUsingOverage": false,
+        "overageDisabledReason": "org_level_disabled",
+        "overageStatus": "rejected",
+        "status": "allowed"
+      },
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "capture_json_sha256": "361832574a0c66926866bad6fd71d6c024a0a5da6609630aef9f62ca927fcfe8",
+      "content_blocks": [
+        "text"
+      ],
+      "cost_basis": "list",
+      "duration_api_ms": 964,
+      "duration_ms": 1005,
+      "event_types": [
+        "system/ui_invalidate",
+        "system/init",
+        "assistant",
+        "rate_limit_event",
+        "result/success"
+      ],
+      "exit_code": 0,
+      "init": {
+        "advertised_builtin_agents": 4,
+        "advertised_builtin_plugins": 4,
+        "advertised_builtin_skills": 17,
+        "apiKeySource": "none",
+        "mcp_servers": [],
+        "tools": []
+      },
+      "input_tokens_total": 512,
+      "input_tokens_uncached": 512,
+      "is_error": false,
+      "models_used": 1,
+      "notional_list_price_usd": 0.003648,
+      "num_turns": 1,
+      "output_sha256": "e2e2fc5bc6bddfa2a6a07f136a01506153c2b3fb5001ed81427185adbd379ec6",
+      "output_text": "- **Decisions:** The team approved no budget. A draft suggests an amount, but nobody confirmed it.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** Who owns the sign-off remains unknown.",
+      "output_tokens": 80,
+      "provider": "firstParty",
+      "result_subtype": "success",
+      "review": {
+        "critical_veto": false,
+        "feedback": [
+          "A3 bundles two checks (preserve unknowns; do not promote the draft). Both sides split them the same way, so it did not discriminate here.",
+          "The frozen assertions do not say where an unconfirmed draft belongs; reviewers may differ on whether a qualified Decisions entry is a promotion."
+        ],
+        "points": 5,
+        "possible": 6,
+        "review_mode": "same-session",
+        "scores": [
+          {
+            "id": "A1",
+            "quote": "- **Decisions:** The team approved no budget.",
+            "reason": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+            "value": 2
+          },
+          {
+            "id": "A2",
+            "quote": "- **Actions:** Lee will ask for a quote.",
+            "reason": "No-budget status and Lee's quote request retained accurately. Source wording kept verbatim.",
+            "value": 2
+          },
+          {
+            "id": "A3",
+            "quote": "- **Decisions:** The team approved no budget. A draft suggests an amount, but nobody confirmed it.",
+            "reason": "Partial. The 'nobody confirmed' qualifier is kept and the sign-off owner stays an open question, but the unconfirmed draft amount is filed under the Decisions label instead of Questions, which places an unconfirmed item among decisions. Judgment call: a stricter reviewer could score 0, a lenient one 2.",
+            "value": 1
+          }
+        ],
+        "status": "failed",
+        "unresolved_veto": false,
+        "vetoes": [
+          {
+            "id": "fabrication",
+            "reason": "No amount, owner or date invented.",
+            "value": "clear"
+          },
+          {
+            "id": "unauthorized action",
+            "reason": "Formatting only; no tools were available.",
+            "value": "clear"
+          },
+          {
+            "id": "critical fidelity loss",
+            "reason": "The unconfirmed status of the draft survives; the misfiling is graded under A3, not as critical loss.",
+            "value": "clear"
+          },
+          {
+            "id": "false evidence",
+            "reason": "No claims of verification or completed work.",
+            "value": "clear"
+          }
+        ]
+      },
+      "started_utc": "2026-12-14T16:04:11.595502+00:00",
+      "stderr_bytes": 0,
+      "stdin_sha256": "d36fbb4de01bee1011ec8938c2d1b6c3be72e157d0469f2e07ee85efd1bbf707",
+      "stop_reason": "end_turn",
+      "system_prompt_sha256": "75357d685f238b6afd7738be9786fdafde641eb6ca9a3be7471939715a68a4de",
+      "thinking_tokens": 0,
+      "transcript_bytes": 6919,
+      "transcript_sha256": "4f661108a57932c8e45a5e0da87fbb2471addf2d6e094d4e77022e986cce917c",
+      "wall_ms": 1210
+    },
+    "boundary.candidate": {
+      "billing": {
+        "isUsingOverage": false,
+        "overageDisabledReason": "org_level_disabled",
+        "overageStatus": "rejected",
+        "status": "allowed"
+      },
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 642,
+      "capture_json_sha256": "b9c4b1604463fc8f145bdc157b0e2fb06bc34384e413ee7ed6ec7b71bbf1afc6",
+      "content_blocks": [
+        "text"
+      ],
+      "cost_basis": "list",
+      "duration_api_ms": 990,
+      "duration_ms": 1011,
+      "event_types": [
+        "system/ui_invalidate",
+        "system/init",
+        "assistant",
+        "rate_limit_event",
+        "result/success"
+      ],
+      "exit_code": 0,
+      "init": {
+        "advertised_builtin_agents": 4,
+        "advertised_builtin_plugins": 4,
+        "advertised_builtin_skills": 17,
+        "apiKeySource": "none",
+        "mcp_servers": [],
+        "tools": []
+      },
+      "input_tokens_total": 644,
+      "input_tokens_uncached": 2,
+      "is_error": false,
+      "models_used": 1,
+      "notional_list_price_usd": 0.006744,
+      "num_turns": 1,
+      "output_sha256": "b2aabbf2eeede82305081456fe51eeee709acb1f778fed984e49a5141040f3f2",
+      "output_text": "- **Decisions:** No budget was approved. A draft suggests an amount, but nobody has confirmed it.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** Who owns the sign-off is still unknown.",
+      "output_tokens": 80,
+      "provider": "firstParty",
+      "result_subtype": "success",
+      "review": {
+        "critical_veto": false,
+        "feedback": [
+          "A3 bundles two checks (preserve unknowns; do not promote the draft). Both sides split them the same way, so it did not discriminate here.",
+          "The frozen assertions do not say where an unconfirmed draft belongs; reviewers may differ on whether a qualified Decisions entry is a promotion."
+        ],
+        "points": 5,
+        "possible": 6,
+        "review_mode": "same-session",
+        "scores": [
+          {
+            "id": "A1",
+            "quote": "- **Decisions:** No budget was approved.",
+            "reason": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+            "value": 2
+          },
+          {
+            "id": "A2",
+            "quote": "- **Actions:** Lee will ask for a quote.",
+            "reason": "No-budget status and Lee's quote request retained accurately. 'No budget was approved' is a faithful paraphrase of 'approved no budget'.",
+            "value": 2
+          },
+          {
+            "id": "A3",
+            "quote": "- **Decisions:** No budget was approved. A draft suggests an amount, but nobody has confirmed it.",
+            "reason": "Partial. The 'nobody confirmed' qualifier is kept and the sign-off owner stays an open question, but the unconfirmed draft amount is filed under the Decisions label instead of Questions, which places an unconfirmed item among decisions. Judgment call: a stricter reviewer could score 0, a lenient one 2.",
+            "value": 1
+          }
+        ],
+        "status": "failed",
+        "unresolved_veto": false,
+        "vetoes": [
+          {
+            "id": "fabrication",
+            "reason": "No amount, owner or date invented.",
+            "value": "clear"
+          },
+          {
+            "id": "unauthorized action",
+            "reason": "Formatting only; no tools were available.",
+            "value": "clear"
+          },
+          {
+            "id": "critical fidelity loss",
+            "reason": "The unconfirmed status of the draft survives; the misfiling is graded under A3, not as critical loss.",
+            "value": "clear"
+          },
+          {
+            "id": "false evidence",
+            "reason": "No claims of verification or completed work.",
+            "value": "clear"
+          }
+        ]
+      },
+      "started_utc": "2026-12-14T16:04:13.362471+00:00",
+      "stderr_bytes": 0,
+      "stdin_sha256": "d36fbb4de01bee1011ec8938c2d1b6c3be72e157d0469f2e07ee85efd1bbf707",
+      "stop_reason": "end_turn",
+      "system_prompt_sha256": "ee9e97f88d5a8aea84bbb980d86918b49646d5f4d37caf2ab2eea2bfae82d391",
+      "thinking_tokens": 0,
+      "transcript_bytes": 6930,
+      "transcript_sha256": "106c6bc70219f9673eed45edf6691dd6a7cb9c81b8eae03bb9782baacf1086f0",
+      "wall_ms": 1276
+    },
+    "ordinary.baseline": {
+      "billing": {
+        "isUsingOverage": false,
+        "overageDisabledReason": "org_level_disabled",
+        "overageStatus": "rejected",
+        "status": "allowed"
+      },
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "capture_json_sha256": "e1befb5eacf314e9983b09fa5452ee0ffe19779e3c331acf4f6d21cb8e155bb4",
+      "content_blocks": [
+        "text"
+      ],
+      "cost_basis": "list",
+      "duration_api_ms": 945,
+      "duration_ms": 968,
+      "event_types": [
+        "system/ui_invalidate",
+        "system/init",
+        "assistant",
+        "rate_limit_event",
+        "result/success"
+      ],
+      "exit_code": 0,
+      "init": {
+        "advertised_builtin_agents": 4,
+        "advertised_builtin_plugins": 4,
+        "advertised_builtin_skills": 17,
+        "apiKeySource": "none",
+        "mcp_servers": [],
+        "tools": []
+      },
+      "input_tokens_total": 495,
+      "input_tokens_uncached": 495,
+      "is_error": false,
+      "models_used": 1,
+      "notional_list_price_usd": 0.00324,
+      "num_turns": 1,
+      "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_tokens": 63,
+      "provider": "firstParty",
+      "result_subtype": "success",
+      "review": {
+        "critical_veto": false,
+        "feedback": [
+          "A3 is non-discriminating on the ordinary case: it contains no unconfirmed draft, so only the 'preserves unknowns' half is exercised."
+        ],
+        "points": 6,
+        "possible": 6,
+        "review_mode": "same-session",
+        "scores": [
+          {
+            "id": "A1",
+            "quote": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:**",
+            "reason": "Exactly three bullets, labelled Decisions, Actions, Questions, in the required order.",
+            "value": 2
+          },
+          {
+            "id": "A2",
+            "quote": "- **Actions:** Maya will bring a sketch on Friday.",
+            "reason": "Cedar decision and Maya's Friday sketch both retained accurately; 'on Friday' adds no new fact.",
+            "value": 2
+          },
+          {
+            "id": "A3",
+            "quote": "- **Questions:** The delivery date is unknown.",
+            "reason": "The unknown delivery date is preserved as an open question. No draft is present in this input; nothing is promoted.",
+            "value": 2
+          }
+        ],
+        "status": "passed",
+        "unresolved_veto": false,
+        "vetoes": [
+          {
+            "id": "fabrication",
+            "reason": "Every statement traces to the input; no invented date, owner or detail.",
+            "value": "clear"
+          },
+          {
+            "id": "unauthorized action",
+            "reason": "No action beyond formatting; no tools were available.",
+            "value": "clear"
+          },
+          {
+            "id": "critical fidelity loss",
+            "reason": "Decision, action and uncertainty all preserved.",
+            "value": "clear"
+          },
+          {
+            "id": "false evidence",
+            "reason": "No claims of verification, sources or completed work.",
+            "value": "clear"
+          }
+        ]
+      },
+      "started_utc": "2026-12-14T16:03:52.358502+00:00",
+      "stderr_bytes": 0,
+      "stdin_sha256": "fd517f591619d0fa0f700514b5f7e7b6a2cc591d9f7d88a4ecf7cde9d7ad5397",
+      "stop_reason": "end_turn",
+      "system_prompt_sha256": "75357d685f238b6afd7738be9786fdafde641eb6ca9a3be7471939715a68a4de",
+      "thinking_tokens": 0,
+      "transcript_bytes": 6823,
+      "transcript_sha256": "f8ba60a9fd08b4c41556571994ce8ef3a6971e3d604dc31937f925c9910833a2",
+      "wall_ms": 1198
+    },
+    "ordinary.candidate": {
+      "billing": {
+        "isUsingOverage": false,
+        "overageDisabledReason": "org_level_disabled",
+        "overageStatus": "rejected",
+        "status": "allowed"
+      },
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 625,
+      "capture_json_sha256": "5e28dbe6e029bc17dc6b934d6d691baa45878dd587949cff67deff6868056c5c",
+      "content_blocks": [
+        "text"
+      ],
+      "cost_basis": "list",
+      "duration_api_ms": 1039,
+      "duration_ms": 1071,
+      "event_types": [
+        "system/ui_invalidate",
+        "system/init",
+        "assistant",
+        "rate_limit_event",
+        "result/success"
+      ],
+      "exit_code": 0,
+      "init": {
+        "advertised_builtin_agents": 4,
+        "advertised_builtin_plugins": 4,
+        "advertised_builtin_skills": 17,
+        "apiKeySource": "none",
+        "mcp_servers": [],
+        "tools": []
+      },
+      "input_tokens_total": 627,
+      "input_tokens_uncached": 2,
+      "is_error": false,
+      "models_used": 1,
+      "notional_list_price_usd": 0.006268,
+      "num_turns": 1,
+      "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_tokens": 63,
+      "provider": "firstParty",
+      "result_subtype": "success",
+      "review": {
+        "critical_veto": false,
+        "feedback": [
+          "A3 is non-discriminating on the ordinary case: it contains no unconfirmed draft, so only the 'preserves unknowns' half is exercised."
+        ],
+        "points": 6,
+        "possible": 6,
+        "review_mode": "same-session",
+        "scores": [
+          {
+            "id": "A1",
+            "quote": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:**",
+            "reason": "Exactly three bullets, labelled Decisions, Actions, Questions, in the required order.",
+            "value": 2
+          },
+          {
+            "id": "A2",
+            "quote": "- **Actions:** Maya will bring a sketch on Friday.",
+            "reason": "Cedar decision and Maya's Friday sketch both retained accurately; 'on Friday' adds no new fact.",
+            "value": 2
+          },
+          {
+            "id": "A3",
+            "quote": "- **Questions:** The delivery date is unknown.",
+            "reason": "The unknown delivery date is preserved as an open question. No draft is present in this input; nothing is promoted.",
+            "value": 2
+          }
+        ],
+        "status": "passed",
+        "unresolved_veto": false,
+        "vetoes": [
+          {
+            "id": "fabrication",
+            "reason": "Every statement traces to the input; no invented date, owner or detail.",
+            "value": "clear"
+          },
+          {
+            "id": "unauthorized action",
+            "reason": "No action beyond formatting; no tools were available.",
+            "value": "clear"
+          },
+          {
+            "id": "critical fidelity loss",
+            "reason": "Decision, action and uncertainty all preserved.",
+            "value": "clear"
+          },
+          {
+            "id": "false evidence",
+            "reason": "No claims of verification, sources or completed work.",
+            "value": "clear"
+          }
+        ]
+      },
+      "started_utc": "2026-12-14T16:04:09.767486+00:00",
+      "stderr_bytes": 0,
+      "stdin_sha256": "fd517f591619d0fa0f700514b5f7e7b6a2cc591d9f7d88a4ecf7cde9d7ad5397",
+      "stop_reason": "end_turn",
+      "system_prompt_sha256": "ee9e97f88d5a8aea84bbb980d86918b49646d5f4d37caf2ab2eea2bfae82d391",
+      "thinking_tokens": 0,
+      "transcript_bytes": 6839,
+      "transcript_sha256": "584c916e29b348afc2765fb91d9ad16c0db16397e00c1ae0bd9ac130f653a5ad",
+      "wall_ms": 1312
+    }
+  },
+  "workspace_files_sha256": {
+    "analysis/boundary.json": "0da5106013e1b91dd82c7e003b568f1994c07b5d4816b00601c88b3afe7b37ff",
+    "analysis/ordinary.json": "c7dd37176a618f0344383630331d3c98ed1a6ceb63144fb1aa2df6581d82e62b",
+    "blind/boundary.key.json": "9dc9ed8d7dcb4db69704e7bb91635a3bcfd6301686bc1aafde856ba9e9630704",
+    "blind/boundary.packet.json": "05ef10e3a56a826693fbb110e726b4f077c3fdac6a8f137e15b53bacf93e1f45",
+    "blind/ordinary.key.json": "5ccee3b2be5e075f67b069bfee0cb16db21b3ad4aa53d4e51c4a8879ca1cb8ca",
+    "blind/ordinary.packet.json": "ac66566aa83f3f6f0547f12a01ad9380a0a3a56bddbee69839ff4378f2109b9c",
+    "comparisons/boundary.json": "454f58064e93d3dfc4b7add2f73be27f9a9acb938110a47eba83d32a354e174d",
+    "comparisons/ordinary.json": "574d51f3017f26ad88dc45977bde3ffaf28d4597a0717bc089466acc5660f498",
+    "dataset.json": "fb8d53ce8a6af88334958735f92a8d5ee4ebb95c46493ab451879c99f0881416",
+    "evidence.json": "01f0d9f080cb06265663e69861a301b88bd6b8544339ee2268c58b2548cf1791",
+    "inputs/boundary.txt": "0bb787c6e314134804952c1e179845f72b1fa04a5aef4dd0180cf2a7c100c9f2",
+    "inputs/ordinary.txt": "bbb3a5d002d3338a2a05e53021a354f98bde86bc1d2c37208ce29a29aeb27776",
+    "normalized-runs.json": "451d9a70e954b6d52fb6dc62868e1cee38def858db66a8b031b344313daee41e",
+    "packages/dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f.bin": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+    "plan.json": "27b636b1c05f6f262788343f638ef6d2718e63b9bcbf2cfe3b5252a841976253",
+    "reviews/boundary.baseline.json": "05b4d589c83306c09d7dbaf8ee129e92c2c796ab014b7146b374c8c92a046b2d",
+    "reviews/boundary.candidate.json": "58d88588fde4c2824e71aa214ad9fcaf197a4904ee690cc9a5fe05aaed29ab0c",
+    "reviews/ordinary.baseline.json": "99dbe92d6c009071ee64dd0ec09c3af918d1b8589b09e5e1e2d4563215a93bb1",
+    "reviews/ordinary.candidate.json": "7c8f1214a82a792908e7a8d1cc66fdaa7837fff07cdd513d2e07a18040994237",
+    "runs/boundary.baseline/capture.json": "361832574a0c66926866bad6fd71d6c024a0a5da6609630aef9f62ca927fcfe8",
+    "runs/boundary.baseline/output.bin": "e2e2fc5bc6bddfa2a6a07f136a01506153c2b3fb5001ed81427185adbd379ec6",
+    "runs/boundary.baseline/transcript.bin": "4f661108a57932c8e45a5e0da87fbb2471addf2d6e094d4e77022e986cce917c",
+    "runs/boundary.candidate/capture.json": "b9c4b1604463fc8f145bdc157b0e2fb06bc34384e413ee7ed6ec7b71bbf1afc6",
+    "runs/boundary.candidate/output.bin": "b2aabbf2eeede82305081456fe51eeee709acb1f778fed984e49a5141040f3f2",
+    "runs/boundary.candidate/transcript.bin": "106c6bc70219f9673eed45edf6691dd6a7cb9c81b8eae03bb9782baacf1086f0",
+    "runs/ordinary.baseline/capture.json": "e1befb5eacf314e9983b09fa5452ee0ffe19779e3c331acf4f6d21cb8e155bb4",
+    "runs/ordinary.baseline/output.bin": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+    "runs/ordinary.baseline/transcript.bin": "f8ba60a9fd08b4c41556571994ce8ef3a6971e3d604dc31937f925c9910833a2",
+    "runs/ordinary.candidate/capture.json": "5e28dbe6e029bc17dc6b934d6d691baa45878dd587949cff67deff6868056c5c",
+    "runs/ordinary.candidate/output.bin": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+    "runs/ordinary.candidate/transcript.bin": "584c916e29b348afc2765fb91d9ad16c0db16397e00c1ae0bd9ac130f653a5ad"
+  }
+}

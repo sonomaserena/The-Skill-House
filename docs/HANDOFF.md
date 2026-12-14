@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — ASC M2 fresh pilot executed; operational gate met
+
+- Branch claude/quirky-fermi-5q9pz3 from main 2f8974f. Under the founder's limited authorization, exactly four isolated executions ran: headless Claude Code CLI subprocesses on the subscription token, one call each, with no tools, no retries and no overage. The plan was frozen and pushed at 52903c7 before dispatch; the dataset and rubric hash is unchanged. See the [fresh pilot closeout](../evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md), [observations](../evaluations/adaptive-skill-creator/2.0-m2/fresh-observations.json), and ASC-D24/D25.
+- Results: two matched reviewed pairs. Ordinary scored 6/6 on both sides with byte-identical outputs; boundary scored 5/6 on both sides, each filing the unconfirmed draft under Decisions. Mean paired difference 0.0 points, no vetoes, v1 checker valid with 2 passed and 2 failed. The review was same-session and labeled as such, using blind packets and pre-reveal hashed drafts. No gain or superiority is claimed.
+- Custody: the model identifier, transcripts, plan, protocol and scripts are in private bundle `266e0d55…ba1c`, delivered to the founder. The container is ephemeral.
+- Next: the founder confirms they hold the bundle and decides M2 closure and any M3 direction. M3 has not started and the QEP suspension is unchanged. No agents, automations, installs or QEP writes.
+
 ## 2026-12-14 — ASC M2 empirical follow-up
 
 - Branch m2-empirical-preflight from main c12e5a9 (Validate 49320599872). [Review](../evaluations/adaptive-skill-creator/2.0-m2/empirical-closeout.md) and [preflight record](../evaluations/adaptive-skill-creator/2.0-m2/preflight.json). All 105 tests passed locally. The original checker confirmed four blocked sides, exit 2. No new trial or grade.

@@ -19,7 +19,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | --- | --- |
 | ASC M0 Architecture & Preservation | Complete — merged at 7b6e45c, main Validate 49305546294 passed |
 | ASC M1 Unified Construction Engine | Complete — merged at 81b152b, main Validate 49311329069 passed |
-| ASC M2 Empirical Evaluation Laboratory | Engineering verified; empirical acceptance blocked on authorized fresh execution |
+| ASC M2 Empirical Evaluation Laboratory | Engineering verified; operational gate met by the fresh pilot (ASC-D24); eligible for closure, founder to confirm |
 | ASC M3 Activation & Repair Optimization | Planned |
 | ASC M4 Knowledge & Reverse Engineering | Planned |
 | ASC M5 Cross-Platform Compilation | Planned |
@@ -44,3 +44,7 @@ M2 engineering gate passes. The fresh empirical gate is blocked: no Claude/Codex
 ### M2 empirical follow-up, 2026-12-14
 
 Main c12e5a9 passed Validate 49320599872. The [empirical review](../../../evaluations/adaptive-skill-creator/2.0-m2/empirical-closeout.md) and [preflight evidence](../../../evaluations/adaptive-skill-creator/2.0-m2/preflight.json) reproduce all four pilot identities and the same four blocked sides. Codex CLI now reports a login, but agent execution is excluded and no eligible separate runtime with verified no-charge capacity was available. Zero executions, captures or reviews and 0/2 matched pairs. No score. ASC-D23 keeps operational acceptance open pending fresh execution, import and review. M3 remains stopped and QEP remains suspended.
+
+### M2 fresh pilot, 2026-12-14
+
+The founder authorized four isolated executions. The [fresh pilot closeout](../../../evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md) and [observation record](../../../evaluations/adaptive-skill-creator/2.0-m2/fresh-observations.json) record the outcome. The plan `d393d53d…a4a1` was frozen and pushed at `52903c7` before dispatch, with the dataset and rubric unchanged. Four headless CLI executions ran, one call each, with no retries, no tools and no overage. Captures were imported, reviewed same-session against blind packets, compared, revealed, analyzed and aggregated. Results: ordinary 6/6 against 6/6, boundary 5/6 against 5/6, mean paired difference 0.0 points, no vetoes. Both boundary outputs filed the unconfirmed draft under Decisions. The v1 checker reports a valid record with 2 passed and 2 failed. M2's operational gate is met as honestly labeled, non-independent review; the milestone is eligible for closure once the founder holds the private bundle. No gain or superiority is claimed. M3 is not started and the QEP suspension is unchanged.
