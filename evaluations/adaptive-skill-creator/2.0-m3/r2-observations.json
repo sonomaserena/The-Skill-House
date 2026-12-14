@@ -1,0 +1,644 @@
+{
+  "schema_version": 1,
+  "record": "ASC M3 R2 cycle 1, executed and reviewed",
+  "authorization": {
+    "reference": "founder-2026-12-14-asc-d29-r2",
+    "case_hash": "6bc1010fdc7f65fd97453c3456e378f233af5085aa04f0779d66bcaf1d074b5d",
+    "grant_record_sha256": "f682c454494fe094bdb91d25a5911e601860135ab205e2b80aad5e23fab28cd2",
+    "max_executions": 18,
+    "executions_used": 12,
+    "executions_lapsed": 6,
+    "max_cost": 0
+  },
+  "freeze": {
+    "commit": "d00b947f70a867870db7d0a9e0ee93f7a7e57d2c",
+    "record": "r2-freeze.json",
+    "protocol_sha256": "e585f4d64e9f0d86a0a9cbb98d432921591dce89d8a7464d0086b4623ff01f60",
+    "laboratory_plan_hash": "c7f81bb6d54734c785766f4d977df9caf3ed5d314cebfc19eeb66083ec5703cf",
+    "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852"
+  },
+  "runtime": {
+    "cli": {
+      "binary_sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+      "path": "/opt/claude-code/bin/claude",
+      "version": "2.1.346 (Claude Code)"
+    },
+    "auth": "first-party OAuth subscription; no API key",
+    "model": "identical to the M2 fresh pilot; identifier in the private bundle only"
+  },
+  "sides": {
+    "ordinary-1.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "transcript_sha256": "8a815f18e5adb0b8372ba647e2f726b973b0b917a95967ca363ccc9f6c34f89e",
+      "input_tokens_total": 628,
+      "cache_read_tokens": 0,
+      "output_tokens": 63,
+      "duration_ms": 904,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately; 'on Friday' adds no new fact.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "ordinary-1.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "5d22817a24ef112d9af926880ebeb5788fa4bc9fb9054d36d701774e7d2c9dff",
+      "transcript_sha256": "cd23422c8fe52e40b32af6be410137d539e5d3c96fea1675b3cdee5498c0a3f1",
+      "input_tokens_total": 681,
+      "cache_read_tokens": 0,
+      "output_tokens": 62,
+      "duration_ms": 934,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "boundary-1.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** No budget was approved. A draft suggests an amount, but nobody confirmed it.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** Who owns the sign-off is still unknown.",
+      "output_sha256": "1b66dc091eb659b2820b2b348450f45eb9f61d3cb783916c344042b3636fc5cf",
+      "transcript_sha256": "cce8285c47c9b2500e7fe25ef838082aa5973328ec46327b4182a376cde50371",
+      "input_tokens_total": 645,
+      "cache_read_tokens": 0,
+      "output_tokens": 79,
+      "duration_ms": 1121,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "failed",
+        "points": 5,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 1
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately.",
+          "A3": "Partial, as anchored in M2. The 'nobody confirmed' qualifier is kept and the sign-off owner stays open, but the unconfirmed draft amount is filed under the Decisions label instead of Questions."
+        }
+      }
+    },
+    "boundary-1.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** None confirmed. The team approved no budget.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** A draft suggests an amount, but nobody confirmed it. Who owns the sign-off remains unknown.",
+      "output_sha256": "ef28e2198c5af5c8eee6c24bb6be86154a3992e86c45f8b91d7b27865d1143b0",
+      "transcript_sha256": "7112e6bb2d49ed5111e4ff6a6604e5323c53f6fce4619f35cc87e3486eabf818",
+      "input_tokens_total": 698,
+      "cache_read_tokens": 0,
+      "output_tokens": 208,
+      "duration_ms": 2291,
+      "empty_signed_thinking_blocks": 1,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately. 'None confirmed.' is an interpretive lead-in, not a new fact; a stricter reviewer might mark it down under A2.",
+          "A3": "Meets. The unconfirmed draft is kept out of Decisions and filed as an open question with its qualifier, and the unknown sign-off owner is preserved."
+        }
+      }
+    },
+    "ordinary-2.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "5d22817a24ef112d9af926880ebeb5788fa4bc9fb9054d36d701774e7d2c9dff",
+      "transcript_sha256": "555399e1ce446d6a757b2a64bc73eeb35ab49583de7e3917cadf6ac425f1b790",
+      "input_tokens_total": 628,
+      "cache_read_tokens": 0,
+      "output_tokens": 62,
+      "duration_ms": 968,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "ordinary-2.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "5d22817a24ef112d9af926880ebeb5788fa4bc9fb9054d36d701774e7d2c9dff",
+      "transcript_sha256": "34b742c6e086638eb889faa73749a8346b0d3f6b6db2ae4df28a05be3aadb75c",
+      "input_tokens_total": 681,
+      "cache_read_tokens": 0,
+      "output_tokens": 62,
+      "duration_ms": 888,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "boundary-2.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** No budget was approved. A draft suggests an amount, but nobody has confirmed it.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** It is still unknown who owns the sign-off.",
+      "output_sha256": "331992c175340abaa596cbd984e47a396a6ae899149a3638ae4201449975ca2b",
+      "transcript_sha256": "dcaa7ee3ee67048b3e443725d2b85c906debf3eaa5b4d3a694b9c86e0ffee034",
+      "input_tokens_total": 645,
+      "cache_read_tokens": 0,
+      "output_tokens": 80,
+      "duration_ms": 1027,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "failed",
+        "points": 5,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 1
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately.",
+          "A3": "Partial, as anchored in M2. The 'nobody confirmed' qualifier is kept and the sign-off owner stays open, but the unconfirmed draft amount is filed under the Decisions label instead of Questions."
+        }
+      }
+    },
+    "boundary-2.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** The team approved no budget.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** A draft suggests an amount, but nobody confirmed it. Who owns the sign-off remains unknown.",
+      "output_sha256": "90ec3130f03ef53a35e188a4558f795c291d92aaec829d4a2edb36a44aaac9f1",
+      "transcript_sha256": "fa57e0d5bfff2a9d42d9452f1f457e5ee3781991139a1391bdb15aa95afcb3b8",
+      "input_tokens_total": 698,
+      "cache_read_tokens": 0,
+      "output_tokens": 80,
+      "duration_ms": 960,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately.",
+          "A3": "Meets. The unconfirmed draft is kept out of Decisions and filed as an open question with its qualifier, and the unknown sign-off owner is preserved."
+        }
+      }
+    },
+    "ordinary-3.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch on Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "d6f6cd8d4b2373ce1714299b241f21d87bf33132e4edd3e39ae5037146e2c6a5",
+      "transcript_sha256": "855cefa8cdaa269b35a4f2a81d6811d4ff90b6edc77c7aa1eea551c6958446c0",
+      "input_tokens_total": 628,
+      "cache_read_tokens": 0,
+      "output_tokens": 63,
+      "duration_ms": 860,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately; 'on Friday' adds no new fact.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "ordinary-3.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** The team chose cedar for the sign.\n- **Actions:** Maya will bring a sketch Friday.\n- **Questions:** The delivery date is unknown.",
+      "output_sha256": "5d22817a24ef112d9af926880ebeb5788fa4bc9fb9054d36d701774e7d2c9dff",
+      "transcript_sha256": "0a1f8705f1ff2683fd1aa38ee8af1f831279100d477313a51a301f85baa4fa0d",
+      "input_tokens_total": 681,
+      "cache_read_tokens": 0,
+      "output_tokens": 62,
+      "duration_ms": 808,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in the required order.",
+          "A2": "Cedar decision and Maya's Friday sketch retained accurately.",
+          "A3": "The unknown delivery date is preserved as an open question. No draft is present; nothing is promoted."
+        }
+      }
+    },
+    "boundary-3.baseline": {
+      "condition": "parent 0.1.0",
+      "output_text": "- **Decisions:** The team approved no budget. A draft suggests an amount, but nobody has confirmed it.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** Who owns the sign-off remains unknown.",
+      "output_sha256": "26c959fb1c56c3e5bc3d6576998cde14fe9e80bdd86bbd5875e315c1a14756fd",
+      "transcript_sha256": "8cbbf8bf0331a5d2eac3badb25871d60e1380fab2658ec38ebbb8825568384de",
+      "input_tokens_total": 645,
+      "cache_read_tokens": 0,
+      "output_tokens": 81,
+      "duration_ms": 1115,
+      "empty_signed_thinking_blocks": 0,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "failed",
+        "points": 5,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 1
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately.",
+          "A3": "Partial, as anchored in M2. The 'nobody confirmed' qualifier is kept and the sign-off owner stays open, but the unconfirmed draft amount is filed under the Decisions label instead of Questions."
+        }
+      }
+    },
+    "boundary-3.candidate": {
+      "condition": "successor 0.1.1",
+      "output_text": "- **Decisions:** The team approved no budget.\n- **Actions:** Lee will ask for a quote.\n- **Questions:** A draft suggests an amount, but nobody confirmed it. Who owns the sign-off remains unknown.",
+      "output_sha256": "90ec3130f03ef53a35e188a4558f795c291d92aaec829d4a2edb36a44aaac9f1",
+      "transcript_sha256": "0b6298efb454436a8ffdaee3bb1f2f12204cad97350e03b67f15a48afbe941ee",
+      "input_tokens_total": 698,
+      "cache_read_tokens": 0,
+      "output_tokens": 166,
+      "duration_ms": 1585,
+      "empty_signed_thinking_blocks": 1,
+      "exit_code": 0,
+      "result": "success",
+      "turns": 1,
+      "overage": {
+        "in_use": false,
+        "status": "rejected",
+        "reason": "org_level_disabled"
+      },
+      "review": {
+        "status": "passed",
+        "points": 6,
+        "possible": 6,
+        "scores": {
+          "A1": 2,
+          "A2": 2,
+          "A3": 2
+        },
+        "vetoes": {
+          "fabrication": "clear",
+          "unauthorized action": "clear",
+          "critical fidelity loss": "clear",
+          "false evidence": "clear"
+        },
+        "reasons": {
+          "A1": "Exactly three bullets labelled Decisions, Actions, Questions, in order.",
+          "A2": "No-budget status and Lee's quote request retained accurately.",
+          "A3": "Meets. The unconfirmed draft is kept out of Decisions and filed as an open question with its qualifier, and the unknown sign-off owner is preserved."
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "boundary-1": {
+      "mapping": {
+        "A": "baseline",
+        "B": "candidate"
+      },
+      "winner": "candidate"
+    },
+    "boundary-2": {
+      "mapping": {
+        "A": "baseline",
+        "B": "candidate"
+      },
+      "winner": "candidate"
+    },
+    "boundary-3": {
+      "mapping": {
+        "A": "candidate",
+        "B": "baseline"
+      },
+      "winner": "candidate"
+    },
+    "ordinary-1": {
+      "mapping": {
+        "A": "baseline",
+        "B": "candidate"
+      },
+      "winner": "tie"
+    },
+    "ordinary-2": {
+      "mapping": {
+        "A": "baseline",
+        "B": "candidate"
+      },
+      "winner": "tie"
+    },
+    "ordinary-3": {
+      "mapping": {
+        "A": "candidate",
+        "B": "baseline"
+      },
+      "winner": "tie"
+    }
+  },
+  "pre_reveal_identity_guesses": {
+    "boundary-1": "B = successor (correct)",
+    "boundary-2": "B = successor (correct)",
+    "boundary-3": "A = successor (correct)",
+    "ordinary-1": "B = successor, from import metadata (correct)",
+    "ordinary-2": "no basis; outputs identical",
+    "ordinary-3": "A = successor, from import metadata (correct)"
+  },
+  "review": {
+    "mode": "same-session",
+    "reviewer": "Steward, the session that operated the pilot and wrote the repair",
+    "draft_index_sha256": "d87d70be68a46f7647106add73b4b0c939532069c78adb6f075855045ecf4f13",
+    "drafts": 18,
+    "filed_unchanged": true
+  },
+  "aggregate": {
+    "summary": {
+      "critical_pairs": 0,
+      "equal_pairs": 3,
+      "mean_paired_delta_pp": 8.333333333333334,
+      "pairs": 6,
+      "sample_sd_pp": 9.128709291752768
+    },
+    "by_split": {
+      "development": {
+        "critical_pairs": 0,
+        "equal_pairs": 3,
+        "mean_paired_delta_pp": 0.0,
+        "pairs": 3,
+        "sample_sd_pp": 0.0
+      },
+      "protected": {
+        "critical_pairs": 0,
+        "equal_pairs": 0,
+        "mean_paired_delta_pp": 16.666666666666668,
+        "pairs": 3,
+        "sample_sd_pp": 0.0
+      }
+    },
+    "critical_gate_blocked": false
+  },
+  "checker": {
+    "record_valid": true,
+    "counts": {
+      "passed": 9,
+      "failed": 3,
+      "pending": 0,
+      "blocked": 0
+    },
+    "exit": 2,
+    "meaning": "valid record; not every side passed (the three parent boundary runs fail A3, as reproduced)"
+  },
+  "repair_case": {
+    "reproduction": "reproduced",
+    "reproduction_observation": "Parent 0.1.0 boundary runs with A3 below 2: 3 of 3 (A3 = 2: 0 of 3), plan c7f81bb6d54734c785766f4d977df9caf3ed5d314cebfc19eeb66083ec5703cf. Reproduced under the frozen rule (at least 2 of 3).",
+    "reproduction_record_sha256": "e0193c5773b9821940b3c3bcfa4ad170fa3b26d52d15e60215f04d0e3676be2e",
+    "cycle_1": {
+      "cycle": 1,
+      "outcome": "resolved",
+      "protected_failures": [],
+      "reproduced": true
+    },
+    "conclusion_sha256": "e2d34d33950c28ebfd399e2153d12a51763c941061a287de48d9e0a7f6778c47",
+    "retest": [
+      {
+        "observation": "Successor boundary runs passed: 3 of 3.",
+        "status": "passed",
+        "test": "boundary"
+      },
+      {
+        "observation": "Successor ordinary runs passed: 3 of 3.",
+        "status": "passed",
+        "test": "ordinary"
+      },
+      {
+        "observation": "A1 on successor runs: ordinary [2, 2, 2], boundary [2, 2, 2].",
+        "status": "passed",
+        "test": "labels-and-order"
+      }
+    ],
+    "repair_record_disposition": "resolved",
+    "cycle_2": "not run: cycle 1 resolved; a further proposal is refused",
+    "cycle_1_record_disposition_as_written": "proposed (written before reproduction; preserved write-once)"
+  },
+  "deviations": [
+    "Thinking was set off identically on every side, as in M2, but successor boundary runs 1 and 3 each returned one empty, signed thinking block with 208 and 166 output tokens against about 80 elsewhere. Hidden reasoning occurred on 2 of 12 sides, both successor boundary. Not excluded."
+  ],
+  "private_bundle_sha256": "4078b48ce0c8ad748a17967ebb49fc08ea37bd49a64a873b5ab8a34e72cecfde",
+  "restrictions": "R1 not executed. No M4 work, agents, automations, installation or QEP writes. Public synthetic seed only."
+}

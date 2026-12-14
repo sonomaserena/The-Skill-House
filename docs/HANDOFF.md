@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — ASC M3 R2 executed: failure reproduced, repair resolved in one cycle
+
+- Branch claude/quirky-fermi-5q9pz3 from main 716e80e. The founder authorized R2 only (ASC-D29): case `6bc1010f…4b5d`, at most 18 executions, the M2 protocol, zero charge, stop on overage, same-session review. The grant is a write-once record bound to the unchanged case hash; the repair tool gained `grant` with tests. Everything was frozen and pushed at d00b947 before dispatch.
+- Twelve executions ran, with no retries and overage never in use. Reproduction: 3 of 3 parent boundary runs scored A3 = 1. Retest: successor 0.1.1 passed boundary 3 of 3, ordinary 3 of 3, and labels-and-order. Cycle one resolved; six executions lapse. The v1 checker reports a valid record, 9 passed and 3 failed (exit 2). See the [R2 closeout](../evaluations/adaptive-skill-creator/2.0-m3/r2-closeout.md), [observations](../evaluations/adaptive-skill-creator/2.0-m3/r2-observations.json) and ASC-D30.
+- Deviation: two successor boundary runs returned empty signed thinking blocks despite thinking being disabled; they were not excluded. Review was same-session, and every identity guess was correct. The private bundle `4078b48c…cfde`, which holds the model identifier and transcripts, was delivered to the founder.
+- Next: the founder decides whether to authorize R1 (routing, at most 84 executions) under ASC-D27. M3's routing gate stays open until then. M4 has not started, and the QEP suspension is unchanged. No agents, automations, installs or QEP writes.
+
 ## 2026-12-14 — ASC M2 closed; M3 engineering verified, empirical gates open
 
 - Branch claude/quirky-fermi-5q9pz3 from main c67f70a. The founder confirmed custody of the private M2 bundle, and M2 is closed (ASC-D26). Every further model execution now needs its own founder authorization naming the experiment, plan hash, ceiling, protocol, zero charge and reviewer (ASC-D27).

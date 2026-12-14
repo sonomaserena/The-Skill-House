@@ -29,6 +29,7 @@ Every result is `routing_proxy` evidence. It is never native host selection or d
 
 A repair case opens on a failed result. It holds the failure evidence, the parent release archive, the approved scope (whole files, the SKILL.md body or the frontmatter description), protected text, affected tests and protected regressions. Each step writes once.
 
+- `grant` records the founder's authorization for a case that was frozen with authorization pending. It is a separate write-once record bound to the unchanged case hash, so the approved identity is the one that runs, and a grant from another case is refused.
 - `reproduce` records whether the parent failure recurred. An unreproduced or untried failure can never resolve.
 - `propose` accepts a successor archive only if every change falls inside the scope and every protected text survives. It writes a unified diff and an M0 `repair_record`, with the root cause stated as a hypothesis.
 - `retest` needs exactly one result for every affected test and protected regression, bound to that successor's hash. Any failure makes the cycle unsuccessful. Otherwise a pending or blocked result, or an unreproduced failure, makes it blocked. Only a reproduced failure with every result passed resolves.
