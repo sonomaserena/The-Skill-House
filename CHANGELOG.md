@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery qualification prompts frozen
+
+- Froze the founder's five test prompts and the release qualification plan in `evaluations/intent-refinery/release-qualification/`, with the category labels held apart from the cases. No skill changed, and no trial has run: 2.0 isn't built yet.
+
 ## 2026-12-14: Intent Refinery specification adopted
 
 - Held the founder's MCG 2.0 unified specification in the workshop, with nine amendments the founder approved (D25–D33 in [the candidate](workshop/candidates/intent-refinery.md)), and recorded [D-021](docs/decisions.md#d-021-master-constraint-generator-becomes-intent-refinery). Master Constraint Generator becomes Intent Refinery with 2.0.

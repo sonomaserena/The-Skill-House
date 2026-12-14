@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Intent Refinery M1 complete: test prompts frozen
+
+- **What changed:** the founder supplied five real prompts and asked for the comparison to run. It can't run yet, because 2.0 hasn't been built (M2–M4). Instead, the prompts are frozen in [the release qualification plan](../evaluations/intent-refinery/release-qualification/plan.md), one unlabelled file per case. The founder's category labels are kept in a separate `key.md` that executors never see. The plan is frozen with them: one `/constrain` run per version per case, executors with no tools, outputs randomly assigned to A and B, the founder judging blind first, then fixed pass-or-fail checks, and a pass rule. M1 is complete.
+- **Checked:** the SHA-256 of every case file and of the source document is recorded in the plan. The validator and the clean-markdown checker were run.
+- **Watch for:** this session read the prompts, so it must not build 2.0. M2 runs in a fresh conversation told not to open `evaluations/intent-refinery/`. The ten comparison runs need the founder's OK under D-022, with an estimate, when 2.0 is ready.
+- **Next action:** M2 in a fresh conversation: the governing `SKILL.md` and the consolidated references, built from `plugins/master-constraint-generator` and the candidate's amended specification.
+
 ## 2026-12-14 — Agents need the founder's OK; Intent Refinery gets two editions
 
 - **What changed:** [D-022](decisions.md#d-022-every-agent-batch-needs-the-founders-ok) means no agent of any kind runs without the founder's OK for that batch. Each request says how many agents and the expected usage. This is recorded in AGENTS.md and CLAUDE.md, and backed in Claude Code by `.claude/settings.json` (`permissions.ask: ["Agent"]`). [D-023](decisions.md#d-023-intent-refinery-ships-in-two-editions) gives Intent Refinery a self-contained ChatGPT plugin and a standalone Claude skill. It also settles D32 in the candidate, as D34.

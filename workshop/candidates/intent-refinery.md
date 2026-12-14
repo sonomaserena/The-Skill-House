@@ -55,4 +55,4 @@ The baseline is MCG 0.2.1. The tasks are the five frozen founder prompts (D28). 
 
 ## Decision
 
-Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete apart from the five prompts (D28), the one input still needed from the founder. The host is settled (D34). M2 starts when the prompts are frozen.
+Build approved: the specification on 2026-12-13, these amendments on 2026-12-14. M1 is complete. The founder's five prompts were frozen on 2026-12-14 with the [release qualification plan](../../evaluations/intent-refinery/release-qualification/plan.md) (D28), and the host is settled (D34). Next is M2, built in a fresh conversation that doesn't open `evaluations/intent-refinery/`.
