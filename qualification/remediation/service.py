@@ -31,6 +31,25 @@ def registry_record(dossier, approval=None, successor=None):
         approval_decision_id=approval["id"] if approval else None,
         successor_case_id=successor["id"] if successor else None))
 
+def freeze_scope(db, dossier, *, root_cause, target_paths, preserve, acceptance_checks, rollback, affected_criteria):
+    """Private directive refinement; no execution implied."""
+    if dossier["status"]!="proposed" or not isinstance(root_cause,str) or not root_cause.strip() or not isinstance(rollback,str) or not rollback.strip():
+        raise ValueError("diagnosis and rollback required")
+    def strings(values):
+        return isinstance(values,list) and bool(values) and all(isinstance(x,str) and x.strip() for x in values) and len(set(values))==len(values)
+    if not all(strings(v) for v in (target_paths,preserve,acceptance_checks,affected_criteria)):
+        raise ValueError("explicit target, preserve, acceptance and impact scope required")
+    if any(x.startswith("/") or chr(92) in x or ":" in x or any(p in {"",".",".."} for p in x.split("/")) for x in target_paths):
+        raise ValueError("target paths must be bounded repository-relative paths")
+    required={r["source"]["criterion"] for r in dossier["resource_prescription"]}
+    if not required<=set(affected_criteria) or not set(affected_criteria)<=set(check_matrix("mcp_enabled_plugin","high").values()):
+        raise ValueError("affected criteria must cover all prescribed findings")
+    record=dict(dossier_id=dossier["id"],release_id=dossier["release_id"],root_cause=root_cause,target_paths=target_paths,
+                preserve=preserve,acceptance_checks=acceptance_checks,rollback=rollback,affected_criteria=affected_criteria)
+    with db:
+        db.execute("INSERT INTO qep_directive_scope VALUES(?,?,?)",(dossier["id"],dossier["release_id"],json.dumps(record)))
+    return record
+
 def approve(db, dossier, decision, *, authenticated_owner):
     validate(decision)
     if not authenticated_owner or decision["approver_id"]!=authenticated_owner or decision["case_id"]!=dossier["case_id"] or decision["scope"]!=dossier["id"] or decision["decision_type"]!="repair_approval":
@@ -59,11 +78,14 @@ def reassessment_plan(prior_plan, successor, affected, unchanged_proofs):
         else:
             carry.append(dict(check=check,**proof))
     return {"successor_case_id":successor["id"],"successor_release_id":successor["release_id"],
-            "prior_case_id":prior_plan["case_id"],"retest":retest,"carry_candidates":carry,
+            "prior_case_id":prior_plan["case_id"],"affected_criteria":sorted(set(affected)),"retest":retest,"carry_candidates":carry,
             "score":None,"status":"pending_independent_reassessment"}
 
 def link_successor(db, dossier, successor, plan):
     validate(successor)
+    scope=db.execute("SELECT record FROM qep_directive_scope WHERE dossier_id=?",(dossier["id"],)).fetchone()
+    if not scope or set(json.loads(scope[0])["affected_criteria"])!=set(plan.get("affected_criteria",[])):
+        raise ValueError("successor plan must cover frozen approved impact scope")
     if plan["successor_case_id"]!=successor["id"] or plan["successor_release_id"]!=successor["release_id"] or plan["prior_case_id"]!=dossier["case_id"] or plan["score"] is not None:
         raise ValueError("unbound successor plan")
     rec=dict(plan,dossier_id=dossier["id"])

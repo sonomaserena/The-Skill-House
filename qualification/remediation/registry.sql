@@ -106,8 +106,32 @@ BEGIN
  ON CONFLICT DO NOTHING;
 END;
 -- qep:statement
+CREATE TABLE IF NOT EXISTS qep_directive_scope (
+ dossier_id TEXT PRIMARY KEY REFERENCES qep_dossier(id),
+ release_id TEXT NOT NULL REFERENCES sentinel_release(id),
+ record TEXT NOT NULL CHECK(json_valid(record)),
+ CHECK(json_extract(record,'$.dossier_id') IS dossier_id),
+ CHECK(json_extract(record,'$.release_id') IS release_id),
+ CHECK(json_type(record,'$.target_paths') IS 'array' AND json_array_length(record,'$.target_paths')>0),
+ CHECK(json_type(record,'$.preserve') IS 'array' AND json_array_length(record,'$.preserve')>0),
+ CHECK(json_type(record,'$.acceptance_checks') IS 'array' AND json_array_length(record,'$.acceptance_checks')>0),
+ CHECK(json_type(record,'$.affected_criteria') IS 'array' AND json_array_length(record,'$.affected_criteria')>0),
+ CHECK(length(json_extract(record,'$.root_cause'))>0 AND length(json_extract(record,'$.rollback'))>0)
+);
+-- qep:statement
+CREATE TRIGGER IF NOT EXISTS qep_scope_guard BEFORE INSERT ON qep_directive_scope BEGIN
+ SELECT CASE WHEN NOT EXISTS(SELECT 1 FROM qep_dossier d JOIN qep_current_case c ON c.case_id=d.case_id
+ WHERE d.id=NEW.dossier_id AND d.status='proposed' AND c.revision=d.case_revision AND c.release_id=NEW.release_id)
+ THEN RAISE(ABORT,'scope must bind current proposed dossier and exact release') END;
+END;
+-- qep:statement
+CREATE TRIGGER IF NOT EXISTS qep_scope_update_guard BEFORE UPDATE ON qep_directive_scope BEGIN SELECT RAISE(ABORT,'frozen directive scope'); END;
+-- qep:statement
+CREATE TRIGGER IF NOT EXISTS qep_scope_delete_guard BEFORE DELETE ON qep_directive_scope BEGIN SELECT RAISE(ABORT,'frozen directive scope'); END;
+-- qep:statement
 CREATE TRIGGER IF NOT EXISTS qep_approval_guard BEFORE INSERT ON qep_repair_approval BEGIN
  SELECT CASE WHEN NOT EXISTS(SELECT 1 FROM qep_dossier d JOIN qep_current_case c ON c.case_id=d.case_id
+ JOIN qep_directive_scope s ON s.dossier_id=d.id AND s.release_id=c.release_id
  WHERE d.id=NEW.dossier_id AND d.status='proposed' AND c.revision=d.case_revision
  AND json_extract(NEW.record,'$.case_id')=d.case_id AND json_extract(NEW.record,'$.scope')=d.id)
  THEN RAISE(ABORT,'approval must bind current proposed dossier') END;

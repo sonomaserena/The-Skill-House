@@ -35,6 +35,10 @@ class RemediationTests(unittest.TestCase):
         return dict(kind="decision",id="approval-1",created_at=LATER,case_id=dossier["case_id"],
             decision_type="repair_approval",approver_id="fixture-owner",reason="Synthetic approved change",
             scope=dossier["id"],review_trigger=None,expires_at=None,evidence_ids=[])
+    def scope(self,d):
+        return r.freeze_scope(self.db,d,root_cause="Synthetic traced root cause",target_paths=["SKILL.md"],
+                              preserve=["Approved identity"],acceptance_checks=["Reproduce core task"],
+                              rollback="Restore old release",affected_criteria=["functional_effectiveness"])
     def successor(self, same=True):
         a="a"
         if not same:
@@ -86,6 +90,9 @@ class RemediationTests(unittest.TestCase):
         plan,_,d=self.deficient()
         with self.assertRaises(ValueError):
             r.approve(self.db,d,self.decision(d),authenticated_owner="other")
+        with self.assertRaises(sqlite3.IntegrityError):
+            r.approve(self.db,d,self.decision(d),authenticated_owner="fixture-owner")
+        self.scope(d)
         new=self.successor()
         proof=dict(label="verified",old_release="release",new_release="successor",evidence_ref="private:proof",
             reason="unchanged documentation scope",prior_evidence_id="provenance")
@@ -105,8 +112,18 @@ class RemediationTests(unittest.TestCase):
             r.link_successor(self.db,d,new,proposal)
     def test_cross_artifact_rejected(self):
         plan,_,d=self.deficient()
+        self.scope(d)
         r.approve(self.db,d,self.decision(d),authenticated_owner="fixture-owner")
         new=self.successor(same=False)
         proposal=r.reassessment_plan(plan,new,["functional_effectiveness"],{})
         with self.assertRaises(sqlite3.IntegrityError):
             r.link_successor(self.db,d,new,proposal)
+
+    def test_frozen_scope_rejects_path_escape_and_mutation(self):
+        _,_,d=self.deficient()
+        with self.assertRaises(ValueError):
+            r.freeze_scope(self.db,d,root_cause="fixture",target_paths=["../outside"],preserve=["identity"],
+                acceptance_checks=["test"],rollback="restore",affected_criteria=["functional_effectiveness"])
+        self.scope(d)
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute("UPDATE qep_directive_scope SET record=record")
