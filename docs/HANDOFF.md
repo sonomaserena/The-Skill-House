@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP M4 lifecycle integration candidate
+
+- Branch qep/m4-lifecycle from 78a592a; validated candidate 930a88c, Validate run 49280949183. See [QEP progress](../qualification/PROGRESS.md) and [lifecycle runbook](../qualification/lifecycle/README.md).
+- Added AGENTS.md/CLAUDE.md universal policy, existing push/PR workflow event manifest, private event intake and status projection, Preflight extension, release gate and immutable owner decision/exception rules. Canonical private CIE Charter amendment and Mux readiness contract merged at 36fb8dc; original source preserved, installed plugins unchanged.
+- Private D1 synthetic event replay deduped, blocked-case approval rejected, qualification alone did not authorize release, synthetic approval and withdrawal recorded immutably, no checkpoint advanced. Zero live release decisions. No agents, new schedules or paid calls.
+- Next: M5 only at owner direction. Preserve M1–M3 evidence gaps; M4 automatic authenticated event delivery, installed collaborator adoption and live release gate enforcement remain open. No operational release.
+
 ## 2026-12-14 — QEP M3 remediation engine candidate
 
 - Branch qep/m3-remediation-engine from 7c89822; validated candidate 2da8fb3, Validate run 49268960910. See [QEP progress](../qualification/PROGRESS.md) and [remediation runbook](../qualification/remediation/README.md).

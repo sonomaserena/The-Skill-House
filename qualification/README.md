@@ -20,3 +20,5 @@ Resume with “Resume QEP development”; read the progress register and house h
 - [M2 Qualification Engine candidate](engine/README.md): deterministic scoring, evidence gates and private intake.
 
 - [M3 Remediation Engine candidate](remediation/README.md): evidence-grounded resource routes, private dossiers and approval-bound reassessment.
+
+- [M4 Development Lifecycle Integration candidate](lifecycle/README.md): event intake, exact-release status, Preflight gate and owner exceptions.

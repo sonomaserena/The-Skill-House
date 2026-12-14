@@ -1,6 +1,6 @@
 # QEP progress register
 
-Date: 2026-12-14. M0 complete. M1 core implemented with operational evidence outstanding. M2 core candidate implemented and validated; installed PIA, actual Preflight execution and live independent assessment remain release-gated.
+Date: 2026-12-14. M0 complete. M1–M4 core implementations validated; operational acceptance remains open. M5 remains the operational release gate.
 
 | Milestone | Disposition |
 | --- | --- |
@@ -8,7 +8,8 @@ Date: 2026-12-14. M0 complete. M1 core implemented with operational evidence out
 | M1 | Core implemented and validated; operational acceptance evidence outstanding |
 | M2 | Core candidate validated; automatic blocked intake verified in private D1; live qualification integration outstanding |
 | M3 | Core candidate validated; automatic synthetic remediation dossier verified in private D1; live collaboration and targeted repair outstanding |
-| M4–M6 | Planned |
+| M4 | Core candidate validated; CI event emission, private event intake and decision guards verified; automatic private delivery and installed adoption outstanding |
+| M5–M6 | Planned |
 
 ## M0 deliverable traceability
 
@@ -119,3 +120,27 @@ M3 engineering acceptance demonstrated by automatic synthetic deficient-case dos
 ## M3 continuation
 
 Next development milestone M4 is subject to owner direction. Preserve outstanding operational requirements for M1–M3; M5 remains the end-to-end release gate.
+
+## M4 implementation and direct verification — 2026-12-14
+
+Owner authorized M4 while preserving all M1–M3 operational acceptance requirements. [Lifecycle runbook](lifecycle/README.md) adds universal development obligations, exact-release events, existing-workflow candidate detection, transactional private intake, read-only status projection, structural-plus-owner release gating and bounded exceptions. Existing Sentinel remains the reconciliation backstop. No new scheduled automation, agents, paid calls, installed plugin changes or production approval.
+
+| Task | Disposition and evidence |
+| --- | --- |
+| M4.01 | Implemented at canonical governance source — CIE-QEP-001 universal amendment added in the private CIE repository; linked from Charter candidate while preserving original roster, ranks, leads and source snapshots. Canonical main confirmed at 36fb8dc; installed adoption pending. |
+| M4.02 | Implemented — AGENTS.md and CLAUDE.md require exact-release intake in normal development, private evidence, owner gate and Sentinel fallback. Corrected outdated repository visibility guidance to the verified public status; no visibility change. |
+| M4.03 | Verified — existing Validate workflow emits public-safe package tree change manifest on push/PR and uploads it; real temporary Git repository fixture detects same-version content change. No private CI credential or consumer; automatic push-to-D1 delivery remains outstanding. |
+| M4.04 | Candidate implemented — actual installed Preflight v1.0.0 source inspected at current release; additive extension contract, deterministic gate and normal development event handoff. Installed source unchanged; actual Preflight execution remains open. |
+| M4.05 | Candidate implemented — exact identity/release read-only status projection, named D1-row compatibility and Mux candidate contract in canonical CIE. No name-based joins, directory writes or installed Mux invocation. |
+| M4.06 | Verified supported local gate logic — read-only release-check command and shared D1 query/decision service require structural pass, supported qualification and release-specific owner decision. Existing CI check remains; no GitHub branch protection change or native Plugin Creator interception asserted. |
+| M4.07 | Verified synthetic — immutable decisions bound to exact case revision and release, separate approval, noncritical time-bounded override, critical/missing-evidence veto, expiry/withdrawal and stale-release rejection. Caller verifies owner identity; production service-role isolation remains outstanding. |
+
+Initial candidate 86f5832 emitted the CI manifest successfully but failed one override-validation test; corrected in d3bc4ac (Validate 49280400642 passed). Candidate 257de4a passed Validate 49280649067, including 69 total tests. Candidate 930a88c passed [Validate 49280949183](https://github.com/sonomaserena/The-Skill-House/actions/runs/49280949183), adding named D1-row support. CIE candidate files were compared against the exact base: original contents preserved with additive links/amendment and readiness contract; both new reference files read back; no applicable CIE push CI. CIE main verified.
+
+Private D1 migration succeeded. Isolated synthetic event submitted twice yielded one intake event and blocked case; no complete checkpoint advanced. Unsupported blocked-case approval rejected. A synthetic qualified case had zero approval before explicit synthetic decision, then recorded approval and withdrawal; decision mutation rejected. Zero live release decisions. Synthetic judgments and decisions are test records only, not actual independent assessments or owner approvals. Unit tests additionally exercise override expiry, missing/critical evidence, stale current identity, wrong owner, structural verdict and actual Git tree comparison. The M4 CLI checks a supplied observed static verdict; it does not run the real Preflight or independently authorize a release.
+
+Engineering acceptance demonstrated for development-event production, direct private intake and release-decision guards. Full M4 operational acceptance remains open: automatic authenticated event transfer from public CI/native creation workflows, installed Charter/Mux/Preflight adoption and live gate enforcement. Existing Sentinel coverage/notification evidence remains M1 work. Preserve M2 actual Preflight, independent matched comparison, installed PIA and production assessment readback; preserve M3 actual PFN/Intent Refinery collaboration, authorized live repair and independent targeted successor assessment. No credential provisioning, private records in Git, external platform release or historical bulk assessment. Service-role isolation and backup/retention review remain outstanding.
+
+## M4 continuation
+
+Next development milestone M5 is subject to owner direction. Establish actual end-to-end evidence using proportionate, authorized representative artifacts before declaring QEP operational. Do not treat synthetic CI success, repository governance amendments or a candidate adapter as installed behavior. Resolve outstanding M1–M4 evidence; M5 remains the release gate.

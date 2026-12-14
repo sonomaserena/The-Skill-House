@@ -18,3 +18,7 @@ Added private case/evidence storage, automated blocked intake, profile/risk matr
 ## 2026-12-14 — M3 remediation engine candidate
 
 Added automatic private dossiers, reviewed resource mapping and A Common Place discovery route, PFN/Intent Refinery contract draft, immutable directive scope, explicit approval and successor planning. Synthetic CI and private D1 verification passed. Actual collaborator invocation, approved repair and independent requalification remain open.
+
+## 2026-12-14 — M4 lifecycle integration candidate
+
+Added universal development obligations, existing CI candidate-event detection, private transactional event intake, exact-release read projection, Preflight extension, release gate and immutable owner decisions/exceptions. Canonical CIE Charter and Mux candidate contracts amended. Synthetic CI and D1 verification passed; automatic private delivery, installed adoption and live enforcement remain open.

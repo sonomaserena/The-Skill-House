@@ -61,3 +61,15 @@ These decisions implement the approved plan and do not alter the approved weight
 | QEP-D033 | Use repository-side PFN and Intent Refinery contract adapters; freeze exact target paths, root cause, preserve list, rollback, acceptance and impact scope before explicit owner repair approval. No installed plugin modification. |
 | QEP-D034 | Keep assessment records immutable and link separately recorded remediation lifecycle and successor. Same artifact, new release after approval, no prior score transfer; unchanged-scope proof produces only a carry candidate pending independent validation. |
 | QEP-D035 | Direct synthetic database and CI tests establish engineering evidence; actual collaborator calls, live repair and targeted independent reassessment remain open. No agents, schedules or paid calls. |
+
+## M4 implementation decisions (Steward, reversible)
+
+| ID | Decision and rationale |
+| --- | --- |
+| QEP-D036 | Owner authorized M4 while retaining all M1–M3 operational acceptance requirements; M5 remains the release gate. |
+| QEP-D037 | Amend canonical private CIE Charter and Mux candidate sources additively; preserve roster, ranks, installed releases and existing no-auto-sync boundaries. |
+| QEP-D038 | Reuse the existing push/PR Validate workflow for public-safe immutable Git tree candidate manifests. No private credential, new workflow schedule or branch protection change. Authenticated private delivery remains a separate acceptance requirement. |
+| QEP-D039 | Keep repository plugin candidates separate from native installed releases; register exact-release development events transactionally without advancing full inventory checkpoints or overwriting existing current identity. Reconcile through Sentinel. |
+| QEP-D040 | Use a read-only exact-release projection and fail-closed gate for supported release runners; require separately observed static pass and explicit release-specific owner decision. No native host interception, deployment, or inferred permission. |
+| QEP-D041 | Store owner decisions append-only against the current case revision; allow only time-bounded noncritical complete-evidence exceptions. Expiry, review-trigger reapproval, withdrawal, missing or critical evidence block release. Caller verifies owner identity; no historic waiver backfill. |
+| QEP-D042 | Preflight extension and Mux read contract remain repository-side candidates; use synthetic D1 and CI tests without production release decisions, new automations, agents or paid calls. |
