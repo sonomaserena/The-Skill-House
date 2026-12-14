@@ -1,0 +1,20 @@
+# Adaptive Skill Creator 2.0 — decision register
+
+Date: 2026-12-14. Owner approved synthesis and authorized M0. The Steward ratifies reversible implementation defaults under House D-014 and its ordinary decision boundary. No new external release authority.
+
+| ID | Decision | Disposition |
+| --- | --- | --- |
+| ASC-D01 | Name and identity remain Adaptive Skill Creator; House development home | Founder approved |
+| ASC-D02 | Twelve logical engines, seven upgrades, four modes, M0–M8 | Founder approved |
+| ASC-D03 | Synthesize mechanisms; protect Adaptive, no three overlapping creators | Founder approved |
+| ASC-D04 | A Common Place discovery, QEP independent qualification | Founder approved |
+| ASC-D05 | Preliminary schema v1, Skill IR authored blocks/resources, SKILL.md-first for simple cases; existing evidence v1 preserved | M0 ratified, semantic implementation later |
+| ASC-D06 | Workshop project path; scripts/asc reserved; Laboratory evidence; existing target adapter/distribution boundary; no new registry | M0 ratified |
+| ASC-D07 | M8 anchors 0/1/2, 85% attainable quality, 5 percentage-point paired gain against each supplied comparator, zero critical/protected regressions, all mandatory assertions; at most 5 points noncritical slice regression with justification | M0 ratified as experimental thresholds, not QEP rubric |
+| ASC-D08 | QEP M1–M4 evidence gaps and stop condition preserved; no live M7 until owner authorizes after operational recovery | Binding |
+| ASC-D09 | Original approved specification is byte-exact source; project files public-safe only, originals delivered separately | M0 ratified |
+| ASC-D10 | Preserve historical 1.0.0 and current House 1.1.1; compare original as approved and include 1.1.1 regression control | M0 ratified, prevents downgrade |
+| ASC-D11 | S02/S03 25/25 payload match publisher pins; additional sources are method candidates, deferred experimental sources stay deferred; no code copy before per-component notice/dependency/transitive review | M0 ratified |
+| ASC-D12 | Three-way tuning/selection/final split, at least three trials if authorized and observable, threshold at least 2/3 for three; public seed cases not confidential held-outs | M0 ratified; full M8 data/budget freeze later |
+| ASC-D13 | Keep Factory repository and six gitlinks; separate physical migration | Existing founder-approved boundary preserved |
+| ASC-D14 | No implementation of M1, no independent agent, paid call, automation, private QEP write, installation or release | Explicit owner constraint |

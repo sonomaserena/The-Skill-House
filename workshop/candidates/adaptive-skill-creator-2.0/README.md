@@ -1,0 +1,13 @@
+# Adaptive Skill Creator 2.0 — M0 foundation
+
+Founder authorized M0 on 2026-12-14 after approval of the Advanced Synthesis & Evolution Proposal. The governing [Master Architecture & Evolution Specification v1.0](MASTER-SPECIFICATION.markdown) is the original approved Markdown source, preserved byte-for-byte (SHA-256 `575203c8faa096f32c883d7a327d1e1c5fc9cefa1580fd9931be0b728157d3fd`). Its .markdown extension distinguishes the immutable supplied source from House-maintained Markdown documentation. This candidate folder is a Workshop project, not a second skill or released package.
+
+- [Decisions](DECISIONS.md) — ratified M0 defaults and boundaries.
+- [Progress](PROGRESS.md) — M0 gate and M1–M8 status.
+- [Architecture and custody](ARCHITECTURE.md) — repository reconciliation, source baselines, runtime and permission inventory.
+- [Contracts](contracts.schema.json) — preliminary schema v1 for eight logical records, Skill IR and adapter manifests/results; no runtime implementation.
+- [Modes](profiles.json) — risk-scaled development profiles.
+- [Archive provenance](provenance/archives.json), [S04–S08](provenance/s04-s08.json), [S09–S16](provenance/s09-s16.json), [S17–S19](provenance/s17-s19.json) — exact pinned source records and adoption gates.
+- [Frozen test plan](../../../evaluations/adaptive-skill-creator/2.0-m0/plan.md) and [machine-readable cases](../../../evaluations/adaptive-skill-creator/2.0-m0/cases.json).
+
+The House canonical skill remains at `skills/adaptive-skill-creator/`; its registry and deployed identity are unchanged. No upstream code was executed or installed. No QEP progression, corrective change, live registry write, automation, independent agent, paid call or release is authorized by M0.

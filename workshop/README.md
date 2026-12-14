@@ -39,6 +39,8 @@ Repair candidates that came from testing rather than from a dossier:
 
 Rebuilds the founder commissioned:
 
+- [Adaptive Skill Creator 2.0](candidates/adaptive-skill-creator-2.0/README.md). Founder-approved synthesis; M0 architecture and preservation foundation. Existing canonical ASC and QEP operational restrictions remain intact.
+
 - [Intent Refinery, formerly Master Constraint Generator](candidates/intent-refinery.md). The founder's 2.0 specification plus approved amendments. Complete at `2.0.0`, approved by the founder with qualification waived (D-027), in two editions: the Claude skill at [`skills/intent-refinery`](../skills/intent-refinery/SKILL.md) and the ChatGPT plugin at `plugins/intent-refinery`. Install steps, package hashes and rollback are in [the release notes](candidates/intent-refinery/release-notes.md).
 
 ## Depth

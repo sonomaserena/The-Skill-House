@@ -2,6 +2,14 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Adaptive Skill Creator 2.0 M0 foundation
+
+- Owner authorized ASC M0 only. Branch asc/m0-architecture-preservation, base c1f900e. [Workshop project](../workshop/candidates/adaptive-skill-creator-2.0/README.md), [decisions](../workshop/candidates/adaptive-skill-creator-2.0/DECISIONS.md), [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md), [frozen plan](../evaluations/adaptive-skill-creator/2.0-m0/plan.md). Original specification preserved byte-for-byte.
+- Three archive hashes verified, original 1.0.0 matches historical House 8/8 files; existing 1.1.1 is a separate protected baseline. OpenAI 7/7 and Anthropic 18/18 exact official and collection file payloads match. Source candidates pinned with license/dependency review boundaries. No upstream code execution.
+- Schema, profiles, 29/29 P/U/E requirement traceability and synthetic case plans established; deterministic verification via existing Validate required before merge. No skill, plugin, QEP, automation or Factory migration change. No independent agents or paid calls. Actual native activation and comparative evidence pending later milestones.
+- Next: after ASC M0 candidate verification and owner direction, M1 only. Existing QEP operational readiness suspension below is unchanged; do not advance QEP or perform live intake.
+
+
 ## 2026-12-14 — QEP owner-directed progression freeze
 
 - Read-only operational readiness audit of M1–M4 at main b728025; [audit and proposed R0–R6 recovery](../qualification/OPERATIONAL-READINESS-AUDIT.md), [progress](../qualification/PROGRESS.md), [decisions](../qualification/DECISIONS.md). Main M4 CI 49281265210 passed.

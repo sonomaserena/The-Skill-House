@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "selection": "Choose lightest reliable mode by reuse, risk, permissions, cost and evidence; no mode waives House/QEP gates.",
+  "profiles": {
+    "rapid": {
+      "use": "personal, experimental, reversible",
+      "minimum": [
+        "lean entrypoint",
+        "structural checks",
+        "two planned execution cases",
+        "two positive and two adjacent negative routing cases",
+        "targeted risk cases",
+        "explicit pending when unavailable"
+      ]
+    },
+    "standard": {
+      "use": "regularly reused personal skill or ambiguous routing",
+      "minimum": [
+        "rapid requirements",
+        "matched baseline",
+        "normal/boundary execution",
+        "neighbor routing",
+        "release record",
+        "focused regressions"
+      ]
+    },
+    "library": {
+      "use": "shared infrastructure, cross-platform, meta-skill",
+      "minimum": [
+        "standard requirements",
+        "canonical contract when compiling",
+        "compatibility matrix",
+        "held-out/repeated trials where justified",
+        "versioned package",
+        "independent review when authorized"
+      ]
+    },
+    "governed": {
+      "use": "high risk, authority, side effects, release-critical",
+      "minimum": [
+        "library requirements",
+        "authority and privacy checks",
+        "permission probes",
+        "pressure tests",
+        "reviewer/owner gate",
+        "rollback"
+      ]
+    }
+  },
+  "asc_profile": "library with governed authority, evidence and deployment checks",
+  "repair_cycle_max": 2,
+  "source_adoption": "No upstream code copying or execution until component rights, notices, linked/transitive resources, dependency and safety review; no paid calls or independent agents without explicit permission."
+}

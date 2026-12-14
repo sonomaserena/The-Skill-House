@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "S04",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/SKILL.md",
+        "git_blob_sha": "89809d3b5c1607a9b984e132c3bd6ab16bcde7f9"
+      },
+      "license": {
+        "path": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/LICENSE",
+        "git_blob_sha": "766e4f1459a29c3d249fe5e000c39e963d512f23",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Yao Team",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Skill IR, risk modes, target profiles; E11 U-A/U-G M5",
+      "dependencies": "Compilers and scripts not cleared; review linked references before implementation",
+      "linked_resources": [
+        "references/skill-engineering-method.md",
+        "references/operating-modes.md",
+        "references/resource-boundaries.md",
+        "references/intent-dialogue.md",
+        "references/skill-ir-method.md",
+        "references/output-eval-method.md",
+        "references/review-studio-method.md",
+        "references/artifact-design-doctrine.md",
+        "references/systems-thinking-doctrine.md",
+        "references/governance.md",
+        "references/skillops-decision-policy.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S05",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+        "git_blob_sha": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e"
+      },
+      "license": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/LICENSE",
+        "git_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2025 Jesse Vincent",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "RED–GREEN–REFACTOR and pressure tests; E08/E10 U-C M2/M3",
+      "dependencies": "Fresh-context runtime and TDD references; model execution requires approval",
+      "linked_resources": [
+        "../using-superpowers/references/gemini-tools.md",
+        "references/discovery.md",
+        "references/flowcharts.md",
+        "scripts/tool.sh",
+        "references/bulletproofing.md",
+        "references/testing-skills-with-subagents.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S06",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+        "git_blob_sha": "6e2dd91a6a5db86326ceb52b7d563dfd2e6a3cc5"
+      },
+      "license": {
+        "path": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/LICENSE",
+        "git_blob_sha": "34c21f11a47b95e4a32f78af8d780473880286fa",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 zwbao",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Lifecycle, lint, versioning, requirement traceability; E06/E07/E12 U-G",
+      "dependencies": "Python 3.8+ declared; scripts not cleared",
+      "linked_resources": [
+        "references/router-and-workflows.md",
+        "templates/SKILL_ROUTER_TEMPLATE.md",
+        "templates/WORKFLOW_TEMPLATE.md",
+        "references/top-skills-playbook.md",
+        "references/prd-to-skill.md",
+        "references/tdd-for-skills.md",
+        "references/frontmatter-spec.md",
+        "references/evals-and-benchmark.md",
+        "references/lint-rules.md",
+        "references/description-optimization.md",
+        "skills/<name>/…",
+        "references/shipping-a-skill-library.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S07",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/skills/skill-seekers/SKILL.md",
+        "git_blob_sha": "71b11d5aff88f480c4963b11495fc479bd6c02d7"
+      },
+      "license": {
+        "path": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/LICENSE",
+        "git_blob_sha": "563effa41c51ef1589d0bcee82aaef8f911160fc",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2025 Yusuf Karaaslan",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Optional ingestion; E03/E04 U-E M4",
+      "dependencies": "Skill Seekers MCP or reviewed local backend; dependency and permission review",
+      "linked_resources": [],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S08",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-evals-and-observability/SKILL.md",
+        "git_blob_sha": "63fb9ffd90b8fdeefb5e1219c779769f2a931ae4"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Versioned datasets, grader calibration, risk gates; E08 U-C M2/M8",
+      "dependencies": "Methodology; independent review and model runtime only by authority",
+      "linked_resources": [
+        "../multi-agent-coordination/SKILL.md",
+        "../release-engineering/SKILL.md",
+        "references/trajectory-review.md#optional-intervention-events",
+        "references/event-runtime-evaluation.md",
+        "references/agent-interface-enrichment.md",
+        "references/skill-routing-regression.md",
+        "references/lesson-validation.md",
+        "references/evaluation-design.md",
+        "references/analytics-agent-evaluation.md",
+        "references/evidence-modes-and-metric-mirrors.md",
+        "references/datasets.md",
+        "references/graders.md",
+        "references/monitor-quality.md",
+        "templates/monitor-assessment.md",
+        "references/judge-stability.md",
+        "references/frozen-trace-judge-audit.md",
+        "references/grounding-probes.md",
+        "references/decision-audit-record.md",
+        "templates/decision-audit-record.json",
+        "references/grounding-attribution.md",
+        "references/metrics-and-statistics.md",
+        "../system-one/SKILL.md",
+        "references/trajectory-review.md",
+        "references/regression-and-release.md",
+        "references/self-service-eval-journey.md",
+        "references/production-observability.md",
+        "references/opentelemetry-genai.md",
+        "references/framework-routing.md",
+        "references/synthetic-scenarios.md",
+        "../supabase/references/agent-evals.md",
+        "references/source-index.md",
+        "templates/eval-plan.md",
+        "templates/interface-enrichment-comparison.md",
+        "templates/dataset-manifest.md",
+        "templates/grader-specification.md",
+        "templates/trace-review.md",
+        "templates/run-report.md",
+        "templates/release-gate.md",
+        "templates/metric-mirror.md",
+        "references/control-integrity-evaluation.md",
+        "../systematic-debugging/SKILL.md",
+        "../verification-methodology/SKILL.md",
+        "../secure-software-engineering/SKILL.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    }
+  ]
+}

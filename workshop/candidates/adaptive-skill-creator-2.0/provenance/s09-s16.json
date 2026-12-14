@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "S09",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+        "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/LICENSE",
+        "git_blob_sha": "48b9563be8934adcc66b35275aa4fe535340696e",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 The OpenCode Authors",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Novelty/leverage; E04/E12 U-E",
+      "dependencies": "Host-specific fetch/edit tools",
+      "linked_resources": [
+        "skills/*/SKILL.md",
+        "skills/{skill-name}/SKILL.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S10",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+        "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+        "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Tenten Co.",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Qualification and abstraction; E02/E04 U-E",
+      "dependencies": "Third-party methodology attribution; linked references",
+      "linked_resources": [
+        "references/capability-ladder.md",
+        "references/skill-authoring-checklist.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S11",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Workflow observation; E05 U-F",
+      "dependencies": "Hermes-specific memory and skill management",
+      "linked_resources": [
+        "references/active-workflow-discovery.md",
+        "skills/observer/SKILL.md",
+        "skills/bundle-builder/SKILL.md",
+        "references/workflow-archetypes.md",
+        "references/trigger-condition-patterns.md",
+        "references/kanban-decision-criteria.md",
+        "references/example-output/",
+        "templates/skill-skeleton.md",
+        "templates/manifest.yaml.tmpl",
+        "templates/decision-map.md.tmpl",
+        "templates/kanban-board-setup.sh.tmpl",
+        "templates/kanban-task-blueprints.yaml.tmpl"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S12",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+        "git_blob_sha": "2f196065c08025f4f9e01362467ee8f2b5cf311e"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+        "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Tenten Co.",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Decision/inference/conflict distinction; E01/E05 U-F",
+      "dependencies": "Voice capture permissions not implied",
+      "linked_resources": [
+        "references/deliverables.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S13",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+        "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/sinedied/agent-skills/LICENSE.md",
+        "git_blob_sha": "072846e5bb79659101264f207121cdbb8eb6934c",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Yohan Lasorsa",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Behavioral reconstruction; E05 U-F",
+      "dependencies": "Method only; do not execute upstream directives",
+      "linked_resources": [],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S14",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+        "git_blob_sha": "b70ba00daa2d917ae2ab31ec956cdd0cfdfa1b73"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Atomic claims; E04 U-E",
+      "dependencies": "External research/vault tools not assumed",
+      "linked_resources": [],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S15",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-skills/SKILL.md",
+        "git_blob_sha": "6b3613ad3814e590815e5e10569a281ec0c0d0b6"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Format interoperability; E07/E11 M1/M5",
+      "dependencies": "Check authoritative target format at implementation",
+      "linked_resources": [
+        "references/specification.md",
+        "references/best-practices.md",
+        "references/optimizing-descriptions.md",
+        "references/repository-evaluations.md",
+        "references/evaluating-skills.md",
+        "references/using-scripts.md",
+        "references/activation-gates.md",
+        "references/client-implementation.md",
+        "references/portable-bindings.md",
+        "scripts/extract.py",
+        "references/<topic>-a.md",
+        "references/<topic>-b.md",
+        "references/vetting-third-party-skills.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    },
+    {
+      "id": "S16",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/copy-editor/SKILL.md",
+        "git_blob_sha": "f91a4acb839d304acf20d7b38efe6ac363e67a26"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Voice, meaning and intervention boundaries; P03/P04 U-F",
+      "dependencies": "Qualitative evidence and human judgment",
+      "linked_resources": [
+        "templates/editing-brief.md",
+        "templates/query-log.md",
+        "templates/handoff-checklist.md",
+        "references/workflow-and-delegation.md",
+        "references/contexts.md",
+        "references/editorial-judgment.md",
+        "templates/style-sheet.md",
+        "references/research-record.md",
+        "references/source-disposition.md"
+      ],
+      "disposition": "Method candidate only; transitive references, code and component-specific rights must be reviewed before copying or execution."
+    }
+  ]
+}

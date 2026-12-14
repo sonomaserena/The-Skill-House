@@ -1,0 +1,30 @@
+# ASC 2.0 — progress register
+
+Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06201cb9aae052d54847c7ee74526e5a8`. Base existing Validate runs 49299485385 and 49299400966 passed. M0 engineering acceptance requires readback and successful existing Validate on the new exact candidate. Do not advance to M1 in this assignment.
+
+| Acceptance requirement | Evidence at candidate creation |
+| --- | --- |
+| Freeze S01–S03 and original ASC | Archive CRC/hash checks 3/3; 33 files; original historical House 8/8 blob match; current House 1.1.1 preserved |
+| Publisher provenance, rights and mapping | 7/7 OpenAI and 18/18 Anthropic match official pinned files and A Common Place payloads; Apache text included; S04–S19 primary paths/commit/blob/license records; no code copy, component/transitive review before reuse |
+| House and Factory reconciliation | [Architecture](ARCHITECTURE.md); current House complete tree 1,047 entries; Factory 49 tree entries, six gitlinks; no migration |
+| Contracts and profiles | [Schema](contracts.schema.json), [profiles](profiles.json); existing evidence v1 preserved; schema and preservation tests in existing suite |
+| P/U/E traceability | [Frozen plan](../../../evaluations/adaptive-skill-creator/2.0-m0/plan.md): all 29 requirement IDs mapped; 30 scenarios plus 12 routing queries; no model execution |
+| Paths and thresholds ratified | [Decisions](DECISIONS.md), ASC-D05–D12 |
+| Baseline characterization, permissions | [Architecture](ARCHITECTURE.md); historical trial bounded; complete installed parity and fresh host behavior unverified |
+| Independent governance | QEP operational stop unchanged; no new automations, agents, paid calls, registry or release |
+
+## Roadmap
+
+| Milestone | Disposition |
+| --- | --- |
+| ASC M0 Architecture & Preservation | Candidate; deterministic repository gate pending |
+| ASC M1 Unified Construction Engine | Planned; not started |
+| ASC M2 Empirical Evaluation Laboratory | Planned; actual runtime authorization separate |
+| ASC M3 Activation & Repair Optimization | Planned |
+| ASC M4 Knowledge & Reverse Engineering | Planned |
+| ASC M5 Cross-Platform Compilation | Planned |
+| ASC M6 Evaluation Studio | Planned |
+| ASC M7 Skill House Integration | Live integration blocked by existing QEP stop |
+| ASC M8 Comparative Qualification | Planned; independent assessment and owner gate required |
+
+No upstream scripts executed, no current canonical skill changes, no new automation, no private QEP mutation or M1 implementation. Full publisher release distribution provenance and installed-package byte parity are not inferred. M0 records evidence and unknowns; actual new runtime behavior, semantic contract implementation, source code reuse clearance, native host activation and comparative performance belong to later milestones.

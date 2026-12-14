@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "S17",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/dspy/SKILL.md",
+        "git_blob_sha": "84404bc1869da946ada9afa5da3752ade547b549"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Metric-driven prompt optimization; E09 experimental",
+      "dependencies": "DSPy and configured model endpoint; costs and privacy require approval",
+      "linked_resources": [
+        "references/core-modules.md",
+        "references/agent-patterns.md",
+        "references/program-patterns.md",
+        "references/optimizer-guide.md",
+        "references/evaluation.md",
+        "references/compilation-guide.md",
+        "references/faq-and-troubleshooting.md",
+        "references/validation-audit.md",
+        "references/example-rag-compilation.md",
+        "templates/classification.py",
+        "templates/rag-program.py",
+        "templates/multi-step.py",
+        "scripts/check-setup.py"
+      ],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    },
+    {
+      "id": "S18",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/agent-production-operations/SKILL.md",
+        "git_blob_sha": "54291e57a9cc1b3e69d7b8a0e58374c886839219"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Budget, fallback, incident-to-eval; E12 experimental",
+      "dependencies": "No production control-plane/telemetry authority",
+      "linked_resources": [
+        "../multi-agent-coordination/SKILL.md",
+        "../agent-evals-and-observability/SKILL.md",
+        "../release-engineering/SKILL.md",
+        "../site-reliability-engineering/SKILL.md",
+        "../secure-software-engineering/SKILL.md",
+        "../platform-engineering/SKILL.md",
+        "../production-readiness/SKILL.md",
+        "../incident-learning/SKILL.md",
+        "../ai-governance/SKILL.md",
+        "references/control-integrity.md",
+        "templates/control-integrity-receipt.md",
+        "references/event-driven-operations.md",
+        "references/agent-offboarding-drill.md",
+        "references/discovery-brief.md",
+        "references/agent-production-contract.md",
+        "references/runtime-control-plan.md",
+        "references/tool-authority-health.md",
+        "references/trace-to-eval-feedback.md",
+        "references/service-conditions.md",
+        "../privacy-engineering/SKILL.md",
+        "templates/service-condition-record.md"
+      ],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    },
+    {
+      "id": "S19a",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/systematic-debugging/SKILL.md",
+        "git_blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d"
+      },
+      "license": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/LICENSE",
+        "git_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2025 Jesse Vincent",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Root cause; E10",
+      "dependencies": "Study only",
+      "linked_resources": [],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    },
+    {
+      "id": "S19b",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/verification-before-completion/SKILL.md",
+        "git_blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc"
+      },
+      "license": {
+        "path": "extracted/superpowers--13500a9df3ae/contents/superpowers/LICENSE",
+        "git_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2025 Jesse Vincent",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Verification; E08",
+      "dependencies": "Study only",
+      "linked_resources": [],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    },
+    {
+      "id": "S19c",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering/SKILL.md",
+        "git_blob_sha": "29662cdb191cfd15473c8f7b31b24b09b722b502"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/LICENSE",
+        "git_blob_sha": "3e235c9888cb1f80ed0d406c296341a67d0e0577",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Emil Uzelac",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Investigation; E05",
+      "dependencies": "Study only",
+      "linked_resources": [
+        "references/software.md",
+        "references/protocols.md",
+        "references/hardware.md",
+        "references/systems.md",
+        "references/safety.md",
+        "references/reporting.md",
+        "references/tooling.md",
+        "references/exercises.md",
+        "templates/report.md"
+      ],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    },
+    {
+      "id": "S19d",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "repo": "sonomaserena/a-common-place",
+      "primary": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/artifact-pyramids/SKILL.md",
+        "git_blob_sha": "4c34cec0237e27bab819772558ec20aa4d4a1db6"
+      },
+      "license": {
+        "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+        "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+        "declared": "MIT text",
+        "notice": [
+          "MIT License",
+          "Copyright (c) 2026 Magnus Hedemark",
+          "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "mechanism": "Progressive evidence presentation; E08",
+      "dependencies": "Study only",
+      "linked_resources": [
+        "references/pipeline-stages.md",
+        "references/output-classification-framework.md",
+        "references/quality-gates.md",
+        "references/delegation-context-template.md",
+        "references/artifact-pyramid-framework.md",
+        "references/synthetic-example.md",
+        "references/intellectual-lineage.md",
+        "references/methodology-to-pyramid-mapping.md",
+        "references/composite-pyramid-synthesis.md",
+        "references/flat-to-pyramid-migration.md",
+        "references/nested-pyramid-pattern.md",
+        "scripts/pyramid-status.sh",
+        "scripts/extract-atoms.py"
+      ],
+      "disposition": "Deferred; pinned primary text and license for research, no reuse or execution until scoped review."
+    }
+  ]
+}
