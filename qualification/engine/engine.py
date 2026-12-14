@@ -89,7 +89,7 @@ def assess(case, plan, evidence, findings, ratings, *, assessor_id, independent_
     matrix=check_matrix(plan["profile"],plan["risk"])
     if {c["id"]:c["criterion"] for c in plan["checks"]}!=matrix:
         raise ValueError("invalid check matrix")
-    expected_baseline=dict(task_id="comparison",model=plan["model"],host=plan["host"],settings=plan["settings"],tools=plan["tools"],artifact_enabled=False)
+    expected_baseline=dict(task_id="baseline_run",model=plan["model"],host=plan["host"],settings=plan["settings"],tools=plan["tools"],artifact_enabled=False)
     if plan.get("baseline")!=expected_baseline or next(c["task"] for c in plan["checks"] if c["id"]=="artifact_run")!=next(c["task"] for c in plan["checks"] if c["id"]=="baseline_run"):
         raise ValueError("unmatched comparator")
     byid={}
