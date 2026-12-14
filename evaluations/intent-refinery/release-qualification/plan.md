@@ -2,7 +2,7 @@
 
 **Status: method set, prompts not yet supplied.** On 2026-12-14 the founder withdrew the first five prompts and removed them from the repository. New prompts will come from the founder before the run. The per-case checks are written when they arrive, then this plan is frozen before any run starts.
 
-- **Skill and version:** Intent Refinery 2.0, the Claude edition. It doesn't exist yet, and its hash is added when M4 delivers it.
+- **Skill and version:** Intent Refinery `2.0.0-rc.1`, the Claude edition, held at `skills/intent-refinery` and delivered by M4 on 2026-12-14. Its `SKILL.md` SHA-256 is `1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386`, and the inventory pins its references. If a later fix changes the skill before the run, record the new hash here first.
 - **Baseline:** Master Constraint Generator 0.2.1, held at `plugins/master-constraint-generator`. Its archive SHA-256 is `2bbb9fd2a6d8e8ae124ddf974b63eda11a9a0fc890b3c4933b053e98dea57274` and its `SKILL.md` SHA-256 is `b4a3c1a50b7066f613a39cd7ee4fe91c5aa009f1ac0ea7ac3f01c288c9d116ac`.
 - **Model and settings:** the same model and effort for every run, recorded at run time.
 - **Executor:** `fresh-subagent`, one per version per case, if the founder approves the batch (D-022). Otherwise `in-session`, which is reported as a contaminated walkthrough.

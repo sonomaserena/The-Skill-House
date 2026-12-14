@@ -2,6 +2,14 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery 2.0, milestone M4
+
+- **`skills/intent-refinery` 2.0.0-m3 to 2.0.0-rc.1, the Claude edition.** Why: milestone M4 of the founder-approved specification, preservation, packaging and interoperability. Changed: `license` and `metadata.version` in the frontmatter, a per-command loading map with search hints for the gold corpus, portable handoff contracts with Prompt Foundry Nexus and Constraint Architect, and one line on how commands work on any host. Kept: every method and protection from M3, and the gold corpus byte for byte, both worked deliverables included. The references grew from 232,291 to 237,383 bytes. Re-pinned. Not behaviour-tested.
+- **New plugin, `plugins/intent-refinery` 2.0.0-rc.1, the ChatGPT edition** (inventory id `intent-refinery-chatgpt`). It is self-contained: two manifests, `agents/openai.yaml`, the founder's icon carried over from 0.2.1 and a byte-identical copy of the method. Registered as a candidate and pinned. Not behaviour-tested.
+- **New test, `tests/test_intent_refinery_editions.py`.** It keeps the two editions one method and checks their packaging metadata.
+- **Kept:** MCG 0.2.1 is unchanged as the rollback copy. Prompt Foundry Nexus and Constraint Architect are unchanged.
+- Recorded the founder's decisions D36–D39 in [the candidate](workshop/candidates/intent-refinery.md) and the build choices in [D-026](docs/decisions.md#d-026-how-intent-refinerys-m4-build-was-shaped). Updated the [migration map](workshop/candidates/intent-refinery/migration-map.md#what-m4-added), and added the candidate's hash to the release qualification plan.
+
 ## 2026-12-14: Intent Refinery 2.0, milestone M3
 
 - **`skills/intent-refinery` 2.0.0-m2 to 2.0.0-m3.** Why: milestone M3 of the founder-approved specification, command modernization. Changed: all five commands are registered with distinct contracts, and each states how far it may intervene. `/constrain-from-example` extracts transferable qualities from a valued sample, adapted from Writing Voice Skill's method. `/loosen` proposes narrowing, softening, delegation and removal, and never tightens. `/constrain-audit` diagnoses a supplied bad output, keeping what was observed apart from what probably caused it. Requirement-change propagation is shown to the person. Mode selection covers all five commands. Kept: the three existing commands' behaviour, including audit-only and smallest repair, the protection rule for explicit requirements, the authority boundaries and the gold corpus, byte for byte. No file was added. The references grew from 210,436 to 232,291 bytes. Re-pinned. Not behaviour-tested.

@@ -488,7 +488,7 @@
       "owner": "founder",
       "summary": "Calibrates which prompt instructions govern and how strongly (Must, Default, Open): tightens drifting prompts, loosens over-rigid ones, leaves working ones alone. Formerly Master Constraint Generator.",
       "path": "skills/intent-refinery",
-      "version": "2.0.0-m3",
+      "version": "2.0.0-rc.1",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -501,13 +501,49 @@
       "deployments": [],
       "depends_on": [],
       "files": {
-        "SKILL.md": "021863bb2942814bfedfc6588de04982ff4c886b33ac273fe8715cbd97274bd9",
-        "references/conditional-modules.md": "ffcc554eb22b6d6dbaee9c84c48b3ac478be7c2b476b4a1877b4ab6333bf47cc",
+        "SKILL.md": "1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386",
+        "references/conditional-modules.md": "73167266ef3638572071184f7359450c33dfa96f7b88b200c0b3a88837879c5a",
         "references/conflicts-and-dependencies.md": "75b9227c1b164da8bdd795699fad3c5a9126887fa269f7ef65f96f880aba6ac9",
         "references/constraint-compiler.md": "3619691f65d2eb92a6316c64702b39b81828c7eea06d5ec0893c599339b26e2f",
         "references/gold-corpus.md": "8ee46d007ac460c26ade353346b9c2b5281a4a09ab3624ac39d807b7134f4410"
       },
-      "notes": "Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Claude edition and shared method (D34); the ChatGPT plugin edition gets its own entry at M4. Milestone M3 build: functionally complete candidate with all five commands (/constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen), bad-output diagnosis, visible change propagation and mode selection, in the governing SKILL.md and four references. Not behaviour-tested and not installation-ready; packaging is M4 and qualification is M5."
+      "notes": "Claude edition and shared method (D-023, D34). Supersedes master-constraint-generator 0.2.1, which stays held unchanged as the rollback copy (D27). Milestone M4 release candidate: all five commands (/constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen), portable handoffs to Prompt Foundry Nexus and Constraint Architect, and a per-command reference loading map. The ChatGPT edition, intent-refinery-chatgpt, carries a byte-identical copy of this folder, enforced by tests/test_intent_refinery_editions.py. Not behaviour-tested: qualification is M5, and release needs the founder's approval."
+    },
+    {
+      "id": "intent-refinery-chatgpt",
+      "name": "Intent Refinery (ChatGPT edition)",
+      "kind": "plugin",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "ChatGPT plugin edition of Intent Refinery: calibrates which prompt instructions govern and how strongly (Must, Default, Open), with five commands. Formerly Master Constraint Generator.",
+      "path": "plugins/intent-refinery",
+      "version": "2.0.0-rc.1",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:plugins/intent-refinery",
+        "retrieved": "2026-12-14",
+        "evidence": "verified",
+        "notes": "House build at milestone M4, packaged around skills/intent-refinery. Migration record: workshop/candidates/intent-refinery/migration-map.md."
+      },
+      "deployments": [],
+      "contains": [
+        "intent-refinery"
+      ],
+      "depends_on": [],
+      "notes": "ChatGPT edition (D-023, D34). Self-contained: plugin.json and .codex-plugin/plugin.json in the founder's current manifest convention, agents/openai.yaml, and the icon carried byte for byte from MCG 0.2.1's assets/gpt-icon.png. Its skills/intent-refinery is a byte-identical copy of the Claude edition plus agents/openai.yaml, enforced by tests/test_intent_refinery_editions.py. Will supersede master-constraint-generator 0.2.1 on ChatGPT once released. Not behaviour-tested: qualification is M5, and release needs the founder's approval.",
+      "files": {
+        ".codex-plugin/plugin.json": "a86f51357233c2fa14f9620eca54c3526ace33bb043fc8489f6388b40a5aef17",
+        "assets/intent-refinery-icon.png": "d72b39549551507263e98c6fc9f7c3dbfb6fe377a0f614e1537ec968d54e8e77",
+        "plugin.json": "4ebb55c1ec0420aa45299a14d540391066d5f0811b40cbf7e257ccc34ccefb7e",
+        "skills/intent-refinery/SKILL.md": "1952b0538f478649d26544a4d8757fd85227ef914bcd26cdfec4e49e1ac01386",
+        "skills/intent-refinery/agents/openai.yaml": "8cf9c9553d3046918753cdfae03447bdc1a1184ed880291a8bdf793b7edf421d",
+        "skills/intent-refinery/references/conditional-modules.md": "73167266ef3638572071184f7359450c33dfa96f7b88b200c0b3a88837879c5a",
+        "skills/intent-refinery/references/conflicts-and-dependencies.md": "75b9227c1b164da8bdd795699fad3c5a9126887fa269f7ef65f96f880aba6ac9",
+        "skills/intent-refinery/references/constraint-compiler.md": "3619691f65d2eb92a6316c64702b39b81828c7eea06d5ec0893c599339b26e2f",
+        "skills/intent-refinery/references/gold-corpus.md": "8ee46d007ac460c26ade353346b9c2b5281a4a09ab3624ac39d807b7134f4410"
+      }
     },
     {
       "id": "mux",

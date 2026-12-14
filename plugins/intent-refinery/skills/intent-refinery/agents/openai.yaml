@@ -1,0 +1,6 @@
+interface:
+  display_name: "Intent Refinery"
+  short_description: "Calibrate which prompt instructions govern"
+  default_prompt: "Use $intent-refinery to find what is making this prompt drift or come back stiff, and calibrate it."
+policy:
+  allow_implicit_invocation: true

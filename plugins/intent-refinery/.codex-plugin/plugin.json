@@ -1,0 +1,33 @@
+{
+  "name": "intent-refinery",
+  "version": "2.0.0-rc.1",
+  "description": "Calibrate which instructions in a prompt govern, and how strongly: Must, Default or Open. Tighten prompts that drift, loosen ones that come back stiff, audit what a prompt really asks for or why an output went wrong, and turn a sample you love into constraints. Formerly Master Constraint Generator.",
+  "author": {
+    "name": "Serena Sonoma"
+  },
+  "keywords": [
+    "prompt calibration",
+    "constraints",
+    "prompt engineering",
+    "prompt audit",
+    "editing"
+  ],
+  "interface": {
+    "displayName": "Intent Refinery",
+    "shortDescription": "Calibrate how strongly prompts govern",
+    "longDescription": "Five commands on one method. /constrain calibrates a prompt fully. /constrain-light makes the smallest repair, or none. /constrain-audit reads a prompt, or diagnoses an output that went wrong, without rewriting it. /constrain-from-example turns a sample you value into the constraints that would produce more like it. /loosen proposes where to give the model room back and never relaxes what you wrote without your go-ahead. Works on its own and never runs the task inside your prompt.",
+    "developerName": "Serena Sonoma",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "/constrain Find what is making this prompt drift and calibrate it.",
+      "/loosen This prompt keeps coming back stiff. Show me what to give back to the model.",
+      "/constrain-from-example Here is a scene I loved. Build me a prompt that gets more like it."
+    ],
+    "logo": "./assets/intent-refinery-icon.png",
+    "composerIcon": "./assets/intent-refinery-icon.png"
+  },
+  "skills": "./skills"
+}

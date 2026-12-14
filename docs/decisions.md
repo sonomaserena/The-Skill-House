@@ -130,3 +130,18 @@ The full mapping is in [the migration map](../workshop/candidates/intent-refiner
 6. **Agent Context Audit stays unread.** `/loosen` serves that source's functional goal from the house's own reasoning (D29). The house doesn't hold its text.
 
 The record is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md#what-m3-added).
+
+## D-026: How Intent Refinery's M4 build was shaped
+
+**2026-12-14. Steward, at the founder's instruction to complete M4.** The founder decided four things first: the gold corpus ships whole, the ~123 KB figure is an optimization objective, selective loading comes before removal, and MCG 0.2.1 stays an unchanged rollback copy. They are D36–D39 in [the candidate](../workshop/candidates/intent-refinery.md). These are the Steward's build choices. All are reversible.
+
+1. **Two folders with one name.** Both editions live in folders named `intent-refinery`, as D25 requires: `skills/intent-refinery` for Claude and `plugins/intent-refinery` for ChatGPT. Their inventory ids are `intent-refinery` and `intent-refinery-chatgpt`, following the Brainstorming System's precedent.
+2. **One method, copied and guarded.** The ChatGPT plugin must be self-contained (D-023), so it carries a copy of the skill rather than a reference to it. `tests/test_intent_refinery_editions.py` fails if the copies differ, if the versions disagree, if a command goes missing from the metadata, or if `openai.yaml` breaks its documented limits. To change the method, edit `skills/intent-refinery`, copy it into the plugin, then pin both entries.
+3. **Manifests follow the founder's current convention,** as in Constraint Architect and Prompt Foundry Nexus: `plugin.json` plus `.codex-plugin/plugin.json`, the Productivity category and the Interactive capability. The author is the founder by name. The email address in the founder's other manifests was left out and can be added. There are three starter prompts (`/constrain`, `/loosen`, `/constrain-from-example`), because every founder manifest seen uses three or fewer and the host's limit wasn't verifiable here. All five commands are in the long description, and every command works when typed, whether or not it is a starter prompt.
+4. **The icon carries over.** 0.2.1's `gpt-icon.png` is the founder's own artwork and carries no old name, so it is kept byte for byte as `intent-refinery-icon.png`. A new icon is the founder's call.
+5. **Handoffs are packets, not orchestration.** The contracts live in conditional modules and load only when a handoff happens. The PFN packet uses PFN's existing task-state fields, and its owner slot still reads `MCG`, so nothing in PFN had to change. Neither neighbour was modified (specification page 16, D23).
+6. **Loading is guided, not split.** A per-command loading map in `SKILL.md` names the sections to read, which keeps the four-reference shape D31 approved. Its effect is measured on the designed path, not observed in use.
+7. **Version `2.0.0-rc.1` for both editions.** The status stays `candidate` until qualification and release.
+8. **Evidence limits.** The `openai.yaml` rules come from the OpenAI skill creator's `references/openai_yaml.md` (Apache-2.0), read from its public upstream because the house copy lacks it. The `agent-plugins.org` manifest schema couldn't be reached from this session, so the manifests were checked against the founder's working ones.
+
+The record is in [the migration map](../workshop/candidates/intent-refinery/migration-map.md#what-m4-added).

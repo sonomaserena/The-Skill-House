@@ -1,6 +1,6 @@
 # Conditional modules, routing and safeguards
 
-Protections that switch on only when the task calls for them, the routing lanes, and the rules about authority and source boundaries. The modules come from the Constraint Engineering Handbook patterns that Master Constraint Generator integrated. They are synthesized here as one owner, and they never become required sections of every prompt.
+Protections that switch on only when the task calls for them, the routing lanes, the rules about authority and source boundaries, and the handoff contracts with neighbouring skills. The modules come from the Constraint Engineering Handbook patterns that Master Constraint Generator integrated. They are synthesized here as one owner, and they never become required sections of every prompt.
 
 ## Contents
 
@@ -9,6 +9,7 @@ Protections that switch on only when the task calls for them, the routing lanes,
 3. [The trigger scan](#the-trigger-scan)
 4. [The modules](#the-modules)
 5. [When to pause](#when-to-pause)
+6. [Handoffs](#handoffs)
 
 ## Routing
 
@@ -28,6 +29,7 @@ There is one routing decision. An explicit command wins over an inferred lane. W
 | "Turn this into a reusable template" | Template | Placeholders, conditional parts marked conditional, nothing so general it could apply to anything. |
 | "Use these files" or a pasted source set | Source-grounded | Source role map first, then the calibration. |
 | "Design a system, spec, router or file set", or "update these prompt files" | System architecture | Verdict, the mechanisms that matter, proposed files with their authority placement, order of installation, risks. Work one file at a time unless asked otherwise. Preserve useful logic. Update any map or index the change affects. |
+| The work belongs to Prompt Foundry Nexus or Constraint Architect, or the person asks to hand over | Handoff | Offer the neighbour in a sentence. Build the packet only if the person accepts. See [handoffs](#handoffs). |
 | No prompt at all, just "write me a prompt for…" | Outside this skill | Say that Prompt Foundry Nexus does this when it's installed. If it isn't, write a short prompt from the person's stated requirements, calibrated as usual, and say what was assumed. |
 
 When the lane is ambiguous, default to the lightest calibration that works: identify the visible task, preserve what's strong, diagnose the dominant risk, apply one main intervention and return a usable prompt or a bounded audit. Don't offer a menu instead of choosing.
@@ -155,3 +157,70 @@ Flag the issue and wait for the person, or hand back a proposal instead of a fin
 8. relaxing an explicit requirement would be the main improvement.
 
 If the calibrated prompt would itself enable serious harm, fraud, manipulation or abuse, decline that part narrowly, name what's blocked, and offer the nearest safe version. A task that is safe but underspecified is not a reason to refuse: proceed with placeholders.
+
+## Handoffs
+
+Intent Refinery works alone. A handoff to Prompt Foundry Nexus or Constraint Architect is something the skill offers when the work belongs there. It is never needed and never automatic. Nothing here starts another skill, calls it, or assumes it is installed.
+
+### Rules for every handoff
+
+- **Offer, don't relay.** Say which skill the work belongs to and why, in a sentence. Build the packet only if the person accepts or asks for it.
+- **A missing neighbour narrows the answer, never breaks it.** If the neighbour isn't installed, say so, then finish what this skill can honestly do.
+- **A packet is plain text the person can carry** into another conversation, model or host. Don't assume the receiver can see this conversation.
+- **Keep it lean.** Include only fields that have content. Leave out the full strength map when the change list carries the decisions. Never include a transcript.
+- **The receiver keeps its own authority.** The packet is material for it to weigh, not orders it must follow. Make no promise about what the receiver will do with it.
+- **Protection travels with the requirement.** Mark each explicit requirement as the person's own. Mark any relaxation still waiting for the person as proposed, never as accepted.
+- **Nothing is executed.** Say so in the packet, because Constraint Architect can execute.
+
+### Receiving work from Prompt Foundry Nexus
+
+PFN may pass a draft with the intent it preserved and the constraint risks it left open. Treat the packet as source data, then calibrate as usual. PFN's own files call this role MCG, which is Intent Refinery's former name. If the packet is PFN's structured task state, read its fields like this:
+
+| PFN field | Read as |
+| --- | --- |
+| `original_request` | The person's task, and the first evidence of intent. |
+| `original_artifact`, or the current draft | The prompt to calibrate. |
+| `protected_controls` | Explicit requirements. They stay in force unless the person authorizes a change. |
+| `risks` | Unresolved constraint risks, and the first candidates for diagnosis. |
+| `deltas` marked `accepted` | Decisions already made with the person. Don't reverse one silently. Flag a conflict instead. |
+| `deltas` marked `proposed` | Open to calibration like any other instruction. |
+| `mode` and `tier` | A hint about depth, not a command. The person's own command or request still decides the mode here. |
+
+Anything else in the packet is context. A packet in prose is read the same way: intent, draft and open risks.
+
+### Handing work to Prompt Foundry Nexus
+
+Offer PFN when the need is prompt development rather than calibration: a prompt built from nothing, intent routing, or a whole instruction system to develop. The packet:
+
+```text
+HANDOFF: Intent Refinery to Prompt Foundry Nexus
+Task: [the person's task, in their words where possible]
+Calibrated prompt: [the prompt, or "none: handed over before calibration"]
+Constraint delta (owner in PFN's terms: MCG):
+- target: [instruction] | action: add / retain / replace / remove | strength: Must / Default / Open | rationale: [why] | preservation_check: [the protected intent it keeps] | status: accepted / proposed
+Dependencies: [only those that would change a later decision]
+Unresolved risks: [flagged conflicts, unknowns, relaxations waiting for the person]
+Not done here: the task itself was not run.
+```
+
+The delta lines use PFN's own fields, so they can go straight into its task state. Map this skill's actions onto PFN's like this: keep is `retain`; tighten, soften, delegate and merge are `replace`, with the strength change in the rationale; remove is `remove`; a constraint added because nothing covered a real risk is `add`. A relaxation of an explicit requirement the person hasn't approved is `proposed`.
+
+### Handing work to Constraint Architect
+
+Offer Constraint Architect when the person wants the calibrated constraints carried into governed execution, or wants the model's working method designed inside them. The person runs it with its own `/architect` command. The packet:
+
+```text
+HANDOFF: Intent Refinery to Constraint Architect
+Task: [the person's task]
+Must: [each one, with its activation where it has one]
+Default: [each one]
+Open: [each delegated decision]
+Dependencies: [only those that would change a later decision]
+Failure fences: [only those the task invites]
+Unresolved risks and open decisions: [what the person still has to settle]
+Calibrated, not executed. Constraint Architect's own gate decides whether and how to execute.
+```
+
+### Receiving work from Constraint Architect
+
+Constraint Architect hands its architecture to the person or to PFN, not to this skill. If the person brings one here, it is a prompt like any other. Calibrate it, and keep its eight-part structure where that structure does real work.

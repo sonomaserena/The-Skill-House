@@ -3,8 +3,8 @@
 Where every part of Master Constraint Generator 0.2.1 went in the Intent Refinery 2.0 build. The specification asks for this record before anything is pruned (page 3). It is kept outside the runtime package, as page 15 requires.
 
 - **Baseline:** `plugins/master-constraint-generator`, version `0.2.1+bundle.9ba6aa880ca2eebce729e821b9fc8ad7`, unchanged and still pinned. It is the rollback copy (D27).
-- **Build:** `skills/intent-refinery`, version `2.0.0-m3`. Written at milestone M2 on 2026-12-14 and extended at M3 the same day.
-- **Method:** the Steward played the Architect in-session at both milestones. No agents ran. Line-level preservation of the gold corpus was checked by script at M2, and its bytes were confirmed unchanged at M3 (below). Everything else was read and carried across by hand.
+- **Build:** version `2.0.0-rc.1`, in two editions that share one method (D-023). The Claude edition is the standalone skill at `skills/intent-refinery`. The ChatGPT edition is the self-contained plugin at `plugins/intent-refinery`. Written at milestone M2 on 2026-12-14, extended at M3, and packaged at M4 the same day.
+- **Method:** the Steward played the Architect in-session at every milestone. No agents ran. Line-level preservation of the gold corpus was checked by script at M2, and its bytes were confirmed unchanged at M3 and M4 (below). Everything else was read and carried across by hand.
 
 ## File by file
 
@@ -33,7 +33,9 @@ Where every part of Master Constraint Generator 0.2.1 went in the Intent Refiner
 | `mcg_evaluation_v1_checklist.md` | Rewritten as behavioural evaluation (D13, D15). Hard gates and the rule that a missing safety-critical module fails are kept. Retired: the 22-dimension scorecard and "MCG structure compliance". The CEH trigger scan is kept. | Compiler, "Evaluating a prompt"; conditional modules, "The trigger scan" |
 | `mcg_operating_persona_v1.md` | Retired as a standalone file (D19). Its working voice, decision temperament and user relationship are kept. The Filipe Vea persona substrate is retired with it: the file already barred it from appearing in output, so only the voice it shaped carries forward. | `SKILL.md`, "How it talks" |
 | `lookup/knowledge-index.json` | Retired. It mapped GPT upload names to package paths. | None needed |
-| `agents/openai.yaml`, `plugin.json`, `assets/gpt-icon.png` | Deferred to M4. They belong to the ChatGPT edition's packaging (D34). | Not yet built |
+| `plugin.json` | Rebuilt at M4 for the ChatGPT edition in the founder's current two-manifest convention: `plugin.json` with an `extensions.com.openai` block, and `.codex-plugin/plugin.json` with a top-level `interface` and `"skills": "./skills"`. The name `gpt-375f389b…` becomes `intent-refinery` (D25), the author is the founder rather than "GPT Creator", and all five commands are described. | `plugins/intent-refinery/plugin.json` and `.codex-plugin/plugin.json` |
+| `agents/openai.yaml` | Rebuilt at M4. 0.2.1's `short_description` was cut off mid-word. The new file follows the OpenAI skill creator's documented limits: quoted strings, a 25–64 character description, and a default prompt that names `$intent-refinery`. | `plugins/intent-refinery/skills/intent-refinery/agents/openai.yaml` |
+| `assets/gpt-icon.png` | Kept byte for byte at M4 as `intent-refinery-icon.png`. It is the founder's own artwork and carries no old name. | `plugins/intent-refinery/assets/` |
 
 ## What M3 added
 
@@ -51,27 +53,42 @@ M3 is the specification's command modernization (page 17). It added no file: eac
 
 Audit-only and smallest-repair behaviour were preserved. `/constrain-audit` still returns no rewritten prompt unless asked, and `/constrain-light` still treats zero edits as a complete answer.
 
-## Decisions D01–D24 at M3
+## What M4 added
 
-| ID | State at M3 |
+M4 is the specification's preservation, packaging and interoperability milestone (page 18). The founder's decisions for it are D36–D39 in [the candidate](../intent-refinery.md#amendments-to-the-specification). The build choices are [D-026](../../../docs/decisions.md#d-026-how-intent-refinerys-m4-build-was-shaped).
+
+| Requirement | Done |
+| --- | --- |
+| Preserve unique knowledge | The gold corpus ships whole, both worked deliverables included (D36). Its SHA-256 is unchanged since M2. |
+| Remove true redundancy | None was found that would cost knowledge. The references grew 5,092 bytes, all of it the handoff contracts. |
+| Normalize the package name | `intent-refinery` everywhere: skill folder, frontmatter, plugin folder and both manifests (D25). |
+| Verify references | Every internal link and anchor resolves in both editions. |
+| Check platform compatibility | Claude: Agent Skills frontmatter with `license` and `metadata.version`, an 882-character description and an install-shaped ZIP. ChatGPT: both manifests parse, every asset path resolves, `openai.yaml` meets the documented limits, and the plugin ZIP has the expected layout. The `agent-plugins.org` schema couldn't be fetched from this session, so the manifests were checked against the founder's working ones instead. |
+| Define portable handoffs | Conditional modules, "Handoffs": offer rather than relay, inbound from PFN read through PFN's own task-state fields, outbound to PFN in its delta format, and outbound to Constraint Architect as Must, Default and Open. Neither neighbour was modified (page 16). |
+| Measure package size | Below, with the loading path each command is designed to read (D38). |
+| Keep the editions one method | The plugin's skill folder is byte-identical to the Claude edition's, plus `agents/openai.yaml`. `tests/test_intent_refinery_editions.py` fails if they drift. |
+
+## Decisions D01–D24 at M4
+
+| ID | State at M4 |
 | --- | --- |
 | D01 | All eight capabilities are functions owned by the four mechanisms (`SKILL.md`). |
 | D02 | The conditional modules are kept and activate by trigger. |
-| D03 | The gold corpus is kept: examples, annotations and provenance. Unchanged at M3. |
+| D03 | The gold corpus is kept whole: examples, annotations, both worked deliverables and provenance (D36). Unchanged since M2. |
 | D04 | The intervention map is central to Intervene. |
 | D05 | Authority boundaries are kept. Explicit requirements are protected from silent demotion, including under `/loosen`, where relaxing them is marked as waiting for the person. |
-| D06 | All five commands are registered with distinct contracts: `/constrain`, `/constrain-light`, `/constrain-audit` (now with the bad-output path), `/constrain-from-example` and `/loosen`. Host registration is M4 (D34). |
+| D06 | All five commands are registered with distinct contracts: `/constrain`, `/constrain-light`, `/constrain-audit` (now with the bad-output path), `/constrain-from-example` and `/loosen`. Both hosts are packaged: the description and `SKILL.md` carry all five on Claude, and the plugin manifests describe all five, with three as starter prompts, on ChatGPT. |
 | D07 | One compiler. |
 | D08 | One routing mechanism, now covering five commands, output diagnosis and change propagation. |
 | D09 | Must, Default and Open, with attributes kept separate. |
 | D10 | One conflict and dependency method, with propagation made visible. |
 | D11 | The existing corpus is kept. Writing Voice Skill's observe-and-evaluate method is adapted into example extraction. Gold-standard intake for prompts the person admires uses the existing "learning from a strong example" form and the corpus on demand. |
 | D12 | Restraint is built in: the no-op test, the leave-alone threshold, soften, delegate and remove, and now `/loosen` as its own command. Agent Context Audit's text was not used (D29). |
-| D13 | Behavioural evaluation replaces structural scoring. The development-layer comparisons are M5. |
-| D14 | Neighbours are named and handoff is offered. Portable handoff content is M4. |
+| D13 | Behavioural evaluation replaces structural scoring. The development-layer comparisons are M5. M4 ran structural and packaging checks only. |
+| D14 | Portable handoff contracts with PFN and Constraint Architect are defined. They are optional, there is no mandatory relay, and neither neighbour was changed. |
 | D15–D21 | Applied. |
 | D22 | Reversed by D25. The skill is Intent Refinery. |
-| D23, D24 | Deferred, unchanged. |
+| D23, D24 | Deferred, unchanged. The handoffs are packets the person carries, not automated orchestration (D23), and no method moved to PFN (D24). |
 
 ## Source adoption
 
@@ -94,16 +111,46 @@ D30 makes the fourteen sources a menu. Only the behaviours below were taken. Eac
 
 ## Size
 
-| Measure | 0.2.1 | 2.0 at M2 | 2.0 at M3 |
+| Measure | 0.2.1 | 2.0 at M2 | 2.0 at M3 | 2.0.0-rc.1 at M4 |
+| --- | --- | --- | --- | --- |
+| Reference files | 19 | 4 | 4 | 4 |
+| Reference bytes | 369,466 | 210,436 | 232,291 | 237,383 |
+| Main instruction file | 2,692 bytes | 14,760 bytes | 19,322 bytes | 22,460 bytes |
+| Main instruction lines | Not measured | 144 | 166 | 186 |
+
+### The two packages at M4
+
+Measured on install-shaped ZIPs built from the committed files and not kept.
+
+| Package | Files | Unpacked | Zipped |
 | --- | --- | --- | --- |
-| Reference files | 19 | 4 | 4 |
-| Reference bytes | 369,466 | 210,436 | 232,291 |
-| Main instruction file | 2,692 bytes | 14,760 bytes | 19,322 bytes |
-| Main instruction lines | Not measured | 144 | 166 |
+| Claude edition (`intent-refinery/` folder) | 5 | 259,843 bytes | 89,094 bytes |
+| ChatGPT edition (plugin root) | 9 | 919,394 bytes | 747,668 bytes |
 
-At M3 the references are 37% smaller than 0.2.1, down from 43% at M2. The 21,855 bytes M3 added are nearly all the two new commands' methods and output contracts, the bad-output diagnosis and the propagation form, all in the compiler and the conflicts reference. None of it duplicates a method already in the package. The specification's budget was about 123 KB, and it is a target rather than a cap. The gold corpus is 157,118 bytes on its own, because it keeps the founder's prompts, annotations and both worked deliverables whole, as D03 requires. The two deliverables account for about 44.5 KB of that. Moving them out of the runtime package, into the rollback copy only, would bring the references to about 188 KB at M3. That choice is left for M4, with the founder, because it removes founder material from what ships.
+The ChatGPT edition carries the same text as the Claude edition. The difference is its two manifests, `openai.yaml` and the icon, a 655,639-byte PNG kept unchanged from 0.2.1.
 
-`SKILL.md` is larger than before because it now carries the method that 0.2.1 spread across nineteen references. At 166 lines after M3 it stays well under the 500-line guidance.
+### Reference loading
+
+The founder set the ~123 KB figure as an optimization objective, not a release requirement, and chose selective loading over removing knowledge (D37, D38). `SKILL.md` now carries a loading map that names the sections each request needs, with search hints for the gold corpus. Each designed path, measured section by section:
+
+| Request | Reference bytes read | With `SKILL.md` | Share of the package |
+| --- | --- | --- | --- |
+| `/constrain-light` | 9,470 | 31,930 | 12% |
+| `/constrain` | 29,922 | 52,382 | 20% |
+| `/constrain-audit` | 13,980 | 36,440 | 14% |
+| `/constrain-from-example` | 12,504 | 34,964 | 13% |
+| `/loosen` | 18,693 | 41,153 | 16% |
+| A requirement change | 4,262 | 26,722 | 10% |
+| A handoff | 4,797 | 27,257 | 10% |
+| Is this prompt already strong? | 5,216 | 27,676 | 11% |
+
+A full `/constrain` that switches on every conditional module adds at most 5,584 bytes. The gold corpus row assumes the "already strong" section plus one annotation of average size. Every designed path stays well under 123 KB, although the whole package is 260 KB. These figures measure what the map tells the model to read. Whether a host's model follows the map is a behaviour question for M5.
+
+At M4 the references are 36% smaller than 0.2.1, against 43% at M2 and 37% at M3. M4's 5,092 bytes are the handoff contracts.
+
+At M3 the references were 37% smaller than 0.2.1, down from 43% at M2. The 21,855 bytes M3 added are nearly all the two new commands' methods and output contracts, the bad-output diagnosis and the propagation form, all in the compiler and the conflicts reference. None of it duplicates a method already in the package. The specification's budget was about 123 KB, and it is a target rather than a cap. The gold corpus is 157,118 bytes on its own, because it keeps the founder's prompts, annotations and both worked deliverables whole, as D03 requires. The two deliverables account for about 44.5 KB of that. Moving them out of the runtime package would have brought the references to about 188 KB at M3. At M4 the founder decided to keep them (D36), so the size is managed by loading rather than by removal.
+
+`SKILL.md` is larger than before because it now carries the method that 0.2.1 spread across nineteen references. At 186 lines after M4 it stays well under the 500-line guidance.
 
 ## Preservation checks run
 
@@ -119,5 +166,13 @@ At M3:
 - Every internal link and anchor in the package resolves, including the new ones into `SKILL.md`'s "Choosing the mode" and the new compiler and conflicts sections.
 - The clean-markdown checker passes `SKILL.md` and the three authored references with no findings.
 - The description is 882 characters, within the Agent Skills specification's limit of 1,024.
+
+At M4:
+
+- `gold-corpus.md` still has the M2 SHA-256, in both editions.
+- The plugin's copy of the skill is byte-identical to the Claude edition, apart from the added `agents/openai.yaml`. The editions test confirms it, and it failed as it should on a planted one-byte drift.
+- The icon is byte-identical to 0.2.1's `assets/gpt-icon.png`.
+- Both install-shaped ZIPs have the layout their host expects, with no symlinks and no path traversal.
+- The 0.2.1 package is still byte-for-byte unchanged (D39).
 
 None of this tests behaviour. Whether 2.0 calibrates better than 0.2.1 is the question for M5.

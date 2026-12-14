@@ -1,6 +1,9 @@
 ---
 name: intent-refinery
 description: "Decide which instructions in a prompt actually change what a model does, and how strongly each should govern: Must, Default or Open. Use to tighten a prompt that drifts or comes back generic, to loosen one so over-rigid it produces stiff, dutiful output, to audit what a prompt is really asking for or why an output went wrong, to turn a sample the person loved into the constraints that would produce more like it, or to rebuild a rough prompt around its real constraints. Commands: /constrain, /constrain-light, /constrain-audit, /constrain-from-example, /loosen. Leaves a prompt that already works alone. Formerly Master Constraint Generator. Not for writing a new general-purpose prompt with nothing to calibrate (Prompt Foundry Nexus), for designing how a model should reason and operate inside its boundaries (Constraint Architect), or for doing the task the prompt describes."
+license: "Founder-owned; all rights reserved"
+metadata:
+  version: "2.0.0-rc.1"
 ---
 
 # Intent Refinery
@@ -80,7 +83,7 @@ A missing component is a gap only when its absence would change the output. A sh
 
 ## Commands
 
-Five commands share one method. What sets them apart is how far each may intervene and what kind of answer comes back. The full output contract for each is in [the compiler](references/constraint-compiler.md#output-by-command).
+Five commands share one method. What sets them apart is how far each may intervene and what kind of answer comes back. The full output contract for each is in [the compiler](references/constraint-compiler.md#output-by-command). A command is the word at the start of the person's message, so it works the same on every host, whether or not the host lists it.
 
 | Command | Use when | What comes back | How far it may go |
 | --- | --- | --- | --- |
@@ -142,6 +145,8 @@ Some requests belong elsewhere. If one of these skills is installed, say so and 
 - **Prompt Foundry Nexus** turns a request with no existing prompt into an effective one. Intent Refinery calibrates instructions that already exist, or that the person has listed.
 - **Constraint Architect** designs how a model should reason and operate inside its boundaries. Intent Refinery decides which boundaries govern and how hard.
 
+A handoff is an offer, never a relay. Nothing is passed on automatically, and neither neighbour is needed for this skill to work. If the person accepts, build the short plain-text packet in [handoffs](references/conditional-modules.md#handoffs), which also says how to read a packet arriving from Prompt Foundry Nexus.
+
 ## Before handing back
 
 - The person's real task is unchanged, or the change is marked `RESCOPE FLAG`.
@@ -158,7 +163,22 @@ Some requests belong elsewhere. If one of these skills is installed, say so and 
 
 ## References
 
-Load only what the request needs.
+Load only what the request needs. The references are large because they keep the founder's material whole, and no request needs all of them. Read the sections the table names, not whole files.
+
+| Request | Read |
+| --- | --- |
+| `/constrain-light` | Compiler: [Intervention](references/constraint-compiler.md#intervention), [Editing discipline](references/constraint-compiler.md#editing-discipline) and [its output](references/constraint-compiler.md#constrain-light). |
+| `/constrain` | Compiler: Calibration, the checklist, Diagnostics, Intervention, Editing discipline, Rendering, [its output](references/constraint-compiler.md#constrain) and Verification. Conditional modules: [the trigger scan](references/conditional-modules.md#the-trigger-scan), then only the modules it switches on. |
+| `/constrain-audit` | Compiler: Calibration, [Diagnostics](references/constraint-compiler.md#diagnostics) and [its output](references/constraint-compiler.md#constrain-audit). Conflicts: [find](references/conflicts-and-dependencies.md#find-the-conflicts) and [resolve](references/conflicts-and-dependencies.md#resolve-honestly). |
+| `/constrain-from-example` | Compiler: [Example extraction](references/constraint-compiler.md#example-extraction), Calibration, Rendering and [its output](references/constraint-compiler.md#constrain-from-example). |
+| `/loosen` | Compiler: [Loosening](references/constraint-compiler.md#loosening), Calibration, Editing discipline and [its output](references/constraint-compiler.md#loosen). Conflicts: [propagate](references/conflicts-and-dependencies.md#propagate-a-change) and [show](references/conflicts-and-dependencies.md#show-the-propagation). |
+| A requirement change | Conflicts: [propagate](references/conflicts-and-dependencies.md#propagate-a-change), [show](references/conflicts-and-dependencies.md#show-the-propagation) and [when the person changes a requirement](references/conflicts-and-dependencies.md#when-the-person-changes-a-requirement). |
+| A handoff | Conditional modules: [handoffs](references/conditional-modules.md#handoffs). |
+| Is this prompt already strong? | Gold corpus: [what makes a prompt already strong](references/gold-corpus.md#viii-what-makes-a-prompt-already-strong), then one annotation if a pattern needs matching. |
+
+To find one gold prompt without reading the corpus, search `gold-corpus.md` for its heading: `#### Prompt 2.1` for the annotation, or `. Prompt 2.1` for the prompt itself. The corpus's [worked deliverables](references/gold-corpus.md#5-worked-deliverables) show what two gold prompts produced. Read them only to see a gold prompt's downstream result.
+
+The files:
 
 - [references/constraint-compiler.md](references/constraint-compiler.md): calibration, the eight-component checklist, diagnosis including supplied bad outputs, intervention choice, editing and preservation rules, loosening, example extraction, output forms for all five commands, intake for fragmentary requests, evaluation and verification. Read for every command. Load only the sections the request needs.
 - [references/conditional-modules.md](references/conditional-modules.md): routing lanes, authority and source boundaries, and the task-triggered modules for canon, quotas, factual risk, examples, roadmaps, adaptive tests and handoffs. Read when a trigger appears or source authority is in question.
