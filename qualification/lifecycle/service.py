@@ -74,10 +74,10 @@ def read_status(db, *, namespace, scope, source_id, edition, release_key, now):
     return result
 
 def record_decision(db, decision, *, authenticated_owner, case_revision, release_id):
-    validate(decision)
     if not authenticated_owner or decision["approver_id"]!=authenticated_owner or decision["scope"]!=release_id or decision["decision_type"] not in ("release_approval","override","reject","withdraw"):
         raise ValueError("authenticated release-specific owner decision required")
     if decision["decision_type"]=="override" and (not decision["expires_at"] or timestamp(decision["expires_at"])<=timestamp(decision["created_at"])):
         raise ValueError("override requires future expiry")
+    validate(decision)
     with db:
         db.execute("INSERT INTO qep_release_decision VALUES(?,?,?,?,?)",(decision["id"],decision["case_id"],case_revision,release_id,json.dumps(decision)))
