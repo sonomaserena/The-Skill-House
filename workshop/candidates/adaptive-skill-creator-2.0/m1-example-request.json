@@ -1,0 +1,41 @@
+{
+  "intent": {
+    "schema_version": 1,
+    "kind": "intent_contract",
+    "id": "meeting-notes",
+    "source_refs": [],
+    "purpose": "Format recurring meeting notes",
+    "inputs": [
+      "notes"
+    ],
+    "outputs": [
+      "three bullets"
+    ],
+    "scope": "build authored skill",
+    "intervention": "create",
+    "protected": [
+      "labels"
+    ],
+    "allowed_changes": [
+      "new files"
+    ],
+    "assumptions": [],
+    "unresolved_essentials": [],
+    "mode": "rapid",
+    "acceptance_ids": [
+      "E07",
+      "P05"
+    ]
+  },
+  "name": "meeting-notes",
+  "version": "0.1.0",
+  "target": "generic",
+  "description": "Format recurring meeting notes into three labeled bullets.",
+  "body": "# Meeting notes\n\nReturn three bullets labeled Decisions, Actions, and Questions. Preserve the supplied facts.",
+  "resources": [],
+  "dependencies": {
+    "python": {},
+    "executables": {}
+  },
+  "license_notices": []
+}

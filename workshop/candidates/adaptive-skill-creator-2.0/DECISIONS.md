@@ -18,3 +18,7 @@ Date: 2026-12-14. Owner approved synthesis and authorized M0. The Steward ratifi
 | ASC-D12 | Three-way tuning/selection/final split, at least three trials if authorized and observable, threshold at least 2/3 for three; public seed cases not confidential held-outs | M0 ratified; full M8 data/budget freeze later |
 | ASC-D13 | Keep Factory repository and six gitlinks; separate physical migration | Existing founder-approved boundary preserved |
 | ASC-D14 | No implementation of M1, no independent agent, paid call, automation, private QEP write, installation or release | Explicit owner constraint |
+| ASC-D15 | M1 authorized; local authored construction only, immutable historical baselines and no held package updates | Founder authorized scope; implementation default |
+| ASC-D16 | Generic and Codex ZIP, Claude .skill ZIP; explicit Codex interface; reject unsupported fields, no native install claim | M1 bounded structural targets |
+| ASC-D17 | Reuse House format constants and ZIP writer; independently reconstruct upstream mechanisms; retain exact license texts and source mapping | M1 implementation decision |
+| ASC-D18 | Exact request and resource hashes, manifest outside runtime package, static dependency checks, strict paths and exclusive output; preserve source on description-only repair | M1 implementation decision |
