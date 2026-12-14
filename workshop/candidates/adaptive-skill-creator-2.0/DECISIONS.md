@@ -22,3 +22,7 @@ Date: 2026-12-14. Owner approved synthesis and authorized M0. The Steward ratifi
 | ASC-D16 | Generic and Codex ZIP, Claude .skill ZIP; explicit Codex interface; reject unsupported fields, no native install claim | M1 bounded structural targets |
 | ASC-D17 | Reuse House format constants and ZIP writer; independently reconstruct upstream mechanisms; retain exact license texts and source mapping | M1 implementation decision |
 | ASC-D18 | Exact request and resource hashes, manifest outside runtime package, static dependency checks, strict paths and exclusive output; preserve source on description-only repair | M1 implementation decision |
+| ASC-D19 | M2 freezes dataset and exact pair plan; local manual exchange only; no authorized fresh runtime in this session | M2 engineering decision; operational gate open |
+| ASC-D20 | Preserve raw captures and prior attempts; grade fixed assertions, mask comparator metadata, reveal after review; record missingness and vetoes | M2 implementation decision |
+| ASC-D21 | Narrow downstream pilot uses exact M1 archive and no-skill baseline, distinct ordinary/boundary seeds; creator-to-generated-package lineage tested only with fixtures | M2 bounded pilot; no superiority claim |
+| ASC-D22 | Keep existing ASC evidence v1 and QEP authority; all live model, native activation, private intake and deployment gates remain separate | Binding |

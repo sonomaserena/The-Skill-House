@@ -252,6 +252,26 @@ class TestM2(unittest.TestCase):
         (w.root/packet["condition_package"]["path"]).write_bytes(b"tampered")
         with self.assertRaises(lab.Rejected):w.packet("p1","candidate")
 
+    def test_actual_no_runtime_pilot_preparation(self):
+        from scripts.asc import m2_pilot
+        result=m2_pilot.prepare(self.root/"blocked-pilot")
+        self.assertEqual(result["actual_model_executions"],0)
+        self.assertEqual(result["candidate_archive_sha256"],m2_pilot.EXPECTED_ARCHIVE)
+        self.assertEqual(result["summary"]["summary"]["pairs"],0)
+        self.assertEqual(result["summary"]["sides"]["baseline"]["blocked"],2)
+        self.assertEqual(result["summary"]["sides"]["candidate"]["blocked"],2)
+        self.assertIsNone(result["summary"]["summary"]["mean_paired_delta_pp"])
+        records=core.strict_json((self.root/"blocked-pilot"/"normalized-runs.json").read_text())
+        self.assertEqual(len(records),4)
+        self.assertTrue(all(r["status"]=="blocked" and "output" not in r for r in records))
+        print("M2 actual blocked pilot",core.canonical({k:result[k] for k in ("dataset_hash","plan_hash","candidate_archive_sha256","baseline_no_skill_hash","planned_pairs","actual_model_executions")}).decode().replace("\n"," "))
+        fresh=m2_pilot.prepare(self.root/"fresh-pilot","manual external session","declared runtime model")
+        w=lab.Laboratory(self.root/"fresh-pilot")
+        self.assertEqual(fresh["actual_model_executions"],0)
+        self.assertTrue(w.packet("ordinary","baseline")["no_skill"])
+        self.assertEqual(w.packet("ordinary","candidate")["candidate_hash"],m2_pilot.EXPECTED_ARCHIVE)
+        self.assertEqual(fresh["summary"]["sides"]["candidate"]["missing"],2)
+
     def test_isolation_cli_and_input_tamper(self):
         plan=lab.freeze_plan(self.ds,plan_draft(self.ds))
         with self.assertRaises(lab.Rejected):lab.initialize(self.ds,plan,self.source,ROOT/"new-lab")
