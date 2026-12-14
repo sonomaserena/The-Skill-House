@@ -15,7 +15,7 @@ This is a design-level adoption map, not executable clearance. All supplied exac
 | S03 scripts/package_skill.py | Target packaging; inspect path safety, archives and validation | M1/M5, E07 E11 |
 | S03 SKILL.md, references/schemas.md, agents/grader.md, agents/comparator.md, agents/analyzer.md | Normalized tests, grader/comparator/analyzer roles; preserve ASC pre-freeze policy | M2, E08 U-C |
 | S03 scripts/aggregate_benchmark.py and scripts/generate_report.py | Benchmark aggregation and reporting | M2/M6, E08 |
-| S03 scripts/run_eval.py, scripts/improve_description.py, scripts/run_loop.py, scripts/utils.py, scripts/__init__.py | Claude CLI-dependent trigger experiments and optimization; isolate subprocess, dependencies and budget | M3, E09 U-D |
+| S03 scripts/run_eval.py, scripts/improve_description.py, scripts/run_loop.py, scripts/utils.py, `scripts/__init__.py` | Claude CLI-dependent trigger experiments and optimization; isolate subprocess, dependencies and budget | M3, E09 U-D |
 | S03 assets/eval_review.html, eval-viewer/generate_review.py, eval-viewer/viewer.html | Interactive review; inspect escaping, local HTTP serving, paths and browser calls | M6, U-C |
 | S02 and S03 LICENSE.txt | Apache-2.0 text retained; preserve notices and mark modifications when adapted | Every adoption |
 | S04–S16 | Methods mapped in pinned primary source registers; additional S04/S07 paths in supplemental.json | U-A–U-G, E01–E12 as specified |
