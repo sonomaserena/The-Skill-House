@@ -1,0 +1,48 @@
+{
+  "authorization": "Founder limited execution authorization, 2026-12-14: four isolated model executions for the frozen matched baseline/candidate pilot, zero additional monetary charge",
+  "base": "2f8974f2c7e04fc04655d6005257b4bbabb92986",
+  "baseline_no_skill_hash": "73b803c560a695253f33ad159293699b85558c48a95c64bef22e934f5732e709",
+  "budget": {
+    "max_attempts": 4,
+    "max_cost": 0
+  },
+  "candidate_archive_sha256": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+  "condition_difference": "candidate system prompt adds the exact SKILL.md bytes from the verified archive; everything else identical",
+  "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+  "dataset_unchanged_from_blocked_pilot": true,
+  "dispatch_order": [
+    "ordinary.baseline",
+    "ordinary.candidate",
+    "boundary.baseline",
+    "boundary.candidate"
+  ],
+  "experiment_id": "m2-downstream-pilot-fresh",
+  "files_sha256": {
+    "skill-SKILL.md": "547ea70a91a7b7138a67672669696ddd64ce865086f95f52998dc1d16b8c7bce",
+    "system-baseline.txt": "75357d685f238b6afd7738be9786fdafde641eb6ca9a3be7471939715a68a4de",
+    "system-candidate.txt": "ee9e97f88d5a8aea84bbb980d86918b49646d5f4d37caf2ab2eea2bfae82d391",
+    "user-boundary.txt": "d36fbb4de01bee1011ec8938c2d1b6c3be72e157d0469f2e07ee85efd1bbf707",
+    "user-ordinary.txt": "fd517f591619d0fa0f700514b5f7e7b6a2cc591d9f7d88a4ecf7cde9d7ad5397"
+  },
+  "frozen_before_dispatch": true,
+  "milestone": "ASC M2",
+  "mode": "fresh-external",
+  "model": "exact identifier pinned in the private plan and protocol (this cloud session's configured model); withheld from public Git under session policy",
+  "model_executions_at_freeze": 0,
+  "packets_verified": "per pair, baseline and candidate packets differ only in candidate_hash, condition_package and no_skill; no rubric text",
+  "plan_hash": "d393d53dc5bfd14228bc8430c0497c58150351fb60d2b4cd523597c5a8f9a4a1",
+  "private_custody": "workspace, protocol, plan and raw transcripts retained outside public Git and delivered to the founder as a hashed bundle",
+  "protocol_sha256": "41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754",
+  "record": "pre-dispatch freeze of the fresh matched pilot",
+  "runtime": "Claude Code CLI 2.1.346 (binary sha256 b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06), headless print mode, first-party OAuth subscription token, no API key",
+  "schema_version": 1,
+  "settings": {
+    "effort": "CLI default, identical both sides",
+    "environment": "env -i allowlist: PATH, endpoint, session token file, provider flag, proxy, CA bundle; fresh HOME, config directory and cwd per side",
+    "flags": "--safe-mode --tools '' --strict-mcp-config --setting-sources '' --no-session-persistence --permission-prompts none --system-prompt <side file> --output-format stream-json --verbose",
+    "max_output_tokens": 512,
+    "retries": 0,
+    "thinking": "disabled",
+    "tools": []
+  }
+}
