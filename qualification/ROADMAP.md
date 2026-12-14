@@ -5,6 +5,7 @@ Approved for development, December 14, 2026. This Markdown edition preserves the
 Purpose, approved decisions, ownership, qualification standard, permanent artifact lifecycle, dossier, automation architecture and development consistency rules are preserved in the [master specification](MASTER-SPECIFICATION.md), [decision register](DECISIONS.md) and [standards](standards/qualification-rubric.md). Original proposed directory layout is reconciled to qualification/; folders for later engines, templates, scripts and integrations will be added when used.
 
 ## M0 — Foundation & Specification
+
 - M0.01 Create the QEP Master Specification.
 - M0.02 Define the 100-point rubric, thresholds and critical failure overrides.
 - M0.03 Establish profiles for standalone skills, skills-only plugins and MCP-enabled plugins.
@@ -14,9 +15,11 @@ Purpose, approved decisions, ownership, qualification standard, permanent artifa
 - M0.07 Document Master Skill Factory’s consolidation into The Skill House.
 
 Deliverable: QEP Master Specification v1.0; registry schema; decision and progress registers.
+
 Completion: governing standard documented, internally consistent and implementation-ready.
 
 ## M1 — Ecosystem Sentinel
+
 - M1.01 Establish and verify the existing plugin inventory baseline.
 - M1.02 Connect The Skill House inventory as a skill discovery source.
 - M1.03 Configure or verify hourly plugin inventory reconciliation.
@@ -27,9 +30,11 @@ Completion: governing standard documented, internally consistent and implementat
 - M1.08 Demonstrate automatic discovery using one controlled creation or update.
 
 Deliverable: operational discovery monitor and private artifact inventory.
+
 Completion: a new artifact is detected without manual invocation; repeat run does not duplicate notification.
 
 ## M2 — Qualification Engine
+
 - M2.01 Upgrade Plugin Intelligence Agent with the QEP rubric.
 - M2.02 Integrate Plugin Development Preflight for structural checks.
 - M2.03 Implement complexity-based assessment profiles.
@@ -39,9 +44,11 @@ Completion: a new artifact is detected without manual invocation; repeat run doe
 - M2.07 Connect Sentinel discovery to automatic assessment intake.
 
 Deliverable: Qualification Engine and standardized assessment reports.
+
 Completion: a detected artifact receives an evidence-supported assessment or explicit blocked status.
 
 ## M3 — Remediation Engine
+
 - M3.01 Extend A Common Place with qualification-specific resource discovery.
 - M3.02 Develop deficiency classifications and remediation routing rules.
 - M3.03 Map diagnosed problems to candidate resources and methodologies.
@@ -51,9 +58,11 @@ Completion: a detected artifact receives an evidence-supported assessment or exp
 - M3.07 Implement targeted reassessment after approved changes.
 
 Deliverable: diagnostic report, resource prescription, implementation directive and requalification record.
+
 Completion: a deficient artifact automatically receives a relevant, evidence-grounded remediation package.
 
 ## M4 — Development Lifecycle Integration
+
 - M4.01 Amend The Collaboration Charter with universal qualification policy.
 - M4.02 Extend The Skill House AGENTS.md and CLAUDE.md instructions.
 - M4.03 Integrate qualification checks into GitHub Actions.
@@ -63,9 +72,11 @@ Completion: a deficient artifact automatically receives a relevant, evidence-gro
 - M4.07 Implement owner overrides and documented exceptions.
 
 Deliverable: embedded qualification requirements across supported development environments.
+
 Completion: normal workflows initiate qualification automatically; Sentinel reconciles missed events.
 
 ## M5 — End-to-End Operational Qualification
+
 - M5.01 Select a representative standalone skill and plugin.
 - M5.02 Demonstrate automatic detection and qualification.
 - M5.03 Demonstrate deficiency-based remediation routing.
@@ -76,9 +87,11 @@ Completion: normal workflows initiate qualification automatically; Sentinel reco
 - M5.08 Record operational readiness and remaining coverage limitations privately.
 
 Deliverable: QEP v1.0 operational release and evidence report.
+
 Completion: complete lifecycle works without manual initiation; approval points and limitations documented.
 
 ## M6 — Institutional Learning
+
 - M6.01 Develop ecosystem qualification dashboard.
 - M6.02 Introduce historical qualification and improvement records.
 - M6.03 Identify recurring development deficiencies.
@@ -88,6 +101,7 @@ Completion: complete lifecycle works without manual initiation; approval points 
 - M6.07 Establish periodic rubric and remediation mapping review.
 
 Deliverable: institutional learning register and quality intelligence dashboard.
+
 Completion: accumulated evidence informs future development standards.
 
 ## Consistency rules
