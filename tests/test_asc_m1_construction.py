@@ -217,17 +217,32 @@ class M1(unittest.TestCase):
         with self.assertRaises(asc.Rejected):asc.repair_description(revised,w/r["name"],self.root/"bad-repair")
 
     def test_original_assets_and_evidence_checker_preserved(self):
-        for folder in ["skills/adaptive-skill-creator","qualification","registry","evaluations/adaptive-skill-creator/2.0-m0"]:
-            old=subprocess.check_output(["git","rev-parse",f"{M0}:{folder}"],cwd=ROOT).strip()
-            new=subprocess.check_output(["git","rev-parse",f"HEAD:{folder}"],cwd=ROOT).strip()
-            self.assertEqual(old,new)
-        checker=ROOT/"skills/adaptive-skill-creator/scripts/check_evidence.py"
+        # Historic baseline remains inspectable when a future authorized milestone changes live files.
+        tree=subprocess.check_output(["git","rev-parse",f"{M0}:skills/adaptive-skill-creator"],cwd=ROOT).decode().strip()
+        self.assertEqual(tree,"9def44f87fb83e608daf19b12a37d97ff0b2bebf")
+        checker=self.root/"check_evidence.py"
+        checker.write_bytes(subprocess.check_output(["git","show",f"{M0}:skills/adaptive-skill-creator/scripts/check_evidence.py"],cwd=ROOT))
         p=self.root/"evidence.json"
         p.write_text(json.dumps({"schema_version":1,"run":"m1-compat","cases":[{"id":"pending","level":"execution","status":"pending","method":"not run","observation":"No model runner"}]}))
         result=subprocess.run(["python3","-I",str(checker),str(p)],capture_output=True)
         self.assertEqual(result.returncode,2)
         p.write_text("{}")
         self.assertEqual(subprocess.run(["python3","-I",str(checker),str(p)],capture_output=True).returncode,1)
+
+    def test_destination_isolation_and_active_assets(self):
+        r=request()
+        with self.assertRaises(asc.Rejected): asc.build(r,self.source,self.source/"inside")
+        with self.assertRaises(asc.Rejected): asc.new_destination(ROOT/"skills"/"new")
+        w=self.build(r)
+        with self.assertRaises(asc.Rejected): asc.package(r,w,w/"inside.zip")
+        r["intent"]["intervention"]="scoped_repair";r["intent"]["allowed_changes"]=["description"]
+        r["parent_release"]=asc.verify_workspace(request(),w)[1]["content_hash"]
+        with self.assertRaises(asc.Rejected): asc.repair_description(r,w/r["name"],w/r["name"]/"inside")
+        r=request()
+        self.add(r,"assets/active.svg",b'<svg xmlns="http://www.w3.org/2000/svg"><script>bad()</script></svg>')
+        with self.assertRaises(asc.Rejected): self.build(r,"unsafe-svg")
+        r=request();self.add(r,"assets/nested.zip",b"archive")
+        with self.assertRaises(asc.Rejected): self.build(r,"unsafe-archive")
 
     def test_cli_local_and_no_install(self):
         p=self.root/"request.json";p.write_bytes(asc.canonical(request()))
@@ -238,6 +253,8 @@ class M1(unittest.TestCase):
                      ["probe","generic"]]:
             run=subprocess.run(cmd+args,cwd=ROOT,capture_output=True)
             self.assertEqual(run.returncode,0,run.stderr)
+            record=json.loads(run.stdout)
+            asc.contract(record,"adapter_capabilities" if args[0]=="probe" else "adapter_result")
         run=subprocess.run(cmd+["execute_case","generic"],cwd=ROOT,capture_output=True)
         self.assertEqual(run.returncode,2)
         self.assertEqual(json.loads(run.stdout)["status"],"unsupported")

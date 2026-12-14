@@ -6,6 +6,7 @@ Invoke from the House root: python -m scripts.asc.construction --help
 from __future__ import annotations
 
 import argparse
+from contextlib import redirect_stdout
 import ast
 import hashlib
 import importlib.metadata
@@ -21,6 +22,7 @@ import tempfile
 import unicodedata
 from urllib.parse import unquote, urlsplit
 import zipfile
+import xml.etree.ElementTree as ET
 
 import yaml
 from jsonschema import Draft202012Validator
@@ -152,8 +154,17 @@ def no_links(path):
     return p
 
 
+def new_destination(path, *sources):
+    p = no_links(path)
+    for protected in (ROOT / "skills", ROOT / "plugins", ROOT / "qualification", ROOT / "registry", ROOT / ".git", *sources):
+        require(not p.is_relative_to(no_links(protected)), "destination overlaps protected source or House custody")
+    require(p.parent.is_dir() and not p.exists(), "output must be new under existing directory")
+    return p
+
+
 def read_regular(path):
     p = no_links(path)
+    require(p.exists(), "required file missing")
     st = p.stat()
     require(stat.S_ISREG(st.st_mode) and st.st_nlink == 1 and st.st_size <= LIMIT, "unsafe or oversized file")
     with p.open("rb") as handle:
@@ -350,6 +361,25 @@ def validate_files(request, files, repair=False):
         scan_bytes(data)
         if path in declared:
             require(digest(data) == declared[path]["sha256"], "resource hash mismatch")
+            suffix = PurePosixPath(path).suffix.lower()
+            require(suffix not in {".zip", ".skill", ".tar", ".gz", ".7z", ".rar", ".exe", ".dll", ".so", ".pyc"},
+                    "nested archive or executable binary unsupported")
+            if suffix == ".py":
+                require(path.startswith("scripts/"), "Python code must be in scripts/")
+                require(not STUB.search(data.decode("utf-8", errors="replace")), "unfinished script placeholder")
+            if suffix == ".svg":
+                require(b"<!DOCTYPE" not in data.upper() and b"<!ENTITY" not in data.upper(), "unsafe SVG declaration")
+                try:
+                    image = ET.fromstring(data)
+                except ET.ParseError:
+                    raise Rejected("invalid SVG") from None
+                require(image.tag.rsplit("}", 1)[-1] == "svg", "SVG root missing")
+                for element in image.iter():
+                    require(element.tag.rsplit("}", 1)[-1].lower() not in {"script", "foreignobject", "iframe", "style", "animate", "set", "animatetransform", "animatemotion"}, "active SVG content unsupported")
+                    for key, value in element.attrib.items():
+                        key = key.rsplit("}", 1)[-1].lower()
+                        require(not key.startswith("on") and (key not in {"href", "src"} or value.startswith("#")) and
+                                all(ref.strip().strip("'\"").startswith("#") for ref in re.findall(r"url\(([^)]*)\)", value, re.I)), "active or external SVG reference")
     meta, body, _ = front(files["SKILL.md"])
     require(set(meta) <= FRONT_KEYS and meta.get("name") == request["name"], "frontmatter identity/keys invalid")
     require(meta.get("description") == request["description"] and isinstance(meta["description"], str) and
@@ -419,8 +449,7 @@ def write_tree(root, files):
 
 
 def publish_workspace(output, request, files):
-    out = no_links(output)
-    require(out.parent.is_dir() and not out.exists(), "output must be new under existing directory")
+    out = new_destination(output)
     # Exclusive root creation; no modification of a pre-existing package.
     out.mkdir()
     try:
@@ -439,6 +468,7 @@ def build(request, resource_root, output):
     plans = resource_map(request)
     source = no_links(resource_root)
     require(source.is_dir(), "resource root missing")
+    output = new_destination(output, source)
     files = {"SKILL.md": skill_bytes(request)}
     for path in plans:
         files[path] = read_regular(source.joinpath(*safe_rel(path).parts))
@@ -454,6 +484,7 @@ def repair_description(request, original, output):
     require(request["intent"]["allowed_changes"] == ["description"], "only description repair supported")
     original = no_links(original)
     require(original.name == request["name"], "original folder identity mismatch")
+    output = new_destination(output, original)
     files = collect(original)
     old = make_manifest({**request, "parent_release": None}, files)["content_hash"]
     require(request["parent_release"] == old, "original content hash mismatch")
@@ -507,15 +538,17 @@ def verify_archive(path, name, files):
 
 def package(request, workspace, output):
     files, record = verify_workspace(request, workspace)
-    out = no_links(output)
-    require(out.suffix == TARGETS[request["target"]] and out.parent.is_dir() and not out.exists(), "invalid or existing archive destination")
+    out = new_destination(output, workspace)
+    safe_rel(out.name)
+    require(out.suffix == TARGETS[request["target"]], "invalid archive suffix")
     # Package an isolated verified byte snapshot; reuse House reproducible ZIP writer.
     with tempfile.TemporaryDirectory() as temp:
         stage = Path(temp) / request["name"]
         stage.mkdir()
         write_tree(stage, files)
         archive = Path(temp) / "candidate.zip"
-        house_zip("skill", stage, archive)
+        with redirect_stdout(sys.stderr):
+            house_zip("skill", stage, archive)
         result = verify_archive(archive, request["name"], files)
         with out.open("xb") as f:
             try:
@@ -537,6 +570,15 @@ def capabilities(target):
               "limitations": ["structural checks only", "native install/activation unverified", "no model execution"],
               "install_publish_separately_gated": True}
     contract(record, "adapter_capabilities")
+    return record
+
+
+def adapter_result(target, operation, status, artifacts, observations, limitations, error_code=None):
+    record = {"schema_version": 1, "kind": "adapter_result", "target": target,
+              "adapter_version": VERSION, "operation": operation, "status": status,
+              "method": "deterministic local construction", "artifact_refs": artifacts, "observations": observations,
+              "limitations": limitations, "error_code": error_code}
+    contract(record, "adapter_result")
     return record
 
 
@@ -572,14 +614,25 @@ def main(argv=None):
             request = strict_json(read_regular(args.request).decode())
             if args.command == "build":
                 build(request, args.source, args.output)
-                result = {"status": "built", "structure_only": True}
+                result = adapter_result(request["target"], "build", "success",
+                    [{"path": "candidate-manifest.json", "sha256": digest((args.output / "candidate-manifest.json").read_bytes())}],
+                    ["Authored candidate built"], ["structure only; no installation or behavioral evaluation"])
             elif args.command == "repair-description":
                 repair_description(request, args.source, args.output)
-                result = {"status": "repaired-copy", "structure_only": True}
+                result = adapter_result(request["target"], "build", "success",
+                    [{"path": "candidate-manifest.json", "sha256": digest((args.output / "candidate-manifest.json").read_bytes())}],
+                    ["Description-only copy; original unchanged"], ["structure only; no installation or behavioral evaluation"])
             elif args.command == "validate":
-                _, result = verify_workspace(request, args.source)
+                _, manifest = verify_workspace(request, args.source)
+                result = adapter_result(request["target"], "validate", "success",
+                    [{"path": "candidate-manifest.json", "sha256": digest((args.source / "candidate-manifest.json").read_bytes())}],
+                    ["content hash: " + manifest["content_hash"]], ["structural validity only"])
             else:
-                result = package(request, args.source, args.output)
+                packaged = package(request, args.source, args.output)
+                result = adapter_result(request["target"], "package", "success",
+                    [{"path": str(safe_rel(args.output.name)), "sha256": packaged["archive_sha256"]}],
+                    ["content hash: " + packaged["content_hash"], "archive membership verified"],
+                    ["target structure only; not installed"])
         print(canonical(result).decode(), end="")
         return 0
     except (Rejected, OSError, ValueError, TypeError, KeyError, zipfile.BadZipFile) as exc:
