@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -20,6 +22,21 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: Validate the house
         run: python3 scripts/validate.py
+      - name: Detect QEP development events
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+            BASE="$(git rev-parse "$HEAD^")"
+          fi
+          python3 scripts/qep_development_events.py --before "$BASE" --after "$HEAD" --output qep-events.json
+      - name: Save public-safe QEP candidate event manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: qep-development-events
+          path: qep-events.json
+          retention-days: 7
       - name: Test the house scripts
         run: python3 -m unittest discover -s tests -v
       - name: Check house Markdown with the clean-markdown skill
