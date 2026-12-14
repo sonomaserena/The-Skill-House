@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS sentinel_artifact (
   id TEXT PRIMARY KEY DEFAULT (lower(hex(randomblob(16)))), source_namespace TEXT NOT NULL,
   scope TEXT NOT NULL, source_id TEXT NOT NULL, edition TEXT NOT NULL,
   profile TEXT CHECK(profile IN ('standalone_skill','skills_only_plugin','mcp_enabled_plugin')),
-  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL, current_release_key TEXT NOT NULL,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL, first_seen_run_id TEXT NOT NULL, current_release_key TEXT NOT NULL,
   UNIQUE(source_namespace,scope,source_id,edition)
 );
 -- qep:statement
@@ -63,9 +63,9 @@ CREATE TRIGGER IF NOT EXISTS sentinel_reconcile AFTER INSERT ON sentinel_run BEG
       AND a.scope=NEW.scope AND a.source_id=json_extract(j.value,'$.source_id') AND a.edition=json_extract(j.value,'$.edition')
       WHERE a.current_release_key!=json_extract(j.value,'$.release_key')) ELSE 0 END
     WHERE id=NEW.id;
-  INSERT INTO sentinel_artifact(source_namespace,scope,source_id,edition,profile,first_seen,last_seen,current_release_key)
+  INSERT INTO sentinel_artifact(source_namespace,scope,source_id,edition,profile,first_seen,last_seen,first_seen_run_id,current_release_key)
     SELECT NEW.source_namespace,NEW.scope,json_extract(j.value,'$.source_id'),json_extract(j.value,'$.edition'),
-    json_extract(j.value,'$.profile'),NEW.started_at,NEW.started_at,json_extract(j.value,'$.release_key')
+    json_extract(j.value,'$.profile'),NEW.started_at,NEW.started_at,NEW.id,json_extract(j.value,'$.release_key')
     FROM json_each(NEW.snapshot) j WHERE NEW.coverage_status='complete'
     ON CONFLICT(source_namespace,scope,source_id,edition) DO NOTHING;
   INSERT INTO sentinel_release(artifact_id,immutable_release_id,version_label,observed_at,source_snapshot_ref)
@@ -78,7 +78,7 @@ CREATE TRIGGER IF NOT EXISTS sentinel_reconcile AFTER INSERT ON sentinel_run BEG
     JOIN json_each(NEW.snapshot) j ON a.source_id=json_extract(j.value,'$.source_id') AND a.edition=json_extract(j.value,'$.edition')
     AND r.immutable_release_id=json_extract(j.value,'$.release_key')
     WHERE a.source_namespace=NEW.source_namespace AND a.scope=NEW.scope AND NEW.coverage_status='complete'
-    AND NEW.expected_revision>0 AND (a.first_seen=NEW.started_at OR a.current_release_key!=r.immutable_release_id)
+    AND NEW.expected_revision>0 AND (a.first_seen_run_id=NEW.id OR a.current_release_key!=r.immutable_release_id)
     ON CONFLICT(release_id) DO NOTHING;
   INSERT INTO sentinel_notification(dedupe_key,source_namespace,scope,exception_type,release_id,created_at)
     SELECT 'release:'||r.id,NEW.source_namespace,NEW.scope,'qualification_pending',r.id,NEW.started_at
