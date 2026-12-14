@@ -22,6 +22,10 @@ Behind the workshop sits an archive. Every skill the founder has made is kept he
 - **[registry/](registry/)** is the record of what exists, where it came from, and how far it has been tested.
 - **[agents/](agents/README.md)** holds the founding roles.
 
+## Qualification & Evolution Protocol
+
+[QEP](qualification/README.md) governs release-specific qualification and remediation. Its foundation is separate from the existing package inventory and Laboratory; operational integration is gated by its own roadmap.
+
 ## Checking the house
 
 ```bash

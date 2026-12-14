@@ -17,6 +17,7 @@ The repository is the house. Skills live in one place, the registry says what ea
 | `.claude/agents/` | Claude Code subagents generated from `agents/`. Never edited by hand. |
 | `scripts/` | The validator, the hash pinner and the agent generator. |
 | `tests/` | Tests for the scripts. |
+| `qualification/` | QEP standards, roadmap, schema and public-safe progress; private qualification records live outside public Git. |
 | `docs/` | This file, the evidence vocabulary, decisions, the handoff ledger, the review, and the master plan with its source documents. |
 | `.github/workflows/` | Validation on every push and pull request. |
 

@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — QEP M0 foundation candidate
+
+- Branch `qep/m0-foundation`, base `a00a1c7`. See [QEP progress](../qualification/PROGRESS.md) for task traceability and acceptance.
+- Approved plan formalized as [Master Specification](../qualification/MASTER-SPECIFICATION.md), roadmap, standards, private registry schema and decisions. No package or prior approved decision changed.
+- Existing Sentinel first scheduled run recorded in aggregate; no duplicate task or automation change. Public repository verified; actual registry records and identifying metadata must remain private.
+- Validation pending on candidate. Next: close M0 only after checks, then complete remaining M1 monitoring and registry tasks.
+
 ## 2026-12-14 — Intent Refinery 2.0.0 complete
 
 - **Branch and base:** `claude/relaxed-edison-ctxi9o` from `4a153ed`, fast-forwarded to `main` at `a1c4302` under D-014. The remote SHA was confirmed. The Validate workflow passed on `main` (run 49245473419) and on the branch (run 49245474041).
