@@ -2,6 +2,11 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — ASC M2 empirical follow-up
+
+- Branch m2-empirical-preflight from main c12e5a9 (Validate 49320599872). [Review](../evaluations/adaptive-skill-creator/2.0-m2/empirical-closeout.md) and [preflight record](../evaluations/adaptive-skill-creator/2.0-m2/preflight.json). All 105 tests passed locally. The original checker confirmed four blocked sides, exit 2. No new trial or grade.
+- ASC-D23 keeps M2 open. Codex login succeeded but independent agents are excluded. No eligible external session with verified zero-charge capacity was available. Next, verify an authorized fresh runtime, freeze actual settings, execute all four isolated sides and retain raw captures for Laboratory import and review. M3 stopped. QEP suspension unchanged.
+
 ## 2026-12-14 — Adaptive Skill Creator 2.0 M2 evaluation laboratory
 
 - Owner authorized ASC M2 only. Base 81b152b, branch asc/m2-empirical-evaluation. [Laboratory manual](../workshop/candidates/adaptive-skill-creator-2.0/M2-LABORATORY.md), [frozen plan](../evaluations/adaptive-skill-creator/2.0-m2/plan.md), [closeout](../evaluations/adaptive-skill-creator/2.0-m2/report.md), [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md).

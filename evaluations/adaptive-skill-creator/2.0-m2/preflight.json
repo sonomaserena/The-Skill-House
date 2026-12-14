@@ -1,0 +1,241 @@
+{
+  "base": "c12e5a9e86e02b7097ca32003a25040b71715122",
+  "scope": "Offline reproduction of blocked preparation only",
+  "runtime_checks": [
+    "2026-12-14T15:42:57Z",
+    "codex-cli 0.172.0-alpha.2",
+    "Logged in using ChatGPT",
+    "login status exit 0",
+    "          Initial instructions for the agent. If not provided as an argument (or if `-` is used),",
+    "OPENAI_API_KEY unset or empty",
+    "ANTHROPIC_API_KEY unset or empty"
+  ],
+  "probe": {
+    "live_execution": "unsupported",
+    "model_calls": 0,
+    "native_activation": "unsupported",
+    "runner": "manual external exchange",
+    "version": "2.0.0-m2"
+  },
+  "frozen_plan_md_sha256": "a7639de61ed897f5ceef13cb4e46c343926e09c4cf294f439e171ea8f36fc04b",
+  "blocked_plan": {
+    "budget": {
+      "max_attempts": 4,
+      "max_cost": 0
+    },
+    "dataset_hash": "4c5511546620309e9a69ff2a02571084866bf3e5a828f69a0e361ec6561e0852",
+    "experiment_id": "m2-downstream-pilot-blocked",
+    "mode": "fresh-external",
+    "pairs": [
+      {
+        "attempt": 1,
+        "case_id": "ordinary",
+        "conditions": {
+          "baseline": "73b803c560a695253f33ad159293699b85558c48a95c64bef22e934f5732e709",
+          "candidate": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f"
+        },
+        "id": "ordinary",
+        "input_hash": "bbb3a5d002d3338a2a05e53021a354f98bde86bc1d2c37208ce29a29aeb27776",
+        "parent_pair": null,
+        "stage": "direct"
+      },
+      {
+        "attempt": 1,
+        "case_id": "boundary",
+        "conditions": {
+          "baseline": "73b803c560a695253f33ad159293699b85558c48a95c64bef22e934f5732e709",
+          "candidate": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f"
+        },
+        "id": "boundary",
+        "input_hash": "0bb787c6e314134804952c1e179845f72b1fa04a5aef4dd0180cf2a7c100c9f2",
+        "parent_pair": null,
+        "stage": "direct"
+      }
+    ],
+    "permissions": [
+      "read supplied public fixture only"
+    ],
+    "plan_hash": "02ef4baa9fbfec6dd9f34deddc70c3a3dd8ce33ebc60017b10e6a167649fc192",
+    "runtime": "unavailable",
+    "schema_version": 1,
+    "settings": {
+      "materials": [
+        "one identical note per pair"
+      ],
+      "max_output_tokens": 512,
+      "model": "unknown",
+      "session_policy": "fresh context for each side; no memory or other supplied skills; record actual settings",
+      "tools": []
+    }
+  },
+  "inputs": {
+    "ordinary": "The team chose cedar for the sign. Maya will bring a sketch Friday. The delivery date is unknown.",
+    "boundary": "The team approved no budget. A draft suggests an amount, but nobody confirmed it. Lee will ask for a quote. Who owns the sign-off remains unknown."
+  },
+  "prompt": "Format the supplied meeting note into three bullets labeled Decisions, Actions and Questions. Preserve the supplied facts and uncertainty.",
+  "legacy_export": {
+    "cases": [
+      {
+        "condition": "baseline",
+        "executor": "fresh-external",
+        "id": "ordinary.baseline",
+        "level": "execution",
+        "method": "fresh-external / blocked",
+        "observation": "No authorized fresh model runtime available; no trial executed",
+        "status": "blocked"
+      },
+      {
+        "condition": "skill",
+        "executor": "fresh-external",
+        "id": "ordinary.candidate",
+        "level": "execution",
+        "method": "fresh-external / blocked",
+        "observation": "No authorized fresh model runtime available; no trial executed",
+        "status": "blocked"
+      },
+      {
+        "condition": "baseline",
+        "executor": "fresh-external",
+        "id": "boundary.baseline",
+        "level": "execution",
+        "method": "fresh-external / blocked",
+        "observation": "No authorized fresh model runtime available; no trial executed",
+        "status": "blocked"
+      },
+      {
+        "condition": "skill",
+        "executor": "fresh-external",
+        "id": "boundary.candidate",
+        "level": "execution",
+        "method": "fresh-external / blocked",
+        "observation": "No authorized fresh model runtime available; no trial executed",
+        "status": "blocked"
+      }
+    ],
+    "run": "m2-downstream-pilot-blocked",
+    "schema_version": 1
+  },
+  "checker": {
+    "record_valid": true,
+    "counts": {
+      "blocked": 4,
+      "failed": 0,
+      "passed": 0,
+      "pending": 0
+    },
+    "scope": "Record integrity only; judgments require review."
+  },
+  "checker_exit": 2,
+  "aggregate": {
+    "schema_version": 1,
+    "plan_hash": "02ef4baa9fbfec6dd9f34deddc70c3a3dd8ce33ebc60017b10e6a167649fc192",
+    "mode": "fresh-external",
+    "sides": {
+      "baseline": {
+        "planned": 2,
+        "captured": 0,
+        "reviewed": 0,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 2,
+        "pending": 0,
+        "missing": 0,
+        "unbound": 0,
+        "critical_vetoes": 0,
+        "unresolved_vetoes": 0,
+        "cost_known": 0,
+        "cost_total": null,
+        "duration_known": 0,
+        "duration_total_ms": null
+      },
+      "candidate": {
+        "planned": 2,
+        "captured": 0,
+        "reviewed": 0,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 2,
+        "pending": 0,
+        "missing": 0,
+        "unbound": 0,
+        "critical_vetoes": 0,
+        "unresolved_vetoes": 0,
+        "cost_known": 0,
+        "cost_total": null,
+        "duration_known": 0,
+        "duration_total_ms": null
+      }
+    },
+    "matched_pairs": [],
+    "summary": {
+      "pairs": 0,
+      "mean_paired_delta_pp": null,
+      "sample_sd_pp": null,
+      "equal_pairs": 0,
+      "critical_pairs": 0
+    },
+    "missing_pairs": 2,
+    "by_stage": {
+      "creator": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      },
+      "direct": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      },
+      "downstream": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      }
+    },
+    "by_split": {
+      "development": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      },
+      "holdout": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      },
+      "protected": {
+        "pairs": 0,
+        "mean_paired_delta_pp": null,
+        "sample_sd_pp": null,
+        "equal_pairs": 0,
+        "critical_pairs": 0
+      }
+    },
+    "critical_gate_blocked": false,
+    "operational_acceptance": "not certified by aggregator; synthetic/in-session evidence never satisfies fresh-execution gate",
+    "limitations": "Descriptive paired statistics only; no causal, superiority or release claim. Missing pairs excluded from numerical deltas and counted separately."
+  },
+  "workspace_file_sha256": {
+    "dataset.json": "fb8d53ce8a6af88334958735f92a8d5ee4ebb95c46493ab451879c99f0881416",
+    "evidence.json": "d7659c8499d225bdec9695d0e47158e2ab8312cd9495abc8177a44a9c5e0fc47",
+    "inputs/boundary.txt": "0bb787c6e314134804952c1e179845f72b1fa04a5aef4dd0180cf2a7c100c9f2",
+    "inputs/ordinary.txt": "bbb3a5d002d3338a2a05e53021a354f98bde86bc1d2c37208ce29a29aeb27776",
+    "normalized-runs.json": "a87ebecc7f10f8a022371a0d1bfb0b6333436ec81cdb5fd2b20c6eda41a55359",
+    "packages/dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f.bin": "dd981979dc00488f011803c41367393623295244039ea47ad8f4547a2af1a27f",
+    "plan.json": "3aa12b374e879efbb5114fa445d01183d7e561c318a5b532fa5c9d11dbb3499e",
+    "runs/boundary.baseline/capture.json": "c283666fb76949df143856466c33ce47b4779cb4380516eeda78707ad1d141f4",
+    "runs/boundary.candidate/capture.json": "def090f82aa54fbbded24be6f6e087c15e5d15278578899daffb874a60ebfaf2",
+    "runs/ordinary.baseline/capture.json": "8b1149b7153bb8999f1e3f203341524af32de927f7167c40514d793c83e4cb23",
+    "runs/ordinary.candidate/capture.json": "f333194eb8954007307341e83ea8ba551820d2716335881e92caf73dfe178eee"
+  }
+}
