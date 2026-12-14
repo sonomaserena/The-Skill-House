@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-14: Intent Refinery M5 qualification cases frozen
+
+- **New cases in `evaluations/intent-refinery/release-qualification/`.** Why: the founder supplied five replacement prompts for M5 (D40). Each is frozen unedited as an unlabelled case file, taken directly from the document's XML by `source/extract_cases.py`, with the source document kept byte for byte. The category mapping is in a separate `key.md` that executors never see. The plan gains the tasks table with hashes, the exact executor message, the per-case checks, name masking for the founder's judging copies, and a usage estimate. Its method and pass rule are unchanged. No skill changed and no run has started.
+
 ## 2026-12-14: Intent Refinery 2.0, milestone M4
 
 - **`skills/intent-refinery` 2.0.0-m3 to 2.0.0-rc.1, the Claude edition.** Why: milestone M4 of the founder-approved specification, preservation, packaging and interoperability. Changed: `license` and `metadata.version` in the frontmatter, a per-command loading map with search hints for the gold corpus, portable handoff contracts with Prompt Foundry Nexus and Constraint Architect, and one line on how commands work on any host. Kept: every method and protection from M3, and the gold corpus byte for byte, both worked deliverables included. The references grew from 232,291 to 237,383 bytes. Re-pinned. Not behaviour-tested.

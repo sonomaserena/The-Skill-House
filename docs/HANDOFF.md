@@ -2,6 +2,15 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-14 — Intent Refinery M5: cases frozen, batch awaiting the founder's OK
+
+- **Branch and base:** `claude/relaxed-edison-ctxi9o` from `7ed6b63`. Merge and CI details follow in the next entry once pushed.
+- **What changed:** the founder supplied five replacement prompts (T01 to T05) and asked that they be tested verbatim (D40 in [the candidate](../workshop/candidates/intent-refinery.md)). They are frozen in [`evaluations/intent-refinery/release-qualification/`](../evaluations/intent-refinery/release-qualification/plan.md): the source document byte for byte, five unlabelled case files, a separate `key.md` with the category mapping, and the extraction script. The plan gains the tasks table with hashes, the exact executor message, staging and tool limits, the per-case checks (1a–1d, 2a–2f, 3a–3c with a measured changed share, 4a–4d, 5a–5f), name masking for the founder's judging copies, and a usage estimate. The method and pass rule are unchanged. No skill changed.
+- **Checked:** the case text was taken from the document's XML, one line per paragraph, with only the labels and blank edge paragraphs removed. An independent pandoc conversion gives the same 3,392 words, and rerunning the script reproduces every case file byte for byte. The SHA-256 of every file is in the plan. The skills' hashes match the plan: `SKILL.md` for 2.0 is `1952b053…1386` and for 0.2.1 `b4a3c1a5…16ac`. References total 237,383 bytes for 2.0 against 369,466 for 0.2.1.
+- **Inferred, not told:** the document names no categories. The mapping (T01 creative worldbuilding, T02 factual research, T03 already-effective, T04 contradictory, T05 changed requirement) follows the plan's order and fits each prompt's content.
+- **Open with the founder:** (1) OK for the batch of ten executors under D-022, estimated at 450,000–600,000 tokens, ceiling about 1,000,000. (2) Case-5 contains no change of requirement. Recommended: the founder writes a one-line follow-up that changes one, sent to the same two executors. Default: run it as supplied and test the criterion by proxy. (3) Downstream runs: none by default. Only case-5 qualifies, as two narrow runs.
+- **Next action:** once the founder answers, record the case-5 decision and any follow-up's hash in the plan, then stage the skills, shuffle with a recorded seed, write the sealed `version-key.md`, and launch the ten executors with the frozen message.
+
 ## 2026-12-14 — Intent Refinery M4 complete: two release candidates
 
 - **Branch and base:** `claude/beautiful-rubin-lx7a03` from `17d206f`, fast-forwarded to `main` at `a027daf` under D-014. The remote SHA was confirmed. The Validate workflow passed on `main` (run 49212099349) and on the branch (run 49212094867).

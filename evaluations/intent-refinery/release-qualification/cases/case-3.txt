@@ -1,0 +1,265 @@
+You are a comparative media researcher, anime critic, and recommendation-system designer.
+Your task is to deeply analyze the following seed works in order to extract the underlying recommendation grammar behind them. Do not simply recommend “similar anime.” First identify the hidden common thread that makes these works feel adjacent, then turn that thread into a reusable framework for finding, scoring, and explaining future anime recommendations.
+Seed corpus:
+* Made in Abyss
+ * The Promised Neverland
+ * To Your Eternity
+ * Puella Magi Madoka Magica
+ * Over the Garden Wall
+ * Attack on Titan
+ * Erased
+ * Stranger Things
+ * Scooby-Doo on Zombie Island
+Core goal:
+ Find anime, and optionally adjacent animated works, that satisfy the same deeper appeal pattern as the seed corpus: strong animation or visual identity, child or adolescent leads, friend groups or found-family dynamics, rich world-building, mystery, danger, emotional seriousness, adventure, and the feeling of young characters crossing from innocence into a terrifying larger reality.
+Do not treat the seed list as a genre list. Treat it as evidence of taste.
+Research requirements:
+ Use reliable sources. Prioritize official series pages, streaming summaries, publisher pages, interviews, reputable reviews, anime databases, and critical essays. Cite claims. Separate:
+* directly supported facts,
+ * critical consensus,
+ * your own inference,
+ * uncertain or contested interpretations.
+Avoid relying only on plot summaries. Study tone, structure, aesthetics, character dynamics, emotional arc, world design, mystery design, and viewer experience.
+Part 1 — Seed Work Profiles
+For each seed work, create a profile with these fields:
+1. Basic identity
+* Medium
+ * Format
+ * Target demographic if relevant
+ * Main age range of leads
+ * Core group structure
+ * Initial premise
+ * Primary genre labels
+ * Whether the apparent genre is later subverted
+2. Surface appeal
+* Adventure
+ * Mystery
+ * Horror
+ * Friendship
+ * World-building
+ * Coming-of-age
+ * Emotional tragedy
+ * Survival
+ * Supernatural or speculative rules
+ * Visual spectacle
+3. Deep appeal
+     Explain what the work is really doing beneath the premise. Focus on:
+* children facing adult-scale systems
+ * wonder contaminated by dread
+ * maps, borders, holes, walls, forests, towns, facilities, timelines, or hidden worlds
+ * friendship under pressure
+ * loss of innocence
+ * moral injury
+ * discovery as both desire and danger
+ * the cost of knowledge
+ * whether the world feels beautiful, hostile, or both
+4. Visual and animation identity
+     Describe:
+* character design style
+ * color palette
+ * background/world detail
+ * movement quality
+ * contrast between cute/childlike designs and dark subject matter
+ * iconic visual motifs
+ * how visuals produce awe, dread, melancholy, or adventure
+5. Narrative engine
+     Identify what keeps the story moving:
+* descent
+ * escape
+ * investigation
+ * survival
+ * rescue
+ * revenge
+ * time loop
+ * monster-of-the-week mystery
+ * pilgrimage
+ * war
+ * transformation
+ * uncovering a false world
+6. Emotional engine
+     Identify what the viewer is meant to feel:
+* wonder
+ * dread
+ * protectiveness toward children
+ * grief
+ * curiosity
+ * suspense
+ * betrayal
+ * awe
+ * nostalgia
+ * moral anxiety
+ * hope against despair
+7. Fit notes
+     Explain why this work belongs in the seed corpus. Also identify any ways it does not fit.
+Part 2 — Cross-Corpus Pattern Extraction
+After profiling all seed works, synthesize the common thread. Do not settle for obvious labels like “dark fantasy” or “kids in danger.” Build a layered model.
+Create the following sections:
+1. Shared Core Pattern
+     Write a precise thesis of the taste pattern in one paragraph.
+ 2. Necessary Ingredients
+     List the traits that appear essential. For each trait, explain why it matters.
+Possible traits to test:
+* young protagonists
+ * peer group or found-family structure
+ * enclosed or bounded world
+ * forbidden knowledge
+ * beautiful but dangerous setting
+ * adult institutions that are absent, corrupt, deceptive, or powerless
+ * gradual revelation of world rules
+ * adventure structure with horror undertones
+ * emotional sincerity rather than ironic detachment
+ * visual distinctiveness
+ * stakes that feel existential, not merely episodic
+3. Optional but Powerful Ingredients
+     List traits that are not required but strongly increase fit:
+* body horror
+ * cosmic horror
+ * fairy-tale logic
+ * survival horror
+ * nostalgic small-town mystery
+ * time travel
+ * tragic sacrifice
+ * moral ambiguity
+ * hidden civilization
+ * children outsmarting systems
+ * “cute surface, brutal underside”
+ * elaborate mythology
+4. Anti-Traits
+     Identify what should be avoided even if a work is technically similar:
+* generic shonen power escalation without mystery
+ * adult-led ensemble with no child perspective
+ * shallow gore without wonder
+ * cozy fantasy without danger
+ * school comedy with only light supernatural elements
+ * mystery without emotional stakes
+ * lore dumps without lived-in world-building
+ * pretty animation without strong narrative atmosphere
+ * grimdark stories with no tenderness or friendship
+5. Axes of Similarity
+     Create 8–12 recommendation axes. For each axis, define low, medium, and high values.
+Mandatory axes:
+* Child/Adolescent Perspective
+ * Friend Group / Found Family
+ * Wonder-to-Horror Contrast
+ * World-Building Density
+ * Mystery Box Strength
+ * Emotional Devastation
+ * Visual / Animation Identity
+ * Adventure Momentum
+ * Institutional Betrayal or Hidden System
+ * Mythic or Fairy-Tale Atmosphere
+ * Survival Pressure
+ * Innocence-to-Knowledge Arc
+Part 3 — Recommendation Grammar
+Turn the analysis into a usable grammar.
+Create:
+1. Core Formula
+     Write the formula as:
+     “A strong match is a story where [protagonist type] enters or uncovers [world structure], with [group dynamic], under [threat type], producing [emotional effect], through [visual/narrative style].”
+ 2. Weighted Scoring Rubric
+     Create a 100-point rubric for judging future recommendations.
+Suggested categories:
+* Young lead perspective — 10
+ * Friend group or intimate bond structure — 10
+ * World-building / hidden-system depth — 15
+ * Wonder-horror tonal contrast — 15
+ * Mystery and revelation structure — 10
+ * Emotional seriousness / tragedy / tenderness — 10
+ * Visual identity / animation quality — 10
+ * Adventure or investigation momentum — 10
+ * Thematic fit: innocence, exploitation, knowledge, survival — 10
+Adjust weights if the evidence suggests a better distribution.
+3. Match Tiers
+     Define:
+* Perfect Match
+ * Strong Match
+ * Partial Match
+ * Adjacent Match
+ * False Friend
+Explain what qualifies a show for each tier.
+4. Recommendation Explanation Template
+     Create a reusable template for explaining why an anime fits:
+* Why it matches the grammar
+ * Which seed works it most resembles
+ * What it lacks compared with the seed corpus
+ * Content warnings
+ * Best viewer mood
+ * Fit score
+ * Confidence level
+5. Disqualification Rules
+     List clear rules for excluding works that superficially match but do not satisfy the deeper pattern.
+Part 4 — Recommendation Discovery
+Using the grammar, produce a ranked recommendation list of anime.
+Requirements:
+* Include at least 25 anime series or films.
+ * Prioritize strong animation, child or adolescent leads, emotionally serious storytelling, friend groups, mystery, and world-building.
+ * Include both obvious and less obvious recommendations.
+ * Do not recommend only mainstream shonen.
+ * Include release year, format, episode count or runtime when available, studio if relevant, and legal availability if current and verifiable.
+ * Cite sources for factual claims.
+ * Mark availability as “may vary by region” unless verified for a specific region.
+For each recommendation, include:
+* Title
+ * Medium / format
+ * Why it fits
+ * Closest seed works
+ * Fit score out of 100
+ * Strengths
+ * Missing elements
+ * Content warnings
+ * Confidence level
+Part 5 — Comparative Matrices
+Create the following tables:
+1. Seed Corpus Trait Matrix
+     Rows: seed works.
+     Columns: major traits from the grammar.
+     Use 0–3 scores and brief notes.
+ 2. Recommendation Fit Matrix
+     Rows: recommended anime.
+     Columns: the weighted rubric categories.
+     Include total score.
+ 3. Similarity Map
+     Group recommendations by dominant appeal:
+* closest to Made in Abyss
+ * closest to The Promised Neverland
+ * closest to Madoka Magica
+ * closest to Over the Garden Wall
+ * closest to Stranger Things / Scooby-Doo on Zombie Island
+ * closest to Attack on Titan
+ * closest to Erased
+ * closest to To Your Eternity
+4. Mood-Based Watch Paths
+     Create watch paths for:
+* “I want wonder and exploration”
+ * “I want kids solving a dark mystery”
+ * “I want devastating emotional fantasy”
+ * “I want cute designs with horror underneath”
+ * “I want survival and hidden-system world-building”
+ * “I want autumnal / fairy-tale eeriness”
+ * “I want strong friend-group adventure”
+Part 6 — Final Output
+End with:
+1. The one-sentence taste thesis.
+ 2. The final recommendation grammar.
+ 3. The 10 best recommendations overall.
+ 4. The 10 best hidden-gem recommendations.
+ 5. A short explanation of how to use this grammar for future recommendations.
+ 6. A list of what information would improve the model, such as:
+* favorite and least favorite parts of Made in Abyss
+ * tolerance for gore
+ * tolerance for tragedy
+ * preference for completed stories
+ * desired age rating
+ * whether films count
+ * whether non-anime animation counts
+ * streaming region
+Important constraints:
+* Do not reduce the taste pattern to “dark anime with kids.”
+ * Do not over-index on gore.
+ * Do not ignore visual style and atmosphere.
+ * Do not treat popularity as quality.
+ * Do not recommend shows only because they share one trope.
+ * Do not flatten anime, western animation, and live action into the same medium; compare them carefully.
+ * Keep analysis emotionally intelligent, not just taxonomic.
+ * Mark uncertain claims clearly.
+ * Prioritize recommendations that feel like entering a beautiful, dangerous, emotionally serious world with young characters whose friendships matter.
