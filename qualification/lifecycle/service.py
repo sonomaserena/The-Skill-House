@@ -35,10 +35,10 @@ def timestamp(value):
 
 def status_statement(*, namespace, scope, source_id, edition, release_key):
     """Single snapshot, suitable for read-only D1 or SQLite transport."""
-    return dict(sql="""SELECT r.id,r.observed_at,c.revision,c.record,a.current_release_key,
-      EXISTS(SELECT 1 FROM qep_gate g WHERE g.release_id=r.id),
+    return dict(sql="""SELECT r.id AS release_id,r.observed_at AS observed_at,c.revision AS case_revision,c.record AS assessment,
+      a.current_release_key AS current_release_key,EXISTS(SELECT 1 FROM qep_gate g WHERE g.release_id=r.id) AS has_gate,
       COALESCE((SELECT json_group_array(json(d.record)) FROM qep_release_decision d
-      WHERE d.case_id=c.case_id AND d.case_revision=c.revision AND d.release_id=r.id),'[]')
+      WHERE d.case_id=c.case_id AND d.case_revision=c.revision AND d.release_id=r.id),'[]') AS decisions
       FROM sentinel_artifact a JOIN sentinel_release r ON r.artifact_id=a.id
       LEFT JOIN qep_current_case c ON c.release_id=r.id
       WHERE a.source_namespace=? AND a.scope=? AND a.source_id=? AND a.edition=? AND r.immutable_release_id=?""",
@@ -53,7 +53,10 @@ def read_status(db, *, namespace, scope, source_id, edition, release_key, now):
 def project_status(rows, *, release_key, now):
     if len(rows)!=1:
         return dict(qualification="unknown",release_allowed=False,reason="exact release unavailable")
-    rid,observed,rev,raw,current,gate,decision_json=rows[0]
+    row=rows[0]
+    if isinstance(row,dict):
+        row=tuple(row[k] for k in ("release_id","observed_at","case_revision","assessment","current_release_key","has_gate","decisions"))
+    rid,observed,rev,raw,current,gate,decision_json=row
     if raw is None:
         return dict(qualification="blocked" if gate else "unassessed",release_allowed=False,reason="profile/evidence pending or historical baseline")
     case=validate(json.loads(raw))

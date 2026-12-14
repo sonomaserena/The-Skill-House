@@ -121,3 +121,11 @@ class LifecycleTests(unittest.TestCase):
         with self.assertRaises(PermissionError):
             l.require_release(self.status(key="missing"),preflight_static_verdict="STATIC PASS")
         self.assertFalse(l.project_status([],release_key="missing",now=LATER)["release_allowed"])
+
+    def test_d1_mapping_status_projection(self):
+        c=self.finish()
+        self.save(c,"release_approval")
+        st=l.status_statement(namespace="synthetic",scope="test",source_id="s",edition="house",release_key="hash")
+        cursor=self.db.execute(st["sql"],st["params"])
+        row=dict(zip([col[0] for col in cursor.description],cursor.fetchone()))
+        self.assertTrue(l.project_status([row],release_key="hash",now=LATER)["release_allowed"])
