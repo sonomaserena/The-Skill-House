@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "record": "ASC M3 R1 pre-dispatch freeze",
+  "frozen": "2026-12-15, committed and pushed before any R1 execution",
+  "authorization": {
+    "reference": "founder-2026-12-15-asc-d29-r1",
+    "granted_by": "founder, 2026-12-15",
+    "experiment": "asc-m3-r1-routing",
+    "plan_hash": "fed43dbefa7c57c9648a82dcfc2da250062825a50e0c58cbef2b40f9d114b290",
+    "grant_record_sha256": "ff265b27caf530a326d7dd7543677fbd2baa8cc564f1333d9de6254d7fd226f4",
+    "max_executions": 84,
+    "max_cost": 0,
+    "stop_on_overage": true,
+    "use": "only the executions the frozen methodology needs",
+    "review": "same-session, labeled, with independence limitations recorded",
+    "excluded": [
+      "M4",
+      "installing or releasing any candidate",
+      "automations",
+      "QEP changes"
+    ],
+    "grant_mechanism": "separate write-once record bound to the unchanged plan hash and capped at its frozen ceiling; the plan still reads pending"
+  },
+  "plan_md_sha256": "8b402600c4712bd8260eb9f75a2316af80793b640bfca1b92eaf7613f1bfc785",
+  "dataset_hash": "a2824847e2bb55662421c664a42120d539bb3e8c88f46cbcaa6be216a31f8e79",
+  "plan_hash": "fed43dbefa7c57c9648a82dcfc2da250062825a50e0c58cbef2b40f9d114b290",
+  "incumbent": {
+    "source": "skills/adaptive-skill-creator/SKILL.md, unchanged",
+    "file_sha256": "c269c9da6b402ca89abf37c1ca1084ea388c1866dfc222cf3c1e3471ccdc3643",
+    "description_sha256": "7fc9e9313990b199a86d229c6d15bc091ed835350d1d05b01f78703eae531731"
+  },
+  "runtime_protocol": {
+    "protocol_sha256": "63be6106a3206455383a9388d25d798021753183ad99eefb4db557142ebdda41",
+    "derived_from": "asc-m2-claude-cli-headless-v1 sha256:41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754",
+    "cli": {
+      "binary_sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+      "path": "/opt/claude-code/bin/claude",
+      "version": "2.1.347 (Claude Code)"
+    },
+    "model": "identical to the M2 fresh pilot's pinned model; identifier held only in the private protocol and bundle",
+    "system_prompt": "the M2 baseline system prompt, byte-identical",
+    "message": "activation.render(Routing.packet(split, candidate, query, run)) UTF-8 bytes exactly; verified per dispatch",
+    "sample_message_sha256": "fd01040583da07306a7ca70b92956b713c7ddbc090cabd93a1da5e794302de3b",
+    "argv_env_isolation": "unchanged from M2: env -i allowlist, safe mode, no tools, no MCP, no settings sources, no session persistence, fresh HOME/config/cwd per run, thinking disabled, 512 output tokens, zero retries",
+    "dispatch_unit": "one fresh subprocess per (split, candidate, query, run); no retry; an empty or failed result is recorded as an invalid reply",
+    "order_within_step": "run-major: run 1 for each query in ID order, then run 2, then run 3",
+    "stop_rules": [
+      "stop all further dispatch if a response shows overage in use, or its rate-limit record is missing",
+      "stop all further dispatch on an authentication failure or a rate-limit rejection",
+      "never exceed 84 executions; the workspace refuses a decision past the granted ceiling",
+      "any other per-run failure is recorded as an invalid reply and dispatch continues"
+    ],
+    "deviation_monitoring": "record thinking blocks, output tokens and stop reasons for every run; runs with thinking are kept, never excluded or repeated"
+  },
+  "known_deviation_before_dispatch": "the environment updated the CLI at the same path from 2.1.346 (Claude Code) (b76dfbed1b73) to 2.1.347 (Claude Code) (4e4eea994ca6) between R2 and R1; the pinned binary is no longer present. argv, environment allowlist, fixed variables, isolation, model and token cap are unchanged, every flag is accepted by the new binary, and all R1 runs use this one binary.",
+  "preflight": {
+    "flags_accepted_by_new_cli": true,
+    "auth": "oauth_token, firstParty, no API key, under a scrubbed environment and empty config",
+    "model_calls": 0
+  },
+  "steps": [
+    "1 incumbent on tuning (12)",
+    "2 only if the incumbent has any false positive, false negative or undetermined tuning query: author variant v1 from the tuning-only repair view and run it on tuning (12)",
+    "3 only if v1 still has any such tuning query: author variant v2 from the tuning-only view and run it on tuning (12)",
+    "4 every frozen candidate on selection (12 each); candidates freeze at the first selection result",
+    "5 select by the frozen rule, spending the selection set",
+    "6 the selected candidate on final, once (12)"
+  ],
+  "variant_rule": "full replacement descriptions, at most 2, under 1,024 characters, no frozen query text, generalizing from failure categories in the tuning view; the House skill file is not edited",
+  "scoring": "frozen activation.parse on the unedited reply; a reply naming no single option is invalid, never an exclusion; a query activates at 2 of 3 target choices; no manual reclassification",
+  "selection_rule": "most correct selection outcomes; tie to incumbent, then shorter description, then candidate id",
+  "review_protocol": {
+    "reviewer": "Steward, the same session that operates the pilot and authors any variant",
+    "mode": "same-session",
+    "scope": "check every invalid reply and every parse against its transcript, verify tool-less single-turn runs, and report deviations; the parser's result stands"
+  },
+  "claim_limits": "twelve queries and four final queries support a tuned pilot only, never reliable routing; description-only proxy, not native host selection"
+}

@@ -192,6 +192,45 @@ class TestM3Activation(unittest.TestCase):
         with self.assertRaisesRegex(act.Rejected, "paid"):
             act.freeze_plan(ds, bad)
 
+    def test_a05_grant_binds_to_unchanged_frozen_plan(self):
+        w = self.ws("late", mode="fresh-external", ceiling=5)
+        frozen = w.plan["plan_hash"]
+        with self.assertRaisesRegex(act.Rejected, "synthetic"):
+            self.ws("syn").grant("ref", 1, "founder", "statement")
+        with self.assertRaisesRegex(act.Rejected, "ceiling"):
+            w.grant("founder-r1", 6, "founder", "over the frozen ceiling")
+        rec = w.grant("founder-r1", 2, "founder", "R1 only")
+        self.assertEqual((rec["plan_hash"], rec["max_cost"]), (frozen, 0))
+        with self.assertRaisesRegex(act.Rejected, "preserve"):
+            w.grant("founder-r1b", 2, "founder", "again")
+        again = act.Routing(w.root)
+        self.assertEqual((again.plan["plan_hash"], again.plan["authorization"]["status"]), (frozen, "pending"))
+        self.assertEqual(again.report()["authorization"], "granted")
+        with self.assertRaisesRegex(act.Rejected, "reference"):
+            again.record("tuning", "incumbent", "q1", 1, TARGET, TRACE, "selector", "other")
+        again.record("tuning", "incumbent", "q1", 1, TARGET, TRACE, "selector", "founder-r1")
+        again.record("tuning", "incumbent", "q1", 2, TARGET, TRACE, "selector", "founder-r1")
+        with self.assertRaisesRegex(act.Rejected, "ceiling"):
+            again.record("tuning", "incumbent", "q1", 3, TARGET, TRACE, "selector", "founder-r1")
+        other = self.ws("other", mode="fresh-external", ceiling=4)
+        self.assertNotEqual(other.plan["plan_hash"], frozen)
+        (other.root / "authorization.json").write_bytes((w.root / "authorization.json").read_bytes())
+        with self.assertRaisesRegex(act.Rejected, "another plan|invalid authorization"):
+            act.Routing(other.root).record("tuning", "incumbent", "q1", 1, TARGET, TRACE, "selector", "founder-r1")
+
+    def test_a02_render_is_exact_and_label_free(self):
+        w = self.ws()
+        pk = w.packet("tuning", "incumbent", "q1", 1)
+        msg = act.render(pk)
+        self.assertTrue(msg.startswith(act.INSTRUCTION + "\n\n"))
+        self.assertTrue(msg.endswith("\n\nRequest: " + pk["request"]))
+        self.assertEqual(msg.count("\n"), 4 + len(pk["options"]) - 1)
+        for o in pk["options"]:
+            self.assertIn(o["name"] + ": " + o["description"], msg)
+        for leak in ("activate", "exclude", "tuning", "selection", "final"):
+            self.assertNotIn(leak, msg.lower())
+        self.assertEqual(msg, act.render(w.packet("tuning", "incumbent", "q1", 1)))
+
     def test_a05_legacy_export_passes_original_checker(self):
         w = self.ws()
         self.fill(w, "tuning", "incumbent", {"q1": [TARGET] * 3, "q2": ["none"] * 3})

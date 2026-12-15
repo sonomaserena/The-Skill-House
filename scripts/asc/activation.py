@@ -132,6 +132,14 @@ def leaks(dataset, value):
     return sorted(q["id"] for q in dataset["queries"] if " " + normalize(q["prompt"]) + " " in n)
 
 
+def render(packet):
+    """The exact selector message: instruction, options in packet order, then the request."""
+    require(isinstance(packet, dict) and packet.get("instruction") == INSTRUCTION, "not a selector packet")
+    lines = [o["name"] + ": " + o["description"] for o in packet["options"]]
+    require(all("\n" not in x for x in lines) and "\n" not in packet["request"], "packet fields must be single lines")
+    return INSTRUCTION + "\n\n" + "\n".join(lines) + "\n\nRequest: " + packet["request"]
+
+
 # ---------------------------------------------------------------- plan
 
 def validate_plan(dataset, plan):
@@ -264,13 +272,43 @@ class Routing:
         value = reply.strip().strip("`*\"'. ").lower() if isinstance(reply, str) else ""
         return value if value in names else INVALID
 
+    # authorization ---------------------------------------------------
+    def grant(self, reference, max_executions, granted_by, statement):
+        """Record a founder authorization against the unchanged frozen plan, once.
+
+        The plan keeps its hash and its pending field; the grant is a separate write-once
+        record bound to that hash and capped at the frozen ceiling.
+        """
+        require(self.plan["mode"] != "synthetic", "synthetic plans need no execution authorization")
+        a = self.plan["authorization"]
+        require(a["status"] == "pending", "plan already carries its authorization")
+        for v in (reference, granted_by, statement):
+            text(v)
+        require(type(max_executions) is int and 0 < max_executions <= a["max_executions"], "grant exceeds the frozen execution ceiling")
+        rec = {"schema_version": 1, "kind": "routing_authorization", "plan_hash": self.plan["plan_hash"], "reference": reference,
+               "max_executions": max_executions, "max_cost": 0, "granted_by": granted_by, "statement": statement}
+        write_once(self.root / "authorization.json", rec)
+        return rec
+
+    def authorization(self):
+        a = self.plan["authorization"]
+        p = self.root / "authorization.json"
+        if a["status"] == "granted" or not p.exists():
+            return a
+        g = load(p)
+        require(set(g) == {"schema_version", "kind", "plan_hash", "reference", "max_executions", "max_cost", "granted_by", "statement"}
+                and g["kind"] == "routing_authorization" and g["max_cost"] == 0
+                and type(g["max_executions"]) is int and 0 < g["max_executions"] <= a["max_executions"], "invalid authorization record")
+        require(g["plan_hash"] == self.plan["plan_hash"], "authorization bound to another plan")
+        return {"status": "granted", "reference": g["reference"], "max_executions": g["max_executions"], "max_cost": 0}
+
     # recording -------------------------------------------------------
     def record(self, split, cid, qid, run, reply, transcript, executor, authorization=None):
         packet = self.packet(split, cid, qid, run)
         text(executor)
         require(isinstance(reply, str) and isinstance(transcript, bytes) and transcript, "raw reply and transcript required")
         core.scan_bytes(reply.encode()); core.scan_bytes(transcript)
-        a = self.plan["authorization"]
+        a = self.authorization()
         if self.plan["mode"] != "synthetic":
             require(a["status"] == "granted", "execution authorization pending; separate founder authorization required")
             require(authorization == a["reference"], "authorization reference does not match the plan")
@@ -347,7 +385,7 @@ class Routing:
         sel = self.selection()
         cands = self.candidates()
         out = {"schema_version": 1, "plan_hash": self.plan["plan_hash"], "dataset_hash": self.dataset["content_hash"],
-               "mode": self.plan["mode"], "authorization": self.plan["authorization"]["status"],
+               "mode": self.plan["mode"], "authorization": self.authorization()["status"],
                "executions_recorded": len(self.decisions()), "candidates": sorted(cands),
                "tuning": {c: self.metrics("tuning", c) for c in cands},
                "selection": {c: self.metrics("selection", c) for c in cands} if sel else "not yet spent",
