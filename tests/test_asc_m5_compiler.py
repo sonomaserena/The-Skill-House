@@ -267,6 +267,41 @@ class CompilerTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             m.compile_target(self.ir, "generic", self.resources, out)
 
+    def test_migration_rejects_malformed_authority_metadata(self):
+        variants = [
+            ("description", "x" * 1025),
+            ("frontmatter", {"allowed-tools": "Bash"}),
+            ("frontmatter", {"metadata": {"version": 1}}),
+            ("interface", {"display_name": "Incomplete"}),
+            ("dependencies", {"python": {}}),
+        ]
+        for key, value in variants:
+            ir = copy.deepcopy(self.ir)
+            ir["packaging"][key] = value
+            with self.assertRaises(ValueError):
+                m.validate_ir(ir)
+        with self.assertRaises(ValueError):
+            m.adapter_result("generic", "build")
+
+    def test_actual_undeclared_import(self):
+        ir = copy.deepcopy(self.ir)
+        script = b"import uninstalled_fixture_module\n"
+        (self.resources / "scripts").mkdir()
+        (self.resources / "scripts/check.py").write_bytes(script)
+        ir["contract"]["resources"].append({
+            "path": "scripts/check.py", "role": "Fixture script", "load_when": "checking",
+            "sha256": c.digest(script), "license": "first-party",
+            "source_ref": {"locator": "synthetic:script", "revision": "1", "git_blob_sha": None,
+                           "sha256": c.digest(script), "evidence": "verified"}})
+        ir["packaging"]["notice_paths"]["scripts/check.py"] = []
+        with self.assertRaises(ValueError):
+            self.compile(ir=ir)
+
+    def test_committed_example_matches_frozen_fixture(self):
+        root = c.ROOT / "evaluations/adaptive-skill-creator/2.0-m5/example"
+        self.assertEqual(m.read_record(root / "canonical.json"), self.ir)
+        self.assertEqual((root / "resources/references/notes.md").read_bytes(), REFERENCE)
+
     def test_adapter_and_export(self):
         for target in m.PROFILES:
             self.assertEqual(m.capabilities(target)["adapter_version"], m.VERSION)

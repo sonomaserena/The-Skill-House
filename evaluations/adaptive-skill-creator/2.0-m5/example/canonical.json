@@ -1,0 +1,213 @@
+{
+  "schema_version": 2,
+  "kind": "compiler_ir",
+  "contract": {
+    "schema_version": 1,
+    "kind": "skill_ir",
+    "artifact_id": "editorial-fixture",
+    "skill_name": "editorial-fixture",
+    "version": "0.1.0",
+    "purpose": "Edit recurring editorial notes.",
+    "intervention": "create",
+    "mode": "library",
+    "triggers": [
+      "Edit recurring notes"
+    ],
+    "exclusions": [
+      "Write an unrelated essay"
+    ],
+    "inputs": [
+      "source text"
+    ],
+    "outputs": [
+      "revised text"
+    ],
+    "behaviors": [
+      {
+        "id": "B1",
+        "rule": "## Editorial method\n\nKeep the rain in the sentence.\n\nDo not change the narrator's chosen words.",
+        "source_refs": [],
+        "protected": true,
+        "acceptance_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "C0",
+        "class": "invariant",
+        "scope": "source text",
+        "rule": "Keep rule 0",
+        "reason": "Preserve authored intent",
+        "authority": "owner",
+        "exceptions": [
+          "Only when the owner permits"
+        ],
+        "acceptance_ids": [
+          "P1"
+        ]
+      },
+      {
+        "id": "C1",
+        "class": "bounded",
+        "scope": "source text",
+        "rule": "Keep rule 1",
+        "reason": "Preserve authored intent",
+        "authority": "owner",
+        "exceptions": [
+          "Only when the owner permits"
+        ],
+        "acceptance_ids": [
+          "P1"
+        ]
+      },
+      {
+        "id": "C2",
+        "class": "preference",
+        "scope": "source text",
+        "rule": "Keep rule 2",
+        "reason": "Preserve authored intent",
+        "authority": "owner",
+        "exceptions": [
+          "Only when the owner permits"
+        ],
+        "acceptance_ids": [
+          "P1"
+        ]
+      },
+      {
+        "id": "C3",
+        "class": "delegated",
+        "scope": "source text",
+        "rule": "Keep rule 3",
+        "reason": "Preserve authored intent",
+        "authority": "owner",
+        "exceptions": [
+          "Only when the owner permits"
+        ],
+        "acceptance_ids": [
+          "P1"
+        ]
+      },
+      {
+        "id": "C4",
+        "class": "experimental",
+        "scope": "source text",
+        "rule": "Keep rule 4",
+        "reason": "Preserve authored intent",
+        "authority": "owner",
+        "exceptions": [
+          "Only when the owner permits"
+        ],
+        "acceptance_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "fidelity": {
+      "intended_effect": "Quiet intensity",
+      "register": "Literary",
+      "protected_meaning": [
+        "rain remains"
+      ],
+      "canon": [
+        "The narrator is a gardener"
+      ],
+      "deliberate_language": [
+        "weak roots"
+      ],
+      "structural_patterns": [
+        "short paragraphs"
+      ],
+      "permitted_transformations": [
+        "punctuation"
+      ],
+      "delegated_invention": [
+        "one metaphor"
+      ],
+      "counterexamples": [
+        "Do not add a new event"
+      ],
+      "uncertainties": [
+        "Rhythm varies"
+      ],
+      "acceptance_ids": [
+        "P1"
+      ]
+    },
+    "resources": [
+      {
+        "path": "references/notes.md",
+        "role": "Editorial evidence",
+        "load_when": "uncertainty needs checking",
+        "sha256": "9900c35381a5246cadb63a7ae5adae56b98414a097d6023fd4ad1e40ec481fa2",
+        "source_ref": {
+          "locator": "synthetic:editorial-reference",
+          "revision": "fixture-1",
+          "git_blob_sha": "1cf5d52286a1f592e6cbdf9364043faa2075c13b",
+          "sha256": "9900c35381a5246cadb63a7ae5adae56b98414a097d6023fd4ad1e40ec481fa2",
+          "evidence": "verified"
+        },
+        "license": "first-party"
+      }
+    ],
+    "capabilities": [
+      {
+        "id": "F1",
+        "dependency": "portable-instructions",
+        "permission_class": "none",
+        "mandatory": true,
+        "fallback": "Stop if instructions are absent."
+      }
+    ],
+    "acceptance": [
+      "P1"
+    ],
+    "provenance": [
+      {
+        "locator": "synthetic:editorial-reference",
+        "revision": "fixture-1",
+        "git_blob_sha": "1cf5d52286a1f592e6cbdf9364043faa2075c13b",
+        "sha256": "9900c35381a5246cadb63a7ae5adae56b98414a097d6023fd4ad1e40ec481fa2",
+        "evidence": "verified"
+      }
+    ],
+    "targets": [
+      {
+        "name": "generic",
+        "adapter_version": "2.0.0-m5",
+        "compatibility": "unverified",
+        "feature_loss": []
+      },
+      {
+        "name": "codex",
+        "adapter_version": "2.0.0-m5",
+        "compatibility": "unverified",
+        "feature_loss": []
+      },
+      {
+        "name": "claude",
+        "adapter_version": "2.0.0-m5",
+        "compatibility": "unverified",
+        "feature_loss": []
+      }
+    ],
+    "release_ref": "previous-fixture-release"
+  },
+  "packaging": {
+    "description": "Edit recurring editorial notes while preserving deliberate language.",
+    "interface": {
+      "display_name": "Editorial Fixture",
+      "short_description": "Preserve authored editorial meaning"
+    },
+    "frontmatter": {},
+    "dependencies": {
+      "python": {},
+      "executables": {}
+    },
+    "notice_paths": {
+      "references/notes.md": []
+    }
+  }
+}

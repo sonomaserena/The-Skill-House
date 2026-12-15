@@ -60,6 +60,14 @@ def validate_v1(ir):
         require(all(nonblank(x) for x in ir[key]), "blank canonical list item")
     for item in ir["behaviors"] + ir["constraints"]:
         require(nonblank(item["rule"]), "blank authored rule")
+    for item in ir["constraints"]:
+        require(all(nonblank(item[key]) for key in ("scope", "reason", "authority")) and
+                all(nonblank(x) for x in item["exceptions"]), "blank constraint scope or authority")
+    for item in ir["capabilities"]:
+        require(all(nonblank(item[key]) for key in ("dependency", "permission_class", "fallback")),
+                "blank capability declaration")
+    require(c.house.NAME_RE.fullmatch(ir["skill_name"]) and len(ir["skill_name"]) <= c.house.NAME_MAX,
+            "invalid canonical skill name")
     for key in FIDELITY_FIELDS:
         value = ir["fidelity"][key]
         require(nonblank(value) if isinstance(value, str) else all(nonblank(x) for x in value),
@@ -69,6 +77,7 @@ def validate_v1(ir):
     c.collision_check(paths)
     for r in ir["resources"]:
         source = r["source_ref"]
+        require(nonblank(source["locator"]) and nonblank(source["revision"]), "blank resource source")
         require(source["evidence"] == "verified" and
                 (source["sha256"] is not None or source["git_blob_sha"] is not None),
                 "unresolved resource provenance")
@@ -86,15 +95,36 @@ def validate_ir(envelope):
     ir = validate_v1(envelope["contract"])
     cfg = envelope["packaging"]
     require(isinstance(cfg, dict) and set(cfg) == CONFIG, "explicit packaging configuration required")
-    require(nonblank(cfg["description"]), "authored description required")
+    require(nonblank(cfg["description"]) and len(cfg["description"]) <= c.house.DESC_MAX and
+            not any(x in cfg["description"] for x in "<>") and not c.STUB.search(cfg["description"]),
+            "valid authored description required")
     require(cfg["interface"] is None or isinstance(cfg["interface"], dict), "invalid interface configuration")
-    require(isinstance(cfg["frontmatter"], dict) and isinstance(cfg["dependencies"], dict),
-            "invalid frontmatter or dependencies")
+    fm = cfg["frontmatter"]
+    require(isinstance(fm, dict) and set(fm) <= c.FRONT_KEYS - {"name", "description", "allowed-tools"},
+            "unsupported or authority-bearing frontmatter")
+    if "compatibility" in fm:
+        require(nonblank(fm["compatibility"]) and len(fm["compatibility"]) <= c.house.COMPAT_MAX,
+                "invalid compatibility")
+    if "license" in fm:
+        require(nonblank(fm["license"]), "invalid frontmatter license")
+    if "metadata" in fm:
+        require(isinstance(fm["metadata"], dict) and
+                all(isinstance(k, str) and isinstance(v, str) for k, v in fm["metadata"].items()),
+                "invalid frontmatter metadata")
+    deps = cfg["dependencies"]
+    require(isinstance(deps, dict) and set(deps) == {"python", "executables"} and
+            all(isinstance(v, dict) for v in deps.values()), "explicit dependency declarations required")
+    if cfg["interface"] is not None:
+        c.metadata({"name": ir["skill_name"], "target": "codex", "interface": cfg["interface"]})
     require(isinstance(cfg["notice_paths"], dict) and
             set(cfg["notice_paths"]) == {r["path"] for r in ir["resources"]},
             "notice mapping must cover exactly the canonical resources")
     require(all(isinstance(v, list) and all(nonblank(x) for x in v)
                 for v in cfg["notice_paths"].values()), "invalid notice mapping")
+    for values in cfg["notice_paths"].values():
+        unique(values, "duplicate notice mapping")
+    c.resource_map({"resources": resource_plan(envelope),
+                    "license_notices": sorted({p for values in cfg["notice_paths"].values() for p in values})})
     for cap in ir["capabilities"]:
         if not cap["mandatory"]:
             require(nonblank(cap["fallback"]) and cap["fallback"].strip().casefold() not in
@@ -207,16 +237,20 @@ def render_body(ir, report):
     return "\n\n".join(sections)
 
 
-def request_for(envelope, target, report):
+def resource_plan(envelope):
     ir, cfg = envelope["contract"], envelope["packaging"]
-    require(report["status"] != "blocked", "blocked target has no build request")
-    notices = sorted({p for values in cfg["notice_paths"].values() for p in values})
-    resources = [
+    return [
         {"path": r["path"], "sha256": r["sha256"], "role": r["role"], "load_when": r["load_when"],
          "source": r["source_ref"]["locator"] + " @ " + r["source_ref"]["revision"],
          "license": r["license"], "notice_paths": cfg["notice_paths"][r["path"]]}
         for r in ir["resources"]
     ]
+
+
+def request_for(envelope, target, report):
+    ir, cfg = envelope["contract"], envelope["packaging"]
+    require(report["status"] != "blocked", "blocked target has no build request")
+    notices = sorted({p for values in cfg["notice_paths"].values() for p in values})
     request = {
         "intent": {"schema_version": 1, "kind": "intent_contract", "id": ir["artifact_id"],
                    "source_refs": ir["provenance"], "purpose": ir["purpose"],
@@ -228,7 +262,7 @@ def request_for(envelope, target, report):
                    "acceptance_ids": ir["acceptance"]},
         "name": ir["skill_name"], "version": ir["version"], "target": target,
         "description": cfg["description"], "body": render_body(ir, report),
-        "resources": resources, "dependencies": cfg["dependencies"],
+        "resources": resource_plan(envelope), "dependencies": cfg["dependencies"],
         "license_notices": notices, "frontmatter": cfg["frontmatter"],
     }
     if target == "codex":
@@ -355,6 +389,7 @@ def adapter_result(target, operation, report=None):
         observations = ["Compatibility: " + report["status"], "Canonical: " + report["canonical_sha256"]]
         error = "mandatory_feature_unavailable" if status == "blocked" else None
     else:
+        require(operation == "probe", "operation success requires a verified compiler report")
         status, observations, error = "success", ["Local structural profile"], None
     result = {"schema_version": 1, "kind": "adapter_result", "target": target,
               "adapter_version": VERSION, "operation": operation, "status": status,
@@ -374,7 +409,12 @@ def export_package(envelope, target, resource_root, workspace, output):
     data = c.no_links(Path(workspace) / report["archive"]).read_bytes()
     require(c.digest(data) == report["archive_sha256"], "archive changed before export")
     with out.open("xb") as handle:
-        handle.write(data)
+        try:
+            handle.write(data)
+        except BaseException:
+            handle.close()
+            out.unlink()
+            raise
     return report
 
 
