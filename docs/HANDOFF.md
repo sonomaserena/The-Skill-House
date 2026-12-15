@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M6 Studio acceptance met; M7 read-only/synthetic next
+
+- Base 984d619, branch asc/m6-evaluation-studio. Plan caccb83 frozen first; implementation 16c44e3; initial tests 3e5245f passed Validate 49543814894 (190). Identity and schema hardening edd35a6 had one headless browser download timeout (49544248682); test-only harness adjustment b341a59 passed Validate 49544536888 (191 tests, 12 M6, 0 errors, 11 prior advisories). Final docs commit must pass before merge.
+- [Studio manual](../workshop/candidates/adaptive-skill-creator-2.0/M6-STUDIO.md), [closeout](../evaluations/adaptive-skill-creator/2.0-m6/report.md), [observations](../evaluations/adaptive-skill-creator/2.0-m6/observations.json), [source review](../workshop/candidates/adaptive-skill-creator-2.0/provenance/M6-SOURCE-REVIEW.md). Offline HTML with masked outputs, exact linkage, feedback commit and revealed evidence, secure text rendering, no server. Actual Chromium controls and Blob roundtrip tested; historical M4 two-pair re-review and R1 report linked, original failure retained. Four R, four F, four transcript hashes match private bundle and public record; no private bytes added. Same-session, known identities; no requalification.
+- Close M6 on validated merge (ASC-D40/D41). M7 next within ASC-D37: implement only authorized read-only/synthetic integration and release-bound handoff, exact release/idempotency/access controls; preserve QEP operational suspension. Live intake/reassessment and release remain blocked. No M7 code yet; no new model calls, independent agents, charges, automations, installations or QEP writes.
+
 ## 2026-12-15 — ASC M5 compiler engineering complete; M6 next under ASC-D37
 
 - Base 5de8d42, branch asc/m5-cross-platform-compiler. Frozen plan e1893b4, implemented compiler at de3668b, tests at a9a983a and hardening/fixture at 1104443. Existing Validate 49541192351 and 49541477040 passed (179 tests, 22 M5, zero structural errors, 11 prior advisories). Final documentation commit must pass before integration.

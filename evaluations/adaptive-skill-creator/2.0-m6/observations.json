@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "asc_m6_observations",
+  "base": "984d61954bbb05c44e8c91ca4b0aabcf4774459d",
+  "plan_freeze": "caccb831b2608dd78bba2810eaa43a481e180bc1",
+  "ci": [
+    {
+      "commit": "3e5245fb68c65f731455868a196fb55f2a38f41f",
+      "run": 49543814894,
+      "conclusion": "success",
+      "tests": 190
+    },
+    {
+      "commit": "edd35a6e449d46b22aaebd53cc1ebc2ecc64ad83",
+      "run": 49544248682,
+      "conclusion": "failure",
+      "tests": 191,
+      "issue": "Headless browser download manager timed out after 35 seconds; other checks including historical review passed."
+    },
+    {
+      "commit": "b341a59ee75384442d4a50210a69852fc9664a1d",
+      "run": 49544536888,
+      "job": 152542196752,
+      "conclusion": "success",
+      "tests": 191,
+      "new_m6_tests": 12,
+      "structural_errors": 0,
+      "prior_advisories": 11
+    }
+  ],
+  "browser": {
+    "rendered": true,
+    "multi_run_selection": true,
+    "feedback_blob_roundtrip": true,
+    "revealed_render": true,
+    "malicious_text_escaped": true,
+    "method": "Actual Chromium, test-only driver intercepts Blob URL and download navigation; exported JSON committed by Python operator. No mobile/browser filesystem download certification."
+  },
+  "historical": {
+    "pairs": 2,
+    "original_execution_mode": "fresh-external",
+    "original_evidence_unchanged": true,
+    "creative_candidate_failure_preserved": true,
+    "new_model_calls": 0,
+    "routing_final_tp": 2,
+    "review": "same-session, identities known, no substantive requalification",
+    "bundle_sha256": "2b39fc69161085b3c7de68efb13a6b49d33f79ded7949bf4990566b1a483f70d",
+    "hashes_matched_to_prior_public_records": {
+      "reconstructed_outputs": 4,
+      "frozen_fragments": 4,
+      "raw_transcripts": 4
+    },
+    "public_git_private_payloads_added": 0
+  },
+  "limitations": [
+    "Offline operator creates and commits local files; no server or hosted/mobile-native deployment.",
+    "Salted identity commitment prevents accidental substitution; local operator can alter/recreate entire session. Masking is not independent review.",
+    "Actual model quality, native activation and qualification are outside M6.",
+    "Historical R1 metrics read from committed report; M4 review refers to historical R/F evidence; no new execution."
+  ],
+  "new_model_calls": 0
+}
