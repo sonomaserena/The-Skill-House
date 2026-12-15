@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC E2 optional library discovery
+
+- Adaptive's canonical development core now resides in the dedicated private Adaptive-Skill-Creator repository. E2 scope and six frozen checks are recorded there at c0000af; this House branch retains the existing knowledge engine and adds an opt-in `discover` command. Legacy routing, held skill, M8 records and QEP remain unchanged.
+- Implementation fa33cfe: [Validate 49592545627](https://github.com/sonomaserena/The-Skill-House/actions/runs/49592545627) passed structural validation and all 225 software tests (six new E2 fixtures). Overall run failed on three Markdown formatting errors in the new manual section. This follow-up corrects only documentation and records the handoff; final validation required before merge.
+- Read-only source review found a reviewed Repository Compiler addition missing from generated views. The adapter reconciles both sources, checks generated integrity, flags conflicts, source and freshness limits, and uses the existing private-query boundary. Actual full-library checkout smoke check remains unavailable in Chat; no model calls, installation, new workflow or live QEP operations. After validation and merge, update Adaptive's evidence and roadmap; keep E3 separate.
+
 ## 2026-12-15 — ASC M8 calibration executed; allowance spent; M8 remains open
 
 - Branch claude/friendly-mendel-45vpq3 from main 41ee861. Grant `steward-2026-12-15-asc-d37-m8-calibration` (ASC-D52) and the [dispatch freeze](../evaluations/adaptive-skill-creator/2.0-m8/calibration/dispatch-freeze.json) were pushed at 5df3e17 before any call. Frozen plan `fb028ad4…7e5ea1` and the candidate are unchanged.
