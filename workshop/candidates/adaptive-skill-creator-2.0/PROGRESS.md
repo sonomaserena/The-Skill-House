@@ -21,7 +21,7 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | ASC M1 Unified Construction Engine | Complete — merged at 81b152b, main Validate 49311329069 passed |
 | ASC M2 Empirical Evaluation Laboratory | Complete: closed 2026-12-14 on founder confirmation of bundle custody (ASC-D26) |
 | ASC M3 Activation & Repair Optimization | Complete: closed 2026-12-15 on founder confirmation of R2 and R1 bundle custody and approval of the empirical closeout (ASC-D32) |
-| ASC M4 Knowledge & Reverse Engineering | In progress: authorized 2026-12-15 (ASC-D32) |
+| ASC M4 Knowledge & Reverse Engineering | Engineering gates met 2026-12-15 (ASC-D33); executor trials M4-T1 and M4-T2 await founder authorization (ASC-D34) |
 | ASC M5 Cross-Platform Compilation | Planned |
 | ASC M6 Evaluation Studio | Planned |
 | ASC M7 Skill House Integration | Live integration blocked by existing QEP stop |
@@ -62,3 +62,9 @@ The founder authorized R2 alone, with at most 18 executions. The grant was bound
 ### M3 R1 routing experiment, 2026-12-15
 
 The founder authorized R1 against plan `fed43dbe…b290`, with at most 84 executions. The grant was bound to the unchanged plan hash, and the protocol, dispatch steps, variant rule, stop rules and deviation monitoring were frozen and pushed at 29eb5f8 before dispatch. The freeze found the environment had updated the CLI from 2.1.346 to 2.1.347. R1 ran on the new binary with the M2 protocol otherwise unchanged, and the change is recorded as a deviation. The House 1.1.1 description routed all twelve queries correctly on every run: tuning, selection and final each 2 true positives and 2 true negatives, with no invalid replies. No variant was warranted, so 36 executions ran and 48 lapse. Two tuning runs returned hidden reasoning despite thinking being disabled; they were kept. See the [M3 empirical closeout](../../../evaluations/adaptive-skill-creator/2.0-m3/empirical-closeout.md) and [R1 observations](../../../evaluations/adaptive-skill-creator/2.0-m3/r1-observations.json). The private bundle is `c8bf65d6…aea3`. Every M3 criterion is met; native host selection is unverified. M4 has not started, and the QEP suspension is unchanged.
+
+## M4 — Knowledge & Reverse Engineering
+
+The founder closed M3 and authorized M4 on 2026-12-15 (ASC-D32). The [plan](../../../evaluations/adaptive-skill-creator/2.0-m4/plan.md) and synthetic unseen [fixtures](../../../evaluations/adaptive-skill-creator/2.0-m4/fixtures.json) were frozen at 85219a5 before any M4 code. The new knowledge module and pilot runner pass every engineering check (K01–K12, 32 new tests; 157 in the full suite). The pilot read six A Common Place sources at `a4fe0af`, all matching their pins under MIT licenses, and took seventeen verified claims: eight proposed and nine rejected, three as redundant, five as incompatible and two as low leverage. Its seven-item reference re-verified every trace, and the hashed private-data check was clean. The technical method and Fidelity Contract were frozen and pushed at f11bb7b before the in-session trials, and both passed on the unseen fixtures. See the [closeout](../../../evaluations/adaptive-skill-creator/2.0-m4/report.md), [observations](../../../evaluations/adaptive-skill-creator/2.0-m4/observations.json), [manual](M4-KNOWLEDGE.md) and [source review](provenance/M4-SOURCE-REVIEW.md).
+
+The executor trials M4-T1 and M4-T2 are frozen with zero executions and wait for founder authorization (ASC-D34). No model calls, agents, automations, installs or QEP writes. The held skill is unchanged. M5 has not started, and the QEP suspension is unchanged.

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "kind": "m4_observations",
+  "date": "2026-12-15",
+  "base": "8051e7c",
+  "plan_freeze_commit": "85219a5",
+  "trial_freeze_commit": "f11bb7b",
+  "library": {
+    "name": "A Common Place",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "index_audited": "3ba0ae19381bbfe74e620d398f70f587bec46189",
+    "index_status": "stale",
+    "pilot_sources_changed_since_audit": [],
+    "basis": "read-only git comparison in session; library working tree left clean"
+  },
+  "pilot": {
+    "schema_version": 1,
+    "kind": "m4_pilot_summary",
+    "request_sha256": "13adc2b9f125d6d55d33fbb55f0b3b6e60243d00a4bf051101dbed1e116480f7",
+    "library_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "index_freshness": "stale",
+    "sources": 6,
+    "claims": 17,
+    "approvals": {
+      "rejected": 9,
+      "proposed": 8
+    },
+    "rejected_redundant": [
+      "C01",
+      "C08",
+      "C14"
+    ],
+    "rejected_incompatible": [
+      "C04",
+      "C05",
+      "C07",
+      "C10",
+      "C11"
+    ],
+    "rejected_low_leverage": [
+      "C05",
+      "C16"
+    ],
+    "hostile_findings": 0,
+    "directive_findings": 18,
+    "reference_sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+    "reference_traces": 7,
+    "trace_verification": "verified",
+    "boundary": "clean",
+    "model_calls": 0
+  },
+  "reproduction": "Pilot re-run with the final module into a scratch directory; every output byte-identical to pilot/run.",
+  "technical_method_hash": "6f948c47c0a91a1236f9a8a24cfb2d33c37ed39ba5cebade2ed9b457702e2bff",
+  "creative_contract_hash": "0999c684c89732836a70b8c819a2e6351a46a9638cf9c3d90367301990fde8ce",
+  "trial_plan_hashes": {
+    "asc-m4-t1-technical": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+    "asc-m4-t2-creative": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f"
+  },
+  "private_boundary": {
+    "note_sha256": "54cd8335b82f4a3cecbe88ff639020e2d367b08117061f0892d83ca1c00c2ce5",
+    "phrases": 4,
+    "status": "clean",
+    "custody": "Synthetic note held outside Git; only hashes are public."
+  },
+  "tests": {
+    "m4_suite": 32,
+    "full_suite": 157
+  },
+  "model_calls": 0,
+  "executions_authorized": 0,
+  "sha256": {
+    "scripts/asc/knowledge.py": "7cb1e4c3fbbe52cc9f65d6ddeba71cea42fab9f65845264d4b8bb6ef7d88e64b",
+    "scripts/asc/m4_pilot.py": "f6b411b91740864ae98501de78316a6b0a6e622c186ffba3e11366baa435ba50",
+    "tests/test_asc_m4_knowledge.py": "4891d447c7a37f817b5ac345dbacf3da6980976cefcc128ca838b35e46bb0b14",
+    "evaluations/adaptive-skill-creator/2.0-m4/plan.md": "300f058df83a4ad33730f96e0fd746721c6902c28080a552ccd64e41c01882cc",
+    "evaluations/adaptive-skill-creator/2.0-m4/fixtures.json": "9e54ed3452d509206818471c8e6f617fce8fc3a4ab2371e45083c23ad16b71ee",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/request.json": "13adc2b9f125d6d55d33fbb55f0b3b6e60243d00a4bf051101dbed1e116480f7",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/creative-spec.json": "33e18a5b87e003adfe9306e691bff71088f3e033efac884c86a0800108216e81",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/adoption-records.json": "208ca19cbec99e32fcb25f60e48a1a06495a8649e5f81e26cc4b2c3f86702865",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/boundary.json": "80c57927e041993d542f1e0c045e8b13613f1347f3d3400de623618fd094ee07",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/claims.json": "1cafb7cd8cad67ff2ea27deac68d97b805419b2bdad5c8fd8c2c8d2c1efb989c",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/decisions.json": "44211a923091b6c23f3aa878f3a96e742014ddb29565bfdb026dcd0a9d07ab34",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/reference-manifest.json": "a290d05bdd3acfd82c219e0f9b8ef979bfa75acdeae28fa3524f654b48c88ad4",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/reference.md": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/route.json": "356dafd1869d549280b20049289b0fd252894c6817478f7603663b4b0512b274",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/scans.json": "f1fd423ebcc505f4faa013bd8433c6916b58fbe171cbb05c0936507463f6463e",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/sources.json": "63f2bc771cfc9e0ebcbc2e5ea0e4c45ac25d75c1883617e5ef34efe7d09d9ebf",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/summary.json": "4fda2fe0458f9530a6a55580a5c3103f509c120db25ce1a225d3311015f4957f",
+    "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/verification.json": "7245489b1472fb822b943ca7ca47d57f3cd2a8fe3cdebf1215ddbefc0b8c37c1",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/technical-method/method.json": "51cb63dc4fa4602e145ca1c434301e320658e0f61ff66c11662384d49a388bfc",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/technical-check/technical-check.json": "237b284b42211aa4cc463d80a305b43439bab7424243e5fa9f1866199b0f7c3b",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/creative-contract/contract.json": "4ab13ec0de7e672902906a771877f45aff4b95589596c6c5d3d1fabc5e4595cc",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/creative-texts/steward-output.txt": "102cb2eaa1c4b2874ab28fc8d607fdaac15eede41cd6ed99961f360ef702d17f",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/creative-texts/control-output.txt": "ca1eabaa132af182e5181bd7b71253b84579555cc667da781ff00bf3c6b6a439",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/creative-check/creative-check.json": "1baae4b858b6e49d5a2b809510830c57b088830ef99f08029e99758574febcd7",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/creative-review.md": "4ba0b0b1e88d7f3f9ac0aa5c760de833a0072c2f67e626ca4289779229195807",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/asc-m4-t1-technical/plan.json": "354af25486ee2a8d4ff48d00be163689e270b2a71c8f2cea4cccbf4c16daeee2",
+    "evaluations/adaptive-skill-creator/2.0-m4/trials/asc-m4-t2-creative/plan.json": "3e0390506b6a66cd8d54674f50bda8609fcaf32c148fcc1226a91e273ed73f42",
+    "skills/adaptive-skill-creator/SKILL.md": "c269c9da6b402ca89abf37c1ca1084ea388c1866dfc222cf3c1e3471ccdc3643"
+  }
+}

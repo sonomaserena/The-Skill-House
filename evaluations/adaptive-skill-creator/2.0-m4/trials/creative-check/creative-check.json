@@ -1,0 +1,98 @@
+{
+  "contract_hash": "0999c684c89732836a70b8c819a2e6351a46a9638cf9c3d90367301990fde8ce",
+  "trial": {
+    "contract": "asc-m4-creative-almanac",
+    "verdict": "review_required",
+    "violations": [],
+    "satisfied": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "K1",
+      "X1",
+      "X2",
+      "X3"
+    ],
+    "review": [
+      {
+        "id": "R1",
+        "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+      },
+      {
+        "id": "R2",
+        "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+      },
+      {
+        "id": "R3",
+        "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+      },
+      {
+        "id": "R4",
+        "item": "Meaning of every protected item is intact, not merely its words."
+      }
+    ]
+  },
+  "control": {
+    "contract": "asc-m4-creative-almanac",
+    "verdict": "violation",
+    "violations": [
+      {
+        "id": "P1",
+        "type": "missing protected meaning",
+        "detail": "twice per week"
+      },
+      {
+        "id": "P3",
+        "type": "missing protected meaning",
+        "detail": "weak roots"
+      },
+      {
+        "id": "P4",
+        "type": "missing protected meaning",
+        "detail": "before 10 a.m."
+      },
+      {
+        "id": "K1",
+        "type": "canon contradiction",
+        "detail": "south slope"
+      },
+      {
+        "id": "X1",
+        "type": "counterexample present",
+        "detail": "Happy gardening"
+      },
+      {
+        "id": "X3",
+        "type": "counterexample present",
+        "detail": "!"
+      }
+    ],
+    "satisfied": [
+      "P2",
+      "P5",
+      "X2"
+    ],
+    "review": [
+      {
+        "id": "R1",
+        "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+      },
+      {
+        "id": "R2",
+        "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+      },
+      {
+        "id": "R3",
+        "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+      },
+      {
+        "id": "R4",
+        "item": "Meaning of every protected item is intact, not merely its words."
+      }
+    ]
+  },
+  "control_fails_on_all_three": true,
+  "mechanical_pass": true
+}

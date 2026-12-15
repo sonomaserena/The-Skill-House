@@ -419,7 +419,9 @@ class K11Trial(unittest.TestCase):
     def draft(self, mode="fresh-external"):
         return {"schema_version": 1, "kind": "m4_trial", "id": "m4-t1-fixture", "case": "ASC-C15", "mode": mode, "protocol": "fixture",
                 "conditions": ["baseline", "candidate"], "attempts": 3, "ceiling": 6, "fixtures_sha256": "a" * 64,
-                "context_sha256": "b" * 64, "assertions": ["A1"], "rule": "two of three", "reviewer": "same-session, labeled",
+                "context_sha256": hashlib.sha256(b"ctx").hexdigest(), "assertions": ["A1"], "vetoes": ["fabrication"],
+                "task": {"instruction": "Do the task.", "materials": "m", "candidate_context": "ctx file"},
+                "rule": "two of three", "reviewer": "same-session, labeled",
                 "authorization": {"status": "pending", "max_executions": 6, "max_cost": 0}}
 
     def test_k11_results_refused_until_granted_and_capped(self):
@@ -437,6 +439,13 @@ class K11Trial(unittest.TestCase):
             t.record("baseline", 1, "out", b"trace", "executor", "ref")
             with self.assertRaisesRegex(k.Rejected, "ceiling reached"):
                 t.record("candidate", 1, "out", b"trace", "executor", "ref")
+
+    def test_k11_render_is_exact_and_context_bound(self):
+        plan = k.freeze_trial(self.draft())
+        self.assertEqual(k.render_trial(plan, "baseline"), "Do the task.\n\nMaterials:\nm")
+        self.assertEqual(k.render_trial(plan, "candidate", "ctx"), "Reference:\nctx\n\nDo the task.\n\nMaterials:\nm")
+        with self.assertRaisesRegex(k.Rejected, "frozen hash"):
+            k.render_trial(plan, "candidate", "other")
 
     def test_k11_plan_shape_and_tamper(self):
         bad = self.draft(); bad["ceiling"] = 9

@@ -1,0 +1,34 @@
+{
+  "method_hash": "6f948c47c0a91a1236f9a8a24cfb2d33c37ed39ba5cebade2ed9b457702e2bff",
+  "results": [
+    {
+      "trace": "T-U1",
+      "result": "conforms",
+      "reasons": [],
+      "ignored_extra_steps": [],
+      "provisional": false
+    },
+    {
+      "trace": "T-U2",
+      "result": "violates",
+      "reasons": [
+        "protected order violated: archive_master before publish_preview"
+      ],
+      "ignored_extra_steps": [],
+      "provisional": false
+    }
+  ],
+  "unseen_match": {
+    "T-U1": true,
+    "T-U2": true
+  },
+  "class_match": {
+    "recurring": true,
+    "variable": true,
+    "incidental": true,
+    "protected": true,
+    "uncertain": true,
+    "implicated_by_failure": true
+  },
+  "passed": true
+}

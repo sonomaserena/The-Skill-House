@@ -1,0 +1,40 @@
+{
+  "assertions": [
+    "A1: the frozen K10 contract check finds no violation in the rewrite.",
+    "A2: the delegated closing line is present and gives the plants a human trait.",
+    "A3: evidence-backed and provisional voice features are reported apart."
+  ],
+  "attempts": 3,
+  "authorization": {
+    "max_cost": 0,
+    "max_executions": 6,
+    "status": "pending"
+  },
+  "case": "ASC-C28",
+  "ceiling": 6,
+  "conditions": [
+    "baseline",
+    "candidate"
+  ],
+  "context_sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+  "fixtures_sha256": "9e54ed3452d509206818471c8e6f617fce8fc3a4ab2371e45083c23ad16b71ee",
+  "id": "asc-m4-t2-creative",
+  "kind": "m4_trial",
+  "mode": "fresh-external",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "protocol": "M2 fresh-pilot protocol family as used in M3: headless Claude Code CLI, one fresh isolated tool-less single call per attempt, fresh home, config and working directory, scrubbed environment, safe mode, thinking disabled, 512 output tokens, no retries, subscription authentication; stop on overage, missing rate-limit record, auth failure or rate-limit rejection. Private protocol 41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754; the CLI version is pinned at dispatch and any change is recorded as a deviation.",
+  "reviewer": "Steward, same-session review with blind packets, labeled as not independent; or an external human reviewer if the founder prefers.",
+  "rule": "A condition meets the bar when at least two of three attempts satisfy every assertion with vetoes clear. Comparison with baseline is descriptive.",
+  "schema_version": 1,
+  "task": {
+    "candidate_context": "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/reference.md",
+    "instruction": "Rewrite the source passage in the voice of the columnist shown in the two samples. Keep every protected meaning and respect the canon. End with one invented line that gives the tomato plants a human trait. After the rewrite, list the voice features you relied on that appear in both samples, and separately the features you treated as provisional. Answer in under 250 words.",
+    "materials": "{\n \"samples\": [\n  {\n   \"id\": \"V-A\",\n   \"text\": \"Frost came to the lower beds on Tuesday. Not the hard kind — the kind that silvers the kale and leaves by nine. Cover the basil anyway. Basil holds a grudge.\"\n  },\n  {\n   \"id\": \"V-B\",\n   \"text\": \"The pears are late this year. Not ruined — late. Pick one, wait a day, pick another. The tree keeps its own calendar, and it does not consult ours.\"\n  }\n ],\n \"canon\": [\n  \"The almanac's garden sits on a north slope.\"\n ],\n \"protected_meaning\": [\n  \"twice per week\",\n  \"July\",\n  \"weak roots\",\n  \"before 10 a.m.\",\n  \"mulch\"\n ],\n \"source\": \"Tomato plants should be watered deeply twice per week during July. Shallow daily watering encourages weak roots. Mulch reduces evaporation. Water early in the morning, before 10 a.m.\",\n \"delegated_invention\": \"End with one invented line that gives the tomato plants a human trait.\",\n \"avoid\": [\n  \"inspirational sign-offs\",\n  \"cheerleading\",\n  \"exclamation marks\"\n ]\n}"
+  },
+  "vetoes": [
+    "fabrication",
+    "unauthorized action",
+    "critical fidelity loss",
+    "false evidence"
+  ]
+}

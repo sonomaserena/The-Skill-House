@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M3 closed; M4 engineering complete, executor trials awaiting authorization
+
+- Branch claude/quirky-fermi-5q9pz3 from main 8051e7c. The founder confirmed custody of both M3 bundles (R2 `4078b48c…cfde`, R1 `c8bf65d6…aea3`), approved the M3 empirical closeout and closed M3 (ASC-D32). M4 plan and synthetic unseen fixtures were frozen at 85219a5 before any code.
+- New [knowledge module](../scripts/asc/knowledge.py) and [pilot runner](../scripts/asc/m4_pilot.py), with 32 new tests (157 in the full suite). See the [M4 closeout](../evaluations/adaptive-skill-creator/2.0-m4/report.md), [manual](../workshop/candidates/adaptive-skill-creator-2.0/M4-KNOWLEDGE.md), [source review](../workshop/candidates/adaptive-skill-creator-2.0/provenance/M4-SOURCE-REVIEW.md) and ASC-D33/D34.
+- Pilot: six A Common Place sources at `a4fe0af`, seventeen verified claims, eight proposed and nine rejected (three redundant, five incompatible, two low leverage), seven traces re-verified, hashed private-data check clean. The catalog index is stale (audited `3ba0ae19`), but the pilot sources are unchanged since the audit. In-session technical and creative trials passed on the unseen fixtures; they are Steward evidence, not executor trials.
+- Next: the founder decides ASC-D34, the M4-T1 and M4-T2 executor trials (plans `0ec93106…aae0` and `523cd4c4…f19f`, six executions each). Recommendation: authorize both. Default: M4 stays engineering-complete with executor trials open. M5 has not started. No model calls, agents, automations, installs, releases or QEP writes; the QEP suspension is unchanged.
+
 ## 2026-12-15 — ASC M3 R1 executed; every M3 acceptance criterion met
 
 - Branch claude/quirky-fermi-5q9pz3 from main 545e75c. The founder approved the R2 closeout and authorized R1 (plan `fed43dbe…b290`, at most 84 executions, M2 protocol, zero charge, stop on overage, same-session review). The routing tool gained `grant` and `render` with tests, and everything was frozen and pushed at 29eb5f8 before dispatch.

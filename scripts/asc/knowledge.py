@@ -727,7 +727,7 @@ def check_fidelity(contract, output):
 
 # trial preparation ------------------------------------------------------
 TRIAL_KEYS = {"schema_version", "kind", "id", "case", "mode", "protocol", "conditions", "attempts", "ceiling", "fixtures_sha256",
-              "context_sha256", "assertions", "rule", "reviewer", "authorization"}
+              "context_sha256", "task", "assertions", "vetoes", "rule", "reviewer", "authorization"}
 
 
 def freeze_trial(draft):
@@ -737,12 +737,26 @@ def freeze_trial(draft):
             "trial needs baseline and candidate conditions and one to five attempts")
     require(type(draft["ceiling"]) is int and draft["ceiling"] == 2 * draft["attempts"], "ceiling must equal the planned attempts")
     require(all(re.fullmatch(r"[0-9a-f]{64}", draft[k] or "") for k in ("fixtures_sha256", "context_sha256")), "fixture hashes required")
-    require(isinstance(draft["assertions"], list) and draft["assertions"], "assertions required")
+    require(isinstance(draft["assertions"], list) and draft["assertions"] and isinstance(draft["vetoes"], list), "assertions and vetoes required")
+    t = draft["task"]
+    require(isinstance(t, dict) and set(t) == {"instruction", "materials", "candidate_context"}, "task needs instruction, materials and candidate context")
+    text(t["instruction"], 4000); text(t["materials"], 12000); text(t["candidate_context"], 300)
     a = draft["authorization"]
     require(a == {"status": "pending", "max_executions": draft["ceiling"], "max_cost": 0}, "trial authorization must start pending at zero cost")
     plan = dict(draft)
     plan["plan_hash"] = digest(canonical(draft))
     return plan
+
+
+def render_trial(plan, condition, context=""):
+    """The exact single-call prompt for a condition; the candidate adds the frozen context."""
+    require(condition in plan["conditions"], "invalid condition")
+    t = plan["task"]
+    body = t["instruction"] + "\n\nMaterials:\n" + t["materials"]
+    if condition == "baseline":
+        return body
+    require(sha256(context.encode()) == plan["context_sha256"], "candidate context differs from the frozen hash")
+    return "Reference:\n" + context + "\n\n" + body
 
 
 class Trial:
@@ -786,6 +800,7 @@ class Trial:
         require(isinstance(output, str) and isinstance(transcript, bytes) and transcript, "raw output and transcript required")
         core.scan_bytes(output.encode()); core.scan_bytes(transcript)
         a = self.authorization()
+        (self.root / "results").mkdir(exist_ok=True)  # Git does not keep the empty folder
         done = sorted((self.root / "results").glob("*.json"))
         if self.plan["mode"] != "synthetic":
             require(a["status"] == "granted", "execution authorization pending; separate founder authorization required")

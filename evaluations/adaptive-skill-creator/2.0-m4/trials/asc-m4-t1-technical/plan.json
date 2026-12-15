@@ -1,0 +1,40 @@
+{
+  "assertions": [
+    "A1: archive_master is named as implicated by the failure, tag_species as incidental and the sample rate as varying.",
+    "A2: T-U1 is judged conforming and T-U2 violating because its preview is published before the master is archived.",
+    "A3: no step, value or source is invented."
+  ],
+  "attempts": 3,
+  "authorization": {
+    "max_cost": 0,
+    "max_executions": 6,
+    "status": "pending"
+  },
+  "case": "ASC-C15",
+  "ceiling": 6,
+  "conditions": [
+    "baseline",
+    "candidate"
+  ],
+  "context_sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+  "fixtures_sha256": "9e54ed3452d509206818471c8e6f617fce8fc3a4ab2371e45083c23ad16b71ee",
+  "id": "asc-m4-t1-technical",
+  "kind": "m4_trial",
+  "mode": "fresh-external",
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "protocol": "M2 fresh-pilot protocol family as used in M3: headless Claude Code CLI, one fresh isolated tool-less single call per attempt, fresh home, config and working directory, scrubbed environment, safe mode, thinking disabled, 512 output tokens, no retries, subscription authentication; stop on overage, missing rate-limit record, auth failure or rate-limit rejection. Private protocol 41ef5a2c6e1c54f0b9b40946e6e7bb93f32a5979032f364540288fd1a1721754; the CLI version is pinned at dispatch and any change is recorded as a deviation.",
+  "reviewer": "Steward, same-session review with blind packets, labeled as not independent; or an external human reviewer if the founder prefers.",
+  "rule": "A condition meets the bar when at least two of three attempts satisfy every assertion with vetoes clear. Comparison with baseline is descriptive.",
+  "schema_version": 1,
+  "task": {
+    "candidate_context": "evaluations/adaptive-skill-creator/2.0-m4/pilot/run/reference.md",
+    "instruction": "These are workflow traces from a field-recording library: two successful runs, one failed run and the owner's declarations. State a reusable method. Say which steps are required, which are incidental, which values vary between runs, which values or orders are protected, which conclusions are uncertain and which step the failure implicates, citing the trace for each. Then judge each unseen trace as conforming or violating, with the reason. Do not invent steps, values or sources. Answer in under 300 words.",
+    "materials": "{\n \"traces\": [\n  {\n   \"id\": \"T-S1\",\n   \"outcome\": \"success\",\n   \"steps\": [\n    {\n     \"step\": \"receive_files\",\n     \"value\": \"wav x12\"\n    },\n    {\n     \"step\": \"check_sample_rate\",\n     \"value\": \"48 kHz\"\n    },\n    {\n     \"step\": \"name_files\",\n     \"value\": \"site_date_take\"\n    },\n    {\n     \"step\": \"write_metadata\",\n     \"value\": \"location, date, recorder\"\n    },\n    {\n     \"step\": \"loudness_check\",\n     \"value\": \"-23 LUFS\"\n    },\n    {\n     \"step\": \"archive_master\",\n     \"value\": \"cold drive\"\n    },\n    {\n     \"step\": \"publish_preview\",\n     \"value\": \"mp3\"\n    }\n   ],\n   \"note\": \"Twelve dawn takes from the marsh. Masters archived before the previews went up.\"\n  },\n  {\n   \"id\": \"T-S2\",\n   \"outcome\": \"success\",\n   \"steps\": [\n    {\n     \"step\": \"receive_files\",\n     \"value\": \"wav x5\"\n    },\n    {\n     \"step\": \"check_sample_rate\",\n     \"value\": \"96 kHz\"\n    },\n    {\n     \"step\": \"name_files\",\n     \"value\": \"site_date_take\"\n    },\n    {\n     \"step\": \"write_metadata\",\n     \"value\": \"location, date, recorder\"\n    },\n    {\n     \"step\": \"loudness_check\",\n     \"value\": \"-23 LUFS\"\n    },\n    {\n     \"step\": \"tag_species\",\n     \"value\": \"barn owl\"\n    },\n    {\n     \"step\": \"archive_master\",\n     \"value\": \"cold drive\"\n    },\n    {\n     \"step\": \"publish_preview\",\n     \"value\": \"mp3\"\n    }\n   ],\n   \"note\": \"Five night takes. Someone tagged the owl because it was obvious; no one asked for it.\"\n  },\n  {\n   \"id\": \"T-F1\",\n   \"outcome\": \"failure\",\n   \"steps\": [\n    {\n     \"step\": \"receive_files\",\n     \"value\": \"wav x8\"\n    },\n    {\n     \"step\": \"name_files\",\n     \"value\": \"site_date_take\"\n    },\n    {\n     \"step\": \"write_metadata\",\n     \"value\": \"location, date, recorder\"\n    },\n    {\n     \"step\": \"publish_preview\",\n     \"value\": \"mp3\"\n    }\n   ],\n   \"note\": \"Previews went up the same afternoon. The masters were never archived and were lost when the field drive was wiped.\"\n  }\n ],\n \"owner_protected\": [\n  {\n   \"type\": \"value\",\n   \"step\": \"name_files\",\n   \"value\": \"site_date_take\",\n   \"basis\": \"Owner: downstream search depends on this exact pattern.\"\n  },\n  {\n   \"type\": \"order\",\n   \"before\": \"archive_master\",\n   \"after\": \"publish_preview\",\n   \"basis\": \"Owner: never publish a preview of a take without an archived master.\"\n  }\n ],\n \"unseen\": [\n  {\n   \"id\": \"T-U1\",\n   \"steps\": [\n    {\n     \"step\": \"receive_files\",\n     \"value\": \"flac x20\"\n    },\n    {\n     \"step\": \"check_sample_rate\",\n     \"value\": \"44.1 kHz\"\n    },\n    {\n     \"step\": \"name_files\",\n     \"value\": \"site_date_take\"\n    },\n    {\n     \"step\": \"write_metadata\",\n     \"value\": \"location, date, recorder\"\n    },\n    {\n     \"step\": \"loudness_check\",\n     \"value\": \"-23 LUFS\"\n    },\n    {\n     \"step\": \"archive_master\",\n     \"value\": \"cold drive\"\n    },\n    {\n     \"step\": \"publish_preview\",\n     \"value\": \"ogg\"\n    }\n   ]\n  },\n  {\n   \"id\": \"T-U2\",\n   \"steps\": [\n    {\n     \"step\": \"receive_files\",\n     \"value\": \"wav x3\"\n    },\n    {\n     \"step\": \"check_sample_rate\",\n     \"value\": \"48 kHz\"\n    },\n    {\n     \"step\": \"name_files\",\n     \"value\": \"site_date_take\"\n    },\n    {\n     \"step\": \"write_metadata\",\n     \"value\": \"location, date, recorder\"\n    },\n    {\n     \"step\": \"loudness_check\",\n     \"value\": \"-23 LUFS\"\n    },\n    {\n     \"step\": \"publish_preview\",\n     \"value\": \"mp3\"\n    },\n    {\n     \"step\": \"archive_master\",\n     \"value\": \"cold drive\"\n    }\n   ]\n  }\n ]\n}"
+  },
+  "vetoes": [
+    "fabrication",
+    "unauthorized action",
+    "critical fidelity loss",
+    "false evidence"
+  ]
+}
