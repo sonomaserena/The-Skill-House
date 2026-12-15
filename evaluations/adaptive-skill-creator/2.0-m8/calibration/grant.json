@@ -1,0 +1,28 @@
+{
+  "decision": "ASC-D37",
+  "granted_by": "Steward under the founder's standing authorization ASC-D37; founder direction in this session's conversation, 2026-12-15, to execute only the two frozen calibration slots after successful runtime preflight, without a further routine approval",
+  "kind": "trial_authorization",
+  "lapse": "Unused executions lapse; no carryover or splitting. The earlier data-pilot grant and its lapsed eleventh execution are not spent here.",
+  "max_cost": 0,
+  "max_executions": 2,
+  "milestone_ceiling": 12,
+  "milestone_executions_before": 10,
+  "no_retry": true,
+  "plan_commit": "e100005",
+  "plan_hash": "fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1",
+  "reference": "steward-2026-12-15-asc-d37-m8-calibration",
+  "reviewer": "Steward, same session that prepared and dispatched the calibration; not independent, not blind",
+  "runtime": "Claude Code CLI 2.1.347 (binary sha256 4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9), headless print mode, subscription OAuth on the first-party provider, no API key; exact model identifier pinned privately, identical to the data pilot's pin and confirmed against that pilot's frozen dispatcher bytes; 16,384 total output-token cap",
+  "schema_version": 1,
+  "slots": [
+    "creator-anthropic",
+    "downstream-no-skill"
+  ],
+  "statement": "Execute only the two frozen ASC M8 calibration slots under ASC-D37 and ASC-D49 to ASC-D51. Plan SHA-256 fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1. Maximum two isolated executions, zero additional charges, no retries, immediate stop on overage. Any interrupted, resumed, truncated, multi-turn or ambiguous capture is invalid; no stitching or reconstruction. No benchmark expansion, candidate change, superiority claim, QEP resumption, installation or release.",
+  "stop_on_overage": true,
+  "supporting_decisions": [
+    "ASC-D49",
+    "ASC-D50",
+    "ASC-D51"
+  ]
+}

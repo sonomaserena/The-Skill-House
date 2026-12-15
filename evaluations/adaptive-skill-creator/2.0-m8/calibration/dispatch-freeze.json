@@ -1,0 +1,92 @@
+{
+  "authentication_preflight": "claude auth status under env -i with empty HOME and config directory: loggedIn true, authMethod oauth_token, apiProvider firstParty; ANTHROPIC_API_KEY unset; no model call",
+  "capacity_preflight": "The vendor model reference bundled with the CLI (cached 2026-11-03) documents a 1M-token context and 128K maximum output for the pinned model; 16,384 is within it, and the creator message (229,742 bytes, about 88,000 tokens in the pilot) fits. The CLI is compiled, so its per-model clamp table could not be read; a clamp or a resend at a lower cap is detected per call from stderr and invalidates the slot.",
+  "capture_rules": {
+    "complete": "not interrupted, exit 0, every stdout line parses, result subtype success and not an error, exactly one assistant text block equal to the result text, not resumed, no stderr clamp/resend/continuation marker, init model equals the private pin",
+    "hidden_reasoning": "thinking blocks are counted and reported; they do not by themselves invalidate a complete answer",
+    "interrupted": "a timeout or any missing result event; the slot is invalid and partial bytes are kept only as evidence",
+    "invalid": "an incomplete, interrupted, resumed or ambiguous capture is invalid; no stitching, reconstruction, repair or retry",
+    "resumed": "any user-role event, more than one assistant message id or text block, num_turns other than 1, a nonzero output-token recovery count, or a max_tokens stop reason"
+  },
+  "cli": {
+    "binary_sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+    "same_binary_as": "M3 R1, M4 and M8 data pilot",
+    "version": "2.1.347 (Claude Code)"
+  },
+  "grading": {
+    "claims": "Observed denominators only. No superiority, routing, portability, qualification or release claim.",
+    "creator": "python -m scripts.asc.m8_calibration creator-structure on exact bytes, then Steward review of the five frozen creator_review items with quoted evidence (0/1/2); capture feasibility only, not comparative",
+    "downstream": "python -m scripts.asc.m8_calibration mechanical on exact bytes (M1-M4), reported separately from Steward judgment J1-J4 and veto review with quotes; difficulty calibration only"
+  },
+  "grant_sha256": "db20e7ec0da2ffc9db2f2dcf68826cdf3804a559a01ba7da81bebfc0a748cbc0",
+  "kind": "m8_calibration_dispatch_freeze",
+  "message_sha256": {
+    "creator-anthropic": {
+      "system_sha256": "1688e1a283a1821f845201fb6b3de68ee995082e7211a29f6cdb801ccce967a8",
+      "user_bytes": 229742,
+      "user_sha256": "05f8428fc86da5610bc24203df11665e13c25ab822083f76f105e4bc6c28aa61"
+    },
+    "downstream-no-skill": {
+      "system_sha256": "8294d16bbd7d4e1fea5d3a14d0df37ffdf1de45288d4cd2902ea0845d525a68c",
+      "user_bytes": 3730,
+      "user_sha256": "1d720c3d01f841459a11f15a77e637617a866ab36c7699d46f78711364e2ad7d"
+    }
+  },
+  "model_pin": "private; identical to the M8 data pilot pin, read from that pilot's frozen dispatcher, whose recovered bytes reproduce dispatch.py 089b085f0751f54163c1dcd524bbdbd231a53a4f78ba1bf3d38be5f90b5597f9 and drive.py 02cd0d609b5dca64a7a5929f03ff5800abc4c440de8861a0ff7715fc4d96023e",
+  "order": [
+    "creator-anthropic",
+    "downstream-no-skill"
+  ],
+  "packet_hashes": {
+    "creator-anthropic": "176c5c0148aeb316ac72fa6b892051049c1bd084a07bb54790d7c8c5429fd698",
+    "downstream-no-skill": "95349077cbf9035023616225d801b64adb7bd18cd2e1e0eb0d2c2ca5346313f5"
+  },
+  "plan_hash": "fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1",
+  "protocol": {
+    "derived_from": "M8 data-pilot dispatch.py 089b085f..., unchanged except the output cap, ceiling, renderers, timeout and three added invalidation rules",
+    "dispatcher_sha256": {
+      "cal_dispatch.py": "5b41e47731e08fa2f03d4e7a56d74ff19f508041d0d58b778116efb7baf084f5"
+    },
+    "env_settings": {
+      "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+      "CLAUDE_CODE_DISABLE_THINKING": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "16384",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1",
+      "MAX_THINKING_TOKENS": "0"
+    },
+    "flags": [
+      "-p",
+      "--output-format stream-json",
+      "--verbose",
+      "--model <private>",
+      "--safe-mode",
+      "--tools \"\"",
+      "--strict-mcp-config",
+      "--setting-sources \"\"",
+      "--no-session-persistence",
+      "--max-turns 1",
+      "--system-prompt <packet system>"
+    ],
+    "message_rendering": "System prompt is the packet system text. User message on stdin. Creator: task; the workshop record between BEGIN/END WORKSHOP RECORD lines; a one-line delimiter note; every source file in path order between BEGIN FILE and END FILE lines. Downstream: task; the workshop record between the same delimiters; the new passage between BEGIN/END PASSAGE lines. No rubric, plan metadata, hashes, variant identity or downstream input reaches the creator; no generated skill reaches the no-skill slot.",
+    "process": "one fresh headless CLI subprocess per slot under env -i with an allowlist of endpoint, token file, provider flag, proxy and CA bundle; new HOME, config directory and working directory per slot",
+    "timeout_s": 1800
+  },
+  "schema_version": 1,
+  "sources": {
+    "anthropic": {
+      "all_blobs_match": true,
+      "files": 18,
+      "method": "raw.githubusercontent.com per file at the pinned commit; every Git blob id recomputed; ZIP absent, archive SHA-256 not recomputed in this container (verified earlier per ASC-D51)",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+    }
+  },
+  "stop_rules": [
+    "stop further dispatch if any rate-limit record shows overage in use or a status other than allowed, or no rate-limit record arrives",
+    "stop further dispatch on a run with no result event",
+    "stop further dispatch if the init event lists any tool",
+    "never exceed 2 executions; the ledger counts an execution before the call and refuses a repeated slot",
+    "a per-run invalid capture is recorded and the independent no-skill slot still runs unless a stop rule fired"
+  ],
+  "thinking": "The same reference states thinking cannot be disabled on the pinned model. The three thinking-disable settings are kept for protocol continuity; hidden thinking blocks are counted and reported, count against the cap, and do not by themselves invalidate a complete answer. Effort is not set (CLI default), as in the pilot."
+}
