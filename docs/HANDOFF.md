@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — M8 refinement prepared; two calibration calls pending
+
+- Base 0f21a6c, previous data pilot results retained (ASC-D48). Frozen refinement e100005 and canonical calibration plan SHA-256 fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1. See [refinement](../evaluations/adaptive-skill-creator/2.0-m8/benchmark-refinement.md), [plan](../evaluations/adaptive-skill-creator/2.0-m8/calibration-plan.json), [manual](../workshop/candidates/adaptive-skill-creator-2.0/M8-BENCHMARK.md), [observations](../evaluations/adaptive-skill-creator/2.0-m8/calibration-preparation-observations.json).
+- Implementation d7e70a2 passed Validate 49557366785 (219 tests, five new, zero structural errors, 11 prior advisories). The exact Anthropic archive and all 18 source bytes match the earlier verified packet. No new model calls, candidate changes, installations or live QEP writes.
+- ASC-D49–D51: next is external no-call preflight and a new plan-bound grant under ASC-D37, at most two calls (10 already spent). Same private model pin, supported 16,384 total output cap, complete capture, isolated/no-charge subscription, no overage. Prospective continuation detection: any resumed/incomplete capture invalid, no reconstruction, no retry. If preflight fails, block. Run only creator-anthropic and downstream-no-skill. Return the exact capture evidence, separate mechanical and quoted judgment review, actual denominators and private evidence bundle. No other categories, expanded allowance, superiority, QEP or release. M8 remains open.
+
 ## 2026-12-15 — ASC M8 data pilot executed; M8 remains open
 
 - Branch claude/friendly-bell-1zgknz from main 756f812. Grant `steward-2026-12-15-asc-d37-m8-data-pilot` (ASC-D47) and the dispatch protocol were frozen and pushed at a4acca7 before any call. The frozen plan `7db6b8d5…015b` is unchanged. The results commit follows it.

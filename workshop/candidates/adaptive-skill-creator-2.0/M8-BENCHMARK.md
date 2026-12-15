@@ -36,3 +36,21 @@ Send only messages, not variant metadata, and preserve exact input/output and ra
 ## Data pilot result
 
 The frozen data pilot ran on 2026-12-15 under grant `steward-2026-12-15-asc-d37-m8-data-pilot`. See the [pilot report](../../../evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md). Two lessons apply to the remaining category pilots. A 4,096-token cap that includes hidden reasoning is too small for the largest creator package, and the CLI's continuation cannot be switched off, only detected. A downstream brief the model already solves without a skill cannot separate conditions.
+
+## Refined benchmark and two-call calibration
+
+The original data pilot remains frozen historical evidence. The [refinement design](../../../evaluations/adaptive-skill-creator/2.0-m8/benchmark-refinement.md) separates matched text comparisons from actual repository utility checks. The [creative calibration plan](../../../evaluations/adaptive-skill-creator/2.0-m8/calibration-plan.json) is frozen at e100005; expected canonical SHA-256 fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1. Only two model calls remain under ASC-D37. The operator must inspect, prepare and freeze a new grant after no-call preflight, before dispatch. Do not alter either plan or execute other categories.
+
+```sh
+python -m scripts.asc.m8_calibration inspect
+python -m scripts.asc.m8_calibration prepare /private/exact-anthropic-zip-or-directory /private/new-calibration-packets
+```
+
+The prepare command checks exact pinned Anthropic source files and writes two private packets. Send only the messages fields, render the system as system prompt and the remaining fields as distinct task/source/input text; freeze exact rendered bytes and dispatcher identity. Do not send the rubric, plan metadata, source hash, candidate identity or downstream input to the creator. Use the same source record in both packets. Preserve the full stream and count every attempt. The proposed 16,384 total output-token cap must be supported by the actual runtime; if the context or cap is not supported or isolation/no-charge controls cannot be established, block. The prior automatic continuation risk is prospectively disclosed; any continuation, truncation, multiple turns or ambiguous capture invalidates the affected slot. Never stitch or retry. All other established stop controls apply. Do not spend the old lapsed grant; issue a new exact plan-bound grant within the remaining two-call ceiling.
+
+```sh
+python -m scripts.asc.m8_calibration creator-structure /private/creator-output.txt
+python -m scripts.asc.m8_calibration mechanical /private/no-skill-output.json
+```
+
+Run these only on complete captured bytes. Mechanical checks do not establish creative fidelity. Review the frozen judgment criteria with exact quotes and explicit veto status; record same-session limitations. Report the Anthropic slot as capture feasibility, not relative creator performance. Report the no-skill slot as difficulty calibration, even if it reaches ceiling. No superiority or release claim. The five other category designs are not executable pilots until fully specified and frozen. No full benchmark budget or QEP resumption is authorized.

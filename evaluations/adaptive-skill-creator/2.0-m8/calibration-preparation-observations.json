@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "m8_calibration_preparation_observations",
+  "base": "0f21a6c030cca2ac0822f1aec3b5e85d35d9f202",
+  "freeze_commit": "e10000506bbeaac5e9f27c6fe6d210fecbb3e142",
+  "plan_blob": "2348b955c3630acd09f1727df73d7bb2f5de6e01",
+  "plan_hash": "fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1",
+  "implementation": "d7e70a258fdb6983231f274fffc056f00fe9b3bd",
+  "ci": {
+    "run": 49557366785,
+    "job": 152587485703,
+    "conclusion": "success",
+    "tests": 219,
+    "new_tests": 5,
+    "structural_errors": 0,
+    "prior_advisories": 11
+  },
+  "source_verification": {
+    "anthropic_archive_sha256": "11039ea0e9288ca7b556007ca2d8a7322dfcd80d3884b5c18fd6a60932073bb9",
+    "regular_files": 18,
+    "crc_errors": 0,
+    "exact_prior_packet_bytes_match": true,
+    "private_data_in_git": false
+  },
+  "budget": {
+    "previous_calls": 10,
+    "new_calls": 0,
+    "maximum_remaining": 2
+  },
+  "limitations": [
+    "Packet construction tested with synthetic source stub in CI; exact source bytes independently verified against original ZIP and prior packet.",
+    "Real packet generation, runtime preflight and new plan-bound grant pending external executor.",
+    "Only creative calibration fixture frozen; other five categories are designs, not frozen runnable cases.",
+    "No claim of comparative superiority, native compatibility or release readiness."
+  ]
+}
