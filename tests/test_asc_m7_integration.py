@@ -175,6 +175,23 @@ class IntegrationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             m.successor_scope(parent, successor, pm, bad, scope)
 
+    def test_scope_manifest_digest_and_private_mode(self):
+        parent, successor, pm, sm, scope = self.successors()
+        bad = copy.deepcopy(sm)
+        bad["file_hashes"][0]["sha256"] = "a" * 64
+        with self.assertRaises(ValueError):
+            m.successor_scope(parent, successor, pm, bad, scope)
+        path, rollback = self.compile(name="privacy")
+        dest = self.root / "private"
+        m.prepare(self.ir, "generic", self.resources, path, rollback, dest)
+        (dest / "package.zip").chmod(0o644)
+        with self.assertRaises(ValueError):
+            m.verify(self.ir, "generic", self.resources, path, rollback, dest)
+        (dest / "package.zip").chmod(0o600)
+        dest.chmod(0o755)
+        with self.assertRaises(ValueError):
+            m.verify(self.ir, "generic", self.resources, path, rollback, dest)
+
     def test_synthetic_integration_denied_live_inputs(self):
         args = self.successors()
         for kwargs in ({"role": "steward", "synthetic": True},

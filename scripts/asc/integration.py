@@ -78,6 +78,7 @@ def snapshot(envelope, target, resources, compiled):
         "candidate-manifest.json": c.read_regular(root / "workspace/candidate-manifest.json"),
     }
     archive = c.no_links(root / report["archive"])
+    c.require(archive.stat().st_nlink == 1, "hardlinked archive refused")
     package = archive.read_bytes()
     c.require(c.digest(package) == report["archive_sha256"], "archive changed after verification")
     data["package" + c.TARGETS[target]] = package
@@ -136,15 +137,19 @@ def prepare(envelope, target, resources, compiled, rollback, output, role="stewa
 def verify(envelope, target, resources, compiled, rollback, output, role="steward"):
     authorize(role, "inspect_pending")
     root = c.no_links(output)
-    c.require(root.is_dir() and not root.is_relative_to(c.ROOT), "handoff must be external")
+    c.require(root.is_dir() and not root.is_relative_to(c.ROOT) and root.stat().st_mode & 0o077 == 0,
+              "handoff must be external and owner-only")
     expected, data = proposal(envelope, target, resources, compiled, rollback)
     c.require({p.name for p in root.iterdir()} == set(data) | {"handoff.json"}, "unexpected handoff files")
-    c.require(c.read_regular(root / "handoff.json") == c.canonical(expected), "handoff identity or scope changed")
+    handoff_path = c.no_links(root / "handoff.json")
+    c.require(handoff_path.stat().st_mode & 0o077 == 0 and
+              c.read_regular(handoff_path) == c.canonical(expected), "handoff identity, scope or permissions changed")
     for path, content in data.items():
         p = c.no_links(root / path)
         # Archive size may exceed the generic single-file reader limit.
-        c.require(p.is_file() and p.stat().st_size == len(content) and p.read_bytes() == content,
-                  "handoff evidence bytes changed")
+        c.require(p.is_file() and p.stat().st_nlink == 1 and p.stat().st_mode & 0o077 == 0 and
+                  p.stat().st_size == len(content) and p.read_bytes() == content,
+                  "handoff evidence bytes or private permissions changed")
     return expected
 
 
@@ -211,10 +216,27 @@ def successor_scope(parent, successor, parent_manifest, successor_manifest, scop
     c.require(ph["exact_release"] != sh["exact_release"] and
               ph["content_hash"] != sh["content_hash"] and sh["rollback_ref"] == ph["exact_release"],
               "successor must bind distinct exact content and parent rollback")
-    for m, h in ((parent_manifest, ph), (successor_manifest, sh)):
-        c.contract(m, "candidate_manifest")
-        c.require(m["artifact_id"] == h["artifact_id"] and m["content_hash"] == h["content_hash"]
-                  and m["target"] == parent["identity"]["edition"], "manifest/parent binding mismatch")
+    for record, manifest in ((parent, parent_manifest), (successor, successor_manifest)):
+        h = record["handoff"]
+        c.contract(h, "release_handoff")
+        c.contract(manifest, "candidate_manifest")
+        hashes = manifest["file_hashes"]
+        # Validate the manifest's canonical file list independently, including
+        # collisions, then bind its serialized bytes to the handoff evidence.
+        changed_paths(hashes, hashes)
+        c.require(hashes == sorted(hashes, key=lambda x: x["path"]) and
+                  c.digest(c.canonical(hashes)) == manifest["content_hash"],
+                  "manifest content digest mismatch")
+        refs = [r for r in h["evidence_refs"] if r["path"] == "candidate-manifest.json"]
+        c.require(refs == [ref("candidate-manifest.json", c.canonical(manifest))] and
+                  h["artifact_id"] == record["identity"]["artifact_id"] == manifest["artifact_id"] and
+                  manifest["content_hash"] == h["content_hash"] and
+                  manifest["target"] == record["identity"]["edition"] and
+                  record["request_key"] == request_key(record["identity"], h["exact_release"]) and
+                  h["exact_release"] == "sha256:" + h["content_hash"] and
+                  h["delivery"] == "pending" and record["release_allowed"] is False and
+                  record["live_intake"] == "blocked" and record["qualification"] == "unassessed",
+                  "manifest or pending handoff binding mismatch")
     c.require(set(scope) == {"parent_release", "target_paths", "preserve", "acceptance_checks",
                             "protected_checks", "affected_criteria", "rollback"},
               "invalid scoped directive")
