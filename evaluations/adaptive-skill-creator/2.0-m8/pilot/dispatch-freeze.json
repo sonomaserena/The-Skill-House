@@ -1,0 +1,131 @@
+{
+  "authentication_preflight": "claude auth status under env -i with an empty config directory: loggedIn true, authMethod oauth_token, apiProvider firstParty; no ANTHROPIC_API_KEY or key helper; empty HOME and working directory left unwritten. No model call.",
+  "candidate": {
+    "advisories": [],
+    "candidate_content_sha256": "cc7fcd27286cf8b56503bc3793ae3b4d65076375ad2f1ed25735799528cb6902",
+    "entrypoint_core_preserved": true,
+    "files": 9,
+    "metadata_preserved": true,
+    "native_activation": "unverified",
+    "preserved_files": 7
+  },
+  "capture_rules": {
+    "complete": "exit 0, every stdout line parses, result subtype success and not an error, exactly one assistant text block equal to the result text, not resumed",
+    "hidden_reasoning": "thinking blocks are counted and reported as a deviation; they do not by themselves invalidate a complete answer",
+    "invalid": "an incomplete or resumed creator capture is invalid and blocks its downstream slot; no stitching, repair or retry",
+    "nonconforming": "a complete creator output the House tool rejects as not the requested single SKILL.md blocks its downstream slot and spends no call",
+    "resumed": "any user-role event, more than one assistant message id or text block, num_turns other than 1, a nonzero output-token recovery count, or a max_tokens stop reason"
+  },
+  "cli": {
+    "binary_sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+    "same_binary_as": "M3 R1 and M4 trials",
+    "version": "2.1.347 (Claude Code)"
+  },
+  "creator_packets": {
+    "anthropic": "7e3df0e7592d79e87afd48408ba160ee1dfac860f6ffc26d16146ff485422ada",
+    "asc-2.0": "92d5f52104e4fe9d84e6e4f72d19e122ead3f2dc7f2d564fe08559d8fbfaf92f",
+    "house-1.1.1": "3d54265390b1d8cf39b9f5284d5d5b9805bab5b3174d440b74df273262a789c1",
+    "openai": "76cc061d262cfd578b9109ebf9ac2a26030de4f702d7abc47d78273e1943644b",
+    "original-1.0.0": "d969cc501d29b2a6c93003aabcde39b19071bc56f081bb0c85a196b560032125"
+  },
+  "grading": {
+    "claims": "Observed denominators only. No superiority, routing, portability, qualification or release claim.",
+    "creator": "Steward applies the four frozen creator assertions and four vetoes with quoted evidence, 0/1/2; same session, not blind, not independent; reported separately from downstream mechanics",
+    "downstream": "python -m scripts.asc.m8_pilot grade on the exact result bytes; D1-D3 anchors frozen in the plan; mechanical only"
+  },
+  "grant_sha256": "a6400418b222a1f7db2e48af44f9815a73ca3e7c28b95983adff814040cc29c0",
+  "kind": "m8_dispatch_freeze",
+  "message_sha256": {
+    "anthropic": {
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_bytes": 227542,
+      "user_sha256": "1c5fc86f3708d7ad0d2c79e43f059ae78b5ea3fceb31459281f408927693db59"
+    },
+    "asc-2.0": {
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_bytes": 39502,
+      "user_sha256": "2d72fe7001e017386cb21bab57fd86fe137b52e268d5bbee6381460187fe0afd"
+    },
+    "downstream-no-skill": {
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_bytes": 1164,
+      "user_sha256": "e561110f95aec8d406d84737ddd9a5c8eadc035f2457e3cd2c0abe86f35bf6bb"
+    },
+    "house-1.1.1": {
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_bytes": 33538,
+      "user_sha256": "23e74317e61127f58ff7243ef8afdffcc2027cb7ea712eb56db21ae5753d3ac3"
+    },
+    "openai": {
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_bytes": 58256,
+      "user_sha256": "821538f4b15c9895c9736a73af0ab2f1a4d80a67df5cf100d9796273cf0bb706"
+    },
+    "original-1.0.0": {
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_bytes": 29730,
+      "user_sha256": "5fc7e07da0cb3a4c7c68243637ac58906e9b13a8439bcb8a0334375770c8fe7f"
+    }
+  },
+  "order": [
+    "creator: original-1.0.0, openai, anthropic, asc-2.0, house-1.1.1",
+    "downstream: original-1.0.0, openai, anthropic, asc-2.0, house-1.1.1 (each only if its creator capture is complete and the House tool accepts it), then no-skill"
+  ],
+  "plan_hash": "7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b",
+  "preflight_limitation": "No documented or discoverable CLI switch disables output-limit continuation. It is bounded by --max-turns 1 and the 4096-token cap, and detected per execution by the resumed rule; it cannot be shown absent before a call.",
+  "protocol": {
+    "dispatcher_sha256": {
+      "dispatch.py": "089b085f0751f54163c1dcd524bbdbd231a53a4f78ba1bf3d38be5f90b5597f9",
+      "drive.py": "02cd0d609b5dca64a7a5929f03ff5800abc4c440de8861a0ff7715fc4d96023e"
+    },
+    "effort": "not set; CLI default, identical on every slot",
+    "env_settings": {
+      "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+      "CLAUDE_CODE_DISABLE_THINKING": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1",
+      "MAX_THINKING_TOKENS": "0"
+    },
+    "flags": [
+      "-p",
+      "--output-format stream-json",
+      "--verbose",
+      "--model <private>",
+      "--safe-mode",
+      "--tools \"\"",
+      "--strict-mcp-config",
+      "--setting-sources \"\"",
+      "--no-session-persistence",
+      "--max-turns 1",
+      "--system-prompt <packet system>"
+    ],
+    "message_rendering": "System prompt is the packet's system text. User message on stdin. Creator: task, blank line, a one-line delimiter note, then every source file in path order between BEGIN FILE and END FILE lines. Downstream: when present, the generated SKILL.md between BEGIN and END lines, then the task, blank line, 'Records:' and the records as indented JSON. No variant names, hashes, answer key or packet metadata are sent.",
+    "process": "one fresh headless CLI subprocess per slot, under env -i with an allowlist of endpoint, token file, provider flag, proxy and CA bundle; new HOME, config directory and working directory per slot"
+  },
+  "schema_version": 1,
+  "sources": {
+    "anthropic": {
+      "all_blobs_match": true,
+      "files": 18,
+      "method": "raw.githubusercontent.com per file at the pinned commit (codeload refused by the session proxy); every Git blob id recomputed"
+    },
+    "openai": {
+      "all_blobs_match": true,
+      "files": 7,
+      "method": "raw.githubusercontent.com per file at the pinned commit (codeload refused by the session proxy); every Git blob id recomputed"
+    },
+    "original-1.0.0": {
+      "all_blobs_match": true,
+      "files": 8,
+      "method": "git object at the pinned revision"
+    }
+  },
+  "sources_note": "The supplied ZIPs were not present in this container; exact pinned extracted directories were used, as the M8 manual permits. Archive SHA-256 values were not recomputed here.",
+  "stop_rules": [
+    "stop all further dispatch if any rate-limit record shows overage in use or a status other than allowed, or no rate-limit record arrives",
+    "stop all further dispatch on a run with no result event (possible authentication or transport failure)",
+    "never exceed 11 executions; the ledger counts an execution before the call and refuses a repeated slot",
+    "any other per-run failure is recorded and dispatch continues"
+  ]
+}

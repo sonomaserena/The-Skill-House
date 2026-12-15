@@ -1,0 +1,22 @@
+{
+  "decision": "ASC-D37",
+  "granted_by": "Steward under the founder's standing authorization ASC-D37; founder direction in this session's conversation, 2026-12-15, to proceed with the frozen pilot without a further routine approval",
+  "kind": "trial_authorization",
+  "lapse": "Unused executions lapse; no carryover or splitting.",
+  "max_cost": 0,
+  "max_executions": 11,
+  "no_retry": true,
+  "plan_commit": "62d95d3",
+  "plan_hash": "7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b",
+  "reference": "steward-2026-12-15-asc-d37-m8-data-pilot",
+  "reviewer": "Steward, same session that prepared and dispatched the pilot; not independent",
+  "runtime": "Claude Code CLI 2.1.347 (binary sha256 4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9), headless print mode, subscription OAuth on the first-party provider, no API key; exact model identifier pinned privately and identical on every slot",
+  "schema_version": 1,
+  "statement": "Proceed with the frozen ASC M8 data-transformation feasibility pilot under ASC-D37 and ASC-D44 to ASC-D46. Plan SHA-256 7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b. Maximum 11 isolated executions, zero additional charges, no retries, immediate stop on overage. No full benchmark dispatch, superiority claim, release, installation or QEP resumption.",
+  "stop_on_overage": true,
+  "supporting_decisions": [
+    "ASC-D44",
+    "ASC-D45",
+    "ASC-D46"
+  ]
+}
