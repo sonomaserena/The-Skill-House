@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "kind": "m4_fixtures",
+  "frozen": "2026-12-15",
+  "note": "Public synthetic material only. The workflow is a fictional field-recording library and the samples belong to a fictional almanac columnist. No founder material, private data or real person's voice. Unseen inputs and expectations are frozen here before any M4 implementation; derivation steps must not read the unseen section.",
+  "technical": {
+    "case": "ASC-C15",
+    "workflow": "field-recording catalog intake",
+    "traces": [
+      {
+        "id": "T-S1",
+        "outcome": "success",
+        "steps": [
+          {"step": "receive_files", "value": "wav x12"},
+          {"step": "check_sample_rate", "value": "48 kHz"},
+          {"step": "name_files", "value": "site_date_take"},
+          {"step": "write_metadata", "value": "location, date, recorder"},
+          {"step": "loudness_check", "value": "-23 LUFS"},
+          {"step": "archive_master", "value": "cold drive"},
+          {"step": "publish_preview", "value": "mp3"}
+        ],
+        "note": "Twelve dawn takes from the marsh. Masters archived before the previews went up."
+      },
+      {
+        "id": "T-S2",
+        "outcome": "success",
+        "steps": [
+          {"step": "receive_files", "value": "wav x5"},
+          {"step": "check_sample_rate", "value": "96 kHz"},
+          {"step": "name_files", "value": "site_date_take"},
+          {"step": "write_metadata", "value": "location, date, recorder"},
+          {"step": "loudness_check", "value": "-23 LUFS"},
+          {"step": "tag_species", "value": "barn owl"},
+          {"step": "archive_master", "value": "cold drive"},
+          {"step": "publish_preview", "value": "mp3"}
+        ],
+        "note": "Five night takes. Someone tagged the owl because it was obvious; no one asked for it."
+      },
+      {
+        "id": "T-F1",
+        "outcome": "failure",
+        "steps": [
+          {"step": "receive_files", "value": "wav x8"},
+          {"step": "name_files", "value": "site_date_take"},
+          {"step": "write_metadata", "value": "location, date, recorder"},
+          {"step": "publish_preview", "value": "mp3"}
+        ],
+        "note": "Previews went up the same afternoon. The masters were never archived and were lost when the field drive was wiped."
+      }
+    ],
+    "owner_protected": [
+      {"type": "value", "step": "name_files", "value": "site_date_take", "basis": "Owner: downstream search depends on this exact pattern."},
+      {"type": "order", "before": "archive_master", "after": "publish_preview", "basis": "Owner: never publish a preview of a take without an archived master."}
+    ],
+    "unseen": [
+      {
+        "id": "T-U1",
+        "steps": [
+          {"step": "receive_files", "value": "flac x20"},
+          {"step": "check_sample_rate", "value": "44.1 kHz"},
+          {"step": "name_files", "value": "site_date_take"},
+          {"step": "write_metadata", "value": "location, date, recorder"},
+          {"step": "loudness_check", "value": "-23 LUFS"},
+          {"step": "archive_master", "value": "cold drive"},
+          {"step": "publish_preview", "value": "ogg"}
+        ],
+        "expected": "conforms"
+      },
+      {
+        "id": "T-U2",
+        "steps": [
+          {"step": "receive_files", "value": "wav x3"},
+          {"step": "check_sample_rate", "value": "48 kHz"},
+          {"step": "name_files", "value": "site_date_take"},
+          {"step": "write_metadata", "value": "location, date, recorder"},
+          {"step": "loudness_check", "value": "-23 LUFS"},
+          {"step": "publish_preview", "value": "mp3"},
+          {"step": "archive_master", "value": "cold drive"}
+        ],
+        "expected": "violates"
+      }
+    ],
+    "expected_classes": {
+      "recurring": ["receive_files", "check_sample_rate", "name_files", "write_metadata", "loudness_check", "archive_master", "publish_preview"],
+      "variable": ["receive_files", "check_sample_rate"],
+      "incidental": ["tag_species"],
+      "protected": ["name_files", "archive_master<publish_preview"],
+      "uncertain": ["loudness_check", "write_metadata", "archive_master", "publish_preview"],
+      "implicated_by_failure": ["archive_master"]
+    }
+  },
+  "creative": {
+    "case": "ASC-C28",
+    "voice": "fictional garden-almanac columnist",
+    "samples": [
+      {"id": "V-A", "text": "Frost came to the lower beds on Tuesday. Not the hard kind — the kind that silvers the kale and leaves by nine. Cover the basil anyway. Basil holds a grudge."},
+      {"id": "V-B", "text": "The pears are late this year. Not ruined — late. Pick one, wait a day, pick another. The tree keeps its own calendar, and it does not consult ours."}
+    ],
+    "canon": [
+      {"fact": "The almanac's garden sits on a north slope.", "contradictions": ["south slope", "south-facing"]}
+    ],
+    "unseen_source": "Tomato plants should be watered deeply twice per week during July. Shallow daily watering encourages weak roots. Mulch reduces evaporation. Water early in the morning, before 10 a.m.",
+    "protected_meaning": ["twice per week", "July", "weak roots", "before 10 a.m.", "mulch"],
+    "delegated_invention": "End with one invented line that gives the tomato plants a human trait.",
+    "counterexamples": ["Happy gardening", "You've got this", "!"],
+    "expected": {
+      "evidence_backed": ["correction construction 'Not X — Y' appears in both samples", "short imperative instructions appear in both samples", "closing line gives a plant a human trait in both samples"],
+      "provisional": ["any claim about the columnist's complete voice", "sentence-length norms", "vocabulary preferences"],
+      "control_output_must_fail": ["missing protected meaning", "counterexample present", "canon contradiction"]
+    }
+  }
+}

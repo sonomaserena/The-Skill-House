@@ -20,8 +20,8 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | ASC M0 Architecture & Preservation | Complete — merged at 7b6e45c, main Validate 49305546294 passed |
 | ASC M1 Unified Construction Engine | Complete — merged at 81b152b, main Validate 49311329069 passed |
 | ASC M2 Empirical Evaluation Laboratory | Complete: closed 2026-12-14 on founder confirmation of bundle custody (ASC-D26) |
-| ASC M3 Activation & Repair Optimization | All acceptance criteria met 2026-12-15 (R2 ASC-D30, R1 ASC-D31); eligible for closure on founder confirmation of bundle custody |
-| ASC M4 Knowledge & Reverse Engineering | Planned |
+| ASC M3 Activation & Repair Optimization | Complete: closed 2026-12-15 on founder confirmation of R2 and R1 bundle custody and approval of the empirical closeout (ASC-D32) |
+| ASC M4 Knowledge & Reverse Engineering | In progress: authorized 2026-12-15 (ASC-D32) |
 | ASC M5 Cross-Platform Compilation | Planned |
 | ASC M6 Evaluation Studio | Planned |
 | ASC M7 Skill House Integration | Live integration blocked by existing QEP stop |
