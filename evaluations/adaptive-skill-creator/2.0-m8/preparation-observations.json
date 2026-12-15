@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "asc_m8_preparation_observations",
+  "base": "ce327aa442d58c748d49d62539f8e6124027aef1",
+  "plan_freeze": "1cca3607db3ad46cb4253644dfad1f659a5a754d",
+  "candidate_commit": "e452ceca60399b58bb059106cc6c028f9fb6f5db",
+  "candidate_tree": "37baaf71f6d442f3aaadae6f203325dd918e485f",
+  "candidate": {
+    "content_sha256": "cc7fcd27286cf8b56503bc3793ae3b4d65076375ad2f1ed25735799528cb6902",
+    "files": 9,
+    "preserved_files": 7,
+    "entrypoint_core_preserved": true,
+    "metadata_preserved": true,
+    "advisories": [],
+    "native_activation": "unverified"
+  },
+  "pilot_plan_commit": "62d95d32d3ba716cb69356c05f43762ea3876e36",
+  "pilot_plan_hash": "7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b",
+  "ci": [
+    {
+      "commit": "29bb92e5504e9ae38d6302e0f4d4af3530e1f8e2",
+      "run": 49549335383,
+      "conclusion": "failure",
+      "tests": 214,
+      "errors": 2,
+      "issue": "held checkout snapshot member mismatch; generated caches inferred, not individually logged"
+    },
+    {
+      "commit": "7ee43a96379331a767fab42c94fa5c17484d33a5",
+      "run": 49549605768,
+      "job": 152559964745,
+      "conclusion": "success",
+      "tests": 214,
+      "new_m8_tests": 10,
+      "structural_errors": 0,
+      "prior_advisories": 11
+    }
+  ],
+  "archive_verification": {
+    "archives": 3,
+    "matching_original_sha256": 3,
+    "crc_verified": 3,
+    "regular_files": 33,
+    "all_utf8": true,
+    "method": "local exact supplied archives; no upstream code executed"
+  },
+  "pilot": {
+    "planned_slots": 11,
+    "captured": 0,
+    "reviewed": 0,
+    "model_calls": 0,
+    "state": "prepared protocol and tooling; actual runtime, exact packet generation for all sources and grant pending",
+    "full_benchmark_illustrative_minimum": 510
+  },
+  "limits": [
+    "Text-only candidate; repository utilities separate; no native install or execution.",
+    "CI tested actual House/candidate snapshots and synthetic ZIP/capture fixtures; all-source preparation not executed on CI.",
+    "No fresh runtime on local PATH; no comparison scores or superiority claim.",
+    "Live QEP suspended; M7 operational acceptance and M8 empirical acceptance remain open."
+  ]
+}

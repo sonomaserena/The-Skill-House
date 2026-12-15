@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M8 candidate and bounded pilot prepared; execution pending
+
+- Base ce327aa; M7 main Validate 49547350156 passed. Frozen preparation 1cca360; candidate e452cec/tree 37baaf71, content SHA-256 cc7fcd27286cf8b56503bc3793ae3b4d65076375ad2f1ed25735799528cb6902; original core, metadata and seven supporting files preserved. Held skill unchanged.
+- [Benchmark manual](../workshop/candidates/adaptive-skill-creator-2.0/M8-BENCHMARK.md), [pilot plan](../evaluations/adaptive-skill-creator/2.0-m8/pilot-plan.json), [preparation report](../evaluations/adaptive-skill-creator/2.0-m8/preparation-report.md), [observations](../evaluations/adaptive-skill-creator/2.0-m8/preparation-observations.json). Frozen pilot 62d95d3, SHA-256 7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b. Five creator calls, five downstream, one no-skill; all pending. Original three ZIPs reverified. No upstream code executed.
+- Initial 29bb92e failed two snapshot membership checks; corrected 7ee43a9 passed Validate 49549605768 (214 tests, 10 M8, zero errors, 11 prior advisories). Final docs validation before integration.
+- Next: Claude Code or equivalent authorized subscription CLI preflight; verify exact source snapshots, actual runtime and complete capture/no-resume behavior. Prepare packets; record plan-bound ASC-D37 grant for at most 11 fresh calls, zero charges, stop on overage, no retry; no extra founder signature required within existing limit. Block if preflight fails. Preserve raw private evidence and report actual denominators/limitations. No full benchmark dispatch, superiority, QEP resumption, release, installation, independent agents, automation or additional charges. M7 operational gate and M8 empirical gate remain open.
+
 ## 2026-12-15 — ASC M7 engineering verified; operational gate blocked
 
 - Base 3df202f (M6 main Validate 49545042083 passed); branch asc/m7-skill-house-integration. Plan beac343 frozen before code ba8af20; initial tests 94d0a3a passed Validate 49546606948 (203). Hardened 779eb6a passed Validate 49546849725 (204 tests, 13 M7, zero errors, 11 prior advisories). Final docs commit must pass before merge.
