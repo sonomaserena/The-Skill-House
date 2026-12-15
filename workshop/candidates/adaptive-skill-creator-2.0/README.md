@@ -19,3 +19,7 @@ Founder authorized M0 on 2026-12-14 after approval of the Advanced Synthesis & E
 - [Frozen test plan](../../../evaluations/adaptive-skill-creator/2.0-m0/plan.md) and [machine-readable cases](../../../evaluations/adaptive-skill-creator/2.0-m0/cases.json).
 
 The House canonical skill remains at `skills/adaptive-skill-creator/`; its registry and deployed identity are unchanged. No upstream code was executed or installed. No QEP progression, corrective change, live registry write, automation, independent agent, paid call or release is authorized by M0.
+
+## Bounded practical candidate
+
+[Practical candidate](practical-candidate/adaptive-skill-creator/SKILL.md) and [review](../../../evaluations/adaptive-skill-creator/2.0-m8/practical-review.md) are separate from the frozen M8 evaluation candidate. Comparative qualification is paused and inconclusive; no native install or release. Use as task-local instructions for bounded in-chat work, subject to actual capabilities and existing authority.

@@ -1,0 +1,14 @@
+interface:
+  display_name: Adaptive Skill Creator
+  short_description: Build skills from rough ideas and test their behavior
+  default_prompt: Use $adaptive-skill-creator to turn this material into a reusable
+    skill, preserve its voice, and test it on realistic tasks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

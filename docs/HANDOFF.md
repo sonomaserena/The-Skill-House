@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC practical candidate prepared; extended benchmark paused
+
+- Base 2cfb705, both existing Validate runs successful; M8 12-call allowance exhausted, no additional isolated dispatch. Founder directed Chat continuation and approved bounded practical finishing. ASC-D54/D55 preserve M8 empirical gate open/inconclusive, M7 operational block and QEP suspension.
+- Separate [practical candidate](../workshop/candidates/adaptive-skill-creator-2.0/practical-candidate/adaptive-skill-creator/SKILL.md), original frozen evaluation candidate and held skill unchanged. Two modifications: proportional draft testing and dynamic authoritative source revision. Nine files, seven unchanged; local package ZIP rebuilt deterministically and checked; [review](../evaluations/adaptive-skill-creator/2.0-m8/practical-review.md) records actual same-session charter/blueprint example and checker outcomes. This is not independent qualification or installation. Final branch Validate before merge.
+- Next: use practical candidate explicitly as task-local guidance for real user skill requests in Chat. No more Code sessions or expanded benchmark needed for immediate practical work. Do not resume comparative dispatch, live QEP, install or release without separate applicable authorization and satisfied gates.
+
 ## 2026-12-15 — ASC M8 calibration executed; allowance spent; M8 remains open
 
 - Branch claude/friendly-mendel-45vpq3 from main 41ee861. Grant `steward-2026-12-15-asc-d37-m8-calibration` (ASC-D52) and the [dispatch freeze](../evaluations/adaptive-skill-creator/2.0-m8/calibration/dispatch-freeze.json) were pushed at 5df3e17 before any call. Frozen plan `fb028ad4…7e5ea1` and the candidate are unchanged.
