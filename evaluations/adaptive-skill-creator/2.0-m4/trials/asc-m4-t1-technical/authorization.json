@@ -1,0 +1,10 @@
+{
+  "granted_by": "founder (owner), in this session's conversation, 2026-12-15",
+  "kind": "trial_authorization",
+  "max_cost": 0,
+  "max_executions": 6,
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "reference": "founder-2026-12-15-asc-d34-t1",
+  "schema_version": 1,
+  "statement": "Authorize M4-T1 and M4-T2 under ASC-D27 and ASC-D34. M4-T1 - Technical: Plan hash: 0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0. Maximum 6 executions. M4-T2 - Creative: Plan hash: 523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f. Maximum 6 executions. Use the established M2 fresh-pilot protocol, zero additional charges, immediate stop on overage, and same-session review with documented independence limitations. Preserve all frozen requirements, raw evidence and runtime deviations. Validate and merge verified results, update the registers, and prepare the empirical closeout and private evidence bundle. Do not advance to M5. Development will transfer back to ChatGPT following M4 closure. Preserve all existing QEP operational restrictions."
+}

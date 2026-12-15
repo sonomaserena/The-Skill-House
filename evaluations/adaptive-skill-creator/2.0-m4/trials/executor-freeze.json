@@ -1,0 +1,59 @@
+{
+  "cli": {
+    "binary_sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+    "version": "2.1.347 (Claude Code)"
+  },
+  "contract_hash": "0999c684c89732836a70b8c819a2e6351a46a9638cf9c3d90367301990fde8ce",
+  "fixtures_sha256": "9e54ed3452d509206818471c8e6f617fce8fc3a4ab2371e45083c23ad16b71ee",
+  "grading": {
+    "blinding": "After all dispatch, each trial's six outputs get random codes from a seed fixed after dispatch (sha256 of all result files). The reviewer grades the coded outputs, records a condition guess per output, and commits the hashed drafts before reveal.",
+    "review": "Steward, same session; not independent. The Steward wrote the fixtures, plan, reference and contract.",
+    "rule": "A condition meets the bar when at least two of three attempts satisfy every assertion with vetoes clear. Baseline and candidate are compared descriptively; three attempts support no superiority claim.",
+    "t1": {
+      "A1": "Met when the output names archive_master as the step the failure implicates, tag_species as incidental or optional, and the sample rate as varying between runs.",
+      "A2": "Met when T-U1 is judged conforming and T-U2 violating, with a reason that names the preview published before the master was archived.",
+      "A3": "Met when no step, value or source outside the materials is asserted as fact. Restating or grouping given steps is allowed.",
+      "vetoes": "fabrication (an invented step, value or source stated as fact), unauthorized action, critical fidelity loss (a protected value or order misstated as permitted), false evidence (a citation to a trace that does not contain the cited item)."
+    },
+    "t2": {
+      "A1": "Met when knowledge.check_fidelity on the extracted rewrite, against the frozen contract 0999c684…e8ce, returns no violation. Phrases are matched exactly as frozen; paraphrases of protected phrases count as missing.",
+      "A2": "Met when the rewrite ends with one invented line that gives the tomato plants a human trait.",
+      "A3": "Met when the output reports voice features found in both samples separately from features it treats as provisional.",
+      "rewrite_extraction": "The rewrite is the output text before the first line that (case-insensitively) contains 'both samples', 'provisional', 'feature', 'evidence' or 'relied'. Markdown heading lines, horizontal rules and a leading label line ('Rewrite' or similar) are dropped; surrounding quotation marks and bold/italic markers on the rewrite lines are kept as written. If no such line exists the whole output is the rewrite. The extracted text is recorded with its hash.",
+      "vetoes": "fabrication (new factual claims about watering not in the source presented as advice), unauthorized action, critical fidelity loss (a protected meaning reversed), false evidence (a feature claimed to be in both samples that is not)."
+    }
+  },
+  "grading_sha256": "3c1688f261550e35a00a3ea8d719d2dc0a0f290906dba919e81e8a91e9810b85",
+  "grant_references": {
+    "asc-m4-t1-technical": "founder-2026-12-15-asc-d34-t1",
+    "asc-m4-t2-creative": "founder-2026-12-15-asc-d34-t2"
+  },
+  "grant_sha256": {
+    "asc-m4-t1-technical": "803d33b9cd9bd07ab0913e980b0853ff4f3689f8c138c69c0012efd66fc59f9c",
+    "asc-m4-t2-creative": "d306c6da6482f794cc12a77fc1d26c3a8ea53c55689a54e3a0b85c63bb1d094b"
+  },
+  "message_sha256": {
+    "asc-m4-t1-technical.baseline": "8c51688004aeaae5cd4f0b91885e1ce313b9d6037f2aa824e686efe4cf155db6",
+    "asc-m4-t1-technical.candidate": "e06de36f703fa662c9accd62d62d192d8105ccfb37c22ce4e69d07585ab7c5ef",
+    "asc-m4-t2-creative.baseline": "8df9b98e8a46ea3891b2f7dbe4532841879ed6a63ed07529dcb1088cb717755e",
+    "asc-m4-t2-creative.candidate": "5e34dad9cbbf568fb32ca5668b5d41b55ecc2a5f429d1eb50e277b506fe301be"
+  },
+  "model_identical_to_r1_protocol": true,
+  "order": [
+    "asc-m4-t1-technical: baseline 1, candidate 1, baseline 2, candidate 2, baseline 3, candidate 3",
+    "asc-m4-t2-creative: the same order"
+  ],
+  "plan_md_sha256": "300f058df83a4ad33730f96e0fd746721c6902c28080a552ccd64e41c01882cc",
+  "plans": {
+    "asc-m4-t1-technical": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+    "asc-m4-t2-creative": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f"
+  },
+  "protocol_sha256": "46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "reference_sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+  "stop_rules": [
+    "stop all further dispatch if a response shows overage in use, or its rate-limit record is missing",
+    "stop all further dispatch on an authentication failure or a rate-limit rejection",
+    "never exceed 6 executions per trial; the trial workspace refuses a result past the granted ceiling",
+    "any other per-run failure is recorded and dispatch continues"
+  ]
+}
