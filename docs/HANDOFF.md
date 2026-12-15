@@ -2,6 +2,11 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC E3 capability accessibility demonstration
+
+- The dedicated Adaptive repository froze the E3 plan and authored decision-record request at 8b9f131; request blob dc7a70e. This House change adds one bounded CLI demonstration to existing Validate. No engineering modules, workflow, held packages, historical candidates or QEP state changed.
+- The test invokes existing M1 probe/build/validate/package on the exact request, checks output metadata, body and archive, and prints evidence. Validation must pass before merge. Adaptive owns the host-selection instructions and no-runtime fallback; E3 does not authorize model calls, install or release.
+
 ## 2026-12-15 — ASC E2 optional library discovery
 
 - Adaptive's canonical development core now resides in the dedicated private Adaptive-Skill-Creator repository. E2 scope and six frozen checks are recorded there at c0000af; this House branch retains the existing knowledge engine and adds an opt-in `discover` command. Legacy routing, held skill, M8 records and QEP remain unchanged.
