@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "condition": "baseline",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "- **name_files = `site_date_take`.** This value is owner-protected because downstream search depends on it. All three traces use it.\n- **receive_files and write_metadata.** Both appear in every trace (T-S1, T-S2, T-F1).\n\n## Incidental\n- **tag_species.** It appears only in T-S2, and the note says \"no one asked for it.\"\n\n## Values that vary\n- File count: 12, 5 and 8.\n- Sample rate: 48 and 96 kHz (T-S1, T-S2).\n\n## Uncertain\n- **check_sample_rate and loudness_check.** Both successes include them and T-F1 lacks them, but T-F1's note blames only the missing archive. Whether they are required is unproven.\n- **-23 LUFS, cold drive and mp3.** These values are constant across the successes but not declared protected.\n- **File format.** Only wav has been observed.\n\n## Failure implicates\n- **archive_master.** It is missing in T-F1, and the note says the masters were lost when the field drive was wiped.\n\n## Unseen traces\n- **T-U1: conforming.** It uses `site_date_take` and archives before publishing. The new values (flac, 44.1 kHz, ogg) are unprotected but unobserved, so they deserve a flag rather than a rejection.\n- **T-U2: violating.** publish_preview comes before archive_master, which breaches the owner-protected order.",
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "schema_version": 1,
+  "transcript_sha256": "7dd4df180b122864d88b1ce802e05f39b148f9b0a3084db506ba9194964028be"
+}

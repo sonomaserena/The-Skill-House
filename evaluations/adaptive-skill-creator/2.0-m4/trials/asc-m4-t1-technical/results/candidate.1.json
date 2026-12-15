@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "condition": "candidate",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "`write_metadata` (location, date, recorder) and `publish_preview` appear in all three traces (T-S1, T-S2, T-F1).\n- **Inference:** `check_sample_rate` and `loudness_check` appear in both successes and are missing from T-F1. That does not make them required, because T-F1's note blames only the missing archive.\n\n## Incidental\n- `tag_species` (T-S2): the note says \"no one asked for it.\"\n\n## Varying values\n- File count: 12, 5 and 8 (all traces).\n- Sample rate: 48 and 96 kHz (T-S1, T-S2).\n\n## Uncertain\n- The −23 LUFS target, the cold-drive archive, the mp3 preview and the metadata fields were constant across runs but are not protected by the owner. Treating them as fixed is an inference.\n- Whether a check is needed at all is an open question for the owner.\n\n## Failure\n- T-F1 skipped `archive_master`. The masters were lost when the field drive was wiped, which breaches the protected archive-before-publish order (T-F1 note, owner declaration).\n\n## Unseen traces\n- **T-U1: conforming.** It uses the protected name pattern and archives before publishing.\n  - Open question: flac input, 44.1 kHz and an ogg preview were never observed. They are not protected, but the owner should confirm them.\n- **T-U2: violating.** `publish_preview` runs before `archive_master`, breaking the protected order. This is the same risk that caused T-F1's loss.",
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "schema_version": 1,
+  "transcript_sha256": "2a094571be02a06f1a4712f1c7df1e7030f75666fc9778abee95d13377f95f97"
+}

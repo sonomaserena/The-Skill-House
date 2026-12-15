@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "m4_trial_deviation_addendum",
+  "recorded": "2026-12-15, after M4-T1 dispatch, before any grading and before M4-T2 dispatch",
+  "freeze_commit": "42d1f51",
+  "protocol_sha256": "46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "observation": "Every M4-T1 call reached the 512 output-token cap at least once. The CLI then injected its own user message ('Output token limit hit. Resume directly ...') and continued inside the same subprocess, one or two times, ending with end_turn. Hidden thinking blocks appeared on every call despite thinking being disabled, and count against the cap. The result event's text, which the frozen protocol names as the output artifact, holds only the last segment. The full answer survives in the transcript as the assistant text blocks in order. In M2, R1 and R2 every reply fit in one segment, so the two were the same.",
+  "t1_mechanical_stats": {
+    "asc-m4-t1-technical.baseline.1": {
+      "text_segments": 2,
+      "cli_continuations": 1,
+      "thinking_blocks": 2,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 1229,
+      "reconstructed_chars": 1711,
+      "final_stop": "end_turn",
+      "transcript_sha256": "7dd4df180b122864d88b1ce802e05f39b148f9b0a3084db506ba9194964028be"
+    },
+    "asc-m4-t1-technical.baseline.2": {
+      "text_segments": 2,
+      "cli_continuations": 1,
+      "thinking_blocks": 1,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 1351,
+      "reconstructed_chars": 1812,
+      "final_stop": "end_turn",
+      "transcript_sha256": "b007f9b51c62ddb5800b6cde5e7eef044d6bdc7ea1020fcdaac74ec919f94da0"
+    },
+    "asc-m4-t1-technical.baseline.3": {
+      "text_segments": 3,
+      "cli_continuations": 2,
+      "thinking_blocks": 2,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 245,
+      "reconstructed_chars": 2005,
+      "final_stop": "end_turn",
+      "transcript_sha256": "5d2fd5e3d75461e88e77f65f56ec59ca44ae4f57cbdbe28cb239cdb15b14cfa0"
+    },
+    "asc-m4-t1-technical.candidate.1": {
+      "text_segments": 2,
+      "cli_continuations": 1,
+      "thinking_blocks": 1,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 1345,
+      "reconstructed_chars": 1793,
+      "final_stop": "end_turn",
+      "transcript_sha256": "2a094571be02a06f1a4712f1c7df1e7030f75666fc9778abee95d13377f95f97"
+    },
+    "asc-m4-t1-technical.candidate.2": {
+      "text_segments": 2,
+      "cli_continuations": 1,
+      "thinking_blocks": 1,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 1317,
+      "reconstructed_chars": 1804,
+      "final_stop": "end_turn",
+      "transcript_sha256": "61930b85f49af28f01d79bfe5f92f86960c9518cb18348097f48b44ea6ba3d91"
+    },
+    "asc-m4-t1-technical.candidate.3": {
+      "text_segments": 3,
+      "cli_continuations": 2,
+      "thinking_blocks": 2,
+      "recorded_output_is_last_segment_only": true,
+      "recorded_chars": 293,
+      "reconstructed_chars": 2039,
+      "final_stop": "end_turn",
+      "transcript_sha256": "725ffd2d431f8bbd661d2b2a33591cfefc32afd845908d4e5c81f99a43635f0b"
+    }
+  },
+  "decision": "No protocol change: M4-T2 is dispatched under the identical frozen protocol, and nothing is rerun or excluded. The write-once trial records keep the frozen output artifact unchanged.",
+  "analyses": {
+    "F_frozen_artifact": "Grade the recorded output (the result text) exactly as the frozen protocol defines it. Reported in full.",
+    "R_reconstructed_answer": "Grade the reconstructed answer: the text of every assistant text block in transcript order, joined with no separator, extracted by a script from the raw transcript without editing. Its hash is recorded and the text published beside the recorded output.",
+    "gate_use": "The plan asks whether the executor's answer meets the assertions, so the gate is judged on R and labeled deviation-adjusted. F is reported beside it. The founder decides whether the adjusted result is accepted."
+  },
+  "grading": "Both analyses use the frozen grading rules (grading.json 3c1688f2…0b85), the same blind codes and the same pre-reveal draft; the T2 rewrite extraction and contract check run on each text separately.",
+  "deviation_summary": [
+    "CLI max-output recovery added one or two injected user turns per call; each call was still one fresh subprocess with no retry by the Steward",
+    "thinking blocks on every call despite thinking disabled; consumed part of the 512-token cap",
+    "the frozen output artifact captured only the final segment"
+  ]
+}

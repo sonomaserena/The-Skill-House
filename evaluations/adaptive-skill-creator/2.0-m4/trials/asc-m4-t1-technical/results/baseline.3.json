@@ -1,0 +1,10 @@
+{
+  "attempt": 3,
+  "condition": "baseline",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "to confirm, but they are not violations.\n- **T-U2: violates.** publish_preview (mp3) runs before archive_master, which breaks the owner's protected order. That is the same risk that lost T-F1's masters. All its other steps and values match T-S1.",
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "schema_version": 1,
+  "transcript_sha256": "5d2fd5e3d75461e88e77f65f56ec59ca44ae4f57cbdbe28cb239cdb15b14cfa0"
+}

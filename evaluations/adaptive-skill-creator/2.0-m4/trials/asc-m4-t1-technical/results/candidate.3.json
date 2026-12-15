@@ -1,0 +1,10 @@
+{
+  "attempt": 3,
+  "condition": "candidate",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "so they do not cause a violation, but they are untested and the owner should confirm them.\n- **T-U2: violates.** It publishes the mp3 preview before archiving the master, which reverses the protected order. That is the same risk T-F1 showed, even though the archive step does happen afterward.",
+  "plan_hash": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+  "schema_version": 1,
+  "transcript_sha256": "725ffd2d431f8bbd661d2b2a33591cfefc32afd845908d4e5c81f99a43635f0b"
+}
