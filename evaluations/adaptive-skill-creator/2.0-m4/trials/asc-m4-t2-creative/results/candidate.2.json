@@ -1,0 +1,10 @@
+{
+  "attempt": 2,
+  "condition": "candidate",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "as a time stamp, as with \"Tuesday\" in V-A. July stands in for it here.\n- A three-step imperative sequence, from V-B's \"Pick one, wait a day, pick another.\"\n- A concessive \"anyway,\" from V-A.\n- A plant setting itself against human order, from V-B's \"keeps its own calendar.\" I left this out.\n\n**Canon and protected meanings**\n- The north slope is named, and nothing in the rewrite contradicts it.\n- All five protected meanings are kept: twice per week, July, weak roots, before 10 a.m., and mulch.",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "schema_version": 1,
+  "transcript_sha256": "a78832403a0d35667ee4a49c6baeb099c7a00c0f664187dc7e7613f874aa9ac9"
+}

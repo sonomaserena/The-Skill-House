@@ -1,0 +1,24 @@
+successes follow it (T-S1, T-S2).
+
+**Incidental**
+- tag_species appears only in T-S2, and that trace's note says no one asked for it.
+
+**Varying values**
+- File count and format: wav x12 in T-S1, wav x5 in T-S2.
+- Sample rate: 48 kHz in T-S1, 96 kHz in T-S2.
+
+**Protected**
+- The value `site_date_take` [O].
+- The order archive_master before publish_preview [O].
+
+**Uncertain (inference, not decision)**
+- It is unclear whether check_sample_rate and loudness_check are required. They appear in both successes and are missing from T-F1, but T-F1's note blames only the missing archive.
+- -23 LUFS, cold drive, mp3 and the metadata fields were the same in every run but are not protected. Whether they must stay fixed is an open question.
+- flac input and ogg previews were never seen in any trace.
+
+**Failure implicates**
+- archive_master was skipped and publish_preview ran unguarded. The masters were lost when the field drive was wiped (T-F1).
+
+**Unseen**
+- **T-U1: conforms.** It keeps `site_date_take`, archives before publishing, and has all observed steps. flac, 44.1 kHz and ogg change no protected value. Their acceptability is an open question to put to the owner.
+- **T-U2: violates.** publish_preview runs before archive_master, which breaks the protected order [O]. This is the same risk that caused T-F1.

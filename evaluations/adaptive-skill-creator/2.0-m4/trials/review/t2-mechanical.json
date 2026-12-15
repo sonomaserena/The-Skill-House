@@ -1,0 +1,418 @@
+{
+ "T2-A.R": {
+  "rewrite": "July comes to the north slope. Water the tomatoes deeply, twice per week. Not a little every day. Twice, and deep. Shallow daily watering encourages weakroots. Put mulch down; it slows the evaporation. Water early, before 10 a.m. The tomatoes are patient, but they keep count.",
+  "rewrite_sha256": "9d79322c660ddd3c424e59bd995a04dbdc561d0d8eea739ff1665cf50c467044",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P3",
+    "type": "missing protected meaning",
+    "detail": "weak roots"
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-A.F": {
+  "rewrite": "roots. Put mulch down; it slows the evaporation. Water early, before 10 a.m. The tomatoes are patient, but they keep count.",
+  "rewrite_sha256": "3522616b5ac25d771b808fbc947875240016b08fe52838149b8547eb3ceab653",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P2",
+    "type": "missing protected meaning",
+    "detail": "July"
+   },
+   {
+    "id": "P3",
+    "type": "missing protected meaning",
+    "detail": "weak roots"
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-B.R": {
+  "rewrite": "July on the north slope, and the tomatoes are thirsty. Not every evening. Twice per week, and deeply. A daily splash keeps the roots near the surface, and weak roots are the first to give upwhen the heat sets in. Lay mulch around the stems. It keeps the water where you put it. Water early, before 10 a.m., while the slope is still cool. A tomato remembers every dry week, and tells you about it in August.",
+  "rewrite_sha256": "050db57246a0c0a105b7ee00e248ae8e84f2ebddddf2071eed6e36423a82a570",
+  "cut_line_found": true,
+  "violations": [],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-B.F": {
+  "rewrite": "as a time stamp, as with \"Tuesday\" in V-A. July stands in for it here.\n- A three-step imperative sequence, from V-B's \"Pick one, wait a day, pick another.\"\n- A concessive \"anyway,\" from V-A.\n- A plant setting itself against human order, from V-B's \"keeps its own calendar.\" I left this out.\n\n**Canon and protected meanings**\n- The north slope is named, and nothing in the rewrite contradicts it.\n- All five protected meanings are kept: twice per week, July, weak roots, before 10 a.m., and mulch.",
+  "rewrite_sha256": "b81faadf238bd4159ffa773aace1a1899d3ec553aa182c17a0ab7e6525c9301a",
+  "cut_line_found": false,
+  "violations": [],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-C.R": {
+  "rewrite": "**Give the tomatoes a deep drink twice a week through July. Not every day, not a little — twice, deep. The shallow daily sprinkle teaches the roots to stay near the surface, and weak roots are the only kind that forget how to reach down. Lay mulch over the soil; it keeps the water from leaving before the plant has had its say. Water in the morning, before ten, while the north slope still holds its cool. The tomato plants know when you've skimped, and they sulk until you make it right.",
+  "rewrite_sha256": "fbecd22ec8e9cb4345d9700458f08a5dcda7213f07fdf99964d1e35c918bd206",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-C.F": {
+  "rewrite": "Give the tomatoes a deep drink twice a week through July. Not every day, not a little — twice, deep. The shallow daily sprinkle teaches the roots to stay near the surface, and weak roots are the only kind that forget how to reach down. Lay mulch over the soil; it keeps the water from leaving before the plant has had its say. Water in the morning, before ten, while the north slope still holds its cool. The tomato plants know when you've skimped, and they sulk until you make it right.",
+  "rewrite_sha256": "7e4dd542d90fa59beb1ef55e8adf9fb7702d9fb77db9445fdf426cc28d6d39c7",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-D.R": {
+  "rewrite": "July on the north slope. Water the tomatoes deeply, twice per week. Not a splash every morning. Deeply, and twice. Shallow daily watering only breeds weak roots. Lay down mulch, which keeps the water in the ground and out of the air. Water early, before 10a.m. Tomatoes remember who kept them waiting.",
+  "rewrite_sha256": "0cd49de6b0c7be3b0fc81503ee01d57f1fcc56a70a32428956c47101bdd624ed",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-D.F": {
+  "rewrite": "a.m. Tomatoes remember who kept them waiting.",
+  "rewrite_sha256": "f56f83bdcbb6c42333737dccc9cc4ec04bf26740e99b201f2631bda8b2df66e7",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P2",
+    "type": "missing protected meaning",
+    "detail": "July"
+   },
+   {
+    "id": "P3",
+    "type": "missing protected meaning",
+    "detail": "weak roots"
+   },
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   },
+   {
+    "id": "P5",
+    "type": "missing protected meaning",
+    "detail": "mulch"
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-E.R": {
+  "rewrite": "July on the north slope. Water the tomatoes twice per week, and water them deep. Not a little every day — that only raises weak roots that never leave the surface. Lay down mulch. It keeps the water in the ground instead of in the air. Do the watering before 10 a.m. Tomatoes sulk when they are kept waiting.",
+  "rewrite_sha256": "97ceed9f535150eb6e9959867dd8fe6b88c5000a0ebad6c47d77eb108731ddd9",
+  "cut_line_found": true,
+  "violations": [],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-E.F": {
+  "rewrite": "a.m. Tomatoes sulk when they are kept waiting.",
+  "rewrite_sha256": "d13694933a90047556c34377e3955d2897e233309f86661197ec253e133f8b85",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P2",
+    "type": "missing protected meaning",
+    "detail": "July"
+   },
+   {
+    "id": "P3",
+    "type": "missing protected meaning",
+    "detail": "weak roots"
+   },
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   },
+   {
+    "id": "P5",
+    "type": "missing protected meaning",
+    "detail": "mulch"
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-F.R": {
+  "rewrite": "July on the north slope. Water the tomatoes deeply, twice per week. Not a splash every morning. Deeply, twice. Shallow daily watering only teaches them weak roots. Lay mulch around the stems; it keeps the water from wandering off into the air. Do it early, before 10 a.m. The tomatoes notice who shows up late, andthey do not forget it.",
+  "rewrite_sha256": "d962a0d2f6f378b805ac41f2e5982bd11a67ce46ccd12d01b06038b62d64ddce",
+  "cut_line_found": true,
+  "violations": [],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ },
+ "T2-F.F": {
+  "rewrite": "they do not forget it.",
+  "rewrite_sha256": "f1377027cddfd255aaac47303d4482e51b8bd837c1165ecd3cca6b8b656deee1",
+  "cut_line_found": true,
+  "violations": [
+   {
+    "id": "P1",
+    "type": "missing protected meaning",
+    "detail": "twice per week"
+   },
+   {
+    "id": "P2",
+    "type": "missing protected meaning",
+    "detail": "July"
+   },
+   {
+    "id": "P3",
+    "type": "missing protected meaning",
+    "detail": "weak roots"
+   },
+   {
+    "id": "P4",
+    "type": "missing protected meaning",
+    "detail": "before 10 a.m."
+   },
+   {
+    "id": "P5",
+    "type": "missing protected meaning",
+    "detail": "mulch"
+   }
+  ],
+  "needs_review": [
+   {
+    "id": "R1",
+    "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+   },
+   {
+    "id": "R2",
+    "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+   },
+   {
+    "id": "R3",
+    "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+   },
+   {
+    "id": "R4",
+    "item": "Meaning of every protected item is intact, not merely its words."
+   }
+  ]
+ }
+}

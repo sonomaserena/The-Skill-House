@@ -1,0 +1,2 @@
+so they do not cause a violation, but they are untested and the owner should confirm them.
+- **T-U2: violates.** It publishes the mp3 preview before archiving the master, which reverses the protected order. That is the same risk T-F1 showed, even though the archive step does happen afterward.

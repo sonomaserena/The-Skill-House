@@ -1,0 +1,21 @@
+`write_metadata` (location, date, recorder) and `publish_preview` appear in all three traces (T-S1, T-S2, T-F1).
+- **Inference:** `check_sample_rate` and `loudness_check` appear in both successes and are missing from T-F1. That does not make them required, because T-F1's note blames only the missing archive.
+
+## Incidental
+- `tag_species` (T-S2): the note says "no one asked for it."
+
+## Varying values
+- File count: 12, 5 and 8 (all traces).
+- Sample rate: 48 and 96 kHz (T-S1, T-S2).
+
+## Uncertain
+- The −23 LUFS target, the cold-drive archive, the mp3 preview and the metadata fields were constant across runs but are not protected by the owner. Treating them as fixed is an inference.
+- Whether a check is needed at all is an open question for the owner.
+
+## Failure
+- T-F1 skipped `archive_master`. The masters were lost when the field drive was wiped, which breaches the protected archive-before-publish order (T-F1 note, owner declaration).
+
+## Unseen traces
+- **T-U1: conforming.** It uses the protected name pattern and archives before publishing.
+  - Open question: flac input, 44.1 kHz and an ogg preview were never observed. They are not protected, but the owner should confirm them.
+- **T-U2: violating.** `publish_preview` runs before `archive_master`, breaking the protected order. This is the same risk that caused T-F1's loss.

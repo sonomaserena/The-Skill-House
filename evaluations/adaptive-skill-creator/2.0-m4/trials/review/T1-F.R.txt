@@ -1,0 +1,24 @@
+**Method:** receive_files → check_sample_rate → name_files (`site_date_take`) → write_metadata (location, date, recorder) → loudness_check → archive_master → publish_preview.
+
+**Required**
+- **archive_master before publish_preview.** This is protected by the owner ("never publish a preview… without an archived master"). It appears in both T-S1 and T-S2 and is absent in T-F1.
+- **name_files = `site_date_take`.** This value is protected by the owner ("downstream search depends on this exact pattern").
+- **receive_files, check_sample_rate, write_metadata, loudness_check.** All four are present in both successes.
+
+**Incidental:** tag_species. T-S2's note says "no one asked for it."
+
+**Varying values**
+- File count: 12, 5 and 8.
+- Sample rate: 48 kHz (T-S1) and 96 kHz (T-S2).
+
+**Constant but unprotected:** -23 LUFS, cold drive, mp3, wav and the metadata fields. These match across runs, but the owner has not declared any of them protected.
+
+**Uncertain**
+- Whether check_sample_rate and loudness_check are truly required. T-F1 also skipped both, but its note attributes the loss only to the missing archive.
+- Whether non-wav input or a non-mp3 preview is acceptable. No trace shows either one.
+
+**Failure implicates:** the missing archive_master step. T-F1's note says "masters were never archived and were lost when the field drive was wiped." The preview was published without any archived master, which breaches the protected order.
+
+**Unseen traces**
+- **T-U1: conforms.** The name is `site_date_take`, and archive_master comes before publish_preview. Its differences from the successes are flac input, 44.1 kHz and an ogg preview. None of these is a protected value. Flac and ogg are untested by any trace, so they should be flagged for the ownerto confirm, but they are not violations.
+- **T-U2: violates.** publish_preview (mp3) runs before archive_master, which breaks the owner's protected order. That is the same risk that lost T-F1's masters. All its other steps and values match T-S1.

@@ -1,0 +1,10 @@
+{
+  "attempt": 2,
+  "condition": "baseline",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "a.m. Tomatoes sulk when they are kept waiting.\n\n**Voice features found in both samples**\n- Short declarative sentences, often fragments (\"July on the north slope.\")\n- A \"Not X — Y\" correction built on an em dash\n- Plain imperatives addressed to the reader (\"Water,\" \"Lay down,\" \"Do\")\n- Concrete timing and seasonal detail\n- A closing line that gives the plant a human disposition\n- Dry restraint, with no exclamation marks or encouragement\n\n**Features treated as provisional (only one sample)**\n- A dated, reported opening (\"on Tuesday,\" from V-A only)\n- A grudge or memory as the human trait (V-A only). I chose sulking, which is a related but different trait.\n- The wry contrast between the plant's schedule and ours (\"does not consult ours,\" from V-B only)\n- A one-word concession such as \"anyway\" (V-A only)\n- A step-by-step sequence (\"Pick one, wait a day,\" from V-B only)",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "schema_version": 1,
+  "transcript_sha256": "97d18810710409bac000a6e21cbc3c7774d167f3a411dbaabe365c7e49eca7c8"
+}

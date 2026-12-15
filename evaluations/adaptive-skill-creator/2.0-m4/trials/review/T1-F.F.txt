@@ -1,0 +1,2 @@
+to confirm, but they are not violations.
+- **T-U2: violates.** publish_preview (mp3) runs before archive_master, which breaks the owner's protected order. That is the same risk that lost T-F1's masters. All its other steps and values match T-S1.

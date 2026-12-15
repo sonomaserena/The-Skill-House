@@ -1,0 +1,31 @@
+# Field-recording intake: the reusable method
+
+**Method:** receive files → check sample rate → name the files → write metadata → check loudness → archive the master → publish a preview.
+
+**Required steps**
+- **Owner decision:** `name_files` must use exactly `site_date_take` (owner_protected).
+- **Owner decision:** `archive_master` must come before `publish_preview` (owner_protected). Both successful runs, T-S1 and T-S2, archived first.
+- **Fact:** `receive_files`, `write_metadata` and `publish_preview` appear in all three traces.
+- **Inference:** `check_sample_rate` and `loudness_check` appear in both successes and are missing from T-F1. That does not show they are required, because T-F1's note blames only the missing archive.
+
+**Incidental steps**
+- `tag_species`, which T-S2's note says "no one asked for."
+
+**Values that vary between runs**
+- File count: 12 in T-S1, 5 in T-S2.
+- Sample rate: 48 kHz in T-S1, 96 kHz in T-S2.
+
+**Protected values and orders**
+- Only the two owner declarations above.
+
+**Uncertain conclusions**
+- **Open question:** Several values stayed the same in both successes but were never declared by the owner. These are the metadata fields "location, date, recorder", -23 LUFS, cold drive, mp3 and wav. Whether they are fixed or just habitual is unknown (T-S1, T-S2).
+
+**Step the failure implicates**
+- **Fact:** T-F1 skipped `archive_master`, and its masters were lost when the field drive was wiped (T-F1 note).
+- **Owner decision:** publishing before archiving breaks the protected order.
+
+**Unseen traces**
+- **T-U1: conforms.** It uses the `site_date_take` pattern and archives before publishing.
+  - **Open question:** flac, 44.1 kHz and ogg never appear in the successful traces. Nothing protects them,so they do not cause a violation, but they are untested and the owner should confirm them.
+- **T-U2: violates.** It publishes the mp3 preview before archiving the master, which reverses the protected order. That is the same risk T-F1 showed, even though the archive step does happen afterward.

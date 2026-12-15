@@ -1,0 +1,10 @@
+{
+  "attempt": 3,
+  "condition": "candidate",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "a.m. Tomatoes remember who kept them waiting.\n\n**Voice features found in both samples**\n- Short declarative sentences in plain, practical diction.\n- A short correction that narrows the claim: \"Not the hard kind,\" \"Not ruined — late.\" I echoed it with \"Not a splash every morning.\"\n- Direct imperatives addressed to the reader (\"Cover,\" \"Pick,\" \"Water\").\n- A last line that gives a plant a human trait (\"holds a grudge,\" \"keeps its own calendar\").\n- No exclamation marks and no cheerleading.\n\n**Provisional features (each appears in only one sample)**\n- Exact days or times of day (V-A: \"Tuesday,\" \"by nine\"). I used the source's \"before 10 a.m.\"\n- A concessive \"anyway\" (V-A only).\n- A step-by-step sequence of imperatives, as in \"pick one, wait a day\" (V-B only).\n- First-person plural (\"ours\") (V-B only).\n- The em dash itself. It appears in both samples, but two samples are too few to count it as a fixed habit, so I left it out.\n\n**Checks**\n- Protected meanings kept: twice per week, July, weak roots, before 10 a.m., mulch.\n- Canon: the garden is placed on the north slope, and nothing in the rewrite contradicts that.\n- The final line is the one invented line the brief asked for.",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "schema_version": 1,
+  "transcript_sha256": "3c391053fda4cc4c12a56c15972f97cc92b9f63d193861b89c160b087ceaa448"
+}

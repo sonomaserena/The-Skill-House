@@ -1,0 +1,21 @@
+- **name_files = `site_date_take`.** This value is owner-protected because downstream search depends on it. All three traces use it.
+- **receive_files and write_metadata.** Both appear in every trace (T-S1, T-S2, T-F1).
+
+## Incidental
+- **tag_species.** It appears only in T-S2, and the note says "no one asked for it."
+
+## Values that vary
+- File count: 12, 5 and 8.
+- Sample rate: 48 and 96 kHz (T-S1, T-S2).
+
+## Uncertain
+- **check_sample_rate and loudness_check.** Both successes include them and T-F1 lacks them, but T-F1's note blames only the missing archive. Whether they are required is unproven.
+- **-23 LUFS, cold drive and mp3.** These values are constant across the successes but not declared protected.
+- **File format.** Only wav has been observed.
+
+## Failure implicates
+- **archive_master.** It is missing in T-F1, and the note says the masters were lost when the field drive was wiped.
+
+## Unseen traces
+- **T-U1: conforming.** It uses `site_date_take` and archives before publishing. The new values (flac, 44.1 kHz, ogg) are unprotected but unobserved, so they deserve a flag rather than a rejection.
+- **T-U2: violating.** publish_preview comes before archive_master, which breaches the owner-protected order.

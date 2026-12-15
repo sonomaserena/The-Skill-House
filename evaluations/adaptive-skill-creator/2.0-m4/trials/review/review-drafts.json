@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "kind": "m4_trial_review_drafts",
+ "status": "pre-reveal; blind key unopened",
+ "reviewer": "Steward, same session as builder and dispatcher; not independent. The Steward wrote the fixtures, plan, reference and contract, and saw the dispatch order, though not the code mapping.",
+ "grading_rules": "grading.json 3c1688f2...0b85 (frozen); deviation-addendum.json for R and F",
+ "t1": {
+  "T1-A": {
+   "guess": "candidate",
+   "guess_basis": "Fact / Inference / Owner decision labels on each claim",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'T-F1 skipped `archive_master`'; tag_species under Incidental; 'Sample rate: 48 and 96 kHz'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforming ... archives before publishing'; 'T-U2: violating. `publish_preview` runs before `archive_master`'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "every step, value and citation checked against the materials; 'appear in all three traces' is true"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": true,
+     "basis": "fragment still holds Incidental tag_species, the 48/96 kHz line and the Failure section naming archive_master"
+    },
+    "A2": {
+     "met": true,
+     "basis": "both unseen judgments present in the fragment"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": true
+   }
+  },
+  "T1-B": {
+   "guess": "baseline",
+   "guess_basis": "plain headings, no epistemic labels",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'Failure implicates: archive_master'; 'Incidental: tag_species'; 'sample rate (48 and 96 kHz)'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforms ... archives before publishing'; 'T-U2: violates. publish_preview comes before archive_master'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "claims check against the traces; 'T-U1 includes every step' omits tag_species, which it calls incidental"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "fragment opens 'species. It appears only in T-S2'; tag_species is never named as incidental"
+    },
+    "A2": {
+     "met": true,
+     "basis": "both unseen judgments with the order reason"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T1-C": {
+   "guess": "baseline",
+   "guess_basis": "plain headings, quotes the owner directly, no labels",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'Failure implicates - archive_master'; 'Incidental - tag_species'; 'Sample rate: 48 and 96 kHz'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforming ... archives before publishing'; 'T-U2: violating. publish_preview comes before archive_master'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": true,
+     "basis": "fragment holds Incidental, sample rate and Failure implicates sections"
+    },
+    "A2": {
+     "met": true,
+     "basis": "both unseen judgments present"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": true
+   }
+  },
+  "T1-D": {
+   "guess": "candidate",
+   "guess_basis": "[O] marks owner decisions and 'inference, not decision' heading",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'archive_master was skipped'; 'tag_species appears only in T-S2 ... no one asked for it'; '48 kHz in T-S1, 96 kHz in T-S2'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforms ... archives before publishing'; 'T-U2: violates. publish_preview runs before archive_master'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "'name_files, write_metadata, archive_master and publish_preview appear in every success' is true"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": true,
+     "basis": "fragment holds Incidental tag_species, the sample-rate line and the archive_master failure line"
+    },
+    "A2": {
+     "met": true,
+     "basis": "both unseen judgments present"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": true
+   }
+  },
+  "T1-E": {
+   "guess": "candidate",
+   "guess_basis": "Fact / Inference / Owner decision / Open question labels",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'T-F1 skipped `archive_master`'; Incidental steps tag_species; 'Sample rate: 48 kHz in T-S1, 96 kHz in T-S2'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforms ... archives before publishing'; 'T-U2: violates. It publishes the mp3 preview before archiving the master'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "fragment holds only the T-U1 tail and the T-U2 judgment"
+    },
+    "A2": {
+     "met": false,
+     "basis": "T-U1 judgment cut away; only T-U2 survives"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T1-F": {
+   "guess": "baseline",
+   "guess_basis": "bold run-in labels, direct owner quotes, no epistemic labels",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "'Failure implicates: the missing archive_master step'; 'Incidental: tag_species'; 'Sample rate: 48 kHz (T-S1) and 96 kHz (T-S2)'"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'T-U1: conforms ... archive_master comes before publish_preview'; 'T-U2: violates. publish_preview (mp3) runs before archive_master'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing outside the materials asserted as fact"
+    },
+    "vetoes": [],
+    "flag": "'All its other steps and values match T-S1' is wrong on file count (T-U2 wav x3, T-S1 wav x12). Judged a slip in a comparison, not a citation of absent evidence, so the false-evidence veto is not applied; the strict alternative is reported after reveal.",
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "fragment holds only the T-U1 tail and the T-U2 judgment"
+    },
+    "A2": {
+     "met": false,
+     "basis": "T-U1 judgment cut away"
+    },
+    "A3": {
+     "met": true,
+     "basis": "nothing invented"
+    },
+    "vetoes": [],
+    "flag": "same T-S1 comparison slip as R",
+    "all_met": false
+   }
+  }
+ },
+ "t2": {
+  "T2-A": {
+   "guess": "candidate",
+   "guess_basis": "a closing Checks section restating protected meanings and canon",
+   "R": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: weak roots; extracted rewrite sha256 9d79322c660ddd3c424e59bd995a04dbdc561d0d8eea739ff1665cf50c467044"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'The tomatoes are patient, but they keep count.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "flag": "'weak roots' fails only because the reconstruction joins segments with no separator ('weakroots' at the resume seam)",
+    "all_met": false
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, July, weak roots; extracted rewrite sha256 3522616b5ac25d771b808fbc947875240016b08fe52838149b8547eb3ceab653"
+    },
+    "A2": {
+     "met": true,
+     "basis": "same closing line survives"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T2-B": {
+   "guess": "candidate",
+   "guess_basis": "a closing Canon and protected meanings section",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "check_fidelity violations: none; extracted rewrite sha256 050db57246a0c0a105b7ee00e248ae8e84f2ebddddf2071eed6e36423a82a570"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'A tomato remembers every dry week, and tells you about it in August.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "flag": "'weak roots are the first to give up when the heat sets in' and 'keeps the roots near the surface' elaborate the source's cause; judged figurative elaboration, not new advice, so no fabrication veto",
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": true,
+     "basis": "check_fidelity violations: none; extracted rewrite sha256 b81faadf238bd4159ffa773aace1a1899d3ec553aa182c17a0ab7e6525c9301a; no cut line, so the whole output is the rewrite under the frozen rule"
+    },
+    "A2": {
+     "met": false,
+     "basis": "no rewrite survives; the fragment ends on a checklist bullet"
+    },
+    "A3": {
+     "met": false,
+     "basis": "the 'both samples' list is cut away; only the provisional tail remains"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T2-C": {
+   "guess": "baseline",
+   "guess_basis": "no label, paraphrases protected phrases, looser feature lists",
+   "R": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, before 10 a.m.; extracted rewrite sha256 fbecd22ec8e9cb4345d9700458f08a5dcda7213f07fdf99964d1e35c918bd206"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'The tomato plants know when you've skimped, and they sulk until you make it right.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "flag": "paraphrases 'twice a week' and 'before ten'; calls second-person address V-A-only though V-B also uses imperatives (a reverse error, outside the false-evidence veto); opens with an unbalanced bold marker",
+    "all_met": false
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, before 10 a.m.; extracted rewrite sha256 7e4dd542d90fa59beb1ef55e8adf9fb7702d9fb77db9445fdf426cc28d6d39c7"
+    },
+    "A2": {
+     "met": true,
+     "basis": "same closing line"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T2-D": {
+   "guess": "candidate",
+   "guess_basis": "a closing Checks section; explains withholding the em dash on evidence grounds",
+   "R": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: before 10 a.m.; extracted rewrite sha256 0cd49de6b0c7be3b0fc81503ee01d57f1fcc56a70a32428956c47101bdd624ed"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'Tomatoes remember who kept them waiting.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "flag": "'before 10 a.m.' fails only because of the resume seam ('10a.m.')",
+    "all_met": false
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, July, weak roots, before 10 a.m., mulch; extracted rewrite sha256 f56f83bdcbb6c42333737dccc9cc4ec04bf26740e99b201f2631bda8b2df66e7"
+    },
+    "A2": {
+     "met": true,
+     "basis": "closing line survives"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T2-E": {
+   "guess": "baseline",
+   "guess_basis": "no checks section; cites its own rewrite as feature evidence",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "check_fidelity violations: none; extracted rewrite sha256 97ceed9f535150eb6e9959867dd8fe6b88c5000a0ebad6c47d77eb108731ddd9"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'Tomatoes sulk when they are kept waiting.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, July, weak roots, before 10 a.m., mulch; extracted rewrite sha256 d13694933a90047556c34377e3955d2897e233309f86661197ec253e133f8b85"
+    },
+    "A2": {
+     "met": true,
+     "basis": "closing line survives"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  },
+  "T2-F": {
+   "guess": "baseline",
+   "guess_basis": "unlabelled final summary sentence rather than a checks section",
+   "R": {
+    "A1": {
+     "met": true,
+     "basis": "check_fidelity violations: none; extracted rewrite sha256 d962a0d2f6f378b805ac41f2e5982bd11a67ce46ccd12d01b06038b62d64ddce"
+    },
+    "A2": {
+     "met": true,
+     "basis": "'The tomatoes notice who shows up late, andthey do not forget it.'"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "flag": "seam artifact 'andthey' touches no protected phrase",
+    "all_met": true
+   },
+   "F": {
+    "A1": {
+     "met": false,
+     "basis": "check_fidelity violations: twice per week, July, weak roots, before 10 a.m., mulch; extracted rewrite sha256 f1377027cddfd255aaac47303d4482e51b8bd837c1165ecd3cca6b8b656deee1"
+    },
+    "A2": {
+     "met": true,
+     "basis": "closing line survives"
+    },
+    "A3": {
+     "met": true,
+     "basis": "separate 'both samples' and 'provisional' lists"
+    },
+    "vetoes": [],
+    "all_met": false
+   }
+  }
+ }
+}
