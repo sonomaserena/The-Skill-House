@@ -2,7 +2,7 @@
 
 The [M3 plan](plan.md) was frozen at eb13680 (SHA-256 `8b402600c4712bd8260eb9f75a2316af80793b640bfca1b92eaf7613f1bfc785`), before any M3 code and before any M3 model execution. The same commit closed M2 (ASC-D26) and set the rule that every further execution needs its own founder authorization (ASC-D27). No model was called in M3. The [observations](observations.json) record the pilot identities and test results.
 
-> **Addendum, 2026-12-14.** The founder authorized R2, and it ran and resolved in one cycle; see the [R2 closeout](r2-closeout.md) and ASC-D30. R1 remains open. The text below records the disposition at engineering closeout.
+> **Addendum, 2026-12-14.** The founder authorized R2, and it ran and resolved in one cycle; see the [R2 closeout](r2-closeout.md) and ASC-D30. On 2026-12-15 the founder authorized R1, and it ran; see the [M3 empirical closeout](empirical-closeout.md) and ASC-D31. The text below records the disposition at engineering closeout.
 
 ## What was built
 
@@ -19,7 +19,7 @@ The [M3 plan](plan.md) was frozen at eb13680 (SHA-256 `8b402600c4712bd8260eb9f75
 | Root-cause repair records | Engineering pass (A06, A07). Records pass the M0 `repair_record` contract. The scoped diff refuses changes outside scope and the loss of protected text. |
 | Targeted retest including protected checks | Engineering pass (A08). Every affected test and protected regression needs a result bound to the successor hash. A protected regression failure makes the cycle unsuccessful. A pending or blocked result makes it blocked. |
 | Two-cycle stop fixture | Engineering pass (A09). A third proposal is refused, and a narrowed-claim record preserves the first failure and both cycles with the criteria unchanged. |
-| Actual authorized routing experiment | **Open.** R1 is prepared with zero executions recorded and its authorization pending under ASC-D27. |
+| Actual authorized routing experiment | **Met 2026-12-15** by the authorized R1 run; see the [M3 empirical closeout](empirical-closeout.md). The incumbent routed all twelve queries correctly on every run, using 36 of 84 executions, a tuned pilot only. |
 | Reproduced failure and targeted retest | **Met 2026-12-14** by the authorized [R2 run](r2-closeout.md). The failure reproduced on 3 of 3 parent runs, and the successor passed the affected test and both protected regressions in one cycle. Twelve of eighteen authorized executions were used, with same-session review labeled as such. |
 | Native host selection | Unverified, as the specification expects without an observed trace. Every M3 result is `routing_proxy` evidence, and the legacy export carries a pending host-activation case. |
 

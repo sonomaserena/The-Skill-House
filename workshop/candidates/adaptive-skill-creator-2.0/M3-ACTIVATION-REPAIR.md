@@ -14,6 +14,8 @@ python -m scripts.asc.activation packet WORKSPACE tuning incumbent ASC-R01 1
 python -m scripts.asc.activation record WORKSPACE tuning incumbent ASC-R01 1 REPLY.txt TRANSCRIPT.bin EXECUTOR --authorization REF
 ```
 
+`activation.render` turns a packet into the exact selector message: the instruction, one line per option in packet order, then the request. When a frozen plan still reads authorization pending, `Routing.grant` records the founder's authorization as a separate write-once record bound to the unchanged plan hash and capped at its frozen ceiling.
+
 A packet carries only the instruction, the option names and descriptions in a seeded order, and the request. A selector reply counts only if it names exactly one option. Anything else is recorded as invalid, never as a correct exclusion. A query without enough valid runs to decide is undetermined and reported apart from the confusion counts. Precision, recall and accuracy are null when their denominator is zero.
 
 The sequence enforces the S01 protocol:

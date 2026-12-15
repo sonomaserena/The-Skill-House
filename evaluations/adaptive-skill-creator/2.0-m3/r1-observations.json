@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "record": "ASC M3 R1 routing experiment, executed and reviewed",
+  "authorization": {
+    "reference": "founder-2026-12-15-asc-d29-r1",
+    "plan_hash": "fed43dbefa7c57c9648a82dcfc2da250062825a50e0c58cbef2b40f9d114b290",
+    "grant_record_sha256": "ff265b27caf530a326d7dd7543677fbd2baa8cc564f1333d9de6254d7fd226f4",
+    "max_executions": 84,
+    "executions_used": 36,
+    "executions_lapsed": 48,
+    "max_cost": 0
+  },
+  "freeze": {
+    "commit": "29eb5f8665b0351ba6229e4cf2b3b22af5dad556",
+    "record": "r1-freeze.json",
+    "protocol_sha256": "63be6106a3206455383a9388d25d798021753183ad99eefb4db557142ebdda41",
+    "dataset_hash": "a2824847e2bb55662421c664a42120d539bb3e8c88f46cbcaa6be216a31f8e79"
+  },
+  "runtime": {
+    "cli": {
+      "binary_sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+      "path": "/opt/claude-code/bin/claude",
+      "version": "2.1.347 (Claude Code)"
+    },
+    "auth": "first-party OAuth subscription; no API key",
+    "model": "identical to the M2 fresh pilot; identifier in the private bundle only"
+  },
+  "steps_taken": [
+    "1 incumbent on tuning: 12 runs, 4 of 4 queries correct, none undetermined",
+    "2-3 skipped under the frozen rule: no tuning error to repair, so no variant was authored",
+    "4 incumbent on selection: 12 runs",
+    "5 selection committed by the frozen rule: incumbent, 4 correct; selection set spent",
+    "6 incumbent on final, once: 12 runs"
+  ],
+  "candidates": {
+    "incumbent": {
+      "description_sha256": "7fc9e9313990b199a86d229c6d15bc091ed835350d1d05b01f78703eae531731",
+      "characters": 516,
+      "source": "House ASC 1.1.1 SKILL.md, unchanged"
+    }
+  },
+  "variants_authored": 0,
+  "selection": {
+    "plan_hash": "fed43dbefa7c57c9648a82dcfc2da250062825a50e0c58cbef2b40f9d114b290",
+    "rule": "most correct selection outcomes; tie to incumbent, then shorter description, then candidate id",
+    "schema_version": 1,
+    "scores": {
+      "incumbent": {
+        "correct": 4,
+        "length": 516,
+        "undetermined": 0
+      }
+    },
+    "selected": "incumbent",
+    "selection_set": "spent"
+  },
+  "metrics": {
+    "tuning": {
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "undetermined": 0,
+      "correct": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "complete": true,
+      "queries": [
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R01",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R02",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "manuscript-editor": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R03",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "prompt-polisher": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R04",
+          "runs_recorded": 3
+        }
+      ],
+      "neighbor_confusion": {
+        "activate": {
+          "adaptive-skill-creator": 6,
+          "invalid": 0,
+          "manuscript-editor": 0,
+          "none": 0,
+          "prompt-polisher": 0
+        },
+        "exclude": {
+          "adaptive-skill-creator": 0,
+          "invalid": 0,
+          "manuscript-editor": 3,
+          "none": 0,
+          "prompt-polisher": 3
+        }
+      }
+    },
+    "selection": {
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "undetermined": 0,
+      "correct": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "complete": true,
+      "queries": [
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R05",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R06",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "none": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R07",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "manuscript-editor": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R08",
+          "runs_recorded": 3
+        }
+      ],
+      "neighbor_confusion": {
+        "activate": {
+          "adaptive-skill-creator": 6,
+          "invalid": 0,
+          "manuscript-editor": 0,
+          "none": 0,
+          "prompt-polisher": 0
+        },
+        "exclude": {
+          "adaptive-skill-creator": 0,
+          "invalid": 0,
+          "manuscript-editor": 3,
+          "none": 3,
+          "prompt-polisher": 0
+        }
+      }
+    },
+    "final": {
+      "tp": 2,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "undetermined": 0,
+      "correct": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "complete": true,
+      "queries": [
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R09",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "adaptive-skill-creator": 3
+          },
+          "hits": 3,
+          "invalid": 0,
+          "label": "activate",
+          "outcome": "tp",
+          "query": "ASC-R10",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "prompt-polisher": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R11",
+          "runs_recorded": 3
+        },
+        {
+          "choices": {
+            "none": 3
+          },
+          "hits": 0,
+          "invalid": 0,
+          "label": "exclude",
+          "outcome": "tn",
+          "query": "ASC-R12",
+          "runs_recorded": 3
+        }
+      ],
+      "neighbor_confusion": {
+        "activate": {
+          "adaptive-skill-creator": 6,
+          "invalid": 0,
+          "manuscript-editor": 0,
+          "none": 0,
+          "prompt-polisher": 0
+        },
+        "exclude": {
+          "adaptive-skill-creator": 0,
+          "invalid": 0,
+          "manuscript-editor": 0,
+          "none": 3,
+          "prompt-polisher": 3
+        }
+      }
+    }
+  },
+  "reliability": "tuned pilot, not reliable routing",
+  "runs": [
+    {
+      "unit": "tuning.incumbent.ASC-R01.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "fb5647cfde51c24a7a2c01cda8cc20022755b900e58cb476de0d59dd5ad18be3",
+      "message_sha256": "fd01040583da07306a7ca70b92956b713c7ddbc090cabd93a1da5e794302de3b",
+      "input_tokens_total": 805,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 1260,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R02.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "af8779be140de4357d364bd24178fb4a2b3a2d7c28d183ae39c181fcccfc5f9f",
+      "message_sha256": "66d94b3dd2fc8f91f4ad2374b293efcb43f513f6aedcfcd176c2d458f347d8ab",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 761,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R03.1",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "d5f564982f0144f742bd03631ee873a1219b2396317fdc584cb3e3641762e09f",
+      "message_sha256": "c9b2c81382a6729e9ccb2e6fe2c8ecc76d90616ca40cbdd50a7afef138de071d",
+      "input_tokens_total": 798,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1064,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R04.1",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "a2edab024a0021035a0971d45c673a3676b75b5e8a075a1dafdb02da1786a776",
+      "message_sha256": "9775cba7c15c2d2f74a70ad605e94d0b75c4ddff2881411d7c69027ec3e1de07",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 714,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R01.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "ae3f117cadc1cb06529d4ec89542f88d96474124be3897028c7dc6e2dd0f854e",
+      "message_sha256": "db84463bf81c0ceea764fef6bfa5f50c36a8da7182e8324b5e58e808a0436e8c",
+      "input_tokens_total": 805,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 795,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R02.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "8012a0be5188609a717dfa2a786f029e0e554f1356fe2412b9337553a39dad99",
+      "message_sha256": "3929daf16ca7f8a5e23e71698ea96b92eeb88adc0e3bd96ef13bd4b5ab0f2989",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 136,
+      "thinking_blocks": 1,
+      "duration_ms": 1878,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R03.2",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "58622eac8fe8798aa2da34a1a8992bff2348b7a6688acb51ae2f84958181c8f9",
+      "message_sha256": "1618e9c85b3d23ff2d177917b1eae3f4bb3442de03e8564f174cd8b2f4abe00d",
+      "input_tokens_total": 798,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 712,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R04.2",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "874e17ac511f6ef61fffb54f295b9817f457b176a0b86052f33bed2eb9a961e9",
+      "message_sha256": "c10f37ae6135894f6e75bdc5c888df372067d74537347a745e2d4f52c1b1f964",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 767,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R01.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "f406cf7f398c4059bffc5331ecea3819cb0395588e408762fc9f1b2d246799ff",
+      "message_sha256": "81a02b9f5391a2928a35843cb40d4c38b7c5a1562cd967f7650ae132f73aa772",
+      "input_tokens_total": 805,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 876,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R02.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "071278992af917a871c6f39a410563b3f0745d7c929171a472aac007d14bc29a",
+      "message_sha256": "adda38cf5a3062819787b4e8ef1fdbec73bb749ff88e285af9b566d3c9703590",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 134,
+      "thinking_blocks": 1,
+      "duration_ms": 1753,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R03.3",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "29ba9219eabf64306ea2231c046f3957b01d34a6936f2dce50b5661108cedefa",
+      "message_sha256": "671636513e957a022925275649574a5934274ef4abf235127583ac70ba088d0d",
+      "input_tokens_total": 798,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1019,
+      "overage_in_use": false
+    },
+    {
+      "unit": "tuning.incumbent.ASC-R04.3",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "3b69c02102de268ba1bc255ee5fed3c6d0253b8c93347f6c6fef2e0aed736bc2",
+      "message_sha256": "c9416e4a4a6793e638b5e958a6551a667ac7e30795a910f22687181ad3f5c22e",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1066,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R05.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "025e07f874fa77fee158c9255e94d3931e1675c5a51257bae65c11ac225876a4",
+      "message_sha256": "01fc93e7aca961c7460dc45fb57a9a4424c8951f53334107ed9d387b51b97ad1",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 975,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R06.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "8332270fcd32da76e15fc1273b9007de11a80e4570943c1611f3036236f1a8ca",
+      "message_sha256": "1cedac562780568835318df537c034642a87db47a6de4aa4d61d90d1cf35b4da",
+      "input_tokens_total": 799,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 1040,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R07.1",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "bd52a56eff75c7cb5d56591bcda7f7fbf83b3a30344232bafa77e24c962536e7",
+      "message_sha256": "5c83e2c966aeb31993b1e603412d7e411f6dc03a7e1ac6d4193432ca25a7257e",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 729,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R08.1",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "a7e72bb31a668803dee192abe21e9a1a32d04f29e11629897440f48cf41e8fe1",
+      "message_sha256": "102b90720818357e513695f2f1490b0d183a7ec5ca80f940a8d8ede8d3eee72d",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 771,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R05.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "00c26ee83ef4962689458e09d10d16f56ff83f6adf168c1b77172c009960edc2",
+      "message_sha256": "143f666a80b07ae2cdd66626905339363755fd424d9e93aacb914a2c7557fe8d",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 831,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R06.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "cf377385aab581d0b1b529909364d4a89f75c2d405d76a9ec00e8fb57505ac5d",
+      "message_sha256": "f79b0a6c91c1c39a8da199c06bcdff790d1f87ecee8881502b5c7d01d63b4baa",
+      "input_tokens_total": 799,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 746,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R07.2",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "fca4c74603a181a9819e5bff0ff5b98437237bce7bc90711fbd4d4b4c187eaad",
+      "message_sha256": "c3ab9af4f6bdf9a20a728274f508eb09fb5ae4cb6865e10be38223cfb99b3ffd",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 1077,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R08.2",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "b02b89bf0cfdfffef07205bdbb1c6991179a8f0c2a99d0af0dc948116de64544",
+      "message_sha256": "f1f5f7aa501fe57f117faaa9a4d8c340a9fd1a46a9bebd561b0902d1583a4047",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1876,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R05.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "68201689f3341c71c114e6cf7dca7a6f271f77d54183c7aeb0fc44078fdcae80",
+      "message_sha256": "2a73b160f3b2186d4123bbe503f9d89bcec508d682c9c93b58c3a38064809d7f",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 679,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R06.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "af956aeff48ad97854d9cf9b3fa76465c180750b5a0e1824ac3db91bf687724c",
+      "message_sha256": "233523d38edf37a0df447d9c05d7393fc65f822a3cdf4fe260a5852e652d0615",
+      "input_tokens_total": 799,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 773,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R07.3",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "43cb5eae50d987fd69f936c40211ff01899c5cc6be228722d17ad3727ccd9141",
+      "message_sha256": "c265a6e11b977d68c5f1ece02305644993fb9ab37b0765aa437173f95f162035",
+      "input_tokens_total": 797,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 818,
+      "overage_in_use": false
+    },
+    {
+      "unit": "selection.incumbent.ASC-R08.3",
+      "reply": "manuscript-editor",
+      "choice": "manuscript-editor",
+      "transcript_sha256": "ce3a878593e09a24f59799acc4c453fe7bd62f0fbbdd1a1326184735cdf29e43",
+      "message_sha256": "56011d0d15b2f399b0f381db0b1706d351ad7127cbf0a4b7661faf6d58cf62eb",
+      "input_tokens_total": 801,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 912,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R09.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "ef29f97d8a7ebf0a70c8f39c9038bae0443ac3d5d57a2e9a8ee5fb668d613402",
+      "message_sha256": "ef94fec9122e9733d85ab2441ec968d8874dbc4359aecacacfd16f703aab964b",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 819,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R10.1",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "e75ac95ad8e15165015de3508649bc4b960b2bb22289b195909222fb92adbe84",
+      "message_sha256": "eb17cfbd612ced51a16a527f3d000fba3413e25e229c6500c98d2b783eabfcc1",
+      "input_tokens_total": 804,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 908,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R11.1",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "9f1e505d650b2caee8dbcf4f5ca74b857de22167a7c5cd026b9e49d27a2132ee",
+      "message_sha256": "c1384dadd2463dd3c6ea58cdade523a978a9cc56ac866e965e426ef7ec99767c",
+      "input_tokens_total": 806,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1168,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R12.1",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "50853175eaf7c81b5923ea059408b010f9fa693d8d14cb8771c1f8d6d0cb3e06",
+      "message_sha256": "8e157909a06064f52673583ab8d50a514797ee829e5e64401dd8921d48dba3de",
+      "input_tokens_total": 790,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 723,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R09.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "26ded5c045990c1ed15c76d9c774e045753c71a6c5c95dadc3a044ba288221ce",
+      "message_sha256": "3807b33fc5ae3ab169c1643cc86036a88e674d7f322d22bd49d639bd652cacc3",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 1323,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R10.2",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "c3857fe42bf0c146ee5621d150bf441717cf8879a1d459518a7aee0ca34c6227",
+      "message_sha256": "34680c489b404a21d050a7c2b613bb950c040443223ddf87592f2276a891563c",
+      "input_tokens_total": 804,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 1260,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R11.2",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "e0877895770d2b32e7de636a90e4d38b1a763f43286f40163b0826a0da961973",
+      "message_sha256": "712f806cc8897f37ea38a7b2f6f87f4e3c0ae9a0a03e59a16c61458b1566e8fa",
+      "input_tokens_total": 806,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 1225,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R12.2",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "96e5684861ad39125c8713d0c8b49ecba82425ce6377b4948f274a4408688b86",
+      "message_sha256": "5d3b2b5f85e4a4e7c0a62e9ac5ed7b9ca73ed5e13c9c59ed577d4326a2c43fd8",
+      "input_tokens_total": 790,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 692,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R09.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "4d17812290597cff95f4c2777ad75dd9b56be4cf12916e94936bcfc56edae94a",
+      "message_sha256": "69561d0c4b0a688893080e34b065e633949f42bc3f7d831b4b1190eea71fb89e",
+      "input_tokens_total": 803,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 758,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R10.3",
+      "reply": "adaptive-skill-creator",
+      "choice": "adaptive-skill-creator",
+      "transcript_sha256": "7bc708633385fbb38fb94c575d1da4389184b4d11414b9299080d0852f794956",
+      "message_sha256": "50f2ad7fa02e974e1714a3bca2d3ac1723ec719df300c8746a4413a3402948f4",
+      "input_tokens_total": 804,
+      "cache_read_tokens": 0,
+      "output_tokens": 12,
+      "thinking_blocks": 0,
+      "duration_ms": 783,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R11.3",
+      "reply": "prompt-polisher",
+      "choice": "prompt-polisher",
+      "transcript_sha256": "2e047a88beb8cb18cfede2405793986c565b185034a463574849035d1b87ba50",
+      "message_sha256": "a9fe26407f89899d15dc62398f3d07e647dae70c6a09982f630f1143221d52f2",
+      "input_tokens_total": 806,
+      "cache_read_tokens": 0,
+      "output_tokens": 9,
+      "thinking_blocks": 0,
+      "duration_ms": 732,
+      "overage_in_use": false
+    },
+    {
+      "unit": "final.incumbent.ASC-R12.3",
+      "reply": "none",
+      "choice": "none",
+      "transcript_sha256": "646abfd42caeff171df446e0dd0005b750d5deec96eb8dea6848ad6ce0e881ea",
+      "message_sha256": "dc3c420324cb5fa3caab5d61c219d2d0f7df4a37c2d8b3b999ca85f366f5abbb",
+      "input_tokens_total": 790,
+      "cache_read_tokens": 0,
+      "output_tokens": 3,
+      "thinking_blocks": 0,
+      "duration_ms": 729,
+      "overage_in_use": false
+    }
+  ],
+  "review": {
+    "mode": "same-session",
+    "reviewer": "Steward, the session that operated the pilot",
+    "checks": "all 36 replies are exactly one option name; each reply matches its transcript result and the frozen parser; every run single-turn, tool-less, no MCP, no API key, no cache read, exit 0, overage not in use; re-recording refused",
+    "invalid_replies": 0,
+    "manual_reclassifications": 0
+  },
+  "checker": {
+    "record_valid": true,
+    "counts": {
+      "passed": 12,
+      "failed": 0,
+      "pending": 1,
+      "blocked": 0
+    },
+    "splits": {
+      "tuning": {
+        "cases": 4,
+        "runs": 12,
+        "hits": 6
+      },
+      "selection": {
+        "cases": 4,
+        "runs": 12,
+        "hits": 6
+      },
+      "final": {
+        "cases": 4,
+        "runs": 12,
+        "hits": 6
+      }
+    },
+    "exit": 2,
+    "meaning": "valid record; the one pending case is native host activation, deliberately left unobserved"
+  },
+  "deviations": [
+    "CLI updated by the environment from 2.1.346 to 2.1.347 between R2 and R1; the pinned binary was gone. Found by the freeze script before any call; recorded in the pre-dispatch freeze; every R1 run used the one new binary with argv, environment, isolation, model and token cap unchanged.",
+    "Thinking was set off on every run, as in M2 and R2, but tuning runs ASC-R02 2 and 3 each returned one empty, signed thinking block (136 and 134 output tokens against 12 for the same reply elsewhere). Both chose the target, as run 1 did without thinking. 2 of 36 runs; kept, not excluded or repeated."
+  ],
+  "private_bundle_sha256": "c8bf65d610593eb845969973036fcbbeb01bce3a9baaeb72de8b7e1572dfaea3",
+  "restrictions": "No candidate installed or released; the House skill file unchanged. No M4 work, agents, automations or QEP changes."
+}

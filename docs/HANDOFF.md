@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M3 R1 executed; every M3 acceptance criterion met
+
+- Branch claude/quirky-fermi-5q9pz3 from main 545e75c. The founder approved the R2 closeout and authorized R1 (plan `fed43dbe…b290`, at most 84 executions, M2 protocol, zero charge, stop on overage, same-session review). The routing tool gained `grant` and `render` with tests, and everything was frozen and pushed at 29eb5f8 before dispatch.
+- Deviation found before dispatch: the environment updated the CLI from 2.1.346 to 2.1.347, and the pinned binary is gone. R1 ran on the new binary with the protocol otherwise unchanged.
+- Results: the House 1.1.1 description routed all 12 queries correctly on every run in tuning, selection and final, with no invalid replies. No variant was warranted, so 36 executions ran and 48 lapse. The v1 checker reports a valid record, 12 passed and 1 pending (host activation), exit 2. Two tuning runs returned hidden reasoning despite thinking being disabled; they were kept. See the [M3 empirical closeout](../evaluations/adaptive-skill-creator/2.0-m3/empirical-closeout.md), [R1 observations](../evaluations/adaptive-skill-creator/2.0-m3/r1-observations.json) and ASC-D31.
+- Private bundle `c8bf65d6…aea3` was delivered to the founder. Next: the founder confirms custody of the R1 bundle (and, if not already, R2's `4078b48c…cfde`) and decides M3 closure and any M4 direction. M4 has not started, and the QEP suspension is unchanged. No agents, automations, installs, releases or QEP writes.
+
 ## 2026-12-14 — ASC M3 R2 executed: failure reproduced, repair resolved in one cycle
 
 - Branch claude/quirky-fermi-5q9pz3 from main 716e80e. The founder authorized R2 only (ASC-D29): case `6bc1010f…4b5d`, at most 18 executions, the M2 protocol, zero charge, stop on overage, same-session review. The grant is a write-once record bound to the unchanged case hash; the repair tool gained `grant` with tests. Everything was frozen and pushed at d00b947 before dispatch.
