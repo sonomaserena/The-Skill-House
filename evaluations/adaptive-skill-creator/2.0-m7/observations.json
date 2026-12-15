@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "asc_m7_observations",
+  "base": "3df202f778c6a14b8ae5498aa13745c53ff1c60d",
+  "plan_freeze": "beac34313e396292ee891bf049296df4ab29d168",
+  "ci": [
+    {
+      "commit": "94d0a3af257ce91ef863f5cb1fead38e342fe861",
+      "run": 49546606948,
+      "job": 152549430523,
+      "conclusion": "success",
+      "tests": 203,
+      "new_m7_tests": 12
+    },
+    {
+      "commit": "779eb6ae560ec4cdc854a44af08d1e37b768658a",
+      "run": 49546849725,
+      "job": 152550260541,
+      "conclusion": "success",
+      "tests": 204,
+      "new_m7_tests": 13,
+      "structural_errors": 0,
+      "prior_advisories": 11
+    }
+  ],
+  "synthetic": {
+    "carry_count": 0,
+    "cases": 2,
+    "changed_paths": [
+      "SKILL.md"
+    ],
+    "checkpoints_changed": 0,
+    "distinct_successor": true,
+    "events": 2,
+    "kind": "asc_m7_synthetic_observation",
+    "live_writes": 0,
+    "mode": "synthetic",
+    "parent_preserved": true,
+    "release_allowed": false,
+    "replays_inserted": 0,
+    "retest_count": 14,
+    "successor_score": null,
+    "successor_status": "blocked",
+    "wrong_owner_denied": true
+  },
+  "handoff": {
+    "delivery": "pending",
+    "qualification": "unassessed",
+    "release_allowed": false,
+    "identity": "proposed Workshop content-addressed namespace, edition and standard 1.0",
+    "evidence_refs": 4,
+    "production_acl_verified": false
+  },
+  "disposition": {
+    "engineering": "verified",
+    "operational": "blocked by QEP suspension",
+    "m8": "not started; cross-milestone dependency and execution budget must be resolved",
+    "model_calls": 0,
+    "live_registry_writes": 0
+  }
+}

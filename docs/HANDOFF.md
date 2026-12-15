@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M7 engineering verified; operational gate blocked
+
+- Base 3df202f (M6 main Validate 49545042083 passed); branch asc/m7-skill-house-integration. Plan beac343 frozen before code ba8af20; initial tests 94d0a3a passed Validate 49546606948 (203). Hardened 779eb6a passed Validate 49546849725 (204 tests, 13 M7, zero errors, 11 prior advisories). Final docs commit must pass before merge.
+- [M7 manual](../workshop/candidates/adaptive-skill-creator-2.0/M7-INTEGRATION.md), [role map](../workshop/candidates/adaptive-skill-creator-2.0/M7-BOUNDARIES.md), [report](../evaluations/adaptive-skill-creator/2.0-m7/report.md), [observations](../evaluations/adaptive-skill-creator/2.0-m7/observations.json). Exact pending handoff verifies compiler bytes, manifest, archive, scope, provenance and rollback. Synthetic in-memory QEP exercise: two distinct events and cases, no duplicate replay, zero checkpoints, parent preserved, successor blocked/unscored, 14 retests, no carried proof. No production ACL or delivery claim.
+- ASC-D42/D43: engineering verified; operational acceptance remains blocked by owner QEP suspension. Live intake/reassessment, QEP corrective work, release, installation, automation and independent agents remain unauthorized. No model calls. Do not advance across a blocking dependency without explicit bounded scope. M8 comparative planning may be assessed separately from live QEP; full benchmark needs frozen plan, actual runtime and applicable budget/independence authorization. No M8 implementation or dispatch occurred.
+
 ## 2026-12-15 — ASC M6 Studio acceptance met; M7 read-only/synthetic next
 
 - Base 984d619, branch asc/m6-evaluation-studio. Plan caccb83 frozen first; implementation 16c44e3; initial tests 3e5245f passed Validate 49543814894 (190). Identity and schema hardening edd35a6 had one headless browser download timeout (49544248682); test-only harness adjustment b341a59 passed Validate 49544536888 (191 tests, 12 M6, 0 errors, 11 prior advisories). Final docs commit must pass before merge.
