@@ -33,7 +33,7 @@ These are Steward trials in the same session, run on the frozen fixtures. They a
 | One authorized source-to-reference pilot with exact source trace | Met | Seven traces verified at blob |
 | Rejected redundant or incompatible insight | Met | Three redundant, five incompatible, two low leverage |
 | Private-data boundary check | Met | Vocabulary-restricted query; hashed check clean |
-| Creative and technical reverse-engineering trials on unseen inputs | Met in-session; executor trials open | M4-T1 and M4-T2 frozen, authorization pending |
+| Creative and technical reverse-engineering trials on unseen inputs | Met in-session; executor trials run (12 of 12) | Technical met; creative candidate not met under the frozen bar. See the [empirical closeout](empirical-closeout.md) (ASC-D35) |
 | No invented dependencies or source claims | Met | Every claim verified at bytes; dependencies taken from the sources |
 | Missing source and prompt injection tested | Met | K02 and K04 fixtures; real scan recorded |
 

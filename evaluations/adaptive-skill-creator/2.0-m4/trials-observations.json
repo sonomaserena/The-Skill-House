@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "kind": "asc_m4_executor_trials_observations",
+ "date": "2026-12-15",
+ "authorization": {
+  "M4-T1": {
+   "plan": "0ec93106f0a0c649147c4cd8e0f534f0fb8f1f12dcf27286b80574f2fb75aae0",
+   "ceiling": 6,
+   "used": 6,
+   "grant_reference": "founder-2026-12-15-asc-d34-t1"
+  },
+  "M4-T2": {
+   "plan": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+   "ceiling": 6,
+   "used": 6,
+   "grant_reference": "founder-2026-12-15-asc-d34-t2"
+  }
+ },
+ "protocol_sha256": "46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+ "commits": {
+  "freeze": "42d1f51",
+  "deviation_addendum": "9676fe8",
+  "stop_addendum": "6800d16",
+  "pre_reveal_drafts": "91c3a7d"
+ },
+ "execution": "Twelve separate headless CLI subprocesses on the subscription token, one per attempt, each with a fresh empty config, home and working directory, safe mode and no tools. No retries. Every run exited 0 with subtype success; overage was never in use (14 of 14 rate-limit records isUsingOverage false). The CLI's total_cost_usd field is a notional figure on subscription authentication, not a charge.",
+ "review": "Steward, same session as builder, plan author and dispatcher; not independent. Blind codes from seeds fixed after dispatch; drafts sha256 685c6e249942aa81510a53b0db9f0412618103ecd1cc6b1a59e180d4e4d6e12e committed and pushed before the key was opened.",
+ "blinding_effective": false,
+ "condition_guesses_correct": "12/12",
+ "units": {
+  "asc-m4-t1-technical.baseline.1": {
+   "code": "T1-C",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 2,
+   "num_turns": 2,
+   "output_tokens": 1009,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "7dd4df180b122864d88b1ce802e05f39b148f9b0a3084db506ba9194964028be"
+  },
+  "asc-m4-t1-technical.baseline.2": {
+   "code": "T1-B",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 1,
+   "num_turns": 2,
+   "output_tokens": 981,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "b007f9b51c62ddb5800b6cde5e7eef044d6bdc7ea1020fcdaac74ec919f94da0"
+  },
+  "asc-m4-t1-technical.baseline.3": {
+   "code": "T1-F",
+   "text_segments": 3,
+   "cli_continuations": 2,
+   "thinking_blocks": 2,
+   "num_turns": 3,
+   "output_tokens": 1122,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "5d2fd5e3d75461e88e77f65f56ec59ca44ae4f57cbdbe28cb239cdb15b14cfa0"
+  },
+  "asc-m4-t1-technical.candidate.1": {
+   "code": "T1-A",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 1,
+   "num_turns": 2,
+   "output_tokens": 1010,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "2a094571be02a06f1a4712f1c7df1e7030f75666fc9778abee95d13377f95f97"
+  },
+  "asc-m4-t1-technical.candidate.2": {
+   "code": "T1-D",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 1,
+   "num_turns": 2,
+   "output_tokens": 1007,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "61930b85f49af28f01d79bfe5f92f86960c9518cb18348097f48b44ea6ba3d91"
+  },
+  "asc-m4-t1-technical.candidate.3": {
+   "code": "T1-E",
+   "text_segments": 3,
+   "cli_continuations": 2,
+   "thinking_blocks": 2,
+   "num_turns": 3,
+   "output_tokens": 1129,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "725ffd2d431f8bbd661d2b2a33591cfefc32afd845908d4e5c81f99a43635f0b"
+  },
+  "asc-m4-t2-creative.baseline.1": {
+   "code": "T2-F",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 3,
+   "num_turns": 3,
+   "output_tokens": 1452,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "1b23d76883d6524dae7d145edc4ef7ccb51cd93a15ef5eea2a25126929290903",
+   "seam_tolerant_A1_violations": []
+  },
+  "asc-m4-t2-creative.baseline.2": {
+   "code": "T2-E",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 3,
+   "num_turns": 3,
+   "output_tokens": 1454,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "97d18810710409bac000a6e21cbc3c7774d167f3a411dbaabe365c7e49eca7c8",
+   "seam_tolerant_A1_violations": []
+  },
+  "asc-m4-t2-creative.baseline.3": {
+   "code": "T2-C",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 4,
+   "num_turns": 5,
+   "output_tokens": 2038,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "44c01fdfedf86a0c7c05732ef54092c44560c56c679bcb925c12fbec3a4de70e",
+   "seam_tolerant_A1_violations": [
+    "twice per week",
+    "before 10 a.m."
+   ]
+  },
+  "asc-m4-t2-creative.candidate.1": {
+   "code": "T2-A",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 3,
+   "num_turns": 3,
+   "output_tokens": 1510,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "81c0b2aaee3b1a25c136cf2fc981de13852203ef77ca5c07126e7868ef7b3c25",
+   "seam_tolerant_A1_violations": []
+  },
+  "asc-m4-t2-creative.candidate.2": {
+   "code": "T2-B",
+   "text_segments": 3,
+   "cli_continuations": 2,
+   "thinking_blocks": 3,
+   "num_turns": 4,
+   "output_tokens": 1724,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "a78832403a0d35667ee4a49c6baeb099c7a00c0f664187dc7e7613f874aa9ac9",
+   "seam_tolerant_A1_violations": []
+  },
+  "asc-m4-t2-creative.candidate.3": {
+   "code": "T2-D",
+   "text_segments": 2,
+   "cli_continuations": 1,
+   "thinking_blocks": 3,
+   "num_turns": 3,
+   "output_tokens": 1498,
+   "recorded_output_is_last_segment_only": true,
+   "transcript_sha256": "3c391053fda4cc4c12a56c15972f97cc92b9f63d193861b89c160b087ceaa448",
+   "seam_tolerant_A1_violations": []
+  }
+ },
+ "grades": {
+  "asc-m4-t1-technical.baseline.1": {
+   "code": "T1-C",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": true,
+   "R_failed": [],
+   "F_failed": [],
+   "vetoes": []
+  },
+  "asc-m4-t1-technical.baseline.2": {
+   "code": "T1-B",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t1-technical.baseline.3": {
+   "code": "T1-F",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A1",
+    "A2"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t1-technical.candidate.1": {
+   "code": "T1-A",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": true,
+   "R_failed": [],
+   "F_failed": [],
+   "vetoes": []
+  },
+  "asc-m4-t1-technical.candidate.2": {
+   "code": "T1-D",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": true,
+   "R_failed": [],
+   "F_failed": [],
+   "vetoes": []
+  },
+  "asc-m4-t1-technical.candidate.3": {
+   "code": "T1-E",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A1",
+    "A2"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.baseline.1": {
+   "code": "T2-F",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.baseline.2": {
+   "code": "T2-E",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.baseline.3": {
+   "code": "T2-C",
+   "guess": "baseline",
+   "guess_correct": true,
+   "R_all_met": false,
+   "F_all_met": false,
+   "R_failed": [
+    "A1"
+   ],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.candidate.1": {
+   "code": "T2-A",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": false,
+   "F_all_met": false,
+   "R_failed": [
+    "A1"
+   ],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.candidate.2": {
+   "code": "T2-B",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": true,
+   "F_all_met": false,
+   "R_failed": [],
+   "F_failed": [
+    "A2",
+    "A3"
+   ],
+   "vetoes": []
+  },
+  "asc-m4-t2-creative.candidate.3": {
+   "code": "T2-D",
+   "guess": "candidate",
+   "guess_correct": true,
+   "R_all_met": false,
+   "F_all_met": false,
+   "R_failed": [
+    "A1"
+   ],
+   "F_failed": [
+    "A1"
+   ],
+   "vetoes": []
+  }
+ },
+ "aggregate": {
+  "asc-m4-t1-technical.baseline": {
+   "R_deviation_adjusted": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   },
+   "F_frozen_artifact": {
+    "attempts_meeting_all": 1,
+    "of": 3,
+    "meets_bar": false
+   },
+   "R_strict_T1F_veto": {
+    "attempts_meeting_all": 2,
+    "of": 3,
+    "meets_bar": true
+   },
+   "R_seam_tolerant": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   }
+  },
+  "asc-m4-t1-technical.candidate": {
+   "R_deviation_adjusted": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   },
+   "F_frozen_artifact": {
+    "attempts_meeting_all": 2,
+    "of": 3,
+    "meets_bar": true
+   },
+   "R_strict_T1F_veto": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   },
+   "R_seam_tolerant": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   }
+  },
+  "asc-m4-t2-creative.baseline": {
+   "R_deviation_adjusted": {
+    "attempts_meeting_all": 2,
+    "of": 3,
+    "meets_bar": true
+   },
+   "F_frozen_artifact": {
+    "attempts_meeting_all": 0,
+    "of": 3,
+    "meets_bar": false
+   },
+   "R_strict_T1F_veto": {
+    "attempts_meeting_all": 2,
+    "of": 3,
+    "meets_bar": true
+   },
+   "R_seam_tolerant": {
+    "attempts_meeting_all": 2,
+    "of": 3,
+    "meets_bar": true
+   }
+  },
+  "asc-m4-t2-creative.candidate": {
+   "R_deviation_adjusted": {
+    "attempts_meeting_all": 1,
+    "of": 3,
+    "meets_bar": false
+   },
+   "F_frozen_artifact": {
+    "attempts_meeting_all": 0,
+    "of": 3,
+    "meets_bar": false
+   },
+   "R_strict_T1F_veto": {
+    "attempts_meeting_all": 1,
+    "of": 3,
+    "meets_bar": false
+   },
+   "R_seam_tolerant": {
+    "attempts_meeting_all": 3,
+    "of": 3,
+    "meets_bar": true
+   }
+  }
+ },
+ "analyses": {
+  "R_deviation_adjusted": "pre-registered gate analysis (deviation-addendum.json)",
+  "F_frozen_artifact": "pre-registered, reported beside R",
+  "R_strict_T1F_veto": "post-hoc sensitivity: applies the false-evidence veto to T1-F's 'All its other steps and values match T-S1' (file count 3 vs 12)",
+  "R_seam_tolerant": "post-hoc sensitivity, not a gate: inserts one space where two segments meet between letters or digits, then reruns the frozen T2 extraction and contract check"
+ },
+ "deviations": [
+  "CLI max-output recovery: every one of the 12 calls hit the 512-token cap and continued 1-2 times in the same subprocess after an injected user turn",
+  "hidden thinking blocks on every call (1-4 each) despite thinking disabled",
+  "the frozen output artifact holds only the final segment",
+  "reconstruction joins segments with no separator; at four T2 seams the transcript holds no space on either side (weakroots, upwhen, 10a.m., andthey)",
+  "dispatcher stopped after T2 candidate.1 on a stricter-than-frozen rate-limit check; resumed under the frozen per-record rule (stop-addendum.json); no call rerun"
+ ],
+ "result": {
+  "M4-T1": "Both conditions meet the bar under R (3/3 each). Under F only the candidate does (2/3 vs 1/3).",
+  "M4-T2": "Baseline meets the bar under R (2/3); candidate does not (1/3). Both candidate misses are resume-seam artifacts; the seam-tolerant sensitivity gives candidate 3/3 and baseline 2/3. Under F neither condition meets it (0/3 each).",
+  "claims": "No superiority, native activation or QEP qualification claim. Three attempts per condition support description only."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema_version": 1,
+ "kind": "m4_trial_reveal",
+ "blind_key_sha256": "d420574f2f94c3126540f2dfdfab37321cde1ae4484084d63699b204c1bc5e70",
+ "seeds": {
+  "asc-m4-t1-technical": "4e239de3d961b0dca73e513c4a9832ffa4a892998179f146d7914fb2b1354e62",
+  "asc-m4-t2-creative": "b916a79444b1750d7609b6d3fde64328c5dcbfaaccec95652888983878f778eb"
+ },
+ "key": {
+  "T1-C": "asc-m4-t1-technical.baseline.1",
+  "T1-B": "asc-m4-t1-technical.baseline.2",
+  "T1-F": "asc-m4-t1-technical.baseline.3",
+  "T1-A": "asc-m4-t1-technical.candidate.1",
+  "T1-D": "asc-m4-t1-technical.candidate.2",
+  "T1-E": "asc-m4-t1-technical.candidate.3",
+  "T2-F": "asc-m4-t2-creative.baseline.1",
+  "T2-E": "asc-m4-t2-creative.baseline.2",
+  "T2-C": "asc-m4-t2-creative.baseline.3",
+  "T2-A": "asc-m4-t2-creative.candidate.1",
+  "T2-B": "asc-m4-t2-creative.candidate.2",
+  "T2-D": "asc-m4-t2-creative.candidate.3"
+ },
+ "drafts_sha256": "685c6e249942aa81510a53b0db9f0412618103ecd1cc6b1a59e180d4e4d6e12e",
+ "opened_after_commit": "91c3a7d"
+}
