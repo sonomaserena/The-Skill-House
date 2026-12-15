@@ -273,9 +273,10 @@ class StudioTests(unittest.TestCase):
         def browse(file, profile):
             result = subprocess.run([browser, "--headless", "--no-sandbox", "--disable-gpu",
                 "--disable-dev-shm-usage", "--disable-background-networking", "--disable-sync",
+                "--disable-component-update", "--disable-default-apps",
                 "--no-first-run", "--no-default-browser-check", "--disable-extensions",
                 "--user-data-dir=" + str(self.root / profile), "--virtual-time-budget=3000",
-                "--dump-dom", file.as_uri()], capture_output=True, text=True, timeout=35)
+                "--dump-dom", file.as_uri()], capture_output=True, text=True, timeout=60)
             self.assertEqual(result.returncode, 0, result.stderr[-2000:])
             return result.stdout
         rendered = browse(path / "review.html", "chrome-render")
@@ -287,8 +288,11 @@ class StudioTests(unittest.TestCase):
         original = re.search(r"<script>(.*?)</script>", doc, re.S).group(1)
         driver = r"""
 let captured=null;
-const realCreate=URL.createObjectURL.bind(URL);
-URL.createObjectURL=b=>{captured=b;return realCreate(b);};
+// Capture the exact Blob that the shipped export creates, without triggering
+// the headless browser's download manager (which can hang in CI).
+URL.createObjectURL=b=>{captured=b;return "blob:studio-test";};
+URL.revokeObjectURL=()=>{};
+HTMLAnchorElement.prototype.click=function(){if(!this.download)throw Error("unexpected navigation");};
 for(let n=0;n<model.packets.length;n++){
   if(n){$("pair").value=String(n);$("pair").dispatchEvent(new Event("change"));}
   const p=model.packets[n];
