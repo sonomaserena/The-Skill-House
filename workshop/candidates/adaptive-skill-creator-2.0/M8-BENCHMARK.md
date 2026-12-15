@@ -32,3 +32,7 @@ python -m scripts.asc.m8_pilot grade /private/downstream-output.txt
 ```
 
 Send only messages, not variant metadata, and preserve exact input/output and raw transcripts. Grade every creator against frozen criteria using quoted evidence, review critical vetoes, and report downstream mechanical checks separately from creator judgment. Mark nonconforming/missing slots explicitly; report observed denominators and limitations. No independent or superiority claim. A complete full benchmark still requires six-category pilots, a separate final freeze with independent held-outs, repetitions where justified and authorized, and a consolidated budget decision. Preserve QEP operational suspension. See [preparation report](../../../evaluations/adaptive-skill-creator/2.0-m8/preparation-report.md) and [observations](../../../evaluations/adaptive-skill-creator/2.0-m8/preparation-observations.json).
+
+## Data pilot result
+
+The frozen data pilot ran on 2026-12-15 under grant `steward-2026-12-15-asc-d37-m8-data-pilot`. See the [pilot report](../../../evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md). Two lessons apply to the remaining category pilots. A 4,096-token cap that includes hidden reasoning is too small for the largest creator package, and the CLI's continuation cannot be switched off, only detected. A downstream brief the model already solves without a skill cannot separate conditions.

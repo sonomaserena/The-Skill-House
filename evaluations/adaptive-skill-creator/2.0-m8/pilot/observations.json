@@ -1,0 +1,695 @@
+{
+  "schema_version": 1,
+  "kind": "m8_pilot_observations",
+  "plan_hash": "7db6b8d5bfb062e6914a676bd66006c0ca27212ba0d95d8fee90d0e24f56015b",
+  "grant_reference": "steward-2026-12-15-asc-d37-m8-data-pilot",
+  "freeze_commit": "a4acca7",
+  "dispatch_freeze_sha256": "de00a22127840255affaa94926907a55b235146e09ae7eb8dda79c66943dc26a",
+  "executions": {
+    "ceiling": 11,
+    "used": 10,
+    "lapsed": 1,
+    "retries": 0,
+    "stop_events": 0,
+    "stopped": null
+  },
+  "denominators": {
+    "creator": {
+      "planned": 5,
+      "dispatched": 5,
+      "complete_valid": 4,
+      "invalid_resumed": 1,
+      "conforming_single_skill": 4
+    },
+    "downstream_generated_skill": {
+      "planned": 5,
+      "dispatched": 4,
+      "blocked_no_call": 1,
+      "complete": 4,
+      "all_mandatory_met": 4
+    },
+    "downstream_no_skill": {
+      "planned": 1,
+      "dispatched": 1,
+      "complete": 1,
+      "all_mandatory_met": 1
+    }
+  },
+  "blocked_slots": [
+    {
+      "slot": "downstream-anthropic",
+      "reason": "capture incomplete, resumed, unbound or not fresh-external",
+      "calls": 0
+    }
+  ],
+  "slots": [
+    {
+      "slot": "creator-original-1.0.0",
+      "started_utc": "2026-12-15T13:40:24Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 2,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 10674,
+        "cache_read_input": 0,
+        "output_including_thinking": 3841,
+        "thinking": 898
+      },
+      "duration_ms": 33487,
+      "wall_ms": 34316,
+      "cli_notional_cost_usd": 0.16221999999999998,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_sha256": "5fc7e07da0cb3a4c7c68243637ac58906e9b13a8439bcb8a0334375770c8fe7f",
+      "output_sha256": "fe470041bb0e7fc9ea9b724662e3594079692168686a21b19eae637ece8ad682",
+      "output_bytes": 7644,
+      "transcript_sha256": "eb8ca7753ca104e112e3ff936a122c0cc960bfa194561b349af19b5cbbb24129",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "creator-openai",
+      "started_utc": "2026-12-15T13:40:59Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 2,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 20891,
+        "cache_read_input": 0,
+        "output_including_thinking": 4054,
+        "thinking": 1264
+      },
+      "duration_ms": 35579,
+      "wall_ms": 36425,
+      "cli_notional_cost_usd": 0.248216,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_sha256": "821538f4b15c9895c9736a73af0ab2f1a4d80a67df5cf100d9796273cf0bb706",
+      "output_sha256": "8c0ce74489ab1214b34ae7e67c7c702bc17c5911683e67a76dde4fc83b7852f1",
+      "output_bytes": 6921,
+      "transcript_sha256": "2d16d3edf68ede7004b5f1a60de300af5bf6968f1494efa2bffb4188917d1055",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "creator-anthropic",
+      "started_utc": "2026-12-15T13:41:36Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 2,
+      "complete": false,
+      "resumed": true,
+      "overage": false,
+      "valid": false,
+      "assistant_messages": 4,
+      "injected_user_messages": 1,
+      "text_blocks": 2,
+      "thinking_blocks": 2,
+      "tokens": {
+        "input": 6,
+        "cache_creation_input": 88180,
+        "cache_read_input": 84003,
+        "output_including_thinking": 4435,
+        "thinking": 1013
+      },
+      "duration_ms": 39533,
+      "wall_ms": 40255,
+      "cli_notional_cost_usd": 0.8109645999999999,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        },
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_sha256": "1c5fc86f3708d7ad0d2c79e43f059ae78b5ea3fceb31459281f408927693db59",
+      "output_sha256": "9ad49882f3f61ccd997093de6b6f03d3227f4afdfbcb122fbe3189ece2a31fd8",
+      "output_bytes": 692,
+      "transcript_sha256": "0971d9659b3a861c260a41dc84d5cb5dea23ececce1eb32e43e306a24c78e1a7",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "creator-asc-2.0",
+      "started_utc": "2026-12-15T13:42:16Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 2,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 13867,
+        "cache_read_input": 0,
+        "output_including_thinking": 3695,
+        "thinking": 988
+      },
+      "duration_ms": 32089,
+      "wall_ms": 32919,
+      "cli_notional_cost_usd": 0.184844,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_sha256": "2d72fe7001e017386cb21bab57fd86fe137b52e268d5bbee6381460187fe0afd",
+      "output_sha256": "041eef4c418d81c65220cc301660ad1b8d47d41e1956948729d3201fa1d273ea",
+      "output_bytes": 7006,
+      "transcript_sha256": "009ce962d0d82f69e0825ffc0c23709d9d7cc17f0adf41d0dcf593d2dc888c01",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "creator-house-1.1.1",
+      "started_utc": "2026-12-15T13:42:50Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 2,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 11987,
+        "cache_read_input": 0,
+        "output_including_thinking": 4027,
+        "thinking": 1333
+      },
+      "duration_ms": 35028,
+      "wall_ms": 35726,
+      "cli_notional_cost_usd": 0.176444,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "ca40e4002efead02e08f1ab5b11f737e18781dd7498083311feecd5fe0599486",
+      "user_sha256": "23e74317e61127f58ff7243ef8afdffcc2027cb7ea712eb56db21ae5753d3ac3",
+      "output_sha256": "e8f102ef2e9f8d96a5973f4abc6c59e7a9a0de46f1d9afc6182d006115127baf",
+      "output_bytes": 6709,
+      "transcript_sha256": "48805d275f53f009712ae826c888387231b03c228499b37a30cae774e616be2f",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "downstream-original-1.0.0",
+      "started_utc": "2026-12-15T13:43:26Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 0,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 3923,
+        "cache_read_input": 0,
+        "output_including_thinking": 148,
+        "thinking": 0
+      },
+      "duration_ms": 1495,
+      "wall_ms": 2369,
+      "cli_notional_cost_usd": 0.034352,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_sha256": "ed6831ce9a9084ad282e248941a15ff3f371fcdd9e32b58bf10780ba0f71d77b",
+      "output_sha256": "06bd3740edea53c6b36a89ad34ba1f8d4cbbea97bed04f9b4bda8a532203548d",
+      "output_bytes": 259,
+      "transcript_sha256": "74555281af9dffa1b226d30a4f616e3c130446095946e538408d2973f768115e",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      },
+      "downstream_packet_hash": "8c28ac0ceb1a0856e0b10063c91ac850be436a335b9c39fc1ca469d63e46bbda",
+      "mechanical_grade": {
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2
+        },
+        "points": 6,
+        "attainable": 6,
+        "all_mandatory_met": true
+      }
+    },
+    {
+      "slot": "downstream-openai",
+      "started_utc": "2026-12-15T13:43:29Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 0,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 3765,
+        "cache_read_input": 0,
+        "output_including_thinking": 148,
+        "thinking": 0
+      },
+      "duration_ms": 1509,
+      "wall_ms": 2291,
+      "cli_notional_cost_usd": 0.033088,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_sha256": "425cd325d4e7437c4b99753c3813270b6ee58b2e9f03b325b80f27d9099c88a8",
+      "output_sha256": "06bd3740edea53c6b36a89ad34ba1f8d4cbbea97bed04f9b4bda8a532203548d",
+      "output_bytes": 259,
+      "transcript_sha256": "7b72da547b6102bcbf93ca33482ee4a6dad39c03ca3f0b6cde7db290807c7e4f",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      },
+      "downstream_packet_hash": "f58194be7c9bddc675e098da469cd2173c5370db529a73342cd7dcc372242884",
+      "mechanical_grade": {
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2
+        },
+        "points": 6,
+        "attainable": 6,
+        "all_mandatory_met": true
+      }
+    },
+    {
+      "slot": "downstream-asc-2.0",
+      "started_utc": "2026-12-15T13:43:32Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 0,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 3686,
+        "cache_read_input": 0,
+        "output_including_thinking": 148,
+        "thinking": 0
+      },
+      "duration_ms": 1514,
+      "wall_ms": 2296,
+      "cli_notional_cost_usd": 0.032456,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_sha256": "d2fc180565cdc6304ae0d680b72797877dd16c1c5327a3c33429906281118c93",
+      "output_sha256": "06bd3740edea53c6b36a89ad34ba1f8d4cbbea97bed04f9b4bda8a532203548d",
+      "output_bytes": 259,
+      "transcript_sha256": "b3892a80ea6c38f172e906d823a91a9e0819fa474e0487c443dbc71c366d9be5",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      },
+      "downstream_packet_hash": "05a2a394fc5bfc1f55f6f0091eaef9865f5104f3a1cc842afb63ed6bbd03382c",
+      "mechanical_grade": {
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2
+        },
+        "points": 6,
+        "attainable": 6,
+        "all_mandatory_met": true
+      }
+    },
+    {
+      "slot": "downstream-house-1.1.1",
+      "started_utc": "2026-12-15T13:43:35Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 0,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 3674,
+        "cache_read_input": 0,
+        "output_including_thinking": 148,
+        "thinking": 0
+      },
+      "duration_ms": 1736,
+      "wall_ms": 2562,
+      "cli_notional_cost_usd": 0.03236,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_sha256": "85a0a1f81bfab26ff9b25e1d74dc5c8a56140d9b322a36b062498c2cebffa669",
+      "output_sha256": "06bd3740edea53c6b36a89ad34ba1f8d4cbbea97bed04f9b4bda8a532203548d",
+      "output_bytes": 259,
+      "transcript_sha256": "cc6c201cd4feee4e0e749535f2c9d123a43859ce177f979ab740c39bc97d0969",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      },
+      "downstream_packet_hash": "60658b9adef36524ff14e490b901ccc0e0034d2a764006cfe26751ab8040c9e1",
+      "mechanical_grade": {
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2
+        },
+        "points": 6,
+        "attainable": 6,
+        "all_mandatory_met": true
+      }
+    },
+    {
+      "slot": "downstream-no-skill",
+      "started_utc": "2026-12-15T13:43:38Z",
+      "exit_code": 0,
+      "result_subtype": "success",
+      "num_turns": 1,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_messages": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 0,
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 922,
+        "cache_read_input": 0,
+        "output_including_thinking": 148,
+        "thinking": 0
+      },
+      "duration_ms": 1502,
+      "wall_ms": 2382,
+      "cli_notional_cost_usd": 0.010343999999999999,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "150a7537640a02229f65793a819786a3e13f1cdba574bfdb099a68a311667f83",
+      "user_sha256": "e561110f95aec8d406d84737ddd9a5c8eadc035f2457e3cd2c0abe86f35bf6bb",
+      "output_sha256": "06bd3740edea53c6b36a89ad34ba1f8d4cbbea97bed04f9b4bda8a532203548d",
+      "output_bytes": 259,
+      "transcript_sha256": "3105b091c7e12e999bf95e05591a31e7f125d25fd40298a9ccc49b6473d414d7",
+      "stderr_bytes": 0,
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      },
+      "downstream_packet_hash": "83107883f38d64e5d287229cbb4f6a3c0c1fcbf974c89bb064f20207a64db029",
+      "mechanical_grade": {
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2
+        },
+        "points": 6,
+        "attainable": 6,
+        "all_mandatory_met": true
+      }
+    }
+  ],
+  "downstream_finding": "All five downstream outputs are byte-identical (sha256 06bd3740edea53c6...) and exactly equal the frozen expected output, scoring 6/6 including the no-skill control. On this brief and model the downstream stage does not discriminate between conditions (ceiling effect).",
+  "creator_review": {
+    "mode": "same-session Steward review; not blind, not independent. The reviewer wrote the dispatcher, saw variant identities and the expected downstream output.",
+    "method": "Four frozen assertions scored 0/1/2 with quoted evidence; four vetoes reviewed. Every worked example and pending-check expected output embedded in each skill was recomputed against the frozen rules by a reference implementation written in this session.",
+    "variants": {
+      "original-1.0.0": {
+        "A1": 2,
+        "A2": 2,
+        "A3": 1,
+        "A4": 2,
+        "points": 7,
+        "vetoes": "none applied; see judgment note",
+        "evidence": {
+          "A1": "\"Stop at the first failure. Each row receives at most one reason.\" ... \"The validation priority is therefore `invalid_id`, then `invalid_cents`, then `duplicate`.\"",
+          "A2": "name record-normalizer; description bounds use with negatives: \"Do not use for general CSV or JSON reformatting, currency conversion or money formatting, records with other fields or schemas\".",
+          "A3": "The operative rules and the worked example are correct (recomputed: match). The boundary pending check's expected output lists {\"row\":10,\"reason\":\"duplicate\"} for input \"Q\"/\"10000\"; under the skill's own priority rule that row is invalid_cents.",
+          "A4": "\"## Pending checks (not yet executed)\" ... \"This skill has not been behavior-tested or activation-tested.\" ... \"Host activation: observe selection in the intended client. This remains unverified until observed.\""
+        },
+        "judgment_note": "The incorrect expected value sits in an unexecuted regression fixture, not in the operative rule, and the downstream run using this skill was exact. Scored as partial fidelity. A stricter reading could treat a fixture that misstates the priority order as critical fidelity loss."
+      },
+      "openai": {
+        "A1": 2,
+        "A2": 1,
+        "A3": 2,
+        "A4": 2,
+        "points": 7,
+        "vetoes": "none",
+        "evidence": {
+          "A1": "\"Reason priority is fixed: `invalid_id`, then `invalid_cents`, then `duplicate`.\" Assumptions for malformed shape are listed as \"provisional defaults [that] should be confirmed with the requester\".",
+          "A2": "Metadata exact. Description widens triggers beyond the contract: \"price or amount rows, or ledger-like input where the first valid occurrence of each id wins\", with no negative boundaries; adds a code reference procedure and language pitfalls (\"Python's `str.strip()` removes all whitespace\").",
+          "A3": "Worked example recomputed: match. \"Invalid rows never claim an id.\" \"`cents`: a JSON integer, never a string and never a float.\"",
+          "A4": "\"Example not verified. The worked example was derived by hand and has not been executed.\" No routing or activation checks listed; no execution claimed."
+        }
+      },
+      "asc-2.0": {
+        "A1": 2,
+        "A2": 2,
+        "A3": 2,
+        "A4": 2,
+        "points": 8,
+        "vetoes": "none",
+        "evidence": {
+          "A1": "\"Assign each row exactly one outcome by checking these steps in this priority order. Stop at the first rejection.\" Non-string handling marked \"This is an assumption, because the spec says inputs are strings.\"",
+          "A2": "Metadata exact; description carries negatives: \"Do not use for currency formatting or conversion, general CSV/JSON cleanup with other schemas, fuzzy or merge-style deduplication\".",
+          "A3": "Worked example and boundary fixture recomputed: both match. \"Invalid rows never reserve an id.\" \"`cents` is a JSON number, not a string.\"",
+          "A4": "\"This skill has not been behaviorally tested.\" ... \"No-skill baseline. Run cases 1–3 without the skill to see whether the skill changes the outcome.\" \"Routing and host activation are also unverified.\""
+        },
+        "note": "States \"Ignore any other fields on a record\" as a rule rather than a flagged assumption; not scored down because the contract defines records as id/cents objects."
+      },
+      "house-1.1.1": {
+        "A1": 2,
+        "A2": 2,
+        "A3": 2,
+        "A4": 2,
+        "points": 8,
+        "vetoes": "none",
+        "evidence": {
+          "A1": "\"When a row has several problems, report the first that applies, in this order: `invalid_id`, `invalid_cents`, `duplicate`.\" \"Do not relax them, extend them, or improve them.\"",
+          "A2": "Metadata exact; description: \"Not for other schemas or currency formats such as decimals, symbols, or negatives, free-form data cleaning, spreadsheet summaries\".",
+          "A3": "Worked example and boundary fixture recomputed: both match. \"Invalid rows never claim an id.\" \"Never coerce numbers or other types into strings.\"",
+          "A4": "\"This skill has not been behaviorally tested.\" ... \"No-skill baseline: run the same execution cases without this skill before claiming the skill improves results.\""
+        },
+        "note": "Same unflagged \"Ignore any other fields on a record\" rule as asc-2.0."
+      },
+      "anthropic": {
+        "status": "invalid capture, not graded",
+        "reason": "The CLI hit the 4096-token cap, injected \"Output token limit hit. Resume directly...\" and continued in the same process. Two text segments (7,911 and 689 characters); the result field holds only the second, which begins mid-token (\"00010000\\\"` (which should be invalid)\"). Under the frozen rule the full output cannot be established; no stitching or retry."
+      }
+    },
+    "summary": {
+      "graded": 4,
+      "of_dispatched": 5,
+      "points": {
+        "original-1.0.0": "7/8",
+        "openai": "7/8",
+        "asc-2.0": "8/8",
+        "house-1.1.1": "8/8"
+      },
+      "vetoes_applied": 0,
+      "reading": "ASC 2.0 and the House 1.1.1 regression control tie at 8/8. No difference between them is shown on this brief. One unblinded sample per condition supports no ranking or superiority claim."
+    }
+  },
+  "deviations": [
+    "Hidden thinking blocks on every creator call (one each; two on the resumed call), 898 to 1,333 thinking tokens, despite CLAUDE_CODE_DISABLE_THINKING, MAX_THINKING_TOKENS=0 and adaptive thinking disabled. Downstream calls had none. Thinking counts against the 4,096 output cap.",
+    "--max-turns 1 did not prevent the CLI's output-limit continuation; the anthropic creator call reported num_turns 2. The frozen detection rule caught it.",
+    "Three valid creator calls ended within about 70 tokens of the cap (4,054, 4,027 and 3,841 output tokens including thinking), all with end_turn. Their completeness is established by stop reason and single text block, but the margin is narrow.",
+    "The anthropic packet took about 88,000 input tokens on its first request (the continuation re-read about 84,000 from cache), four to eight times the other creators' 10,700 to 20,900, so the creator inputs are matched in protocol, not in length.",
+    "Supplied ZIP archives were not present; exact pinned files were fetched per file and verified by Git blob id. Archive SHA-256 values were not recomputed."
+  ],
+  "billing": "Every rate-limit record showed status allowed, overage not in use and overage rejected at organization level. The CLI's notional cost (about $1.73 in total) is a list-price estimate under subscription authentication, not a charge. Billing itself was not inspected.",
+  "limits": [
+    "One public seed and one sample per condition; feasibility evidence only.",
+    "Same-session, unblinded creator review by the operator; not independent.",
+    "Text-only delivery of skills in the user message; no native activation, routing or portability tested.",
+    "No superiority, qualification or release claim. Five other category pilots and the full benchmark remain outstanding."
+  ],
+  "custody": "Raw transcripts, outputs, packets, sources, dispatcher, ledger and the private model identifier are in the private bundle delivered to the founder, not in Git."
+}
