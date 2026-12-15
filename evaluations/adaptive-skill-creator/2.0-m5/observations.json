@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "m5_observations",
+  "base": "5de8d424347f2d82ab2cc23faed0b86f97944380",
+  "frozen_plan_commit": "e1893b4af596f82ead35b29b6ff0045690baac4d",
+  "validated_implementation": "1104443f7497b452ab8054f096a612945ea82cea",
+  "ci": {
+    "initial": {
+      "commit": "a9a983af9ca0ede7679cb9b80f0170253aa1c9ca",
+      "run": 49541192351,
+      "tests": 176,
+      "m5_tests": 19
+    },
+    "hardened": {
+      "run": 49541477040,
+      "job": 152531519126,
+      "tests": 179,
+      "m5_tests": 22,
+      "errors": 0,
+      "advisories": 11
+    }
+  },
+  "pilot": {
+    "fixture": "example/canonical.json",
+    "canonical_sha256": "c89fe7ebbffa11270eec83a2200b6fcccbbdae0e16c06785e0b9bfc4843f634a",
+    "builds": 6,
+    "targets": {
+      "generic": {
+        "status": "degraded",
+        "content_hash": "91e9761d5aa532244393aa10b7de131b1e586806cbaa2a023e690199b9f1b7f6",
+        "archive_sha256": "0853a9ee1b344292c408d56b174485dc98c4c18eebd66c1193bcae4da597a2fc"
+      },
+      "codex": {
+        "status": "supported",
+        "content_hash": "c901d1b4838ad30e0c22adbed577aa14c80d176ae3da2843538869ca645c7b2e",
+        "archive_sha256": "f81fc5f59e755ed6e47ccc08918db92035ec81dc7ca6c873c26512ba9b160514"
+      },
+      "claude": {
+        "status": "degraded",
+        "content_hash": "91e9761d5aa532244393aa10b7de131b1e586806cbaa2a023e690199b9f1b7f6",
+        "archive_sha256": "0853a9ee1b344292c408d56b174485dc98c4c18eebd66c1193bcae4da597a2fc"
+      }
+    },
+    "all_matched_within_target": true,
+    "body_and_resource_parity": true,
+    "optional_loss": "Codex interface metadata omitted on generic and Claude",
+    "native_activation": "unverified"
+  },
+  "runtime": {
+    "local_claude_cli_on_path": false,
+    "local_codex_cli_on_path": false,
+    "model_calls": 0,
+    "native_installation": false,
+    "verification": "deterministic CI and local PATH probe only"
+  },
+  "disposition": "engineering acceptance met; native target execution/activation unverified where inaccessible; no release or superiority claim"
+}

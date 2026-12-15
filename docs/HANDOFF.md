@@ -2,6 +2,12 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M5 compiler engineering complete; M6 next under ASC-D37
+
+- Base 5de8d42, branch asc/m5-cross-platform-compiler. Frozen plan e1893b4, implemented compiler at de3668b, tests at a9a983a and hardening/fixture at 1104443. Existing Validate 49541192351 and 49541477040 passed (179 tests, 22 M5, zero structural errors, 11 prior advisories). Final documentation commit must pass before integration.
+- [Compiler manual](../workshop/candidates/adaptive-skill-creator-2.0/M5-COMPILER.md), [closeout](../evaluations/adaptive-skill-creator/2.0-m5/report.md), [observations](../evaluations/adaptive-skill-creator/2.0-m5/observations.json) and [source review](../workshop/candidates/adaptive-skill-creator-2.0/provenance/M5-SOURCE-REVIEW.md). One canonical v2 envelope wraps v1 unchanged; generic, Codex and Claude packages reproducible, protected instructions and resource parity verified, mandatory unsupported feature blocked and optional loss reported. Native execution and activation unverified; no available CLI on local PATH. No model calls or installations.
+- M5 engineering gate met; close on validated merge (ASC-D38/D39). Next: M6 Evaluation Studio per section 9.1 and standing ASC-D37. Freeze its plan; keep actual reviews private/offline; test fixtures, linkage, export, feedback and injection/path handling. No M6 code in this milestone. Do not lift QEP suspension or release/modify held skill; no charges, agents, new automation or live QEP writes. No extra founder milestone approval needed.
+
 ## 2026-12-15 — ASC M4 closed; standing development authorization; M5 next
 
 - Founder delegated routine ASC development decisions, including validated milestone advancement and closeout, to the Steward. See ASC-D36 and ASC-D37 in the [decision register](../workshop/candidates/adaptive-skill-creator-2.0/DECISIONS.md), and the [progress register](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md). This authorization is portable across contributors. Do not request repeated permission for in-scope technical work.

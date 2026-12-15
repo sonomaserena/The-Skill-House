@@ -22,8 +22,8 @@ Date: 2026-12-14. M0 foundation candidate prepared against House base `c1f900e06
 | ASC M2 Empirical Evaluation Laboratory | Complete: closed 2026-12-14 on founder confirmation of bundle custody (ASC-D26) |
 | ASC M3 Activation & Repair Optimization | Complete: closed 2026-12-15 on founder confirmation of R2 and R1 bundle custody and approval of the empirical closeout (ASC-D32) |
 | ASC M4 Knowledge & Reverse Engineering | Closed — ASC-D36; mixed executor results retained, creative reference did not meet bar |
-| ASC M5 Cross-Platform Compilation | Authorized under ASC-D37; next engineering milestone |
-| ASC M6 Evaluation Studio | Planned |
+| ASC M5 Cross-Platform Compilation | Engineering complete — ASC-D39; native runtime inaccessible and unverified |
+| ASC M6 Evaluation Studio | Next under standing authorization ASC-D37 |
 | ASC M7 Skill House Integration | Live integration blocked by existing QEP stop |
 | ASC M8 Comparative Qualification | Planned; independent assessment and owner gate required |
 
@@ -74,3 +74,7 @@ The founder authorized both executor trials (ASC-D34), and all twelve executions
 ### M4 closure and standing development authority, 2026-12-15
 
 M4 is closed under ASC-D36. The founder confirmed retention of the evidence archives and supplied the M4 private bundle; its complete archive SHA-256 matches the ASC-D35 custody record. The Steward accepts the deviation-adjusted reading as a documented investigation, including the creative reference failure, and does not promote the reference or claim superiority. Frozen plans, raw and reconstructed artifacts, review records and earlier milestones are unchanged. ASC-D37 delegates routine implementation, validation, merge and milestone closeout decisions within the existing blueprint, including M5 onward in sequence. Bounded isolated trials may use a plan-specific grant under ASC-D37 only within its conservative 12-execution per-milestone cap and existing zero-charge, no-agent, evidence and stop controls. No new execution was performed. Native activation remains unverified, and live QEP integration and release remain gated. Next: M5 cross-platform compilation; freeze its plan before implementation.
+
+## M5 — Cross-Platform Compilation
+
+Frozen plan e1893b4; initial candidate a9a983a passed Validate 49541192351 with 176 tests. Hardened 1104443 passed [Validate 49541477040](https://github.com/sonomaserena/The-Skill-House/actions/runs/49541477040), 179 tests (22 new M5), 0 structural errors and 11 existing advisories. The new compiler wraps the M0 IR, migrates explicitly, preserves verbatim rules and resource bytes, reports blocked and degraded targets and verifies target archives against canonical input. Six fixture builds across generic, Codex and Claude reproduced within target. Both non-Codex formats explicitly omit the optional OpenAI interface. Native execution/activation remain unverified because neither runtime is accessible in this session. No model executions, installs, release, automation, independent agents or live QEP write. See [manual](M5-COMPILER.md), [plan](../../../evaluations/adaptive-skill-creator/2.0-m5/plan.md), [closeout](../../../evaluations/adaptive-skill-creator/2.0-m5/report.md) and [observations](../../../evaluations/adaptive-skill-creator/2.0-m5/observations.json). M5 engineering acceptance met; close on validated integration (ASC-D39). M6 is next under standing authorization; not implemented in this milestone. QEP suspension unchanged.
