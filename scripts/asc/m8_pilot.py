@@ -49,7 +49,14 @@ def exact_files(spec, source):
     """Read the exact pinned regular files without executing or extracting code."""
     source = c.no_links(source)
     if source.is_dir():
-        files = c.collect(source)
+        if source == c.no_links(HOUSE) or source == c.no_links(CANDIDATE):
+            # The House test suite imports the held evidence checker and may
+            # create __pycache__ files. Use the existing House package membership
+            # convention for these two checkouts only; verify every pinned blob.
+            files = {name: c.read_regular(path)
+                     for name, path in c.house.package_files(source).items()}
+        else:
+            files = c.collect(source)
     else:
         c.require(spec["archive_sha256"] is not None, "no supplied archive identity for this variant")
         raw = c.read_regular(source)
