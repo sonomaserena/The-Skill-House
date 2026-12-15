@@ -159,3 +159,13 @@ The record is in [the migration map](../workshop/candidates/intent-refinery/migr
 ## D-028: QEP foundation and Factory consolidation
 
 **2026-12-14.** Founder approved QEP Master Implementation Work Plan v1.0. [QEP decisions](../qualification/DECISIONS.md) record the governing architecture and implementation defaults. Master Skill Factory is to be absorbed, with physical migration subject to preservation and validation. Existing house decisions, including D-018, D-022 and D-027, remain intact. QEP is release-specific and does not replace the house inventory or imply previous qualification. The repository is currently public; private QEP records must remain outside it.
+
+## D-029: How the Repository Compiler plugin was shaped
+
+**2026-12-15. Founder request.** The founder asked for a ChatGPT plugin for the [Repository Compiler](https://github.com/sonomaserena/Repository-Compiler) and for it to be added to the house. Built in one session following the Adaptive Skill Creator.
+
+1. **One skill, not six commands.** Compiling, reading, describing and integrating are stages of one errand, so a single skill routes between them. The engine's own four commands (`scan`, `compile`, `update`, `check`) are the only verbs.
+2. **The engine is bundled unchanged.** `skills/repository-compiler/scripts/compiler/` is byte-identical to Repository-Compiler at `80c9ac6`. `scripts/ENGINE.md` records each blob ID, and `tests/test_repository_compiler_plugin.py` fails on any drift. The engine is edited only in its own repository.
+3. **No MCP server or hosted service.** The plugin runs the engine where Git and Python exist. Elsewhere it routes the run to Codex, Claude Code, the founder's computer, or the compiler's existing manual GitHub Actions workflow. Whether ChatGPT's sandbox has `git` is unknown, and `runtime_check.py` answers it on first use.
+4. **Two helper scripts cover the fragile steps.** `runtime_check.py` diagnoses shallow clones, history-less ZIPs, subfolders and uncommitted work before a run. `notes.py` drafts description notes with exact fingerprints and checks them against the engine's schema before `update`.
+5. **Status `candidate`.** The scripts and bundled engine were exercised outside any AI host. The skill hasn't been loaded in ChatGPT or behaviour-tested. QEP intake is recorded as pending under the owner's QEP suspension. Nothing is installed or released.

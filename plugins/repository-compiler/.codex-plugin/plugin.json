@@ -1,0 +1,34 @@
+{
+  "name": "repository-compiler",
+  "version": "0.1.0",
+  "description": "Turn a Git repository into a library people and AI can navigate: an inventory of every committed file, a categorized catalog, JSON and YAML records and a review queue. Runs the bundled Repository Compiler where Git and Python are available, reads compiled libraries, writes the missing descriptions and helps add a library to a repository with your approval.",
+  "author": {
+    "name": "Serena Sonoma"
+  },
+  "keywords": [
+    "repository",
+    "git",
+    "knowledge library",
+    "catalog",
+    "inventory",
+    "documentation",
+    "machine-readable",
+    "review queue"
+  ],
+  "interface": {
+    "displayName": "Repository Compiler",
+    "shortDescription": "Make a repository machine-ready",
+    "longDescription": "Companion to the Repository Compiler. It checks whether this environment can run the bundled compiler and, if not, routes the run to Codex, Claude Code, your computer or the GitHub Actions workflow. It reads compiled libraries to answer questions about a repository, explains the review queue, and writes the one-sentence descriptions the compiler cannot, in the exact notes format the compiler checks. It adds a library to a repository only with your go-ahead. The compiler is deterministic and never calls an AI service; it needs Git, Python 3.11+, PyYAML and jsonschema. Nothing is hosted.",
+    "developerName": "Serena Sonoma",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Make my repository machine-ready and tell me what still needs review.",
+      "Here is a compiled library. What is in this repository, and where should I start?",
+      "Write descriptions for the next 30 resources in the review queue."
+    ]
+  },
+  "skills": "./skills"
+}

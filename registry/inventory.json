@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -1883,6 +1883,52 @@
       },
       "deployments": [],
       "notes": "Source file held by founder; not copied into public repository pending redistribution permission. "
+    },
+    {
+      "id": "repository-compiler",
+      "name": "Repository Compiler (ChatGPT plugin)",
+      "kind": "plugin",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Companion plugin for the Repository Compiler: runs the bundled engine where Git and Python exist, reads compiled libraries, writes description notes in the engine's format and adds a library to a repository with approval.",
+      "path": "plugins/repository-compiler",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:plugins/repository-compiler",
+        "retrieved": "2026-12-15",
+        "evidence": "verified",
+        "notes": "House build, made in a Claude Code session at the founder's request on 2026-12-15 following the Adaptive Skill Creator. skills/repository-compiler/scripts/compiler/ is a byte-identical copy of sonomaserena/Repository-Compiler at 80c9ac6bb2c29acea4520a40b78c0da47023b678; blob IDs in scripts/ENGINE.md, enforced by tests/test_repository_compiler_plugin.py."
+      },
+      "deployments": [],
+      "contains": [
+        "repository-compiler"
+      ],
+      "depends_on": [],
+      "notes": "One skill, no MCP server or hosted service (D-029). Helper scripts runtime_check.py and notes.py and the bundled engine were exercised in Linux with Python 3.13 and Git 2.43, outside any AI host. Not behaviour-tested; not yet loaded in ChatGPT, and whether ChatGPT's sandbox has git is unknown (runtime_check.py settles it). QEP intake pending under the owner's QEP suspension. Not installed or released.",
+      "files": {
+        ".codex-plugin/plugin.json": "40d5494bab35e3629a4c2dbf0f4e17cda3e0a9ebd7a1a6091bd60f2070198d04",
+        "README.md": "df446d582b8b0ade3fc68234d391e849991cd8e8445afe270e76630b4b3ba425",
+        "plugin.json": "07a7bf4422ea19c15503099154d0ab80ec2c60ee52add8d438b5cf3f7ac4307b",
+        "skills/repository-compiler/SKILL.md": "e5f2f70af8c18ff115a855b9a8ce2c25f98898796b8dfb7b1e43c6327b5ab277",
+        "skills/repository-compiler/agents/openai.yaml": "f7a96bfd34952ecc3bb2402092e0a47316bf178a0dc561cbbd4c0af199e4bedc",
+        "skills/repository-compiler/references/adding-to-a-repository.md": "c0b00fd1ba62c72559160733905ad5bfe90ede98a0adcc5e38991c96735abd88",
+        "skills/repository-compiler/references/reading-a-library.md": "bf0b97f35aeab5ca5c6f07add2679851832998a93d6504c77464766ff09aecd6",
+        "skills/repository-compiler/references/writing-descriptions.md": "c495459d3152e4fd2a925e669464da3f0536f52325cc47879774bb4ee12a6a71",
+        "skills/repository-compiler/scripts/ENGINE.md": "d935c8eab8ba3da69ba8ee7452082bfa40069bf12532b657a44fa2637b57433e",
+        "skills/repository-compiler/scripts/compiler/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "skills/repository-compiler/scripts/compiler/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+        "skills/repository-compiler/scripts/compiler/cli.py": "c34586fc76175b14d0bcc84abc6442bd499db2e5e045cb64085e4b4a4c7e80ce",
+        "skills/repository-compiler/scripts/compiler/common_place.py": "93d080e3b3bb781143d306bef687121213b167f68b13cf4f7a624d112edf2af0",
+        "skills/repository-compiler/scripts/compiler/discovery.py": "8a18b925de6fdd98e1cf9f54667d2481995f883f01f46182091f0780539539e6",
+        "skills/repository-compiler/scripts/compiler/records.py": "a5c6d85a450e5320c911c6df57452f3a7603a213caa09ee5d2cc3c3101891fc0",
+        "skills/repository-compiler/scripts/compiler/render.py": "03dbcb4f40af27ac40d55262da600ae8c106736ed5a8c08ddcea714b1791e235",
+        "skills/repository-compiler/scripts/compiler/snapshot.py": "1b715fbea63ab892c015308bd8a01522a05d6b8ab3a6e68ab08298627d6d79bb",
+        "skills/repository-compiler/scripts/notes.py": "c6e5920b93fb26faa4839abf4cbd228dc5164aa7024728213d77edfce5f5c799",
+        "skills/repository-compiler/scripts/runtime_check.py": "a021944c839784d89341ba92b40c1ee84b5e076cd3241d88e985fb5afb5db3e5"
+      }
     }
   ]
 }

@@ -2,6 +2,11 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-15: Repository Compiler plugin 0.1.0
+
+- **New plugin, `plugins/repository-compiler` 0.1.0** (inventory id `repository-compiler`). Why: the founder asked for a ChatGPT plugin for the Repository Compiler and for it to be held here. It's one skill that runs the bundled engine where Git and Python exist, reads compiled libraries, writes description notes in the engine's own format, and adds a library to a repository only with approval. The engine is a byte-identical copy of Repository-Compiler `80c9ac6`. Registered as a candidate and pinned. Not loaded in ChatGPT and not behaviour-tested. See [D-029](docs/decisions.md#d-029-how-the-repository-compiler-plugin-was-shaped).
+- **New test, `tests/test_repository_compiler_plugin.py`.** It fails if the bundled engine drifts from its recorded blob IDs or the manifests disagree, and it runs both helper scripts against a throwaway Git repository.
+
 ## 2026-12-14: Intent Refinery 2.0.0, complete
 
 - **`skills/intent-refinery` 2.0.0-rc.1 to 2.0.0, the Claude edition.** Why: the founder declared Intent Refinery complete and waived M5's qualification batch as too costly ([D-027](docs/decisions.md#d-027-intent-refinery-is-complete-without-qualification)). Changed: `metadata.version` only. Status `candidate` to `approved`, with qualification waived. Re-pinned. Not behaviour-tested.
