@@ -1,0 +1,128 @@
+{
+  "query": "learn from existing work and reconstruct a system workflow",
+  "query_sha256": "1cbf9dc19aa53c09e70ae2884576eb665e62b1ebe960204e50f495047a505c17",
+  "routes": [
+    {
+      "id": "INT-02",
+      "intent": "learn from reading and existing work",
+      "matched": [
+        "exist",
+        "learn",
+        "work"
+      ],
+      "score": 3,
+      "starting_points": [
+        {
+          "ref": "collection:seekers",
+          "locator": "extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers/README.md",
+          "status": "present",
+          "git_blob_sha": "c650b4377f97ba5a71b342cf281b2d1b72102b5d"
+        },
+        {
+          "ref": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+          "locator": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "b70ba00daa2d917ae2ab31ec956cdd0cfdfa1b73"
+        },
+        {
+          "ref": "collection:learn",
+          "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/README.md",
+          "status": "present",
+          "git_blob_sha": "f611761826e17b4e7fe987db64f12f72241bc1f1"
+        },
+        {
+          "ref": "skill:tenten:reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+          "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce"
+        }
+      ]
+    },
+    {
+      "id": "INT-06",
+      "intent": "understand and reconstruct a system",
+      "matched": [
+        "reconstruct",
+        "system"
+      ],
+      "score": 2,
+      "starting_points": [
+        {
+          "ref": "collection:universal",
+          "locator": "reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/README.md",
+          "status": "present",
+          "git_blob_sha": "9773ce78c26b2d09d388907b6317c03ebba397d8"
+        },
+        {
+          "ref": "skill:sinedied:reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+          "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5"
+        },
+        {
+          "ref": "collection:requirements",
+          "locator": "reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/README.md",
+          "status": "present",
+          "git_blob_sha": "9c953c449594a61f196bd349270762d744cc9e2f"
+        },
+        {
+          "ref": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+          "locator": "reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "03eb38d0f6e571eac9494f291c4b6ccc472ce4c5"
+        }
+      ]
+    },
+    {
+      "id": "INT-03",
+      "intent": "improve AI instructions and workflows",
+      "matched": [
+        "workflow"
+      ],
+      "score": 1,
+      "starting_points": [
+        {
+          "ref": "collection:openai",
+          "locator": "extracted/OpenAI Skill Creator--09762c38e93c/contents/skill-creator/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "72bc0b97e7a6476254a9d5c424c9971748402ec3"
+        },
+        {
+          "ref": "collection:anthropic",
+          "locator": "extracted/Anthropic Skill Creator--e49fbc02df75/contents/Anthropic Skill Creator/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "65b3a402dbd09b8e83f9d637c6b553875189085c"
+        },
+        {
+          "ref": "collection:yao",
+          "locator": "extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y/README.md",
+          "status": "present",
+          "git_blob_sha": "9727a20668056ff9bcc082ca78c387db2e41bdd5"
+        },
+        {
+          "ref": "collection:pro",
+          "locator": "extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "6e2dd91a6a5db86326ceb52b7d563dfd2e6a3cc5"
+        },
+        {
+          "ref": "skill:magnus:reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+          "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb"
+        },
+        {
+          "ref": "skill:superpowers:extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+          "locator": "extracted/superpowers--13500a9df3ae/contents/superpowers/skills/writing-skills/SKILL.md",
+          "status": "present",
+          "git_blob_sha": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e"
+        }
+      ]
+    }
+  ],
+  "freshness": {
+    "index_audited": "3ba0ae19381bbfe74e620d398f70f587bec46189",
+    "library_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "status": "stale"
+  }
+}

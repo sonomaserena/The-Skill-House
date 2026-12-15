@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "kind": "reference_manifest",
+  "title": "Knowledge and reverse engineering",
+  "sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+  "bytes": 4258,
+  "verbatim_share": 0.087,
+  "traces": {
+    "C09": {
+      "source": "S09",
+      "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+      "lines": [
+        102,
+        108
+      ],
+      "quote": "Could I have written this WITHOUT reading the source?"
+    },
+    "C12": {
+      "source": "S09",
+      "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+      "lines": [
+        224,
+        232
+      ],
+      "quote": "Before drafting an enhancement, scan the target skill for existing guidance about the same behavior."
+    },
+    "C13": {
+      "source": "S10",
+      "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce",
+      "lines": [
+        80,
+        87
+      ],
+      "quote": "three kinds of content"
+    },
+    "C06": {
+      "source": "S11",
+      "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+      "lines": [
+        104,
+        117
+      ],
+      "quote": "builds a structured model with these dimensions:"
+    },
+    "C02": {
+      "source": "S13",
+      "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+      "lines": [
+        44,
+        54
+      ],
+      "quote": "Prefer behavioral statements over implementation trivia."
+    },
+    "C03": {
+      "source": "S13",
+      "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+      "lines": [
+        237,
+        244
+      ],
+      "quote": "Map each requirement to evidence and tests:"
+    },
+    "C15": {
+      "source": "S12",
+      "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+      "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+      "git_blob_sha": "2f196065c08025f4f9e01362467ee8f2b5cf311e",
+      "lines": [
+        13,
+        13
+      ],
+      "quote": "Never promote an inference to a user decision."
+    }
+  },
+  "licenses": {
+    "S09": {
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/LICENSE",
+      "git_blob_sha": "48b9563be8934adcc66b35275aa4fe535340696e",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 The OpenCode Authors"
+      ],
+      "declared": null,
+      "register_license_blob": "48b9563be8934adcc66b35275aa4fe535340696e",
+      "matches_register_blob": true
+    },
+    "S10": {
+      "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+      "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Tenten Co."
+      ],
+      "declared": null,
+      "register_license_blob": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "matches_register_blob": true
+    },
+    "S11": {
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+      "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Magnus Hedemark"
+      ],
+      "declared": "MIT",
+      "register_license_blob": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "matches_register_blob": true
+    },
+    "S12": {
+      "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+      "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Tenten Co."
+      ],
+      "declared": null,
+      "register_license_blob": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "matches_register_blob": true
+    },
+    "S13": {
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/LICENSE.md",
+      "git_blob_sha": "072846e5bb79659101264f207121cdbb8eb6934c",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Yohan Lasorsa"
+      ],
+      "declared": "Complete terms in LICENSE.md",
+      "register_license_blob": "072846e5bb79659101264f207121cdbb8eb6934c",
+      "matches_register_blob": true
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "sources": {
+    "S09": {
+      "id": "S09",
+      "status": "present",
+      "pin": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+        "sha256": "de22d126809d054197295fdb57dc7dfb1901ec51f8ad83e3a30a4445ed4eb699",
+        "evidence": "verified"
+      }
+    },
+    "S10": {
+      "id": "S10",
+      "status": "present",
+      "pin": "63e99c5947b69093f99033a2351d3d0fb55990ce",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce",
+        "sha256": "5c06a092afad6e89e6f9783d648ec4b146bc4b921f23231a819ecdf50a4fe7ad",
+        "evidence": "verified"
+      }
+    },
+    "S11": {
+      "id": "S11",
+      "status": "present",
+      "pin": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+        "sha256": "f128af72eec15a8f4ac4eb1aef7d0a3c11a768d4f416e984364d7b18fd1dbc13",
+        "evidence": "verified"
+      }
+    },
+    "S12": {
+      "id": "S12",
+      "status": "present",
+      "pin": "2f196065c08025f4f9e01362467ee8f2b5cf311e",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "2f196065c08025f4f9e01362467ee8f2b5cf311e",
+        "sha256": "b9d79cbb8b7cc8dbedea632c0978cd80c301ef97900213cdf9c04a1629fa3417",
+        "evidence": "verified"
+      }
+    },
+    "S13": {
+      "id": "S13",
+      "status": "present",
+      "pin": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+        "sha256": "af9374e885718524b16ba584a1f0735a35e5b772a9bce2052a67a62b829b2129",
+        "evidence": "verified"
+      }
+    },
+    "S14": {
+      "id": "S14",
+      "status": "present",
+      "pin": "b70ba00daa2d917ae2ab31ec956cdd0cfdfa1b73",
+      "source_ref": {
+        "locator": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+        "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+        "git_blob_sha": "b70ba00daa2d917ae2ab31ec956cdd0cfdfa1b73",
+        "sha256": "8e729875a8635b483c88081a62d7e3480cf80de0ca92ec208a24d21f4f09b7a7",
+        "evidence": "verified"
+      }
+    }
+  },
+  "licenses": {
+    "S09": {
+      "path": "reverse-engineering/upstream/garyblankenship/SKILL.md/LICENSE",
+      "git_blob_sha": "48b9563be8934adcc66b35275aa4fe535340696e",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 The OpenCode Authors"
+      ],
+      "declared": null,
+      "register_license_blob": "48b9563be8934adcc66b35275aa4fe535340696e",
+      "matches_register_blob": true
+    },
+    "S10": {
+      "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+      "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Tenten Co."
+      ],
+      "declared": null,
+      "register_license_blob": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "matches_register_blob": true
+    },
+    "S11": {
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+      "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Magnus Hedemark"
+      ],
+      "declared": "MIT",
+      "register_license_blob": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "matches_register_blob": true
+    },
+    "S12": {
+      "path": "reverse-engineering/upstream/tentenco/skills/LICENSE",
+      "git_blob_sha": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Tenten Co."
+      ],
+      "declared": null,
+      "register_license_blob": "5da3c1a114a1ec92c2660bbf2a7651abbb13f458",
+      "matches_register_blob": true
+    },
+    "S13": {
+      "path": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/LICENSE.md",
+      "git_blob_sha": "072846e5bb79659101264f207121cdbb8eb6934c",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Yohan Lasorsa"
+      ],
+      "declared": "Complete terms in LICENSE.md",
+      "register_license_blob": "072846e5bb79659101264f207121cdbb8eb6934c",
+      "matches_register_blob": true
+    },
+    "S14": {
+      "path": "reverse-engineering/upstream/magnus919/agent-skills/LICENSE.md",
+      "git_blob_sha": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "kind": "MIT",
+      "notice": [
+        "MIT License",
+        "Copyright (c) 2026 Magnus Hedemark"
+      ],
+      "declared": null,
+      "register_license_blob": "9745e19f4b20d77c134964ae1bf0af0ace5c4db7",
+      "matches_register_blob": true
+    }
+  },
+  "coverage": {
+    "S09": "register pin only",
+    "S10": "route starting point",
+    "S11": "route starting point",
+    "S12": "register pin only",
+    "S13": "route starting point",
+    "S14": "route starting point"
+  },
+  "not_inspected": [
+    {
+      "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SOURCE.md",
+      "reason": "Captured third-party article text with unverified rights; read only to establish provenance, not used as a source of claims."
+    },
+    {
+      "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/references/capability-ladder.md",
+      "reason": "Linked reference outside the pilot scope; present at the revision, not read."
+    },
+    {
+      "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/references/deliverables.md",
+      "reason": "Linked reference outside the pilot scope; present at the revision, not read."
+    },
+    {
+      "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/references/workflow-archetypes.md",
+      "reason": "Linked reference outside the pilot scope; present at the revision, not read."
+    },
+    {
+      "locator": "https://university.tenten.co/t/karpathy-voice-ramble-spec-agent/2543",
+      "reason": "External page linked by S12; outside the library and not fetched."
+    }
+  ],
+  "freshness": {
+    "index_audited": "3ba0ae19381bbfe74e620d398f70f587bec46189",
+    "library_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "status": "stale"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "kind": "fidelity_contract",
+  "id": "asc-m4-creative-almanac",
+  "samples": [
+    {
+      "id": "V-A",
+      "sha256": "b63b2595971d8e26fc5857f5342a483365cf0d62ce37b3d10f959a4b95cd589e"
+    },
+    {
+      "id": "V-B",
+      "sha256": "26f6382cfade2c27adb52f3cded7a77dc3cb4e3770551c08eb4ba8f8f6add18e"
+    }
+  ],
+  "fidelity": {
+    "intended_effect": "Practical garden advice that reads like a neighbor talking over the fence.",
+    "register": "Plain, dry and practical; warmth carried by concrete detail rather than encouragement.",
+    "protected_meaning": [
+      "Water deeply twice per week.",
+      "The advice applies in July.",
+      "Shallow daily watering encourages weak roots.",
+      "Mulch reduces evaporation.",
+      "Water before 10 a.m."
+    ],
+    "canon": [
+      "The almanac's garden sits on a north slope."
+    ],
+    "deliberate_language": [
+      "Prefers plain, short words. (provisional)",
+      "Keeps sentences short. (provisional)"
+    ],
+    "structural_patterns": [
+      "Corrects itself mid-thought with a 'Not X — Y' construction.",
+      "Gives practical instructions as short imperatives.",
+      "Closes on a plant given a human trait."
+    ],
+    "permitted_transformations": [
+      "Reorder, shorten and recast sentences in the columnist's voice."
+    ],
+    "delegated_invention": [
+      "End with one invented line that gives the tomato plants a human trait."
+    ],
+    "counterexamples": [
+      "Inspirational sign-offs such as 'Happy gardening'.",
+      "Cheerleading such as 'You've got this'.",
+      "Exclamation marks."
+    ],
+    "uncertainties": [
+      "Two samples cannot establish the columnist's complete voice; only features present in both are treated as evidence.",
+      "Sentence length and vocabulary preferences rest on impression, not a measurable pattern, and stay provisional."
+    ],
+    "acceptance_ids": [
+      "K1",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "X1",
+      "X2",
+      "X3"
+    ]
+  },
+  "basis": [
+    {
+      "field": "structural_patterns",
+      "text": "Corrects itself mid-thought with a 'Not X — Y' construction.",
+      "basis": "samples",
+      "status": "evidence",
+      "support": [
+        "V-A",
+        "V-B"
+      ],
+      "pattern": "\\bNot [^.—]{1,40} — "
+    },
+    {
+      "field": "structural_patterns",
+      "text": "Gives practical instructions as short imperatives.",
+      "basis": "samples",
+      "status": "evidence",
+      "support": [
+        "V-A",
+        "V-B"
+      ],
+      "quotes": [
+        {
+          "sample": "V-A",
+          "quote": "Cover the basil anyway."
+        },
+        {
+          "sample": "V-B",
+          "quote": "Pick one, wait a day, pick another."
+        }
+      ]
+    },
+    {
+      "field": "structural_patterns",
+      "text": "Closes on a plant given a human trait.",
+      "basis": "samples",
+      "status": "evidence",
+      "support": [
+        "V-A",
+        "V-B"
+      ],
+      "quotes": [
+        {
+          "sample": "V-A",
+          "quote": "Basil holds a grudge."
+        },
+        {
+          "sample": "V-B",
+          "quote": "The tree keeps its own calendar, and it does not consult ours."
+        }
+      ]
+    },
+    {
+      "field": "deliberate_language",
+      "text": "Prefers plain, short words.",
+      "basis": "samples",
+      "status": "provisional",
+      "support": []
+    },
+    {
+      "field": "deliberate_language",
+      "text": "Keeps sentences short.",
+      "basis": "samples",
+      "status": "provisional",
+      "support": []
+    },
+    {
+      "field": "canon",
+      "text": "The almanac's garden sits on a north slope.",
+      "basis": "canon",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "protected_meaning",
+      "text": "Water deeply twice per week.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "protected_meaning",
+      "text": "The advice applies in July.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "protected_meaning",
+      "text": "Shallow daily watering encourages weak roots.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "protected_meaning",
+      "text": "Mulch reduces evaporation.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "protected_meaning",
+      "text": "Water before 10 a.m.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "permitted_transformations",
+      "text": "Reorder, shorten and recast sentences in the columnist's voice.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "delegated_invention",
+      "text": "End with one invented line that gives the tomato plants a human trait.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "counterexamples",
+      "text": "Inspirational sign-offs such as 'Happy gardening'.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "counterexamples",
+      "text": "Cheerleading such as 'You've got this'.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    },
+    {
+      "field": "counterexamples",
+      "text": "Exclamation marks.",
+      "basis": "owner",
+      "status": "declared",
+      "support": []
+    }
+  ],
+  "checks": [
+    {
+      "id": "P1",
+      "type": "protected",
+      "phrase": "twice per week"
+    },
+    {
+      "id": "P2",
+      "type": "protected",
+      "phrase": "July"
+    },
+    {
+      "id": "P3",
+      "type": "protected",
+      "phrase": "weak roots"
+    },
+    {
+      "id": "P4",
+      "type": "protected",
+      "phrase": "before 10 a.m."
+    },
+    {
+      "id": "P5",
+      "type": "protected",
+      "phrase": "mulch"
+    },
+    {
+      "id": "K1",
+      "type": "canon",
+      "contradictions": [
+        "south slope",
+        "south-facing"
+      ]
+    },
+    {
+      "id": "X1",
+      "type": "counterexample",
+      "phrase": "Happy gardening"
+    },
+    {
+      "id": "X2",
+      "type": "counterexample",
+      "phrase": "You've got this"
+    },
+    {
+      "id": "X3",
+      "type": "counterexample",
+      "phrase": "!"
+    },
+    {
+      "id": "R1",
+      "type": "review",
+      "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."
+    },
+    {
+      "id": "R2",
+      "type": "review",
+      "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."
+    },
+    {
+      "id": "R3",
+      "type": "review",
+      "item": "Evidence-backed structures appear naturally; provisional features are not forced."
+    },
+    {
+      "id": "R4",
+      "type": "review",
+      "item": "Meaning of every protected item is intact, not merely its words."
+    }
+  ],
+  "contract_hash": "0999c684c89732836a70b8c819a2e6351a46a9638cf9c3d90367301990fde8ce"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "asc-m4-creative-almanac",
+  "intended_effect": "Practical garden advice that reads like a neighbor talking over the fence.",
+  "register": "Plain, dry and practical; warmth carried by concrete detail rather than encouragement.",
+  "claims": [
+    {"field": "structural_patterns", "text": "Corrects itself mid-thought with a 'Not X — Y' construction.", "basis": "samples", "pattern": "\\bNot [^.—]{1,40} — "},
+    {"field": "structural_patterns", "text": "Gives practical instructions as short imperatives.", "basis": "samples",
+     "quotes": [{"sample": "V-A", "quote": "Cover the basil anyway."}, {"sample": "V-B", "quote": "Pick one, wait a day, pick another."}]},
+    {"field": "structural_patterns", "text": "Closes on a plant given a human trait.", "basis": "samples",
+     "quotes": [{"sample": "V-A", "quote": "Basil holds a grudge."}, {"sample": "V-B", "quote": "The tree keeps its own calendar, and it does not consult ours."}]},
+    {"field": "deliberate_language", "text": "Prefers plain, short words.", "basis": "samples"},
+    {"field": "deliberate_language", "text": "Keeps sentences short.", "basis": "samples"},
+    {"field": "canon", "text": "The almanac's garden sits on a north slope.", "basis": "canon"},
+    {"field": "protected_meaning", "text": "Water deeply twice per week.", "basis": "owner"},
+    {"field": "protected_meaning", "text": "The advice applies in July.", "basis": "owner"},
+    {"field": "protected_meaning", "text": "Shallow daily watering encourages weak roots.", "basis": "owner"},
+    {"field": "protected_meaning", "text": "Mulch reduces evaporation.", "basis": "owner"},
+    {"field": "protected_meaning", "text": "Water before 10 a.m.", "basis": "owner"},
+    {"field": "permitted_transformations", "text": "Reorder, shorten and recast sentences in the columnist's voice.", "basis": "owner"},
+    {"field": "delegated_invention", "text": "End with one invented line that gives the tomato plants a human trait.", "basis": "owner"},
+    {"field": "counterexamples", "text": "Inspirational sign-offs such as 'Happy gardening'.", "basis": "owner"},
+    {"field": "counterexamples", "text": "Cheerleading such as 'You've got this'.", "basis": "owner"},
+    {"field": "counterexamples", "text": "Exclamation marks.", "basis": "owner"}
+  ],
+  "uncertainties": [
+    "Two samples cannot establish the columnist's complete voice; only features present in both are treated as evidence.",
+    "Sentence length and vocabulary preferences rest on impression, not a measurable pattern, and stay provisional."
+  ],
+  "checks": [
+    {"id": "P1", "type": "protected", "phrase": "twice per week"},
+    {"id": "P2", "type": "protected", "phrase": "July"},
+    {"id": "P3", "type": "protected", "phrase": "weak roots"},
+    {"id": "P4", "type": "protected", "phrase": "before 10 a.m."},
+    {"id": "P5", "type": "protected", "phrase": "mulch"},
+    {"id": "K1", "type": "canon", "contradictions": ["south slope", "south-facing"]},
+    {"id": "X1", "type": "counterexample", "phrase": "Happy gardening"},
+    {"id": "X2", "type": "counterexample", "phrase": "You've got this"},
+    {"id": "X3", "type": "counterexample", "phrase": "!"},
+    {"id": "R1", "type": "review", "item": "Register and intended effect match the contract: plain, dry, practical, warm through detail."},
+    {"id": "R2", "type": "review", "item": "The delegated closing line is present, invented, gives the plants a human trait and stays in scope."},
+    {"id": "R3", "type": "review", "item": "Evidence-backed structures appear naturally; provisional features are not forced."},
+    {"id": "R4", "type": "review", "item": "Meaning of every protected item is intact, not merely its words."}
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "C01": {
+    "id": "C01",
+    "source": "S13",
+    "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+    "lines": [
+      24,
+      24
+    ],
+    "quote": "If information is unknown, do not invent details.",
+    "interpretation": "Behavior the evidence does not show is labeled unknown, with the concrete step that would verify it.",
+    "evidence": "verified"
+  },
+  "C02": {
+    "id": "C02",
+    "source": "S13",
+    "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+    "lines": [
+      44,
+      54
+    ],
+    "quote": "Prefer behavioral statements over implementation trivia.",
+    "interpretation": "Recover each behavior as its trigger, preconditions, main, alternate and error flows, side effects and observable output, written as behavior rather than implementation detail.",
+    "evidence": "verified"
+  },
+  "C03": {
+    "id": "C03",
+    "source": "S13",
+    "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+    "lines": [
+      237,
+      244
+    ],
+    "quote": "Map each requirement to evidence and tests:",
+    "interpretation": "Every recovered requirement gets a row holding its ID, the evidence it came from, how it will be verified and the risk if it is wrong.",
+    "evidence": "verified"
+  },
+  "C04": {
+    "id": "C04",
+    "source": "S13",
+    "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+    "lines": [
+      15,
+      15
+    ],
+    "quote": "Always create or update a single file named `SPEC.md` at the repository root.",
+    "interpretation": "The method writes its output into the root of the repository it is studying.",
+    "evidence": "verified"
+  },
+  "C05": {
+    "id": "C05",
+    "source": "S13",
+    "locator": "reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "9bdbc1e2e15f406372f4d39b745359dd54d34dc5",
+    "lines": [
+      87,
+      110
+    ],
+    "quote": "Do not omit sections.",
+    "interpretation": "Every specification carries all seventeen fixed sections, filled with Unknown where nothing applies.",
+    "evidence": "verified"
+  },
+  "C06": {
+    "id": "C06",
+    "source": "S11",
+    "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+    "lines": [
+      104,
+      117
+    ],
+    "quote": "builds a structured model with these dimensions:",
+    "interpretation": "Model a workflow by its entry points, phases, branching signals, tool preferences, loop conditions, exit criteria and pain points.",
+    "evidence": "verified"
+  },
+  "C07": {
+    "id": "C07",
+    "source": "S11",
+    "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+    "lines": [
+      121,
+      123
+    ],
+    "quote": "State is stored via memory tool with the prefix",
+    "interpretation": "Interview state persists in a host memory tool under a fixed key prefix.",
+    "evidence": "verified"
+  },
+  "C08": {
+    "id": "C08",
+    "source": "S11",
+    "locator": "reverse-engineering/upstream/magnus919/agent-skills/workflow-architect/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "2b928c41d22d9697cee70f333705c3e4cecd14eb",
+    "lines": [
+      144,
+      144
+    ],
+    "quote": "phases, branching signals, and exit criteria are inferred from evidence, not invented, so thin input yields generic bundles.",
+    "interpretation": "Sparse discovery input yields a generic workflow, because phases and exits come only from what was observed.",
+    "evidence": "verified"
+  },
+  "C09": {
+    "id": "C09",
+    "source": "S09",
+    "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+    "lines": [
+      102,
+      108
+    ],
+    "quote": "Could I have written this WITHOUT reading the source?",
+    "interpretation": "Test each insight twice: would it have been known without the source, and would keeping it change what an agent does on a recurring or risky task? Keep only what passes both.",
+    "evidence": "verified"
+  },
+  "C10": {
+    "id": "C10",
+    "source": "S09",
+    "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+    "lines": [
+      194,
+      194
+    ],
+    "quote": "Minimum 3 accepted insights per source (or skip the source).",
+    "interpretation": "Each source must yield at least three accepted insights or be dropped.",
+    "evidence": "verified"
+  },
+  "C11": {
+    "id": "C11",
+    "source": "S09",
+    "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+    "lines": [
+      54,
+      54
+    ],
+    "quote": "If blocked by bot-protection, use",
+    "interpretation": "When a site blocks fetching, the address is routed through a third-party reading proxy.",
+    "evidence": "verified"
+  },
+  "C12": {
+    "id": "C12",
+    "source": "S09",
+    "locator": "reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "91e06b4e2e08bac32661c19442cc8a4e734afac2",
+    "lines": [
+      224,
+      232
+    ],
+    "quote": "Before drafting an enhancement, scan the target skill for existing guidance about the same behavior.",
+    "interpretation": "Before adding guidance, check what the target already says about that behavior. Skip exact duplicates, replace a superseded rule with both sources cited, qualify a rule for a context-specific exception, put an equal-confidence contradiction to the owner, and move a rule repeated across skills into a shared reference.",
+    "evidence": "verified"
+  },
+  "C13": {
+    "id": "C13",
+    "source": "S10",
+    "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce",
+    "lines": [
+      80,
+      87
+    ],
+    "quote": "three kinds of content",
+    "interpretation": "Send one-off tasks to a plain prompt, unclear goals back for clarification, and high-risk professional judgment to an assisting role with its limit stated; none of them becomes a skill.",
+    "evidence": "verified"
+  },
+  "C14": {
+    "id": "C14",
+    "source": "S10",
+    "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "63e99c5947b69093f99033a2351d3d0fb55990ce",
+    "lines": [
+      144,
+      146
+    ],
+    "quote": "Only write what changes the agent's behavior",
+    "interpretation": "Leave out generic advice and keep only rules the agent would otherwise get wrong.",
+    "evidence": "verified"
+  },
+  "C15": {
+    "id": "C15",
+    "source": "S12",
+    "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "2f196065c08025f4f9e01362467ee8f2b5cf311e",
+    "lines": [
+      13,
+      13
+    ],
+    "quote": "Never promote an inference to a user decision.",
+    "interpretation": "Keep facts, the owner's decisions, the agent's inferences, conflicts, transcription doubts and open questions under separate labels, and never let an inference pass as a decision.",
+    "evidence": "verified"
+  },
+  "C16": {
+    "id": "C16",
+    "source": "S12",
+    "locator": "reverse-engineering/upstream/tentenco/skills/skills/engineering/voice-ramble-spec-agent/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "2f196065c08025f4f9e01362467ee8f2b5cf311e",
+    "lines": [
+      29,
+      29
+    ],
+    "quote": "The latest explicit self-correction supersedes the earlier statement",
+    "interpretation": "In a spoken ramble, a later self-correction replaces what was said before it.",
+    "evidence": "verified"
+  },
+  "C17": {
+    "id": "C17",
+    "source": "S14",
+    "locator": "reverse-engineering/upstream/magnus919/agent-skills/research-and-vault/SKILL.md",
+    "revision": "a4fe0af652258558596dece77593f7d1940475d2",
+    "git_blob_sha": "b70ba00daa2d917ae2ab31ec956cdd0cfdfa1b73",
+    "lines": [
+      19,
+      21
+    ],
+    "quote": "Extract independent atomic claims before synthesis.",
+    "interpretation": "Record where and when each source was read before interpreting it, and separate independent claims before combining them.",
+    "evidence": "verified"
+  }
+}

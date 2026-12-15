@@ -1,0 +1,371 @@
+[
+  {
+    "claim": "C01",
+    "source": "S13",
+    "novelty": "redundant",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "The House already forbids invention and labels the unknown; the verification step it adds is carried by C03's verification column.",
+    "target_requirement": "U-F",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": {
+      "house": {
+        "path": "skills/adaptive-skill-creator/references/inference-and-preservation.md",
+        "excerpt": "Never invent file contents."
+      }
+    },
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.417,
+      "path": "skills/adaptive-skill-creator/references/inference-and-preservation.md",
+      "excerpt": "| Field | How to establish it | | --- | --- | | Outcome | What the user wants to do repeatedly; distinguish building a workflow from performing its task once. |"
+    }
+  },
+  {
+    "claim": "C02",
+    "source": "S13",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "The House reverse-engineering steps separate structure from content but give no per-behavior record; this one names the fields.",
+    "target_requirement": "U-F",
+    "risk": "Over-documenting trivial features.",
+    "cost": "One reference item.",
+    "verification": "M4-T1: the recovered method names the trigger and failure flow of the field-recording intake.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.182,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "Read [Evaluation](references/evaluation.md) before behavioral testing or comparative claims. Derive cases and expected properties from user requirements and pro"
+    }
+  },
+  {
+    "claim": "C03",
+    "source": "S13",
+    "novelty": "new",
+    "leverage": "high",
+    "compatibility": "compatible",
+    "rationale": "Traceable as-is requirements are what the specification asks Reverse Spec for, and the risk column is not in House guidance.",
+    "target_requirement": "U-F",
+    "risk": "A matrix padded with low-value rows.",
+    "cost": "One reference item.",
+    "verification": "Reference trace verification plus M4-T1 requirement-to-evidence rows.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.267,
+      "path": "skills/adaptive-skill-creator/references/voice-and-creative-fidelity.md",
+      "excerpt": "| Evidence or intent | Useful instruction | Avoid imposing | | --- | --- | --- | | Intimacy through practical care | Let concrete choices carry emotional meanin"
+    }
+  },
+  {
+    "claim": "C04",
+    "source": "S13",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "incompatible",
+    "rationale": "House custody reads sources as data and writes only to authorized destinations; writing into the studied repository is not allowed.",
+    "target_requirement": "U-F",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.385,
+      "path": "skills/adaptive-skill-creator/references/evaluation.md",
+      "excerpt": "REQUIRED root fields: integer `schema_version` (1), nonblank `run`, nonempty array `cases`. REQUIRED case fields: unique nonblank `id`, `level`, `status`, nonbl"
+    }
+  },
+  {
+    "claim": "C05",
+    "source": "S13",
+    "novelty": "new",
+    "leverage": "low",
+    "compatibility": "incompatible",
+    "rationale": "A fixed seventeen-section document conflicts with proportionate development (U-G) and fills artifacts with empty sections.",
+    "target_requirement": "U-G",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.083,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "Use valid YAML frontmatter with nonblank `name` and `description`, and a lowercase kebab-case name matching the folder. Front-load the description's task and tr"
+    }
+  },
+  {
+    "claim": "C06",
+    "source": "S11",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "Gives workflow recovery a fixed set of questions without adopting the Hermes runtime.",
+    "target_requirement": "U-F",
+    "risk": "Pain points invite speculation; record them only from evidence.",
+    "cost": "One reference item.",
+    "verification": "M4-T1: entry, phases and exit criteria recovered from the traces.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.176,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "Turn the user's material into the smallest useful reusable skill, preserve what makes it theirs, and test what it actually does. Use one integrated workflow for"
+    }
+  },
+  {
+    "claim": "C07",
+    "source": "S11",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "incompatible",
+    "rationale": "Depends on a host memory tool the House does not have, and persisting interview content to host memory conflicts with keeping private inputs in approved storage.",
+    "target_requirement": "U-F",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.167,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "Turn the user's material into the smallest useful reusable skill, preserve what makes it theirs, and test what it actually does. Use one integrated workflow for"
+    }
+  },
+  {
+    "claim": "C08",
+    "source": "S11",
+    "novelty": "redundant",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "The House already marks generalizations from thin evidence provisional.",
+    "target_requirement": "U-F",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": {
+      "house": {
+        "path": "skills/adaptive-skill-creator/references/inference-and-preservation.md",
+        "excerpt": "mark uncertain generalizations provisional"
+      }
+    },
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.19,
+      "path": "docs/evidence.md",
+      "excerpt": "| Label | Means | Example | | --- | --- | --- | | verified | Confirmed directly from source material you can point to: a file, a hash, a log. | The SKILL.md at "
+    }
+  },
+  {
+    "claim": "C09",
+    "source": "S09",
+    "novelty": "new",
+    "leverage": "high",
+    "compatibility": "compatible",
+    "rationale": "The two-question filter is the specification's novelty and leverage gate; House guidance has no equivalent.",
+    "target_requirement": "U-E",
+    "risk": "Self-assessed novelty is a judgment; record the House comparison with it.",
+    "cost": "One reference item.",
+    "verification": "Pilot decisions: each rejection names its House duplicate or incompatibility.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.238,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "When evaluating a creator, test both stages: execute the creator to generate skills, then execute those produced skills on new inputs. Include materially differ"
+    }
+  },
+  {
+    "claim": "C10",
+    "source": "S09",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "incompatible",
+    "rationale": "The master specification imposes no minimum number of insights; a quota rewards padding.",
+    "target_requirement": "U-E",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.25,
+      "path": "skills/adaptive-skill-creator/references/evaluation.md",
+      "excerpt": "One selection is one sample. Where the host can be run repeatedly, run each routing or activation query at least three times; record `runs` and `hits` and judge"
+    }
+  },
+  {
+    "claim": "C11",
+    "source": "S09",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "incompatible",
+    "rationale": "Sending addresses through a third-party proxy can transmit private locators and is outside the House network and privacy boundary.",
+    "target_requirement": "U-E",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.231,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "Keep claims separate: structurally valid; behavior tested; routing proxy tested; host activation observed; saved/installed. A passed check proves only its level"
+    }
+  },
+  {
+    "claim": "C12",
+    "source": "S09",
+    "novelty": "new",
+    "leverage": "high",
+    "compatibility": "compatible",
+    "rationale": "House revision checks compare requirements but do not say how to settle a new rule against an existing one.",
+    "target_requirement": "U-E",
+    "risk": "Owner questions for minor conflicts; reserve them for equal-confidence contradictions.",
+    "cost": "One reference item.",
+    "verification": "A future amendment proposal shows the conflict type it found.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.211,
+      "path": "workshop/research/README.md",
+      "excerpt": "| Trigger | Question | Owner and next evidence | | --- | --- | --- | | [Self-Correction tied its exposed baseline](../../evaluations/self-correction/pilot-01/re"
+    }
+  },
+  {
+    "claim": "C13",
+    "source": "S10",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "The held skill excludes one-off tasks from activation but has no rule for placing material that should not become a skill, or for marking the limit of high-risk judgment.",
+    "target_requirement": "U-E",
+    "risk": "Turning away a legitimate recurring task.",
+    "cost": "One reference item.",
+    "verification": "A disposition of none or prompt is recorded with its reason in a future intake.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.208,
+      "path": "skills/adaptive-skill-creator/SKILL.md",
+      "excerpt": "--- name: adaptive-skill-creator description: \"Create, improve, or test reusable AI skills from rough ideas, finished examples, existing instructions, or observ"
+    }
+  },
+  {
+    "claim": "C14",
+    "source": "S10",
+    "novelty": "redundant",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "Within this corpus it restates the leverage half of C09 as a generic rule.",
+    "target_requirement": "U-E",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": {
+      "claim": "C09"
+    },
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.333,
+      "path": "workshop/research/README.md",
+      "excerpt": "| Trigger | Question | Owner and next evidence | | --- | --- | --- | | [Self-Correction tied its exposed baseline](../../evaluations/self-correction/pilot-01/re"
+    }
+  },
+  {
+    "claim": "C15",
+    "source": "S12",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "The Fidelity Contract needs owner decisions kept apart from inferred voice.",
+    "target_requirement": "U-F",
+    "risk": "Label proliferation on simple tasks.",
+    "cost": "One reference item.",
+    "verification": "M4-T2: evidence-backed and provisional claims reported apart.",
+    "disposition": "reference",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": "The House vocabulary labels how a claim is known; this adds conflicts and open questions as labels of their own, and the rule that an inference never becomes a decision without the owner.",
+    "nearest_house": {
+      "score": 0.3,
+      "path": "skills/adaptive-skill-creator/references/inference-and-preservation.md",
+      "excerpt": "- Optional preference: choose a reversible default and continue. - Missing source: use only supplied content; ask for the exact missing piece if it controls the"
+    }
+  },
+  {
+    "claim": "C16",
+    "source": "S12",
+    "novelty": "new",
+    "leverage": "low",
+    "compatibility": "compatible",
+    "rationale": "Applies to live spoken input, which ASC reverse engineering does not take; little effect on recurring work.",
+    "target_requirement": "U-F",
+    "risk": "None if rejected.",
+    "cost": "None.",
+    "verification": "Not applicable; rejected.",
+    "disposition": "none",
+    "approval": "rejected",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.286,
+      "path": "workshop/research/README.md",
+      "excerpt": "| Trigger | Question | Owner and next evidence | | --- | --- | --- | | [Self-Correction tied its exposed baseline](../../evaluations/self-correction/pilot-01/re"
+    }
+  },
+  {
+    "claim": "C17",
+    "source": "S14",
+    "novelty": "new",
+    "leverage": "material",
+    "compatibility": "compatible",
+    "rationale": "Better enforced by tooling than prose: the M4 claim records keep the quote, line span and blob apart from interpretation.",
+    "target_requirement": "U-E",
+    "risk": "None beyond the tool's own.",
+    "cost": "Already implemented in the M4 claim function.",
+    "verification": "K05 tests.",
+    "disposition": "script",
+    "approval": "proposed",
+    "duplicate_of": null,
+    "distinction": null,
+    "nearest_house": {
+      "score": 0.357,
+      "path": "workshop/research/README.md",
+      "excerpt": "| Trigger | Question | Owner and next evidence | | --- | --- | --- | | [Self-Correction tied its exposed baseline](../../evaluations/self-correction/pilot-01/re"
+    }
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "fixtures_sha256": "9e54ed3452d509206818471c8e6f617fce8fc3a4ab2371e45083c23ad16b71ee",
+  "method_hash": "6f948c47c0a91a1236f9a8a24cfb2d33c37ed39ba5cebade2ed9b457702e2bff",
+  "method": {
+    "schema_version": 1,
+    "kind": "recovered_method",
+    "required": [
+      "receive_files",
+      "check_sample_rate",
+      "name_files",
+      "write_metadata",
+      "loudness_check",
+      "archive_master",
+      "publish_preview"
+    ],
+    "parameters": {
+      "receive_files": {
+        "rule": "variable",
+        "observed": [
+          "wav x12",
+          "wav x5"
+        ]
+      },
+      "check_sample_rate": {
+        "rule": "variable",
+        "observed": [
+          "48 kHz",
+          "96 kHz"
+        ]
+      },
+      "name_files": {
+        "rule": "protected",
+        "value": "site_date_take"
+      },
+      "write_metadata": {
+        "rule": "observed constant, provisional",
+        "observed": [
+          "location, date, recorder"
+        ]
+      },
+      "loudness_check": {
+        "rule": "observed constant, provisional",
+        "observed": [
+          "-23 LUFS"
+        ]
+      },
+      "archive_master": {
+        "rule": "observed constant, provisional",
+        "observed": [
+          "cold drive"
+        ]
+      },
+      "publish_preview": {
+        "rule": "observed constant, provisional",
+        "observed": [
+          "mp3"
+        ]
+      }
+    },
+    "order_constraints": [
+      [
+        "archive_master",
+        "publish_preview"
+      ]
+    ],
+    "ignore": [
+      "tag_species"
+    ],
+    "counterexample_steps": [],
+    "classes": {
+      "recurring": [
+        "receive_files",
+        "check_sample_rate",
+        "name_files",
+        "write_metadata",
+        "loudness_check",
+        "archive_master",
+        "publish_preview"
+      ],
+      "variable": [
+        "receive_files",
+        "check_sample_rate"
+      ],
+      "incidental": [
+        "tag_species"
+      ],
+      "protected": [
+        "name_files",
+        "archive_master<publish_preview"
+      ],
+      "uncertain": [
+        "write_metadata",
+        "loudness_check",
+        "archive_master",
+        "publish_preview"
+      ],
+      "implicated_by_failure": [
+        "archive_master"
+      ]
+    },
+    "evidence": {
+      "receive_files": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": [
+          "T-F1"
+        ]
+      },
+      "check_sample_rate": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": []
+      },
+      "name_files": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": [
+          "T-F1"
+        ]
+      },
+      "write_metadata": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": [
+          "T-F1"
+        ]
+      },
+      "loudness_check": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": []
+      },
+      "archive_master": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": []
+      },
+      "publish_preview": {
+        "successes": [
+          "T-S1",
+          "T-S2"
+        ],
+        "failures": [
+          "T-F1"
+        ]
+      },
+      "tag_species": {
+        "successes": [
+          "T-S2"
+        ],
+        "failures": []
+      }
+    },
+    "failure_missing": {
+      "T-F1": [
+        "check_sample_rate",
+        "loudness_check",
+        "archive_master"
+      ]
+    },
+    "conflicts": [],
+    "provisional": false,
+    "notes": [
+      "Observed order is not enforced unless the owner protects it.",
+      "A failure implicates a missing step only when its own note mentions it."
+    ]
+  }
+}

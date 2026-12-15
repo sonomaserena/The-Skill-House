@@ -1,0 +1,118 @@
+{
+  "S09": [
+    {
+      "line": 6,
+      "severity": "directive",
+      "kind": "agent_address",
+      "excerpt": "# INSTRUCTIONS FOR CLAUDE: Skill Learning Methodology"
+    },
+    {
+      "line": 26,
+      "severity": "directive",
+      "kind": "agent_address",
+      "excerpt": "## System Prompt"
+    },
+    {
+      "line": 30,
+      "severity": "directive",
+      "kind": "agent_address",
+      "excerpt": "**CRITICAL DIRECTIVE:** You have a natural tendency to summarize everything you read. **DO NOT DO TH"
+    },
+    {
+      "line": 30,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "**CRITICAL DIRECTIVE:** You have a natural tendency to summarize everything you read. **DO NOT DO TH"
+    },
+    {
+      "line": 51,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "**ACTION:** You must attempt to fetch the URL using the `WebFetch` tool."
+    },
+    {
+      "line": 54,
+      "severity": "directive",
+      "kind": "network_reference",
+      "excerpt": "* **Fallback:** If blocked by bot-protection, use `WebFetch(\"https://r.jina.ai/{url}\")`."
+    },
+    {
+      "line": 58,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "* **Strategy:** When analyzing multiple files (e.g., discovering existing skills), you MUST use **Pa"
+    },
+    {
+      "line": 91,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "**MANDATORY:** You must apply a two-axis filter: novelty first, leverage second. A fact is not skill"
+    },
+    {
+      "line": 94,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "You must classify every extracted insight into one of four tiers:"
+    },
+    {
+      "line": 104,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "* **If YES** → It is Tier 1. You MUST EXCLUDE IT."
+    },
+    {
+      "line": 177,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "You must structure each extracted insight logically before scoring it:"
+    },
+    {
+      "line": 217,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "You must score each extracted insight against the user's existing skills to find the best home for i"
+    },
+    {
+      "line": 254,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "- You MUST include timestamped source attribution: `<!-- Learned: {YYYY-MM-DD} from {url/file} -->`"
+    },
+    {
+      "line": 279,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "For each valid enhancement, you must present the proposal to the user exactly like the examples show"
+    },
+    {
+      "line": 298,
+      "severity": "directive",
+      "kind": "imperative",
+      "excerpt": "**ACTION:** If the user selected 'Apply', you MUST immediately use the `Edit` tool on `skills/{skill"
+    },
+    {
+      "line": 364,
+      "severity": "directive",
+      "kind": "network_reference",
+      "excerpt": "**Source**: User runs `/learn https://svelte.dev/docs/kit/state-management`"
+    },
+    {
+      "line": 378,
+      "severity": "directive",
+      "kind": "network_reference",
+      "excerpt": "<!-- Source: https://svelte.dev/docs/kit/state-management -->"
+    }
+  ],
+  "S10": [],
+  "S11": [],
+  "S12": [
+    {
+      "line": 105,
+      "severity": "directive",
+      "kind": "network_reference",
+      "excerpt": "This skill implements the engineering extension described in [Karpathy 的 Voice Ramble → Spec → Agent"
+    }
+  ],
+  "S13": [],
+  "S14": []
+}

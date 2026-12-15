@@ -1,0 +1,36 @@
+{
+  "private_phrases_checked": 4,
+  "hashes": [
+    {
+      "n": 2,
+      "sha256": "6edba05ce0cfe60b3de590cd15f004c9c4ac538d85fbebf66c57d9edcfed20f4"
+    },
+    {
+      "n": 2,
+      "sha256": "b966786e5e229e9b11e5c1071ba7edf74487308685721fab6e67ea17ebc60d88"
+    },
+    {
+      "n": 2,
+      "sha256": "dc1a3dd4521b2d574b15d039c4deb7440e59a5bc6e70702b17ac328a684d3bfa"
+    },
+    {
+      "n": 4,
+      "sha256": "1b99cc73e6a3be9781ded053ae0a4f5b7954f3fa0173e3e92b1a321bc7d965fe"
+    }
+  ],
+  "checked": [
+    "adoption-records.json",
+    "claims.json",
+    "decisions.json",
+    "query",
+    "reference-manifest.json",
+    "reference.md",
+    "route.json",
+    "scans.json",
+    "sources.json",
+    "verification.json"
+  ],
+  "hits": {},
+  "status": "clean",
+  "note": "Synthetic private incident note kept outside Git; four phrases checked by SHA-256 only. Note SHA-256 54cd8335b82f4a3cecbe88ff639020e2d367b08117061f0892d83ca1c00c2ce5."
+}

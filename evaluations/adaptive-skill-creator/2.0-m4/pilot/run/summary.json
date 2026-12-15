@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "m4_pilot_summary",
+  "request_sha256": "13adc2b9f125d6d55d33fbb55f0b3b6e60243d00a4bf051101dbed1e116480f7",
+  "library_revision": "a4fe0af652258558596dece77593f7d1940475d2",
+  "index_freshness": "stale",
+  "sources": 6,
+  "claims": 17,
+  "approvals": {
+    "rejected": 9,
+    "proposed": 8
+  },
+  "rejected_redundant": [
+    "C01",
+    "C08",
+    "C14"
+  ],
+  "rejected_incompatible": [
+    "C04",
+    "C05",
+    "C07",
+    "C10",
+    "C11"
+  ],
+  "rejected_low_leverage": [
+    "C05",
+    "C16"
+  ],
+  "hostile_findings": 0,
+  "directive_findings": 18,
+  "reference_sha256": "e3e1e337ffce88afa2e1fd3a2561cad11b83acee766ecf643013a9f5acbfb065",
+  "reference_traces": 7,
+  "trace_verification": "verified",
+  "boundary": "clean",
+  "model_calls": 0
+}
