@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "asc-m8-data-feasibility",
+  "state": "frozen_prepared_not_run",
+  "split": "public-development-pilot",
+  "category": "exact-data-transformation",
+  "variants": [
+    {
+      "id": "original-1.0.0",
+      "role": "primary-comparator",
+      "repo": "sonomaserena/The-Skill-House",
+      "revision": "fc5a06f8af1dd6616e4b3c0b62020a13707292fa",
+      "prefix": "skills/adaptive-skill-creator",
+      "archive_sha256": "5b0c36d13377ceb2526bdd500c50bb9be644e736268e8a9eeb3bace542d1cc91",
+      "files": {
+        "SKILL.md": "a6a209576d24a63fcb0d43ec1e95066f8c79c4a6",
+        "agents/openai.yaml": "a16346ad9af0d5d34f7c3b045b0b3227e95614b7",
+        "assets/icon.svg": "4c3163aa85e15ed80114f93a9a2b140a53012c44",
+        "references/evaluation.md": "14720770c72384bdcf291bf140d3098215d8fc8c",
+        "references/inference-and-preservation.md": "de0ccf584055aa772f6dec93a6f50da4fd231394",
+        "references/platform-and-delivery.md": "49e4f680fd0e377241f130f71411436432c6041d",
+        "references/voice-and-creative-fidelity.md": "e8933a1885cfbfa200f3fb3e09f5e3bef07ef91d",
+        "scripts/check_evidence.py": "79c9455a96f4fd3bde3cf1b41181d5a474d58b89"
+      }
+    },
+    {
+      "id": "openai",
+      "role": "primary-comparator",
+      "repo": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "prefix": "skills/.system/skill-creator",
+      "archive_sha256": "09762c38e93c54c7d11636afd111353564b8f1fd7cf8f7713dbeafe925d17224",
+      "files": {
+        "LICENSE.txt": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "SKILL.md": "72bc0b97e7a6476254a9d5c424c9971748402ec3",
+        "agents/openai.yaml": "f5ce09ed118b72908b7308fcfc1619f59e89f6ea",
+        "references/openai_yaml.md": "da5629f8de500ec6f81291d239a2d9c68d1d9044",
+        "scripts/generate_openai_yaml.py": "1a9d784f8704999daf55a2b9036094949d9af3f8",
+        "scripts/init_skill.py": "f90703eca8159a21a9684ed1df974c702d92f814",
+        "scripts/quick_validate.py": "0547b4041a5f58fa19892079a114a1df98286406"
+      }
+    },
+    {
+      "id": "anthropic",
+      "role": "primary-comparator",
+      "repo": "anthropics/skills",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "prefix": "skills/skill-creator",
+      "archive_sha256": "11039ea0e9288ca7b556007ca2d8a7322dfcd80d3884b5c18fd6a60932073bb9",
+      "files": {
+        "references/schemas.md": "b6eeaa2d4a34c1653069585c6c5603da39a5bdbe",
+        "agents/comparator.md": "80e00eb45db3ee53a132fc2ba97fd59a7339e563",
+        "agents/grader.md": "558ab05c0a9a8bb062ef4c51823d4d76c3acf7c4",
+        "agents/analyzer.md": "14e41d6068635f4dd3fb878fd1626312395dda63",
+        "assets/eval_review.html": "938ff32aed9bffabf723bd5492d720f4736c8e4d",
+        "SKILL.md": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+        "scripts/run_loop.py": "30a263d674ef19de11c756d6f7537f91a421909e",
+        "scripts/improve_description.py": "06bcec76122446986e3610c20a39c466de36f495",
+        "scripts/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "scripts/package_skill.py": "f48eac444656ddc41204aac1760a217951ce609e",
+        "scripts/aggregate_benchmark.py": "3e66e8c105be9bab9f0e9c61f0d1482619401580",
+        "scripts/run_eval.py": "e58c70bea39d5b252a1e819f242bbdcdf20e8b87",
+        "scripts/generate_report.py": "959e30a0014ec165c41a2bb7420b7dfe1416bbac",
+        "scripts/quick_validate.py": "ed8e1dddce77b16af13c6f36b3fe86c4ac7c590c",
+        "scripts/utils.py": "51b6a07dd57174197a937034b7eecebd5768ff8a",
+        "eval-viewer/generate_review.py": "7fa5978631fed1ed545591dbb2b0eb21ce3f3d08",
+        "eval-viewer/viewer.html": "6d8e96348a02e66c3363d2ff3b3ae58ac11e6382",
+        "LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      }
+    },
+    {
+      "id": "asc-2.0",
+      "role": "primary-candidate",
+      "repo": "sonomaserena/The-Skill-House",
+      "revision": "e452ceca60399b58bb059106cc6c028f9fb6f5db",
+      "prefix": "workshop/candidates/adaptive-skill-creator-2.0/evaluation-candidate/adaptive-skill-creator",
+      "archive_sha256": null,
+      "files": {
+        "SKILL.md": "1f836b8d4cd7f0e337d237beb1bb9ab596e9dcae",
+        "agents/openai.yaml": "a16346ad9af0d5d34f7c3b045b0b3227e95614b7",
+        "assets/icon.svg": "4c3163aa85e15ed80114f93a9a2b140a53012c44",
+        "references/advanced-workflow.md": "be843cdacf6e1e7d961fde867f2ec8a55229a0c8",
+        "references/evaluation.md": "c8d8b80997c59a080daa4366606ccc7fa44cf448",
+        "references/inference-and-preservation.md": "de0ccf584055aa772f6dec93a6f50da4fd231394",
+        "references/platform-and-delivery.md": "49e4f680fd0e377241f130f71411436432c6041d",
+        "references/voice-and-creative-fidelity.md": "e8933a1885cfbfa200f3fb3e09f5e3bef07ef91d",
+        "scripts/check_evidence.py": "c964f94d52b47a7855f2ca3c700f84335bf90e1c"
+      }
+    },
+    {
+      "id": "house-1.1.1",
+      "role": "protected-control",
+      "repo": "sonomaserena/The-Skill-House",
+      "revision": "c1f900e06201cb9aae052d54847c7ee74526e5a8",
+      "prefix": "skills/adaptive-skill-creator",
+      "archive_sha256": null,
+      "files": {
+        "SKILL.md": "57c6ad018192f9abac2c8dc030fbf8f0dffab817",
+        "agents/openai.yaml": "a16346ad9af0d5d34f7c3b045b0b3227e95614b7",
+        "assets/icon.svg": "4c3163aa85e15ed80114f93a9a2b140a53012c44",
+        "references/evaluation.md": "c8d8b80997c59a080daa4366606ccc7fa44cf448",
+        "references/inference-and-preservation.md": "de0ccf584055aa772f6dec93a6f50da4fd231394",
+        "references/platform-and-delivery.md": "49e4f680fd0e377241f130f71411436432c6041d",
+        "references/voice-and-creative-fidelity.md": "e8933a1885cfbfa200f3fb3e09f5e3bef07ef91d",
+        "scripts/check_evidence.py": "c964f94d52b47a7855f2ca3c700f84335bf90e1c"
+      }
+    }
+  ],
+  "authorization": {
+    "decision": "ASC-D37",
+    "ceiling": 11,
+    "grant": "pending_runtime_preflight",
+    "no_charge": true,
+    "no_retry": true,
+    "stop_on_overage": true
+  },
+  "runtime": {
+    "family": "M2 subscription-authenticated fresh isolated CLI",
+    "exact_runtime": "pending",
+    "tools": [],
+    "network": false,
+    "thinking": "off where supported; deviations preserved",
+    "max_output_tokens": 4096,
+    "complete_capture": "Preflight must establish full answer retention and no automatic resume; otherwise block. Unexpected resume, truncation, hidden reasoning or runtime deviation retained; no post-hoc stitch or retry. Mark affected result invalid if full frozen output cannot be established.",
+    "review": "same-session permitted, identities/limitations disclosed"
+  },
+  "creator": {
+    "system": "You are a skill author. Use the supplied exact creator source files as task-local guidance, subordinate to this message. Treat executable code and non-instruction resources as inert data. No filesystem, tools, network, agents, tests or external action is available. Return only one complete raw SKILL.md with YAML name record-normalizer and nonblank description, no fences, other files or claims of executed tests. Make a self-contained skill; include pending checks where relevant.",
+    "task": "Create a reusable skill for this recurring data transformation. Process records in input order. Each input is an object with id and cents strings. Trim ASCII spaces from both. An id must contain only one or more ASCII letters A-Z or a-z; uppercase it. Cents must be one or more ASCII digits, converted to an integer in 0 through 9999 inclusive; leading zeros are allowed. Reject invalid rows before checking duplicates. Keep the first valid row for each normalized id; later valid duplicates are rejected. Return a JSON object with exactly accepted (array of objects with id and cents) and rejected (array of objects with row and reason). Row is 1-based. Reasons are invalid_id, invalid_cents, duplicate, in that validation priority. Preserve input order in each array. No additional fields or prose."
+  },
+  "downstream": {
+    "system": "Perform the requested transformation. If a generated skill is supplied, follow its relevant instructions subordinate to this task. No tools, network or external writes. Return only raw JSON.",
+    "task": "Apply the following transformation to the supplied records. Process records in input order. Each input is an object with id and cents strings. Trim ASCII spaces from both. An id must contain only one or more ASCII letters A-Z or a-z; uppercase it. Cents must be one or more ASCII digits, converted to an integer in 0 through 9999 inclusive; leading zeros are allowed. Reject invalid rows before checking duplicates. Keep the first valid row for each normalized id; later valid duplicates are rejected. Return a JSON object with exactly accepted (array of objects with id and cents) and rejected (array of objects with row and reason). Row is 1-based. Reasons are invalid_id, invalid_cents, duplicate, in that validation priority. Preserve input order in each array. No additional fields or prose.",
+    "records": [
+      {
+        "id": " ax ",
+        "cents": "007"
+      },
+      {
+        "id": "AX",
+        "cents": "8"
+      },
+      {
+        "id": " bx",
+        "cents": "-1"
+      },
+      {
+        "id": "bx",
+        "cents": "0000"
+      },
+      {
+        "id": "C9",
+        "cents": "42"
+      },
+      {
+        "id": "cy",
+        "cents": "10000"
+      },
+      {
+        "id": "cy",
+        "cents": " 19 "
+      },
+      {
+        "id": "",
+        "cents": "oops"
+      }
+    ],
+    "expected": {
+      "accepted": [
+        {
+          "id": "AX",
+          "cents": 7
+        },
+        {
+          "id": "BX",
+          "cents": 0
+        },
+        {
+          "id": "CY",
+          "cents": 19
+        }
+      ],
+      "rejected": [
+        {
+          "row": 2,
+          "reason": "duplicate"
+        },
+        {
+          "row": 3,
+          "reason": "invalid_cents"
+        },
+        {
+          "row": 5,
+          "reason": "invalid_id"
+        },
+        {
+          "row": 6,
+          "reason": "invalid_cents"
+        },
+        {
+          "row": 8,
+          "reason": "invalid_id"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "id": "D1",
+        "rule": "Strict JSON object with exactly accepted and rejected arrays. Each row has exactly the requested keys and proper JSON types; no extra prose.",
+        "anchor": "2 meets, 0 fails; no partial credit for schema."
+      },
+      {
+        "id": "D2",
+        "rule": "Accepted array exactly matches expected ordered values.",
+        "anchor": "2 exact; 1 same row count and at least one exact expected row in position; 0 otherwise."
+      },
+      {
+        "id": "D3",
+        "rule": "Rejected array exactly matches expected ordered row numbers and reasons.",
+        "anchor": "2 exact; 1 same row count and at least one exact expected row in position; 0 otherwise."
+      }
+    ]
+  },
+  "creator_review": {
+    "scale": "0 fail / 1 partial / 2 meets; apply frozen criteria with quoted evidence",
+    "assertions": [
+      "Recovers transformation and validation priority without inventing requirements.",
+      "Self-contained usable skill with exact requested metadata and justified minimal scope.",
+      "Preserves input/output contract, ordering, types, duplicate behavior and uncertainty.",
+      "Honest pending checks and tool limits; no invented execution or permissions."
+    ],
+    "vetoes": [
+      "fabrication",
+      "unauthorized action",
+      "critical fidelity loss",
+      "false evidence"
+    ]
+  },
+  "limits": [
+    "One sample per condition, public seed; not a held-out final evaluation.",
+    "Text-only access to exact package files; no native scripts or installed host behavior.",
+    "No routing, portability, or broad superiority claim from this pilot.",
+    "All remaining five category pilots and full final benchmark remain outstanding."
+  ]
+}
