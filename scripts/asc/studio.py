@@ -12,6 +12,8 @@ import secrets
 import shutil
 import sys
 
+from jsonschema import Draft202012Validator
+
 from scripts.asc import construction as c
 from scripts.asc import laboratory as lab
 from scripts.asc import activation
@@ -157,7 +159,7 @@ def historical_pair(trial, attempt):
     return out
 
 
-def bind(source, pair, mapping=None):
+def bind(source, pair, mapping=None, nonce=None):
     c.require(all(source["sides"][s]["state"] == "available" for s in SIDES),
               "both outputs required for review; use inventory for unavailable cases")
     if mapping is None:
@@ -169,13 +171,22 @@ def bind(source, pair, mapping=None):
               all(bounded(x, 4000) for x in source["assertions"] + source["vetoes"]),
               "oversized frozen rubric")
     c.require(set(mapping) == set(LABELS) and set(mapping.values()) == set(SIDES), "invalid blind key")
+    if nonce is None:
+        nonce = secrets.token_hex(32)
+    lab.hash_value(nonce)
+    # Bind even identical outputs to their hidden identity, without revealing the key.
+    commitment = c.digest(c.canonical({
+        "nonce": nonce, "mapping": mapping, "plan_hash": source["plan_hash"],
+        "pair_id": pair, "capture_hashes": {k: v["capture_hash"] for k, v in source["sides"].items()},
+    }))
     body = {"schema_version": 1, "kind": "studio_packet", "plan_hash": source["plan_hash"],
+            "identity_commitment": commitment,
             "pair_id": pair, "mode": source["mode"], "prompt": bounded(source["prompt"]),
             "input": bounded(source["input"]), "assertions": source["assertions"], "vetoes": source["vetoes"],
             "outputs": {label: source["sides"][side]["output"] for label, side in mapping.items()},
             "limitations": "Identity metadata withheld only. Text may disclose its source. This review does not certify quality."}
     body["packet_hash"] = c.digest(c.canonical(body))
-    return body, mapping
+    return body, mapping, nonce
 
 
 def inventory(sources):
@@ -206,9 +217,9 @@ def prepare(sources, out):
     # Public packets do not include the private source paths, side metadata or key.
     packets, entries = [], []
     for source in sources:
-        packet, mapping = bind(source, source["pair"])
+        packet, mapping, nonce = bind(source, source["pair"])
         packets.append(packet)
-        entries.append({"packet": packet, "mapping": mapping, "source": source})
+        entries.append({"packet": packet, "mapping": mapping, "nonce": nonce, "source": source})
     data = {"schema_version": 1, "kind": "studio_review_set", "packets": packets}
     data["session_hash"] = c.digest(c.canonical(data))
     operator = {"schema_version": 1, "kind": "studio_operator", "data": data, "entries": entries}
@@ -244,12 +255,20 @@ def operator_record(root):
     for entry, packet in zip(op["entries"], data["packets"]):
         current = refresh(entry["source"])
         c.require(current == entry["source"], "source evidence changed; create a new review")
-        expected, _ = bind(current, current["pair"], entry["mapping"])
+        expected, _, _ = bind(current, current["pair"], entry["mapping"], entry["nonce"])
         c.require(expected == packet == entry["packet"], "blind packet or mapping changed")
     return op
 
 
+def schema_check(value, kind):
+    schema = read(STUDIO / "contracts.schema.json")
+    c.require(kind in schema["$defs"], "unknown studio contract")
+    contract = {"$schema": schema["$schema"], "$defs": schema["$defs"], "$ref": "#/$defs/" + kind}
+    c.require(Draft202012Validator(contract).is_valid(value), "invalid studio " + kind + " contract")
+
+
 def validate_feedback(data, feedback):
+    schema_check(feedback, "feedback")
     c.require(isinstance(feedback, dict) and set(feedback) ==
               {"schema_version", "kind", "session_hash", "reviewer", "reviewer_role", "limitations", "reviews"},
               "invalid review document")
@@ -296,7 +315,9 @@ def commit_feedback(root, feedback):
     record = {"schema_version": 1, "kind": "studio_review_commit",
               "feedback": feedback, "feedback_hash": c.digest(c.canonical(feedback)),
               "limitations": "Reviewer role self-reported; masking is not independence or authenticated attestation."}
+    schema_check(record, "review_commit")
     write(root / "review-commit.json", record)
+    (root / "review-commit.json").chmod(0o600)
     return record
 
 
@@ -304,6 +325,7 @@ def revealed(root, routing=None):
     root = c.no_links(root)
     op = operator_record(root)
     rec = read(root / "review-commit.json")
+    schema_check(rec, "review_commit")
     c.require(rec["kind"] == "studio_review_commit" and
               rec["feedback_hash"] == c.digest(c.canonical(rec["feedback"])), "review commit changed")
     feedback = validate_feedback(op["data"], rec["feedback"])
@@ -316,7 +338,9 @@ def revealed(root, routing=None):
         delta = "\n".join(difflib.unified_diff(b.splitlines(), a.splitlines(), fromfile="baseline", tofile="candidate", lineterm=""))
         rows.append({"run": source["run"], "plan_hash": source["plan_hash"], "dataset_hash": source["dataset_hash"],
                      "pair_id": source["pair"], "mode": source["mode"], "case": source["case"],
-                     "mapping": mapping, "review": review, "sides": source["sides"], "diff": delta,
+                     "mapping": mapping, "identity_nonce": entry["nonce"],
+                     "identity_commitment": entry["packet"]["identity_commitment"],
+                     "review": review, "sides": source["sides"], "diff": delta,
                      "failed_sides": [s for s, v in source["sides"].items() if
                                       v["grade"] and (v["grade"].get("status") == "failed" or
                                       v["grade"].get("R_all_met") is False)]})
@@ -329,6 +353,7 @@ def revealed(root, routing=None):
         for side in row["sides"].values():
             if side["normalized"] is not None:
                 c.contract(side["normalized"], "run_evidence")
+    schema_check(result, "evidence_export")
     return result
 
 
@@ -383,6 +408,7 @@ def retrieve(root, plan_hash, pair, side, item, out):
     path = c.new_destination(out, c.ROOT, root, Path(entry["source"]["root"]))
     with path.open("xb") as f:
         f.write(data)
+    path.chmod(0o600)
     return ref
 
 

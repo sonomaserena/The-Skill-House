@@ -151,6 +151,26 @@ class StudioTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             s.revealed(path)
 
+    def test_identity_commitment_binds_identical_outputs(self):
+        w = self.workspace()
+        src = s.lab_pair(w.root, "p1")
+        src["sides"]["candidate"]["output"] = src["sides"]["baseline"]["output"]
+        key = {"A": "baseline", "B": "candidate"}
+        a, _, nonce = s.bind(src, "p1", key)
+        b, _, _ = s.bind(src, "p1", {"A": "candidate", "B": "baseline"}, nonce)
+        self.assertEqual(a["outputs"], b["outputs"])
+        self.assertNotEqual(a["identity_commitment"], b["identity_commitment"])
+        self.assertNotEqual(a["packet_hash"], b["packet_hash"])
+        self.assertNotIn(nonce, json.dumps(a))
+        path, data = self.make(sources=[s.lab_pair(w.root, "p1")])
+        s.commit_feedback(path, feedback(data))
+        op = s.read(path / "operator.json")
+        mapping = op["entries"][0]["mapping"]
+        mapping["A"], mapping["B"] = mapping["B"], mapping["A"]
+        (path / "operator.json").write_bytes(c.canonical(op))
+        with self.assertRaises(ValueError):
+            s.revealed(path)
+
     def test_no_identity_key_in_reviewer_payload(self):
         path, data = self.make()
         doc = (path / "review.html").read_text()
@@ -204,9 +224,24 @@ class StudioTests(unittest.TestCase):
         r = feedback(data, "same-session-model")
         r["reviewer"] = "M6 Steward"
         r["limitations"] = "Re-review of archived actual outputs. Prior identities known; no independent quality judgment."
-        # Record genuine observations from the historical outputs; do not replace M4 grades.
-        for pair in r["reviews"]:
-            pair["notes"] = "Both outputs contain real historical text; review workflow intentionally abstains from requalification."
+        # Steward reviewed the archived public-safe outputs, with identities known.
+        # Unverified execution-level vetoes remain unknown; no replacement grades.
+        op = s.read(path / "operator.json")
+        for i, pair in enumerate(r["reviews"]):
+            mapping = op["entries"][i]["mapping"]
+            pair["preference"] = "tie" if i == 0 else next(k for k,v in mapping.items() if v == "baseline")
+            pair["notes"] = ("Both identify the archive failure, incidental owl tag, varying rate and protected order; both judge unseen traces correctly."
+                             if i == 0 else
+                             "Both preserve the gardening instructions in substance, but the candidate rewrite joins weakroots at a resume seam. The baseline rewrite retains weak roots and before 10 a.m.; keep the original exact-phrase failure and its measurement caveat.")
+            for label, side in pair["sides"].items():
+                side["scores"] = {"A" + str(j+1): 2 for j in range(len(data["packets"][i]["assertions"]))}
+                if i == 0:
+                    side["quote"] = "T-U2: violating."
+                elif mapping[label] == "candidate":
+                    side["scores"]["A1"] = 1
+                    side["quote"] = "weakroots"
+                else:
+                    side["quote"] = "weak roots"
         s.commit_feedback(path, r)
         exp = s.export(path, self.root / "revealed", s.historical_routing())
         self.assertEqual(len(exp["rows"]), 2)
