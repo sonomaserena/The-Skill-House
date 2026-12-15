@@ -13,6 +13,7 @@ Behind the workshop sits an archive. Every skill the founder has made is kept he
 - [AGENTS.md](AGENTS.md): the rules every contributor and agent follows.
 - [docs/architecture.md](docs/architecture.md): the layout and the skill lifecycle.
 - [registry/inventory.json](registry/inventory.json): everything the house knows about.
+- [A Common Place — The Skills Book](https://github.com/sonomaserena/a-common-place/tree/main/catalog/skills-book): consult this reference on demand to discover existing capabilities and their source paths before proposing new skills. Catalog inclusion is not qualification or authorization to install or execute.
 
 ## The rooms
 
