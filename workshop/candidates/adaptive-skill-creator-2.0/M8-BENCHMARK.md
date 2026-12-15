@@ -54,3 +54,7 @@ python -m scripts.asc.m8_calibration mechanical /private/no-skill-output.json
 ```
 
 Run these only on complete captured bytes. Mechanical checks do not establish creative fidelity. Review the frozen judgment criteria with exact quotes and explicit veto status; record same-session limitations. Report the Anthropic slot as capture feasibility, not relative creator performance. Report the no-skill slot as difficulty calibration, even if it reaches ceiling. No superiority or release claim. The five other category designs are not executable pilots until fully specified and frozen. No full benchmark budget or QEP resumption is authorized.
+
+## Calibration result
+
+The two frozen slots ran on 2026-12-15 under grant `steward-2026-12-15-asc-d37-m8-calibration`, with the protocol frozen at 5df3e17 before dispatch. See the [calibration report](../../../evaluations/adaptive-skill-creator/2.0-m8/calibration-report.md). Three lessons carry forward. A 16,384 cap that counts reasoning lets the largest creator package finish in one turn with wide margin. The refined creative brief is not at ceiling for the no-skill condition. And the strict-JSON rule decides the mechanical score: a fenced object fails M1 even when its content is right, so a matched pilot should keep the rule exactly as frozen and report any format miss separately from content. M8 has no executions left under ASC-D37.

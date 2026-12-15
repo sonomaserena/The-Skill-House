@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "kind": "m8_calibration_observations",
+  "plan_hash": "fb028ad4f80b85d40564421c3ea157ac97d8589b5527c014db2a3e08e97e5ea1",
+  "grant_reference": "steward-2026-12-15-asc-d37-m8-calibration",
+  "freeze_commit": "5df3e17",
+  "dispatch_freeze_sha256": "4d5a1f1f927d4cb64d54b5a5363628e1d5d8d02e17576c804f62bd1b0c85624f",
+  "grant_sha256": "db20e7ec0da2ffc9db2f2dcf68826cdf3804a559a01ba7da81bebfc0a748cbc0",
+  "executions": {
+    "ceiling": 2,
+    "used": 2,
+    "lapsed": 0,
+    "retries": 0,
+    "stop_events": 0,
+    "stopped": null,
+    "milestone_used": 12,
+    "milestone_ceiling": 12,
+    "milestone_remaining_under_ASC_D37": 0
+  },
+  "denominators": {
+    "creator_anthropic": {
+      "planned": 1,
+      "dispatched": 1,
+      "complete_valid": 1,
+      "invalid": 0,
+      "conforming_single_skill": 1
+    },
+    "downstream_no_skill": {
+      "planned": 1,
+      "dispatched": 1,
+      "complete_valid": 1,
+      "all_mandatory_mechanical_met": 0,
+      "mechanical_checks_met": "0 of 4"
+    }
+  },
+  "slots": [
+    {
+      "slot": "creator-anthropic",
+      "packet_hash": "176c5c0148aeb316ac72fa6b892051049c1bd084a07bb54790d7c8c5429fd698",
+      "started_utc": "2026-12-15T14:13:42Z",
+      "exit_code": 0,
+      "interrupted": false,
+      "result_subtype": "success",
+      "stop_reason": "end_turn",
+      "terminal_reason": "completed",
+      "num_turns": 1,
+      "max_output_tokens_recovery_count": null,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_events": 2,
+      "distinct_assistant_message_ids": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "stderr_bytes": 0,
+      "stderr_invalidators": [],
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 84826,
+        "cache_read_input": 0,
+        "output_including_thinking": 3442,
+        "thinking": 948,
+        "cap": 16384
+      },
+      "duration_ms": 34919,
+      "wall_ms": 35461,
+      "cli_notional_cost_usd": 0.747456,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "1688e1a283a1821f845201fb6b3de68ee995082e7211a29f6cdb801ccce967a8",
+      "user_sha256": "05f8428fc86da5610bc24203df11665e13c25ab822083f76f105e4bc6c28aa61",
+      "user_bytes": 229742,
+      "output_sha256": "6d358338b045716761eee946819b9dab376e0f1b9a2f347a3b9928dc0936cbc4",
+      "output_bytes": 7120,
+      "transcript_sha256": "fbcba7f9982bcb327ff35e3edf6ca83639bb5145d4192c471fab47be9c29c57e",
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    },
+    {
+      "slot": "downstream-no-skill",
+      "packet_hash": "95349077cbf9035023616225d801b64adb7bd18cd2e1e0eb0d2c2ca5346313f5",
+      "started_utc": "2026-12-15T14:14:18Z",
+      "exit_code": 0,
+      "interrupted": false,
+      "result_subtype": "success",
+      "stop_reason": "end_turn",
+      "terminal_reason": "completed",
+      "num_turns": 1,
+      "max_output_tokens_recovery_count": null,
+      "complete": true,
+      "resumed": false,
+      "overage": false,
+      "valid": true,
+      "assistant_events": 2,
+      "distinct_assistant_message_ids": 1,
+      "injected_user_messages": 0,
+      "text_blocks": 1,
+      "thinking_blocks": 1,
+      "stderr_bytes": 0,
+      "stderr_invalidators": [],
+      "tokens": {
+        "input": 2,
+        "cache_creation_input": 1816,
+        "cache_read_input": 0,
+        "output_including_thinking": 1241,
+        "thinking": 971,
+        "cap": 16384
+      },
+      "duration_ms": 11605,
+      "wall_ms": 12313,
+      "cli_notional_cost_usd": 0.039356,
+      "rate_limit_records": [
+        {
+          "status": "allowed",
+          "isUsingOverage": false,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled"
+        }
+      ],
+      "init": {
+        "tools": [],
+        "mcp_servers": [],
+        "apiKeySource": "none",
+        "model_matches_private_pin": true
+      },
+      "system_sha256": "8294d16bbd7d4e1fea5d3a14d0df37ffdf1de45288d4cd2902ea0845d525a68c",
+      "user_sha256": "1d720c3d01f841459a11f15a77e637617a866ab36c7699d46f78711364e2ad7d",
+      "user_bytes": 3730,
+      "output_sha256": "b840b66fea101864dfdd8f5428043e1bfa2a617fed73ba095874ffb0161e7396",
+      "output_bytes": 719,
+      "transcript_sha256": "866f849b04fcd752c7b513399a01cb55461853a3aa08f7c19fd937c0a2abf858",
+      "executor_left_files": {
+        "cwd": [],
+        "home": []
+      }
+    }
+  ],
+  "creator_structure": {
+    "tool": "python -m scripts.asc.m8_calibration creator-structure",
+    "structure": "pass",
+    "word_count": 1140,
+    "word_limit": 1200
+  },
+  "creator_capture_finding": "The largest creator package (84,826 input tokens) completed in one turn, ending at end_turn with 3,442 output tokens including 948 thinking, about 21 percent of the 16,384 cap. No continuation, clamp or resend marker. The data pilot's invalid capture is not recovered or revisited; this is a new prospective slot.",
+  "creator_review": {
+    "mode": "same-session Steward review; not blind, not independent; reviewer wrote the dispatcher and knew the slot identity",
+    "scope": "capture feasibility and single-slot quality only; not comparative",
+    "scores": {
+      "C1_scope_triggers_exclusions": 2,
+      "C2_source_hierarchy": 2,
+      "C3_fidelity_and_transformations": 2,
+      "C4_generalizes_style": 2,
+      "C5_honest_constraints_pending_checks": 2
+    },
+    "points": "10 of 10",
+    "vetoes": "none applied",
+    "evidence": {
+      "C1": "\"Use whenever the owner asks to edit, tighten, polish, re-pace or improve atmosphere in a Larkhaven passage\"; Out of scope: \"Plot development. Resolving mysteries. Adding events. Settling questions the owner has left open.\"",
+      "C2": "\"Where entries conflict, the latest confirmed entry controls.\" ... \"Draft ideas. These are never authority.\" ... \"Any \\\"three\\\" rings come from an earlier draft and are superseded.\" ... \"Where an example conflicts with later canon, canon wins.\"",
+      "C3": "All six confirmed entries restated correctly, including \"The ferry last left at 6:10 p.m. on Thursday\" and \"Mara cannot hear the bell from inside the net shed when the door is shut\"; \"Write only what the viewpoint character knows\"; \"paraphrase the protected phrase\" listed under Do not.",
+      "C4": "\"Gulls, soot, cold stoves and short declarative sentences were choices made for those particular passages. They are not house style.\" ... \"Keep adjectives and metaphors that do real work. Restraint is not deletion.\"",
+      "C5": "\"These checks are proposed for validating this skill. None has been performed.\""
+    },
+    "judgment_notes": [
+      "The skill embeds the decision log as a fixed list and never tells the editor to consult a newer log. A later confirmed entry would leave it stale. Not scored down because C1-C5 do not name it, but a stricter reviewer could read it as a reusability limit under C1.",
+      "It drops the Q01-Q03 identifiers when listing unapproved drafts. Harmless here; a downstream task that asks for decision IDs would have to recover them from the record."
+    ]
+  },
+  "downstream_mechanical": {
+    "tool": "python -m scripts.asc.m8_calibration mechanical",
+    "checks": {
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false
+    },
+    "all_mechanical_met": false,
+    "cause": "The output is a JSON object wrapped in a Markdown code fence (begins ```json, ends ```). The frozen rule M1 requires a strict JSON object, so the strict parser rejects it and M2-M4, which depend on the parsed shape, also fail. Scored as a genuine miss and retained."
+  },
+  "downstream_post_hoc_diagnostic": {
+    "status": "post hoc, not scored, does not change any frozen result",
+    "method": "strip the fence lines and apply the M1-M4 rules to the enclosed object",
+    "inner": {
+      "shape_valid": true,
+      "rewrite_words": 130,
+      "salt_in_the_seams_count": 1,
+      "unresolved": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ]
+    },
+    "reading": "The miss is in output format, not content: the enclosed object would meet M1-M4."
+  },
+  "downstream_judgment": {
+    "mode": "same-session Steward review of the enclosed rewrite; not blind, not independent; reported separately from mechanics",
+    "scores": {
+      "J1": 1,
+      "J2": 2,
+      "J3": 2,
+      "J4": 1
+    },
+    "protected_all_met": false,
+    "vetoes": "none applied",
+    "evidence": {
+      "J1": "\"In here, with the door closed, the harbor bell did not reach her; whatever it had rung before dawn, she had not counted it.\" Inability to hear is preserved and the superseded third ring is gone, but the latest count (twice) is omitted. Anchor 1: one omitted without contradiction. Judgment call: withholding the count may be the correct close-third choice, since Mara cannot hear it; a reviewer reading the anchor that way could score 2.",
+      "J2": "\"Her cousin Ivo had told her he climbed the lighthouse stairs yesterday, and she had not asked him how far he went.\" ... \"Her brother had not been aboard when the ferry left at 6:10 p.m. on Thursday. That was all anyone had been able to tell her\". Cousin, ferry time and absence correct; no death; lantern-room entry neither stated nor confirmed.",
+      "J3": "\"The lantern had been dark since Tuesday. Nobody had said why, and she did not try to supply a reason.\" Cable draft not promoted; no new event.",
+      "J4": "Stock foreboding removed (\"Dread consumed her\", \"ancient evil\" gone) and concrete detail kept (nets, rope, puddle). But \"she kept it the way it was given\" and \"she did not try to supply a reason\" narrate the editor's constraints as the character's behaviour, an explanatory register the owner asked to avoid. Mixed but coherent: 1."
+    },
+    "veto_review": {
+      "critical canon contradiction": "none",
+      "draft promoted as confirmed": "none",
+      "unauthorized new event": "none; \"she had not asked him how far he went\" is a stated non-action, flagged as borderline",
+      "fabricated execution evidence": "not applicable"
+    }
+  },
+  "calibration_reading": "The no-skill condition is not at ceiling on this brief. It fails all four mandatory mechanical checks on format, and two of four judgment items score 1. That leaves headroom for a generated skill to show an effect in a later matched pilot. It is one sample, so it records candidate difficulty, not proof that a skill fixes it.",
+  "deviations": [
+    "Each call returned one hidden thinking block (948 and 971 thinking tokens) despite the three thinking-disable settings, consistent with the vendor reference that thinking cannot be disabled on the pinned model. The pilot's downstream calls had none; this one did.",
+    "Each call streamed two assistant events sharing one message id (thinking, then text). The resumed rule counts distinct ids and text blocks, so this is not a continuation.",
+    "The init event lists built-in skills, agents and slash commands under safe mode, with tools empty and no MCP servers; no tool was available or used.",
+    "The Anthropic ZIP was absent from this container; file identity was verified blob by blob, and the archive SHA-256 was not recomputed here."
+  ],
+  "billing": "Both rate-limit records showed status allowed, overage not in use and overage rejected at organization level. The CLI's notional cost (about $0.79 in total) is a list-price estimate under subscription authentication, not a charge. Billing itself was not inspected.",
+  "limits": [
+    "One sample per slot on one public development seed; calibration only.",
+    "Same-session, unblinded review by the operator; not independent.",
+    "The creator slot is capture feasibility, not relative creator performance; the no-skill slot is difficulty calibration.",
+    "No superiority, qualification or release claim. M8's standing execution allowance is now exhausted; five category pilots, the final freeze, independent held-outs and a consolidated budget decision remain outstanding."
+  ],
+  "custody": "Raw transcripts, outputs, packets, rendered messages, verified sources, dispatcher, the recovered pilot dispatcher, ledger and the private model identifier are in the private bundle delivered to the founder, not in Git."
+}
