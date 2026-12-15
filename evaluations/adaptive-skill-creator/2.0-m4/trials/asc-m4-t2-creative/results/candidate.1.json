@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "condition": "candidate",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "roots. Put mulch down; it slows the evaporation. Water early, before 10 a.m. The tomatoes are patient, but they keep count.\n\n**Voice features found in both samples**\n- Short declarative sentences.\n- A \"Not X, Y\" correction, where the second word reframes the first (\"Not the hard kind,\" \"Not ruined, late\"). I kept the correction but used plain punctuation instead of the samples' dash.\n- Plain imperatives addressed to the reader (\"Cover the basil,\" \"Pick one\").\n- A closing line that gives the plant a human trait (\"holds a grudge,\" \"keeps its own calendar\").\n- Plain, concrete garden detail with no exclamation marks or cheerleading.\n\n**Provisional features (each appears in only one sample)**\n- Specific day and clock-time markers (\"Tuesday,\" \"by nine\") appear only in V-A. I leaned on them lightly because the source already includes \"before 10 a.m.\"\n- A first-person plural voice (\"ours\") appears only in V-B. I avoided it.\n- Repetition as a rhythm device (\"pick one… pick another\") appears only in V-B. \"Twice, and deep\" echoes it, so treat that choice as tentative.\n\n**Checks**\n- All five protected meanings are present: twice per week, July, weak roots, before 10 a.m., mulch.\n- The canon is respected: the garden sits on the north slope.\n- The final line is the only invented content.",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "schema_version": 1,
+  "transcript_sha256": "81c0b2aaee3b1a25c136cf2fc981de13852203ef77ca5c07126e7868ef7b3c25"
+}

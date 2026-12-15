@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "condition": "baseline",
+  "executor": "separate headless Claude Code CLI subprocess, fresh empty config/home/cwd, safe mode, no tools; protocol sha256:46e25c02d7eacbfc8e788f93a3ecf275b7eeea9aeff7ac522efbe8423eeffbb9",
+  "kind": "trial_result",
+  "output": "they do not forget it.\n\n**Features in both samples**\n\n- Short declarative sentences, many under ten words.\n- A \"Not X — Y\" correction that narrows the claim (\"Not the hard kind,\" \"Not ruined — late\").\n- Plain imperatives giving instructions (\"Cover the basil,\" \"Pick one, wait a day\").\n- A dry closing line that gives the plant a human attitude (basil's grudge, the pear tree's private calendar). My last line does this for the tomatoes.\n- No exclamation marks, cheerleading or uplifting sign-off.\n\n**Provisional features (only one sample)**\n\n- Naming a specific day or location in the garden (\"Tuesday,\" \"lower beds\"), from V-A only. I used \"north slope,\" which also follows the canon.\n- The concessive \"anyway,\" from V-A only. I didn't use it.\n- A collective \"ours\" that sets the gardener against the plant, from V-B only. I hinted at it with \"who shows up late.\"\n- Repeating a phrase for rhythm (\"Pick one… pick another\"), from V-B only. I used it in \"Deeply, twice.\"\n\nAll five protected meanings appear in the rewrite: twice per week, July, weak roots, before 10 a.m., and mulch.",
+  "plan_hash": "523cd4c4747d614d38074ea062da0639bd78bbc28e32563b6acfad454206f19f",
+  "schema_version": 1,
+  "transcript_sha256": "1b23d76883d6524dae7d145edc4ef7ccb51cd93a15ef5eea2a25126929290903"
+}

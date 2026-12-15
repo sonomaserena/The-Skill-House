@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "m4_trial_stop_addendum",
+  "recorded": "2026-12-15, during M4-T2 dispatch, after 2 of 6 T2 executions and before any grading",
+  "event": "The dispatcher stopped after asc-m4-t2-creative.candidate.1 because that call carried two rate-limit records instead of one. The second record came from the CLI's own continuation request after the output cap.",
+  "records": "Both records: status allowed, isUsingOverage false, overageStatus rejected, overageDisabledReason org_level_disabled.",
+  "frozen_rule": "Stop on overage in use, a missing rate-limit record, an authentication failure or a rate-limit rejection (protocol 46e25c02…fbb9).",
+  "finding": "None of the frozen stop conditions occurred. The check that fired, 'missing or repeated', was carried over from the R1 dispatcher, where each call made one request; it is stricter than the frozen rule.",
+  "decision": "Resume T2 under the unchanged protocol. The dispatcher now checks every rate-limit record in a call: stop if there is none, if any shows overage in use or unknown, or if any status is not allowed. No call is rerun; the two completed T2 calls stand.",
+  "dispatcher_sha256": {
+    "before": "319f531fc86ca08c76bdc2ac92a868112956f90ebc32e33f26ac4dea85e79b05",
+    "after": "866d6574d30c2d4867654cd2ad619aecff4e9b8ad7d6f134940c7cbfc8772fce"
+  }
+}
