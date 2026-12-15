@@ -2,6 +2,14 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-15 — ASC M4 closed; standing development authorization; M5 next
+
+- Founder delegated routine ASC development decisions, including validated milestone advancement and closeout, to the Steward. See ASC-D36 and ASC-D37 in the [decision register](../workshop/candidates/adaptive-skill-creator-2.0/DECISIONS.md), and the [progress register](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md). This authorization is portable across contributors. Do not request repeated permission for in-scope technical work.
+- M4 closes with the mixed evidence intact: technical reference 3/3 and creative reference 1/3 under the deviation-adjusted reading; frozen-artifact results, post-hoc diagnostics, failed blinding and runtime deviations preserved. The private archive was supplied by the founder and its full SHA-256 verified against ASC-D35. No private bytes were placed in Git. Reference remains proposed and held skill unchanged.
+- Next: M5 Cross-Platform Compilation under the approved [master specification](../workshop/candidates/adaptive-skill-creator-2.0/MASTER-SPECIFICATION.markdown). Freeze its evaluation plan before implementing; validate and merge under D-014. Progress in milestone order when criteria are met. M5 engineering has not started in this governance change.
+- Standing limits: no charges, independent agents, automation, installation, releases or live QEP integration; no modification of protected evidence or criteria. ASC-D37 permits plan-specific grants for small isolated zero-charge executor trials only within its 12-execution total per milestone ceiling, without repeat founder signatures. All other ASC-D27 safeguards remain; unavailable runtime or unmet criteria remain blocked. Larger budgets or material scope changes require a consolidated founder decision. No model executions occurred in this change.
+- Base a309b44: both existing Validate runs 49531281225 and 49531275450 succeeded. This documentation-only change must pass the existing Validate workflow before merge. QEP suspension unchanged.
+
 ## 2026-12-15 — ASC M4 executor trials run; M4 closure awaits the founder; development returns to ChatGPT
 
 - Where things stand. Adaptive Skill Creator 2.0 is a workshop candidate in [workshop/candidates/adaptive-skill-creator-2.0](../workshop/candidates/adaptive-skill-creator-2.0/README.md). It does not replace the held skill: `skills/adaptive-skill-creator/SKILL.md` is unchanged at sha256 `c269c9da…3643`. M0–M3 are closed (ASC-D26, ASC-D32). M4 (Knowledge & Reverse Engineering) is engineering-complete (ASC-D33), and its executor trials have now run (ASC-D35). The [decisions](../workshop/candidates/adaptive-skill-creator-2.0/DECISIONS.md) and [progress](../workshop/candidates/adaptive-skill-creator-2.0/PROGRESS.md) registers are current.
