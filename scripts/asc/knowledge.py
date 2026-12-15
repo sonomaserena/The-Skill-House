@@ -333,6 +333,166 @@ class Library:
         return {"query": query, "query_sha256": sha256(query.encode()), "routes": routes, "freshness": self.freshness()}
 
 
+    def discover_subject(self, subject, query, hashes=(), limit=10, pins=None):
+        """Opt-in bounded public subject discovery. No group freshness or adoption claim.
+
+        pins: caller-verified audited entrypoint Git blob IDs keyed by resource ID;
+        never derived from editorial group fingerprints. Existing route is unchanged.
+        """
+        require(type(limit) is int and 1 <= limit <= 25, "discovery limit must be 1–25")
+        text(query, 300); text(subject, 200)
+        require(isinstance(hashes, (tuple, list)) and all(
+            isinstance(h, dict) and set(h) == {"n", "sha256"} and type(h["n"]) is int
+            and 1 <= h["n"] <= 6 and isinstance(h["sha256"], str)
+            and re.fullmatch(r"[0-9a-f]{64}", h["sha256"]) for h in hashes),
+            "invalid private hash list")
+        require(not boundary(query, hashes) and not boundary(subject, hashes),
+                "private material; use redacted public intent")
+        pins = {} if pins is None else pins
+        require(isinstance(pins, dict) and all(
+            isinstance(i, str) and ID.fullmatch(i) and isinstance(p, str)
+            and HEX40.fullmatch(p) for i, p in pins.items()), "invalid audited entrypoint pins")
+        warnings = []
+        prefix = "library/views/"
+        try:
+            marker_path = self.resolve(prefix + ".repository-compiler.json")
+            marker = core.strict_json(self._read(marker_path).decode()) if marker_path else None
+            if marker_path:
+                require(isinstance(marker, dict) and marker.get("producer") == "library/refresh.py"
+                        and isinstance(marker.get("files"), dict), "invalid view marker")
+            else:
+                warnings.append("generated marker absent; view integrity unknown")
+
+            def read_view(rel):
+                data = self.data(prefix + rel)
+                if marker is not None:
+                    require(marker["files"].get(rel) == sha256(data), "generated view digest mismatch")
+                return core.strict_json(data.decode())
+
+            index = read_view("index.json")
+            require(isinstance(index, dict) and isinstance(index.get("subjects"), dict)
+                    and index.get("changes") == "changes.json"
+                    and isinstance(index.get("edition_revision"), str)
+                    and HEX40.fullmatch(index["edition_revision"]), "invalid subject index")
+            require(subject in index["subjects"], "unknown subject")
+            info = index["subjects"][subject]
+            require(isinstance(info, dict) and isinstance(info.get("file"), str)
+                    and re.fullmatch(r"subjects/[a-z0-9-]+\.json", info["file"])
+                    and isinstance(info.get("ids"), list)
+                    and all(isinstance(i, str) and ID.fullmatch(i) for i in info["ids"])
+                    and len(set(info["ids"])) == len(info["ids"]), "invalid subject locator or IDs")
+            rows = read_view(info["file"])
+            changes = read_view("changes.json")
+            additions = core.strict_json(self.data("library/additions.json").decode())
+            require(isinstance(rows, list) and isinstance(changes, dict) and isinstance(additions, dict),
+                    "invalid editorial inputs")
+
+            def record_ok(r):
+                return (isinstance(r, dict) and isinstance(r.get("id"), str)
+                        and ID.fullmatch(r["id"]) and isinstance(r.get("name"), str)
+                        and bool(r["name"].strip()) and isinstance(r.get("category"), str)
+                        and isinstance(r.get("source"), dict)
+                        and all(r.get(k) is None or isinstance(r[k], str) for k in
+                                ("description", "limitations", "classification", "evidence_status"))
+                        and all(r.get(k) is None or type(r[k]) is bool for k in ("approved", "tested"))
+                        and all(isinstance(r.get(k, []), list) and all(isinstance(v, str) for v in r.get(k, []))
+                                for k in ("capabilities", "related_ids"))
+                        and all(r["source"].get(k) is None or isinstance(r["source"][k], str)
+                                for k in ("repository", "revision", "path", "url", "fingerprint")))
+
+            require(all(record_ok(r) and r["category"] == subject for r in rows), "invalid subject record")
+            require(len(rows) == len(info["ids"]) and {r["id"] for r in rows} == set(info["ids"]),
+                    "subject index and records disagree")
+            require(all(record_ok(r) and i == r["id"] for i, r in additions.items()),
+                    "invalid reviewed addition")
+            require(all(isinstance(i, str) and ID.fullmatch(i) and isinstance(v, dict)
+                        and v.get("state") in {"changed", "missing", "new"}
+                        and (v.get("path") is None or isinstance(v["path"], str))
+                        and isinstance(v.get("issues"), list) and all(isinstance(z, str) for z in v["issues"])
+                        for i, v in changes.items()), "invalid change notice")
+        except (Rejected, OSError, ValueError, RecursionError):
+            # Do not echo user-provided subjects, malformed metadata or source paths.
+            raise Rejected("subject discovery unavailable; check directory, generated integrity and editorial inputs") from None
+
+        by_id = {r["id"]: [(r, "subject_view")] for r in rows}
+        for i, r in additions.items():
+            if r["category"] == subject or i in by_id:
+                by_id.setdefault(i, []).append((r, "reviewed_addition"))
+
+        def terms(value):
+            return {stem(w) for w in words(value) if w not in STOP}
+
+        def record_terms(r):
+            return terms(r["name"] + " " + (r.get("description") or "") + " " + " ".join(r.get("capabilities", [])))
+
+        # Only public labels and selected editorial discovery text contribute vocabulary.
+        label_terms = terms(" ".join(index["subjects"]))
+        vocab = label_terms | set().union(*(record_terms(r) for entries in by_id.values() for r, _ in entries))
+        q = terms(query)
+        require(q and not (q - vocab), "query outside public vocabulary; use library terms only")
+
+        aliases = {}
+        for i, entries in by_id.items():
+            for r, _ in entries:
+                s = r["source"]
+                path = s.get("path")
+                if s.get("repository") and path:
+                    try:
+                        key = (s["repository"].casefold(), "/".join(locator_parts(path)))
+                    except Rejected:
+                        continue
+                    aliases.setdefault(key, set()).add(i)
+        alias_ids = {i for ids in aliases.values() if len(ids) > 1 for i in ids}
+        ranked = []
+        for i, entries in by_id.items():
+            score = len(q & set().union(*(record_terms(r) | terms(r["category"]) for r, _ in entries)))
+            if score:
+                ranked.append((-score, i, entries))
+        ranked.sort(key=lambda x: (x[0], x[1]))
+
+        candidates = []
+        for neg, i, entries in ranked[:limit]:
+            origins = [origin for _, origin in entries]
+            common = {"id": i, "discovery_origins": origins, "score": -neg,
+                      "change_notice": changes.get(i), "path_alias": i in alias_ids,
+                      "group_status": "unknown", "adoption_authorized": False}
+            if any(r != entries[0][0] for r, _ in entries[1:]):
+                candidates.append({**common, "metadata_status": "conflict", "name": None,
+                                   "category": None, "editorial_status": None, "source": None,
+                                   "entrypoint_status": "not_checked", "entrypoint": None,
+                                   "license": None, "related_ids": None, "limitations": None,
+                                   "review_required": True})
+                continue
+            r = entries[0][0]
+            s = r["source"]
+            status = changes.get(i, {}).get("state", "unknown")
+            src = {"repository": s.get("repository"), "revision": s.get("revision"),
+                   "path": s.get("path"), "url": s.get("url"), "group_fingerprint": s.get("fingerprint")}
+            entry, lic, entry_status = None, None, "external_or_unspecified"
+            if (src["repository"] or "").casefold() == "sonomaserena/a-common-place" and src["path"]:
+                try:
+                    entry = self.source(i, src["path"], pins.get(i))
+                    entry_status = entry["status"]
+                    if entry_status == "present":
+                        lic = self.license(src["path"])
+                except (Rejected, OSError, ValueError):
+                    # Directory support records and unsafe paths are not verified entrypoints.
+                    entry, lic, entry_status = None, None, "unavailable_or_unsafe"
+            candidates.append({**common, "metadata_status": status,
+                               "name": r["name"], "category": r["category"],
+                               "editorial_status": {k: r.get(k) for k in
+                                                    ("classification", "evidence_status", "approved", "tested")},
+                               "source": src, "entrypoint_status": entry_status, "entrypoint": entry,
+                               "license": lic, "related_ids": r.get("related_ids"),
+                               "limitations": r.get("limitations"), "review_required": True})
+        return {"subject": subject, "edition_revision": index["edition_revision"],
+                "library_revision": self.revision(), "discovery_status": "observed" if marker else "integrity_unknown",
+                "candidates": candidates, "warnings": warnings,
+                "reason": None if candidates else "no matching public terms in selected records",
+                "group_freshness": "unknown; no current compiled registry verified"}
+
+
+
 # prompt injection -------------------------------------------------------
 def scan(value):
     """Report hostile and directive lines with numbers. Findings are data; nothing is followed."""
@@ -825,6 +985,9 @@ def main(argv=None):
     sub.add_parser("probe")
     p = sub.add_parser("route"); p.add_argument("library", type=Path); p.add_argument("query")
     p.add_argument("--private-hashes", type=Path)
+    p = sub.add_parser("discover"); p.add_argument("library", type=Path); p.add_argument("subject"); p.add_argument("query")
+    p.add_argument("--private-hashes", type=Path); p.add_argument("--pins", type=Path)
+    p.add_argument("--limit", type=int, default=10)
     p = sub.add_parser("source"); p.add_argument("library", type=Path); p.add_argument("locator"); p.add_argument("--pin")
     p = sub.add_parser("scan"); p.add_argument("library", type=Path); p.add_argument("locator")
     p = sub.add_parser("verify-reference"); p.add_argument("library", type=Path); p.add_argument("reference", type=Path); p.add_argument("manifest", type=Path)
@@ -836,6 +999,10 @@ def main(argv=None):
         elif a.op == "route":
             hashes = load(a.private_hashes) if a.private_hashes else []
             value = Library(a.library).route(a.query, hashes)
+        elif a.op == "discover":
+            hashes = load(a.private_hashes) if a.private_hashes else []
+            pins = load(a.pins) if a.pins else None
+            value = Library(a.library).discover_subject(a.subject, a.query, hashes, a.limit, pins)
         elif a.op == "source":
             lib = Library(a.library)
             value = {**lib.source("S", a.locator, a.pin), "license": lib.license(a.locator)}

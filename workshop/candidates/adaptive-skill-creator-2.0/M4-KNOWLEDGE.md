@@ -44,3 +44,10 @@ python3 -m scripts.asc.m4_pilot pilot <library> <request.json> <new-output-dir> 
 ```
 
 The pilot record, trial artifacts and executor trial plans are in [evaluations/adaptive-skill-creator/2.0-m4](../../../evaluations/adaptive-skill-creator/2.0-m4/).
+
+
+## Optional Master Knowledge Library discovery (E2)
+
+Use the subject directory and reviewed additions without replacing legacy routing:
+`python3 -m scripts.asc.knowledge discover /path/to/A-Common-Place "Research, knowledge management and discovery" "repository auditing"`.
+Choose a public subject and public query vocabulary; use `--private-hashes` for the existing hash boundary and optionally `--limit` (1–25). An optional `--pins` JSON map supplies independently verified audited entrypoint blob IDs by resource ID; never use the editorial group fingerprint as a pin. The adapter reads the selected view, checks its generated marker when present, merges reviewed additions and flags conflicts, aliases and change notices. Missing/malformed inputs fail closed; absent marker means integrity unknown. All candidates require review. Entry identity, rights, editorial flags and unknown group freshness remain separate. No URL retrieval, execution, adoption, or writes. The legacy `route` command is unchanged. If unavailable, use the manual read-only subject/additions route in the Adaptive repository.
