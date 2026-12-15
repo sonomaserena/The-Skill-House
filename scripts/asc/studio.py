@@ -63,6 +63,17 @@ def lab_pair(root, pair):
               "assertions": case["assertions"], "vetoes": case["vetoes"], "sides": {}}
     for side in SIDES:
         try:
+            capture_path = c.no_links(w.run_path(pair, side) / "capture.json")
+            if not capture_path.exists():
+                raise FileNotFoundError("capture unavailable")
+            preliminary = read(capture_path)
+            if preliminary.get("state") == "captured":
+                for key in ("output", "transcript", "generated_package"):
+                    ref = preliminary.get(key)
+                    if ref is not None:
+                        path = c.no_links(w.root.joinpath(*c.safe_rel(ref["path"]).parts))
+                        if not path.exists():
+                            raise FileNotFoundError("artifact unavailable")
             rec = w.capture_record(pair, side)
             if rec["state"] != "captured":
                 result["sides"][side] = {"state": "unavailable", "reason": rec["reason"]}
@@ -154,6 +165,9 @@ def bind(source, pair, mapping=None):
         if secrets.randbelow(2):
             sides.reverse()
         mapping = dict(zip(LABELS, sides))
+    c.require(len(source["assertions"]) <= 64 and len(source["vetoes"]) <= 64 and
+              all(bounded(x, 4000) for x in source["assertions"] + source["vetoes"]),
+              "oversized frozen rubric")
     c.require(set(mapping) == set(LABELS) and set(mapping.values()) == set(SIDES), "invalid blind key")
     body = {"schema_version": 1, "kind": "studio_packet", "plan_hash": source["plan_hash"],
             "pair_id": pair, "mode": source["mode"], "prompt": bounded(source["prompt"]),
@@ -245,6 +259,9 @@ def validate_feedback(data, feedback):
     bounded(feedback["reviewer"], 200)
     bounded(feedback["limitations"], 4000)
     c.require(feedback["reviewer_role"] in REVIEW_ROLES, "reviewer role required")
+    c.require(feedback["reviewer_role"] != "fixture-test" or
+              all(p["mode"] == "synthetic" for p in data["packets"]),
+              "fixture-test role cannot review real captures")
     packets = {p["packet_hash"]: p for p in data["packets"]}
     c.require(isinstance(feedback["reviews"], list) and len(feedback["reviews"]) == len(packets),
               "every selected packet requires feedback")
