@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-17 — Sound Conservatory skill 0.1.0 added as a candidate
+
+- Base d2a9294, branch claude/sharp-carson-09jd4f. Where Stars Hatch's Real Hearth pilot ended with the founder accepting the hearth on her phone ("It feels like sitting by the fire, the level is right"). Its step 7 asks for the procedure as a house skill. New `skills/sound-conservatory` (SKILL.md and `references/technical-notes.md`), inventory entry `sound-conservatory`, status `candidate`, pinned. Frozen plan in `evaluations/sound-conservatory/plan.md`: two execution cases and four activation prompts.
+- Checked in this Linux container: `python3 scripts/validate.py` gives 0 errors and the same 11 advisories, with 48 entries and 45 held packages. The new Markdown passes the clean-markdown checker. No unit tests changed, so none were rerun.
+- Not done: no behaviour test, routing check or host activation, and no agents or model calls. QEP: CI's detector will list this as a `skill-house-candidate` event. Private intake is pending because live intake is suspended by the owner, so there was no registry write. No installation or release.
+- Next: when the next real sound starts (the cottage clock is first on the list), the session follows this skill and records where it helped or fell short. Running the frozen plan needs the founder's OK.
+
 ## 2026-12-15 — Repository Compiler plugin 0.1.0 added as a candidate
 
 - Base 4f741d1, branch claude/keen-knuth-wd5r5h. The founder asked for a ChatGPT plugin for the Repository Compiler, built "how you believe it should be done," and then for it to be added here. New `plugins/repository-compiler` (one skill, two manifests, `agents/openai.yaml`, three references, `runtime_check.py`, `notes.py`, and the engine bundled byte for byte from Repository-Compiler 80c9ac6). Inventory entry `repository-compiler`, status `candidate`, pinned. Decision [D-029](decisions.md#d-029-how-the-repository-compiler-plugin-was-shaped). New test `tests/test_repository_compiler_plugin.py`.

@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-17: Sound Conservatory 0.1.0
+
+- **New skill, `skills/sound-conservatory` 0.1.0.** Why: step 7 of Where Stars Hatch's Real Hearth pilot asks for the working procedure to be captured here, so every host follows the authenticity rule (D-057 there) without being reminded. It covers a real-world sound from search to Serena's phone test: licenses cleared before download, previews before downloads, sealed Bridge predictions, recipe-only edits, a separate yes before the game changes, measured levels, and stopping instead of synthesizing. A reference keeps the technical choices and failures from the hearth. Registered as a candidate and pinned. Not behaviour-tested or host-activated. The frozen plan is in `evaluations/sound-conservatory/plan.md`.
+
 ## 2026-12-15: Repository Compiler plugin 0.1.0
 
 - **New plugin, `plugins/repository-compiler` 0.1.0** (inventory id `repository-compiler`). Why: the founder asked for a ChatGPT plugin for the Repository Compiler and for it to be held here. It's one skill that runs the bundled engine where Git and Python exist, reads compiled libraries, writes description notes in the engine's own format, and adds a library to a repository only with approval. The engine is a byte-identical copy of Repository-Compiler `80c9ac6`. Registered as a candidate and pinned. Not loaded in ChatGPT and not behaviour-tested. See [D-029](docs/decisions.md#d-029-how-the-repository-compiler-plugin-was-shaped).

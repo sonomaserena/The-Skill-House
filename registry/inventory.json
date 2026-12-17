@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -1929,6 +1929,32 @@
         "skills/repository-compiler/scripts/notes.py": "c6e5920b93fb26faa4839abf4cbd228dc5164aa7024728213d77edfce5f5c799",
         "skills/repository-compiler/scripts/runtime_check.py": "a021944c839784d89341ba92b40c1ee84b5e076cd3241d88e985fb5afb5db3e5"
       }
+    },
+    {
+      "id": "sound-conservatory",
+      "name": "Sound Conservatory",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Brings a real-world sound into Where Stars Hatch from a real recording: cleared license, Serena's choice by ear, reproducible edit, game integration and phone test.",
+      "path": "skills/sound-conservatory",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/where-stars-hatch:design/audio/sound-conservatory/hearth-pilot.md",
+        "retrieved": "2026-12-17",
+        "evidence": "verified",
+        "notes": "Original house candidate written from the Real Hearth pilot (Where Stars Hatch D-057, D-058), step 7 of its plan."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "fd60a53f9a69baf891b8e2c0b315b850343e4c44faa1b4de161508064edba7ad",
+        "references/technical-notes.md": "5c8959bc6d4947db826574a3693c9c6ee47b855f6568ac3b04d198f87e5eeacb"
+      },
+      "notes": "Captures a procedure that worked once, end to end, for the hearth, accepted on the founder's phone on 2026-12-17. The skill itself is not behaviour-tested or host-activated. Its frozen plan is evaluations/sound-conservatory/plan.md."
     }
   ]
 }
