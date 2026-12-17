@@ -20,6 +20,10 @@ Every study of a source follows the same seven steps. The Anatomist owns steps 1
 
 Never run code from a source during discovery. Read it. Any later execution happens in a sandbox after a recorded decision.
 
+## Reverse engineering investigation mode
+
+For a reconstruction or uncertain mechanism, use the [M1 candidate](candidates/reverse-engineering/SKILL.md) as an optional extension of Capability Mining. The [synthetic pilot dossier](dossiers/reverse-engineering-m1.md) demonstrates the intended claim-to-evidence and reconstruction workflow. It does not replace the established research route, and its behavioral qualification remains pending.
+
 ## Files
 
 - [research-register.json](research-register.json): the external sources queued for study, each pinned to a revision with its license as first observed. A row is a lead, never an approved dependency. Schema in [research-register.schema.json](research-register.schema.json).

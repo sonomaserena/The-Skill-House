@@ -4,7 +4,7 @@ Where skills are born and developed.
 
 Founder: Serena Sonoma. Consolidation date: December 17, 2026.
 
-This directory is the consolidated working edition of the five documents developed and approved in the founder's Skill House planning conversation. It preserves their operative direction in a compact form, rather than claiming verbatim archival copies of the original conversation drafts. Original draft texts retain their respective identities and should be retained separately; any discrepancy is to be resolved against those texts and the founder's decisions, without silently amending them.
+This directory is the consolidated working edition of the five documents developed and approved in the founder's Skill House planning conversation. It preserves their operative direction in a compact form, rather than claiming verbatim archival copies of the original conversation drafts. The [full source drafts](originals/README.md) retain their original identities and historical approval fields; any discrepancy is to be resolved against those texts and the founder's decisions, without silently amending them.
 
 | Source document | Disposition | Consolidated working section |
 | --- | --- | --- |
@@ -18,6 +18,6 @@ The final approval to continue authorizes this M0 documentation and reconciliati
 
 ## Start here
 
-Read the [M0 reconciliation](M0-reconciliation.md) for current evidence, the outstanding commitment map and the next authorized action. The existing [handoff ledger](../HANDOFF.md), [historical master plan](../master-plan.md), [architecture](../architecture.md) and [decisions](../decisions.md) remain intact. Reconcile their operative pointers after review; do not erase historical commitments or evidence.
+Read the [M0 reconciliation](M0-reconciliation.md) for current evidence, the outstanding commitment map and the next authorized action. The existing [handoff ledger](../HANDOFF.md), [historical master plan](../master-plan.md), [architecture](../architecture.md) and [decisions](../decisions.md) remain intact. The root README and handoff point to this blueprint; historical commitments and evidence remain intact.
 
 Institutional milestones M0–M6 in this blueprint are distinct from historical ASC, QEP and foundational resource milestones.
