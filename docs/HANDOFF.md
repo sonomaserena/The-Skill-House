@@ -5,8 +5,8 @@ The current state of the house and the exact next step. Update it before ending 
 ## 2026-12-17 — Foundational M1 reverse engineering candidate
 
 - Base 511ae59, branch foundation/m1-reverse-engineering. Founder approved a bounded extension of the existing Capability Mining Protocol. Added an optional candidate in `workshop/candidates/reverse-engineering/`, synthetic delivery fixture and original reconstruction, dossier, frozen mechanical plan, and five unittest methods. Existing registry, ASC, QEP and permissions remain unchanged; the candidate is a Workshop proposal, not a held or released skill.
-- Mechanical validation pending CI; the local container cannot resolve GitHub for a full checkout. No paid calls, external code execution, installation, independent agents or QEP intake. The eight-case comparative behavioral trial remains unexecuted.
-- Next: inspect CI for the branch. Do not merge until repository checks pass; freeze the paired held-out behavioral tasks and request the separate executor allowance before claiming effectiveness or promotion.
+- Five of five focused local unittests passed; all three Python file blob hashes matched the branch. Branch [Validate 50040574306](https://github.com/sonomaserena/The-Skill-House/actions/runs/50040574306) passed at f53d445. The local container cannot resolve GitHub for a full checkout; repository-wide validation is via CI. No paid calls, external code execution, installation, independent agents or QEP intake. The eight-case comparative behavioral trial remains unexecuted.
+- Next: merge after final handoff-only commit passes CI. Freeze the paired held-out behavioral tasks and request the separate executor allowance before claiming effectiveness or promotion.
 
 ## 2026-12-17 — Sound Conservatory skill 0.1.0 added as a candidate
 
