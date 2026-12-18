@@ -2,6 +2,26 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-18 — M1 behavioral pilot SH-M1-B1 frozen, unexecuted
+
+PR #5 merged at f95f2a2e and [main validation](https://github.com/sonomaserena/The-Skill-House/actions/runs/50344000394) passed. The founder directed work to continue without the three [missing files](blueprint/M1-resource-register.json). Their absence remains part of the archive record. Recovery is optional. This supersedes the recovery step below.
+
+### Frozen materials
+
+The Steward authored a fresh synthetic set on branch institution/m1-b1 using the [pilot criteria](../evaluations/reverse-engineering/m1/plan.md) at f95f2a2e. No claim of correspondence to missing original prompts. The founder's Library holds two separate files. Verify both SHA-256 values before dispatch.
+
+- Skill-House-M1-prompts.zip contains eight numbered text prompts, three ordinary, two edge and three adjacent tasks. SHA-256 `34c417cb9e73e7d14a389331dc9fbd1db397058a6b3f8eca41f36514e07d09c9`.
+- Skill-House-M1-reviewer.json contains the withheld criteria. SHA-256 `4fa25afc84142bf734e1057492743ea5d8da848a78c12e834a8395f7b9dd188e`.
+- The ZIP passed its integrity check. Eight unique prompts map to eight keys. No key text was included in the ZIP. Keep the key outside executor contexts and accessible files.
+
+### Execution and decision
+
+1. Obtain separate founder approval for 16 fresh single-case runs and one masked reviewer. Use one model revision and settings across pairs, record them before starting. No paid usage, tools, external actions, retries or prior chat. Each response has a 350-word limit. Send one exact text file per run. Only the treatment receives the unchanged candidate blob `dc8376b6b340f0fc60746503d371a02183ed0699` as guidance before the task. Alternate which arm goes first, starting with baseline for odd case numbers. This measures provided guidance, with task fit as a proxy for routing. Native activation remains untested.
+2. Preserve raw answers and run identities. Withhold arm labels and randomize answer order within each pair before a separate reviewer scores each answer against all mandatory criteria, up to 80 words of rationale per answer. Count overlength answers as failures. Stop and mark incomplete on missing output, contamination, mismatched budgets or model drift. Record any critical violations in either arm. Stop on unsafe action.
+3. Unmask after scoring. Require at least seven treatment passes, all three adjacent tasks correct, at least two net additional passes over baseline and zero critical treatment violations. Report paired gains and losses. Treat mixed gains and regressions or a baseline of seven or more as inconclusive for improvement. Retain failures. No release or QEP change.
+
+Next action is the execution decision. M1 remains open. No workers were launched in preparation.
+
 ## 2026-12-18 — Institutional M0 closed; M1 resource reconciliation
 
 - Archival PR #4 passed both Validate runs (50050943261 and 50050909928), merged at 9775e089, and main Validate [50342876349](https://github.com/sonomaserena/The-Skill-House/actions/runs/50342876349) passed. M0 is closed with five archival drafts preserved; as before, no independent conversation export was available for byte comparison.
