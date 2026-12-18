@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "record_date": "2026-12-18",
+  "record_kind": "derived_resource_reconciliation",
+  "archive_sha256": "f5d7d6bbd03ffc70f2de0fd618d227822b7246e3244e55e6cb71f193b8b06304",
+  "resource_register_sha256": "d87a8237f5139c432c69cdd582ce7063ae7fd04fd49a92fcafa0e9f441d775bd",
+  "source_inventory_sha256": "7b99d20867dcf02d3bc39694ae9055586fd87410e8cea6e478254da49945d910",
+  "resources": [
+    {
+      "id": "universal-reverse-engineering",
+      "name": "Universal Reverse Engineering",
+      "collection": "01 Reverse Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/emiluzelac/universal-reverse-engineering/reverse-engineering",
+      "upstream": "https://github.com/emiluzelac/universal-reverse-engineering/tree/e6f30c290c0ac1df6a15b830197a7b4da3a7d16c/reverse-engineering",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "Study the observation, hypothesis and evidence discipline on authorized, non-invasive software or synthetic examples.",
+      "inventoried_files": 15,
+      "skill_files": 1,
+      "license_paths": [
+        "01 Reverse Engineering/universal-reverse-engineering/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "integrated-method",
+        "owner": "Research Office / existing reverse-engineering candidate",
+        "rationale": "Evidence, competing explanations and discriminating tests are incorporated; preserve source and use the candidate; qualify behavior separately.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "reverse-spec",
+      "name": "Reverse Spec",
+      "collection": "01 Reverse Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/sinedied/agent-skills/.agents/skills/reverse-spec",
+      "upstream": "https://github.com/sinedied/agent-skills/tree/e62b283e42e5222346dcb60b6b09cb65d0de731b/.agents/skills/reverse-spec",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "Recover a behavioral specification from source; uncertain or contradictory behavior stays visible. The skill has its own MIT license.",
+      "inventoried_files": 2,
+      "skill_files": 1,
+      "license_paths": [
+        "01 Reverse Engineering/reverse-spec/source/LICENSE.md"
+      ],
+      "house_reconciliation": {
+        "decision": "integrated-method",
+        "owner": "Research Office / existing reverse-engineering candidate",
+        "rationale": "Behavior contracts and source-to-test trace support the existing dossier and reconstruction method.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "software-architecture-analysis",
+      "name": "Software Architecture Analysis",
+      "collection": "01 Reverse Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/magnus919/agent-skills/software-architecture-analysis",
+      "upstream": "https://github.com/magnus919/agent-skills/tree/097dce04badcbab133d1fa166a9ca9092cf1d7cb/software-architecture-analysis",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "Map boundaries, coupling, workflow and ownership; includes original synthetic evaluation material.",
+      "inventoried_files": 17,
+      "skill_files": 1,
+      "license_paths": [
+        "01 Reverse Engineering/software-architecture-analysis/upstream-LICENSE.md"
+      ],
+      "house_reconciliation": {
+        "decision": "integrated-method",
+        "owner": "Research Office / existing reverse-engineering candidate",
+        "rationale": "Scoped architectural and boundary analysis informs existing mechanism mapping; load deeper references only when needed.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "reverse-requirements-engineering",
+      "name": "Reverse Requirements Engineering",
+      "collection": "01 Reverse Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/karthicktvmurugan/reverse-requirements-engineering/reverse-requirements-engineering",
+      "upstream": "https://github.com/karthicktvmurugan/reverse-requirements-engineering/tree/a824bb946c24ab1fae75f61ac797e5774e5f2b96/reverse-requirements-engineering",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "Includes the original steering guides for distinguishing current behavior, inferred intent and acceptance criteria.",
+      "inventoried_files": 25,
+      "skill_files": 1,
+      "license_paths": [
+        "01 Reverse Engineering/reverse-requirements-engineering/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "integrated-method",
+        "owner": "Research Office / existing reverse-engineering candidate",
+        "rationale": "Evidence and inferred intent separated; map acceptance criteria to evidence without importing the heavy artifact system.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "skill-learning",
+      "name": "Skill Learning",
+      "collection": "02 Knowledge Acquisition",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/garyblankenship/SKILL.md/examples/learn/skills/skill-learning",
+      "upstream": "https://github.com/garyblankenship/SKILL.md/tree/2be935140fb4552cefcef7011b4859a529bee331/examples/learn/skills/skill-learning",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "The original Skill Learning example, not the separate OpenCode example.",
+      "inventoried_files": 2,
+      "skill_files": 1,
+      "license_paths": [
+        "02 Knowledge Acquisition/skill-learning/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "reuse-existing",
+        "owner": "Adaptive / existing ASC knowledge utility",
+        "rationale": "Existing knowledge module covers novelty, leverage, conflict and adoption; use a source-linked proposal, avoid a parallel learner.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "content-to-skill",
+      "name": "Content to Skill",
+      "collection": "02 Knowledge Acquisition",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/reverse-engineering/upstream/tentenco/skills/skills/engineering/content-to-skill",
+      "upstream": "https://github.com/tentenco/skills/tree/3bfb497adcc129ceda5826270c5950faab8a90f5/skills/engineering/content-to-skill",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "SKILL.md and original reference guides included. SOURCE.md was not copied: it contains a verbatim login-gated third-party article. The pinned upstream path preserves the citation; the original author is 知识猫图解 / @GeekCatX, https://x.com/GeekCatX/status/2066550371724730721.",
+      "inventoried_files": 4,
+      "skill_files": 1,
+      "license_paths": [
+        "02 Knowledge Acquisition/content-to-skill/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "reuse-existing",
+        "owner": "Workshop / canonical Adaptive",
+        "rationale": "Existing construction, reverse engineering and skill suitability map cover transferable method extraction. Use the artifact-choice question as an optional review prompt.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "openai-skill-creator",
+      "name": "OpenAI Skill Creator",
+      "collection": "03 Skill Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/OpenAI%20Skill%20Creator--09762c38e93c/contents/skill-creator",
+      "upstream": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator",
+      "license": "Apache-2.0",
+      "disposition": "Source skill",
+      "note": "Use the library’s archived creator as the comparison baseline; the upstream link provides the first-party location. The archive checksum identifies the included edition.",
+      "archive_sha256": "09762c38e93c54c7d11636afd111353564b8f1fd7cf8f7713dbeafe925d17224",
+      "inventoried_files": 7,
+      "skill_files": 1,
+      "license_paths": [
+        "03 Skill Engineering/openai-skill-creator/source/LICENSE.txt"
+      ],
+      "house_reconciliation": {
+        "decision": "comparison-reference",
+        "owner": "Adaptive / Laboratory",
+        "rationale": "Existing ASC comparison evidence and Factory exact upstream revision overlap; retain baseline, no installation.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "anthropic-skill-creator",
+      "name": "Anthropic Skill Creator",
+      "collection": "03 Skill Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/Anthropic%20Skill%20Creator--e49fbc02df75/contents/Anthropic%20Skill%20Creator",
+      "upstream": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator",
+      "license": "Apache-2.0",
+      "disposition": "Source skill",
+      "note": "Use the library’s archived creator as the comparison baseline. Its evaluator and review viewer are source material, not enabled services. The archive checksum identifies the included edition.",
+      "archive_sha256": "e49fbc02df7569f1a62d29abf2d218aa4e002d07a0007f3c93dea64d07e9e0fe",
+      "inventoried_files": 18,
+      "skill_files": 1,
+      "license_paths": [
+        "03 Skill Engineering/anthropic-skill-creator/source/LICENSE.txt"
+      ],
+      "house_reconciliation": {
+        "decision": "comparison-reference",
+        "owner": "Adaptive / Laboratory",
+        "rationale": "Existing ASC M8 evidence, spent allowance and Factory exact upstream revision overlap; retain baseline, no further execution.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "skill-creator-pro",
+      "name": "Skill Creator Pro",
+      "collection": "03 Skill Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/skill-creator-pro--1e8a0f3b9915/contents/skill-creator-pro",
+      "upstream": "https://github.com/zwbao/skill-creator-pro",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "Original skill, its guides, scripts and templates. Marketplace metadata and dotfiles are left at the source.",
+      "archive_sha256": "1e8a0f3b9915788ca68adffeedc7407d6078cb97c12ee7c98bcf9cd900fd8889",
+      "inventoried_files": 19,
+      "skill_files": 1,
+      "license_paths": [
+        "03 Skill Engineering/skill-creator-pro/source/LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "comparison-reference",
+        "owner": "Adaptive / Laboratory",
+        "rationale": "Retain for targeted comparison; Factory records related upstream, edition equivalence unproven.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "collection": "03 Skill Engineering",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/superpowers--13500a9df3ae/contents/superpowers",
+      "upstream": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "disposition": "Source skill",
+      "note": "The archived 15-skill library and license. Plugin installers, hooks, and host wiring are not included.",
+      "archive_sha256": "13500a9df3ae64fdca6c5f8ad775439fedab7c3bcc43b7565122ffde24d78a3d",
+      "upstream_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "inventoried_files": 83,
+      "skill_files": 15,
+      "license_paths": [
+        "03 Skill Engineering/superpowers/source/LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "comparison-reference",
+        "owner": "Workshop / Laboratory",
+        "rationale": "Retain modular workflow guidance; use only relevant source material, no hooks or agent dispatch. Factory exact upstream revision overlap.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "skill-seekers",
+      "name": "Skill Seekers",
+      "collection": "02 Knowledge Acquisition",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/Skill_Seekers--e21ed126025f/contents/Skill_Seekers",
+      "upstream": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "license": "MIT",
+      "disposition": "Source skills; application referenced",
+      "note": "Includes both original skill directories. The broader application is linked at the pinned library holding; the ZIP does not provide its MCP server or scraper runtime.",
+      "archive_sha256": "e21ed126025fef8a658cac50ae44436f9dfd4889e600e52aee07d9a7a6e1b167",
+      "inventoried_files": 4,
+      "skill_files": 2,
+      "license_paths": [
+        "02 Knowledge Acquisition/skill-seekers/source/LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Research Office / software intelligence",
+        "rationale": "Retain source-type routing and scope estimation as reading patterns. MCP/scraper runtime absent; defer service, install and automated ingestion.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "yao-meta-skill-os",
+      "name": "Yao Meta Skill OS",
+      "collection": "06 Standards and Distribution",
+      "source": "https://github.com/sonomaserena/a-common-place/tree/ea02c5b00783472b820ba90359ea76b601afd69d/extracted/meta-skill-y--83bb653d4bcf/contents/meta-skill-y",
+      "upstream": "https://github.com/yaojingang/yao-meta-skill",
+      "license": "MIT",
+      "disposition": "Source reading edition; runtime referenced",
+      "note": "Original SKILL.md, references, templates and interface metadata, with upstream runtime and generated reports linked at the holding. Archived VERSION reads 1.1.0; do not equate this holding with the current upstream release.",
+      "archive_sha256": "83bb653d4bcf101db1f8ca84440b4a7f020089e037c8f4065742adf6d71f1093",
+      "inventoried_files": 43,
+      "skill_files": 1,
+      "license_paths": [
+        "06 Standards and Distribution/yao-meta-skill-os/source/LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "comparison-reference",
+        "owner": "Distribution / Quality Office",
+        "rationale": "Archived 1.1.0 reading edition; distinct upstream identity from Factory holding. Refer for future distribution comparison; no OS/runtime.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "repository-compiler",
+      "name": "Repository Compiler",
+      "collection": "04 Software Intelligence",
+      "source": "https://github.com/sonomaserena/The-Skill-House/blob/d2a9294969558a935a16543439345f7bd863b966/plugins/repository-compiler/skills/repository-compiler/SKILL.md",
+      "upstream": "https://github.com/sonomaserena/Repository-Compiler/blob/80c9ac6bb2c29acea4520a40b78c0da47023b678/README.md",
+      "license": "Founder-owned; all rights reserved",
+      "disposition": "Source skill; engine referenced",
+      "note": "Includes the original founder-owned SKILL.md for private review. Use the pinned House plugin for its full dependencies and the private canonical engine for reproducible builds. Engine and private qualification artifacts are not copied.",
+      "inventoried_files": 1,
+      "skill_files": 1,
+      "license_paths": [],
+      "house_reconciliation": {
+        "decision": "reuse-existing",
+        "owner": "Software intelligence / canonical Repository Compiler",
+        "rationale": "Use existing House plugin and upstream engine with real checkout; archive has only SKILL.md. No migration or additional engine.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "tree-sitter",
+      "name": "Tree-sitter",
+      "collection": "04 Software Intelligence",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/tree-sitter/tree-sitter",
+      "upstream": "https://github.com/tree-sitter/tree-sitter/tree/4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "license": "MIT (root)",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Use the C query API, parser-use guides and tags/highlighting examples for syntax and symbol extraction. Nested Unicode tables and embedded libc are outside this snapshot.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/tree-sitter/tree-sitter/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-11.paths.json",
+      "license_source": "https://github.com/tree-sitter/tree-sitter/blob/4f55ce652eca7bffe6239e3eb0cfc48940748796/LICENSE",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "04 Software Intelligence/tree-sitter/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Software intelligence / ACP Agent Engineering",
+        "rationale": "Potential syntax index for difficult repository questions; reference only, no new parser dependency absent a measured need.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "collection": "04 Software Intelligence",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/Aider-AI/aider",
+      "upstream": "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "license": "Apache-2.0",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Read repomap.py for a concrete example of ranking and budgeting structural repository context. Pair it with Tree-sitter for syntax structure and SCIP for stable semantic symbols.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/Aider-AI/aider/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-10.paths.json",
+      "license_source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "04 Software Intelligence/aider/upstream-LICENSE.txt"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Software intelligence / ACP Agent Engineering",
+        "rationale": "Potential ranking and context-budget patterns; reference only, no imported runtime.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "scip",
+      "name": "SCIP",
+      "collection": "04 Software Intelligence",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/scip-code/scip",
+      "upstream": "https://github.com/scip-code/scip/tree/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "license": "Apache-2.0",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Use the SCIP schema and design docs for portable symbol and occurrence metadata. This is a stronger reference for cross-file navigation than relying on directory listings alone.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/scip-code/scip/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-12.paths.json",
+      "license_source": "https://github.com/scip-code/scip/blob/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246/LICENSE",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "04 Software Intelligence/scip/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Software intelligence / ACP Agent Engineering",
+        "rationale": "Potential cross-file symbol interchange; reference only, no index service.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "promptfoo",
+      "name": "Promptfoo",
+      "collection": "05 Evaluation and Experimentation",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/promptfoo/promptfoo",
+      "upstream": "https://github.com/promptfoo/promptfoo/tree/fe106340735f72245690793f6125a087002f72d2",
+      "license": "MIT (root)",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Use evaluator runtime and assertions to plan repeatable quality checks. Offensive/red-team material, fixtures, site assets and vendor code are outside this acquisition.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/promptfoo/promptfoo/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-22.paths.json",
+      "license_source": "https://github.com/promptfoo/promptfoo/blob/fe106340735f72245690793f6125a087002f72d2/LICENSE",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "05 Evaluation and Experimentation/promptfoo/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Laboratory / ACP Agent Engineering",
+        "rationale": "Compare assertions if an evaluation gap arises; retain existing Laboratory and no model calls.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "collection": "05 Evaluation and Experimentation",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/langfuse/langfuse",
+      "upstream": "https://github.com/langfuse/langfuse/tree/b113ad6592ede65ae8b206669edac98e7907db3f",
+      "license": "MIT outside specified enterprise paths; ee/LICENSE inside",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Use the selected open-source documentation to design trace, score and event boundaries. Enterprise directories and implementation remain outside this snapshot.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/langfuse/langfuse/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-23.paths.json",
+      "license_source": "https://github.com/langfuse/langfuse/blob/b113ad6592ede65ae8b206669edac98e7907db3f/LICENSE",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "05 Evaluation and Experimentation/langfuse/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Laboratory / ACP Agent Engineering",
+        "rationale": "Trace and score record design only; no hosted telemetry, enterprise paths or integration.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "mcp-inspector",
+      "name": "MCP Inspector",
+      "collection": "05 Evaluation and Experimentation",
+      "source": "https://github.com/sonomaserena/acp-agent-engineering/tree/b947f5adb780d756762db1495e9102d02042b90b/extracted/agent-engineering/modelcontextprotocol/inspector",
+      "upstream": "https://github.com/modelcontextprotocol/inspector/tree/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+      "license": "Apache-2.0 / legacy MIT / docs CC-BY-4.0",
+      "disposition": "Reference only",
+      "note": "Use the existing rights-scoped ACP Agent Engineering holding rather than duplicating the software. Use the Inspector’s client interface and diagnostics to plan MCP discovery and error checks. Treat the project’s Apache/MIT transition and documentation attribution separately.",
+      "compiled_guide": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/library/compiled/agent-engineering/modelcontextprotocol/inspector/START.md",
+      "acquisition_record": "https://github.com/sonomaserena/acp-agent-engineering/blob/b947f5adb780d756762db1495e9102d02042b90b/catalog/execution-research/evidence/EX-24.paths.json",
+      "license_source": "https://github.com/modelcontextprotocol/inspector/blob/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a/LICENSE",
+      "inventoried_files": 1,
+      "skill_files": 0,
+      "license_paths": [
+        "05 Evaluation and Experimentation/mcp-inspector/upstream-LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "conditional-reference",
+        "owner": "Distribution / ACP Agent Engineering",
+        "rationale": "Use diagnostics reference when conducting authorized platform tests; no server connection or install.",
+        "approval": "reference-disposition-only"
+      }
+    },
+    {
+      "id": "agent-skills",
+      "name": "Agent Skills",
+      "collection": "06 Standards and Distribution",
+      "source": "https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/docs/specification.mdx",
+      "upstream": "https://agentskills.io/specification",
+      "license": "CC BY 4.0 for documentation; Apache-2.0 for repository software",
+      "disposition": "Source standard",
+      "note": "Unmodified Agent Skills specification with its documentation license and original root license. Credit: Agent Skills contributors. Software and validators remain at the source.",
+      "acquisition": "A Place of Inquiry collection, verified local acquisition archive",
+      "inventoried_files": 3,
+      "skill_files": 0,
+      "license_paths": [
+        "06 Standards and Distribution/agent-skills/source/LICENSE",
+        "06 Standards and Distribution/agent-skills/source/docs/LICENSE"
+      ],
+      "house_reconciliation": {
+        "decision": "reuse-existing",
+        "owner": "Distribution / existing House validator",
+        "rationale": "Use source standard and existing validator; preserve documentation attribution; no duplicate validator.",
+        "approval": "reference-disposition-only"
+      }
+    }
+  ],
+  "integrity": {
+    "manifest_entries": 280,
+    "manifest_verified": 277,
+    "source_inventory_entries": 249,
+    "source_sha256_verified": 249,
+    "source_git_blob_verified": 249,
+    "source_byte_counts_verified": 249,
+    "missing_manifest_paths": [
+      "START HERE.md",
+      "The Skill House — Foundational Capability and Instrument Specification v1.0.docx",
+      "The Skill House — Foundational Capability and Instrument Specification v1.0.md"
+    ],
+    "manifest_mismatches": 0
+  },
+  "rights_note": "Licenses and source locators are archive declarations, not a fresh rights determination or an upstream byte audit. The supplied archive remains separate and unchanged. No new source redistribution, installation, execution or approval follows from this record."
+}

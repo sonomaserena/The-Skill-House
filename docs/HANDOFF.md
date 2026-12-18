@@ -2,7 +2,14 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
-## 2026-12-17 — Institutional M0 reconciliation and next direction
+## 2026-12-18 — Institutional M0 closed; M1 resource reconciliation
+
+- Archival PR #4 passed both Validate runs (50050943261 and 50050909928), merged at 9775e089, and main Validate [50342876349](https://github.com/sonomaserena/The-Skill-House/actions/runs/50342876349) passed. M0 is closed with five archival drafts preserved; as before, no independent conversation export was available for byte comparison.
+- On base 9775e089, the branch `institution/m1-resource-reconciliation` records [all 20 resource dispositions](blueprint/M1-resource-reconciliation.md) and the [derived JSON register](blueprint/M1-resource-register.json). Archive SHA-256 matches; 249/249 fingerprints, byte lengths and Git blob IDs verified, 277/280 manifest entries matched; three missing documents not found by exact-title Library search. Original ZIP unchanged. No new source packages copied or executed.
+- Read reverse-engineering and knowledge-acquisition source spans; reuse existing Workshop candidate, canonical Adaptive and House knowledge tools. A same-session source-backed comparison found no reason to duplicate the learner or import the Skill Seekers runtime. No new code, release, agent dispatch, model experiment or QEP write. Pending branch validation and merge receipt.
+- Next: recover the original foundational specification and exact held-out cases if available, or freeze an explicitly new paired eight-case set; obtain separate authorization for any behavioral execution. Preserve previous mechanical evidence. M1 is in development; no launch claim.
+
+## 2026-12-17 — Institutional M0 reconciliation and next direction (historical)
 
 - The founder-approved [Institutional Blueprint v2.0](blueprint/README.md) is the current completion program. Full conversation drafts are preserved in [the archival source collection](blueprint/originals/README.md); the concise working editions remain available. Original approval fields are preserved, with ratification interpretation in the edition record.
 - Blueprint PR #3 merged at d355c464; main validations 50048848438 and 50049069922 passed. Reverse-engineering PR #2 merged at 8629299c; main validation 50050476027 passed. The initial archival branch passed 230 unit tests but failed only its Markdown format check for historical draft formatting. The source blobs are retained unchanged as Markdown-text files; ordinary Markdown lint remains enabled.

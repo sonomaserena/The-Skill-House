@@ -1,6 +1,6 @@
 # Institutional M0 — reconciliation record
 
-Date: December 17, 2026. Disposition: institutional reconciliation and source custody prepared; final merge/validation receipt and any founder corrections remain open. This is an institutional milestone, not ASC M0 or resource M0.
+Date: December 17, 2026. Disposition: institutional M0 closed on December 18, 2026 after archival merge and main validation; any future founder corrections remain welcome. This is an institutional milestone, not ASC M0 or resource M0.
 
 ## Verified repository baseline
 
@@ -35,7 +35,7 @@ Master Skill Factory README: architecture v0.1 and M1 approved; M2 verified seve
 
 ## Foundational archive custody check
 
-The founder supplied The Skill House — Foundational Resource Collection v1.0.zip in the planning conversation. SHA-256 f5d7d6bbd03ffc70f2de0fd618d227822b7246e3244e55e6cb71f193b8b06304. Read-only local ZIP inspection: 20 resource entries, 28 SKILL.md files, 249/249 source inventory SHA-256 entries matched, 277/280 package manifest entries matched. Three referenced documents missing:
+The founder supplied The Skill House — Foundational Resource Collection v1.0.zip in the planning conversation. SHA-256 f5d7d6bbd03ffc70f2de0fd618d227822b7246e3244e55e6cb71f193b8b06304. Read-only local ZIP inspection: 20 resource entries, 28 SKILL.md files, 249/249 source inventory SHA-256 entries matched, 277/280 package manifest entries matched. Three referenced documents missing (rechecked on December 18):
 
 - START HERE.md
 - The Skill House — Foundational Capability and Instrument Specification v1.0.docx
@@ -74,7 +74,7 @@ The Factory also references OpenAI's newer plugin-creator at openai/plugins 31d7
 
 ## Acceptance and next action
 
-The working blueprint and reverse-engineering mechanical candidate are merged and main CI passed. The full source drafts are prepared separately, with archival formatting retained rather than amended. Verify archival branch CI and merge receipt before declaring M0 closed. The three missing foundational documents remain a recorded M1 resource-custody dependency, not grounds for fabricating their contents. No deployment, paid experiment, QEP write, schedule or source import occurred.
+The working blueprint and reverse-engineering mechanical candidate are merged and main CI passed. The full source drafts are prepared separately, with archival formatting retained rather than amended. Archival PR #4 passed both checks (50050943261 and 50050909928), merged at 9775e089dbab4e8a3af67131116704013036b457, and main Validate 50342876349 passed. M0 is closed; the next [M1 reconciliation](M1-resource-reconciliation.md) records the resource decisions. The three missing foundational documents remain a recorded M1 resource-custody dependency, not grounds for fabricating their contents. No deployment, paid experiment, QEP write, schedule or source import occurred.
 
 The next bounded work order is institutional M1: reconcile the 20-resource register, then advance the merged reverse-engineering candidate and knowledge-acquisition method using the existing evidence. Do not repeat mechanical work merely because it came from another chat. A proposed eight-case behavioral trial must first freeze exact prompts, withheld answer keys, budget and reviewer and obtain separate founder authorization. Keep the existing QEP suspension, release gates and zero unapproved expenditure.
 
