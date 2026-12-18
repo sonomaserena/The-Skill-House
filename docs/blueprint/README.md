@@ -18,6 +18,6 @@ The final approval to continue authorizes this M0 documentation and reconciliati
 
 ## Start here
 
-Read the [M0 reconciliation](M0-reconciliation.md) for current evidence, the outstanding commitment map and the next authorized action. The existing [handoff ledger](../HANDOFF.md), [historical master plan](../master-plan.md), [architecture](../architecture.md) and [decisions](../decisions.md) remain intact. The root README and handoff point to this blueprint; historical commitments and evidence remain intact.
+Read the [M0 reconciliation](M0-reconciliation.md) for foundational decisions and the verified closure receipt. The [M1 resource reconciliation](M1-resource-reconciliation.md) maps all 20 resources to existing capabilities and records the next evidence gate. The existing [handoff ledger](../HANDOFF.md), [historical master plan](../master-plan.md), [architecture](../architecture.md) and [decisions](../decisions.md) remain intact. The root README and handoff point to this blueprint; historical commitments and evidence remain intact.
 
 Institutional milestones M0–M6 in this blueprint are distinct from historical ASC, QEP and foundational resource milestones.
