@@ -8,6 +8,8 @@ Behind the workshop sits an archive. Every skill the founder has made is kept he
 
 ## Start here
 
+- [Institutional Blueprint v2.0](docs/blueprint/README.md): governing direction, capability register, operating manual and completion plan (institutional M0–M6).
+
 - [docs/HANDOFF.md](docs/HANDOFF.md): where things stand and what comes next. Read this first in every session.
 - [docs/recommendations.md](docs/recommendations.md): the review of the master plan and the course it set.
 - [AGENTS.md](AGENTS.md): the rules every contributor and agent follows.
@@ -43,4 +45,4 @@ Ask the Steward, “Use Skill Research & Development to investigate a skill that
 
 ## Status
 
-Phase 4 (Laboratory) is under way. The [creator trial](evaluations/adaptive-skill-creator/2026-12-13-v1-1-trial/report.md) met the Workshop exit criterion. The inventory now holds 34 packages carrying 45 skills, including two new house candidates. See the [handoff](docs/HANDOFF.md) for pending tests and repairs.
+Institutional reconciliation (M0) has consolidated the governing blueprint and preserved the full drafts. Foundational Expertise (M1) has an existing reverse-engineering candidate with mechanical verification; comparative behavior remains pending. The [handoff](docs/HANDOFF.md) records the exact next action. The historical Workshop and Laboratory milestones retain their evidence and separate meaning.

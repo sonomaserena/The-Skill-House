@@ -2,6 +2,13 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-17 — Institutional M0 reconciliation and next direction
+
+- The founder-approved [Institutional Blueprint v2.0](blueprint/README.md) is the current completion program. Full conversation drafts are preserved in [the archival source collection](blueprint/originals/README.md); the concise working editions remain available. Original approval fields are preserved, with ratification interpretation in the edition record.
+- Blueprint PR #3 merged at d355c464; main validations 50048848438 and 50049069922 passed. Reverse-engineering PR #2 merged at 8629299c; main validation 50050476027 passed. The initial archival branch passed 230 unit tests but failed only its Markdown format check for historical draft formatting. The source blobs are retained unchanged as Markdown-text files; ordinary Markdown lint remains enabled.
+- [M0 reconciliation](blueprint/M0-reconciliation.md) records ownership, prior commitments, Factory source overlap and the resource archive receipt. The 249 source fingerprints match; three manifest-listed documents are missing. The archive remains a separate supplied holding. No new runtime, paid calls, release, QEP intake or agent execution occurred.
+- Next: confirm archival branch validation and merge. Institutional M1 begins with the existing candidate and 20-resource register; preserve the earlier mechanical evidence. Prepare a source-grounded held-out behavioral trial and obtain a separate authorization before running it. Do not resume QEP. Historical ASC and QEP milestones remain distinct.
+
 ## 2026-12-17 — Foundational M1 reverse engineering candidate
 
 - Base 511ae59, branch foundation/m1-reverse-engineering. Founder approved a bounded extension of the existing Capability Mining Protocol. Added an optional candidate in `workshop/candidates/reverse-engineering/`, synthetic delivery fixture and original reconstruction, dossier, frozen mechanical plan, and five unittest methods. Existing registry, ASC, QEP and permissions remain unchanged; the candidate is a Workshop proposal, not a held or released skill.
