@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -1955,6 +1955,36 @@
         "references/technical-notes.md": "5c8959bc6d4947db826574a3693c9c6ee47b855f6568ac3b04d198f87e5eeacb"
       },
       "notes": "Captures a procedure that worked once, end to end, for the hearth, accepted on the founder's phone on 2026-12-17. The skill itself is not behaviour-tested or host-activated. Its frozen plan is evaluations/sound-conservatory/plan.md."
+    },
+    {
+      "id": "skill-house-steward",
+      "name": "Skill House Steward",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "The house's front door: hears a plain-language skill-work request, picks the operating mode and depth, retrieves house records and lessons, routes to the right instrument and role, and states what the host can reach.",
+      "path": "skills/skill-house-steward",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/The-Skill-House:docs/blueprint/04-operating-manual.md",
+        "retrieved": "2026-12-19",
+        "evidence": "verified",
+        "notes": "Original house candidate for institutional M4 (unified conversational access), written from the approved operating manual, architecture and completion work plan."
+      },
+      "deployments": [],
+      "depends_on": [
+        "adaptive-skill-creator",
+        "skill-research-development"
+      ],
+      "notes": "Engineering candidate. Structurally valid; a byte-identical Claude Code entry point lives in .claude/skills/skill-house-steward and a drift test guards it. Not behaviour-tested, routing-tested or host-activated. No ChatGPT plugin edition yet.",
+      "files": {
+        "SKILL.md": "e0029ccd6960a9e8ccf2f0d4b893987499f3d97bb880f30483e051628bcb1c75",
+        "references/access-and-fallbacks.md": "c8b97356b5876a191e21968d15215077d01700c3b3dcf7175fcb6f0125f0d0de",
+        "references/routing-map.md": "b866e5369bc21d4daca86b534fac32b61404ae5d35334e127e173f918864cda5"
+      }
     }
   ]
 }

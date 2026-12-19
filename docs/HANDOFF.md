@@ -2,6 +2,27 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-19 — M3 learning and the M4 Steward, engineering complete; M1 pilot still waits
+
+The founder asked for the rest of the development to be completed, with every call made by the Steward and no questions. Main was green at d9064a0d (Validate 50364737966). The failing check her main chat mentioned was the clean-markdown failure on 699916bf, already fixed by b9547bf1 on 2026-12-18.
+
+### What changed
+
+- **M3, Institutional Learning:** [docs/learning](learning/README.md) holds sixteen lessons, its schema and the record standard. `scripts/lessons.py` finds, shows, lists and checks them, and a superseded lesson gives way to its replacement. `scripts/validate.py` checks the collection. New `tests/test_lessons.py`, fifteen tests.
+- **M4, Unified Conversational Access:** new skill `skills/skill-house-steward` 0.1.0, status `candidate`, pinned, covering all eight operating modes, four depths, retrieval, routing and per-host fallbacks. A byte-identical copy in `.claude/skills/skill-house-steward` makes Claude Code load it here. New `tests/test_skill_house_steward.py`, four tests. AGENTS.md and README point to both.
+- [D-030](decisions.md#d-030-m3-and-m4-engineering-goes-ahead-while-m1s-pilot-waits) records why this went ahead while M1 waits. The capability register gains an updates table: STW-05 from M0 to M1, LIB-07 from M2 to M3.
+
+### Checked
+
+In this Linux container: the validator gives 0 errors and the same 11 advisories, with 49 entries and 46 held packages. All unit tests pass after fetching history to depth 1000 (lesson L-003). The clean-markdown checker passes every new or changed Markdown file. No agents, model calls, installs, releases or QEP writes. QEP: CI's detector will list the new skill as a candidate event; private intake stays pending under the owner's suspension.
+
+### Still open, in order
+
+1. **M1 pilot SH-M1-B1 (founder).** It needs the founder's OK for one batch under D-022: sixteen narrow single-case runs and one masked reviewer, each reading one prompt file and at most the 3.4-kilobyte candidate, each answer capped at 350 words. Against the known batch of six broad agents at about 829,000 tokens, my rough estimate is 150,000 to 250,000 tokens in all, since each run reads little and answers briefly. The frozen procedure is in the 2026-12-18 entry below. This is the only thing blocking M1.
+2. **M3 demonstration.** The next fresh session that starts an evaluation or an agent request should run `python3 scripts/lessons.py find` first and name the lesson it applied in its handoff.
+3. **M4 remainder.** A ChatGPT plugin edition of the Steward, built the way Intent Refinery's was, and load checks in Claude Code and ChatGPT. Loading in ChatGPT needs the founder.
+4. **M2.** The integration contract with the canonical Adaptive Skill Creator in its private repository.
+
 ## 2026-12-18 — M1 behavioral pilot SH-M1-B1 frozen, unexecuted
 
 PR #5 merged at f95f2a2e and [main validation](https://github.com/sonomaserena/The-Skill-House/actions/runs/50344000394) passed. The founder directed work to continue without the three [missing files](blueprint/M1-resource-register.json). Their absence remains part of the archive record. Recovery is optional. This supersedes the recovery step below.

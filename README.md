@@ -13,6 +13,8 @@ Behind the workshop sits an archive. Every skill the founder has made is kept he
 - [docs/HANDOFF.md](docs/HANDOFF.md): where things stand and what comes next. Read this first in every session.
 - [docs/recommendations.md](docs/recommendations.md): the review of the master plan and the course it set.
 - [AGENTS.md](AGENTS.md): the rules every contributor and agent follows.
+- [The Steward](skills/skill-house-steward/SKILL.md): the front door. Ask in plain words and it picks the mode and route.
+- [docs/learning](docs/learning/README.md): what the house has learned, and how to find the lesson you need.
 - [docs/architecture.md](docs/architecture.md): the layout and the skill lifecycle.
 - [registry/inventory.json](registry/inventory.json): everything the house knows about.
 - [A Common Place — The Skills Book](https://github.com/sonomaserena/a-common-place/tree/main/catalog/skills-book): consult this reference on demand to discover existing capabilities and their source paths before proposing new skills. Catalog inclusion is not qualification or authorization to install or execute.
@@ -45,4 +47,4 @@ Ask the Steward, “Use Skill Research & Development to investigate a skill that
 
 ## Status
 
-Institutional reconciliation (M0) has consolidated the governing blueprint and preserved the full drafts. Foundational Expertise (M1) has an existing reverse-engineering candidate with mechanical verification; comparative behavior remains pending. The [handoff](docs/HANDOFF.md) records the exact next action. The historical Workshop and Laboratory milestones retain their evidence and separate meaning.
+Institutional reconciliation (M0) has consolidated the governing blueprint and preserved the full drafts. Foundational Expertise (M1) has a reverse-engineering candidate with mechanical verification and a frozen behavioral pilot waiting on the founder's OK to run. Institutional Learning (M3) and the Steward entry point for Unified Conversational Access (M4) are engineering complete as of 2026-12-19; their live demonstrations are still to come. The [handoff](docs/HANDOFF.md) records the exact next action. The historical Workshop and Laboratory milestones retain their evidence and separate meaning.

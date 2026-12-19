@@ -169,3 +169,14 @@ The record is in [the migration map](../workshop/candidates/intent-refinery/migr
 3. **No MCP server or hosted service.** The plugin runs the engine where Git and Python exist. Elsewhere it routes the run to Codex, Claude Code, the founder's computer, or the compiler's existing manual GitHub Actions workflow. Whether ChatGPT's sandbox has `git` is unknown, and `runtime_check.py` answers it on first use.
 4. **Two helper scripts cover the fragile steps.** `runtime_check.py` diagnoses shallow clones, history-less ZIPs, subfolders and uncommitted work before a run. `notes.py` drafts description notes with exact fingerprints and checks them against the engine's schema before `update`.
 5. **Status `candidate`.** The scripts and bundled engine were exercised outside any AI host. The skill hasn't been loaded in ChatGPT or behaviour-tested. QEP intake is recorded as pending under the owner's QEP suspension. Nothing is installed or released.
+
+## D-030: M3 and M4 engineering goes ahead while M1's pilot waits
+
+**2026-12-19. Steward, at the founder's instruction to complete the remaining development and to make every call without asking.** M1's behavioral pilot SH-M1-B1 is frozen and is the next action on M1. Running it means sixteen fresh executions and a masked reviewer, which is an agent batch, and D-022 says every batch needs the founder's OK for that batch, with a count and an allowance estimate. A general instruction to carry on names no batch, so the pilot stays unexecuted and M1 stays open.
+
+Rather than stall, the Steward took the next milestones whose engineering needs no agents, no money and no release:
+
+1. **M3, Institutional Learning:** a lesson collection in `docs/learning/` with a schema, sixteen curated lessons drawn from the house's own evidence, a retrieval script that lets corrections win, validator integration and tests. It is one JSON file, not a memory database.
+2. **M4, Unified Conversational Access:** a Steward skill, `skills/skill-house-steward` 0.1.0, as the front door for all eight operating modes, with a routing map and an honest per-host access guide. A byte-identical copy in `.claude/skills/` makes Claude Code load it in this repository, and a test guards the copy (lesson L-009). AGENTS.md points Codex and other hosts to it.
+
+Both stay short of acceptance. M3 still needs a fresh session to retrieve and apply a lesson. M4 still needs the ChatGPT plugin edition, host load checks and a routing check. M2's integration contract with the canonical Adaptive Skill Creator, which lives in a private repository, is still to be written. All of this is reversible, and the milestone order in the work plan is unchanged: M1 closes on its own evidence.

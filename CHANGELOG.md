@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-19: Institutional learning and the Steward
+
+- **New learning collection, `docs/learning/`.** Why: institutional M3 asks the house to keep what it learns where a later session can find it. Sixteen lessons, each tied to files in the repository, with a schema, a correction-and-retirement rule and a README. New script `scripts/lessons.py` finds, shows, lists and checks lessons, and a superseded lesson always gives way to its replacement. The validator now checks the collection. New test `tests/test_lessons.py`.
+- **New skill, `skills/skill-house-steward` 0.1.0.** Why: institutional M4 asks for one front door that takes plain-language requests. It picks the operating mode and depth, pulls up lessons and records, routes to the right role and instrument, and states what the host can reach. Registered as a candidate and pinned. A byte-identical copy in `.claude/skills/` lets Claude Code load it here, and `tests/test_skill_house_steward.py` fails if the copy drifts, a mode goes unrouted or a named path disappears. Not behaviour-tested or host-activated. See [D-030](docs/decisions.md#d-030-m3-and-m4-engineering-goes-ahead-while-m1s-pilot-waits).
+- **AGENTS.md and README** point to both.
+
 ## 2026-12-17: Sound Conservatory 0.1.0
 
 - **New skill, `skills/sound-conservatory` 0.1.0.** Why: step 7 of Where Stars Hatch's Real Hearth pilot asks for the working procedure to be captured here, so every host follows the authenticity rule (D-057 there) without being reminded. It covers a real-world sound from search to Serena's phone test: licenses cleared before download, previews before downloads, sealed Bridge predictions, recipe-only edits, a separate yes before the game changes, measured levels, and stopping instead of synthesizing. A reference keeps the technical choices and failures from the hearth. Registered as a candidate and pinned. Not behaviour-tested or host-activated. The frozen plan is in `evaluations/sound-conservatory/plan.md`.

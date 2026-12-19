@@ -93,3 +93,12 @@ The House cultivates expertise in discovery, reverse engineering, skill architec
 Essential gaps: unified conversational access, coherent reverse-engineering methodology, foundational resource reconciliation and adoption, discovery-to-development workflow, cross-platform delivery and activation, experience retrieval. Conditional: additional formal qualification infrastructure and advanced software indexing. Deferred: autonomous research and monitoring, dedicated departmental applications and runtimes.
 
 For each material update record capability ID, owner, supporting instruments, demonstrated maturity, evidence and limits, remaining requirements, permissions and dependencies. Do not confuse possessed instruments with demonstrated institutional behavior. External contributors including Felix remain conditional on verified integration and authority.
+
+## Updates since the baseline
+
+The baseline table above is kept as approved. Later changes are recorded here, each with its evidence and what it still needs.
+
+| Date | Capability | Owner | Was | Now | Evidence and limits | Still needed |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | STW-05 Unified conversational access | Steward | M0 | M1 | [Steward skill](../../skills/skill-house-steward/SKILL.md) 0.1.0 exists, passes the validator and its tests, and loads from `.claude/skills/` by convention. Not behaviour-tested or host-activated. | ChatGPT edition, host load checks, a routing check |
+| 2026-12-19 | LIB-07 Experience-based knowledge retrieval | Librarian | M2 | M3 | [Learning collection](../learning/README.md) with sixteen lessons and a retrieval script, wired into the validator and the Steward. Retrieval tested on synthetic and real records in unit tests only. | A fresh session that retrieves a lesson and does better because of it |

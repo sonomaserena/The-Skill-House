@@ -318,6 +318,17 @@ def check_secrets(report: Report) -> None:
                 break
 
 
+def check_lessons(report: Report) -> None:
+    """The learning collection, when the house has one."""
+    if not (ROOT / "docs/learning/lessons.json").is_file():
+        return
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import lessons
+
+    for problem in lessons.check(ROOT):
+        report.error(problem)
+
+
 def check_house_docs(report: Report) -> None:
     for rel in REQUIRED_ROOT_FILES:
         if not (ROOT / rel).is_file():
@@ -342,6 +353,7 @@ def main(argv: list[str] | None = None) -> int:
         check_register(report)
         check_agents(report)
         check_evidence_records(report)
+        check_lessons(report)
         check_secrets(report)
     else:
         data = {"entries": []}

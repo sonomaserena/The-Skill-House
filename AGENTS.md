@@ -7,6 +7,9 @@ This file governs every contributor: Claude Code, Claude Chat, ChatGPT, Codex, s
 1. Read [docs/HANDOFF.md](docs/HANDOFF.md), then this file, then whatever the founder has assigned.
 2. Fetch the latest `main` and check for open branches before editing.
 3. Run `python3 scripts/validate.py` so you know the state you're starting from.
+4. Search the house's lessons for the task at hand: `python3 scripts/lessons.py find <words>`. See [docs/learning](docs/learning/README.md).
+
+For a plain-language request, the [Steward skill](skills/skill-house-steward/SKILL.md) picks the mode, depth and route. Claude Code loads it from `.claude/skills/`; other hosts read it from `skills/`.
 
 If you can't reach the repository, say so and hand off the exact paths, revision and changes still needed. Claim only what you verified.
 
