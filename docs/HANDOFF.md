@@ -13,7 +13,7 @@ Same session and instruction as the entry below. The founder's main chat asked f
 
 ### Checked
 
-I attached Adaptive-Skill-Creator read-only, read commit e6259645, and `scripts/adaptive_pin.py check` reported a match on all ten core files. The Adaptive repository was not changed. See the CI result in the commit history for this entry; the session's report records the run numbers.
+I attached Adaptive-Skill-Creator read-only, read commit e6259645, and `scripts/adaptive_pin.py check` reported a match on all ten core files. The Adaptive repository was not changed. In this container the validator gives 0 errors and the same 11 advisories, with 50 entries and 47 held packages, and all 262 tests pass with one skip. Commit b19ef49 passed Validate 50503873291 on the branch, fast-forwarded to main and passed [50503990984](https://github.com/sonomaserena/The-Skill-House/actions/runs/50503990984) there. No agents, model calls, installs, releases or QEP writes.
 
 ### Still open, in order
 
