@@ -25,6 +25,12 @@ What each host can usually reach, and what to do when it can't. "Usually" matter
 - **Reach:** the plugin's own bundled files. The house repository is usually not reachable.
 - **Fallback:** as for a chat with no repository access. A plugin carries a skill, not extra tools, memory or permissions.
 
+## Which Adaptive Skill Creator you have
+
+- The canonical version lives in a private repository. Read it there when you can, and in a shell run `scripts/adaptive_pin.py check` on that checkout to see whether it is the version the house pinned.
+- With only the house repository, use the held copy and say in one line that it is the older version.
+- The whole arrangement is in `docs/blueprint/M2-integration-contract.md`.
+
 ## Any host, always
 
 - Never claim a skill is installed, activated or behaviour-tested without having seen it.

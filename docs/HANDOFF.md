@@ -2,6 +2,26 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-19, later — Steward ChatGPT edition and the M2 contract; M1 pilot ready to launch
+
+Same session and instruction as the entry below. The founder's main chat asked for the Steward's ChatGPT edition and the M2 connection to Adaptive next, with the M1 pilot left ready and waiting on her yes.
+
+### What changed
+
+- **M4:** new plugin `plugins/skill-house-steward` 0.1.0 (inventory id `skill-house-steward-chatgpt`), status `candidate`, pinned. Same manifest convention as Intent Refinery's edition, with an original SVG icon. Its skill is a byte-identical copy of the Claude edition, and `tests/test_skill_house_steward.py` now has six tests, including drift, manifest and openai.yaml checks.
+- **M2:** the [integration contract](blueprint/M2-integration-contract.md) and its [pin](blueprint/M2-adaptive-pin.json) of Adaptive 2.1 at e6259645. New `scripts/adaptive_pin.py` (show, check, lint) and `tests/test_adaptive_pin.py`, six tests on synthetic checkouts. [D-031](decisions.md#d-031-the-house-uses-the-canonical-adaptive-and-keeps-its-own-copy-as-a-fallback) makes the held 1.1.1 a fallback. The Steward's routing map and access guide now send Creation, Synthesis and Evolution to the canonical core first; all three copies updated and re-pinned.
+
+### Checked
+
+I attached Adaptive-Skill-Creator read-only, read commit e6259645, and `scripts/adaptive_pin.py check` reported a match on all ten core files. The Adaptive repository was not changed. See the CI result in the commit history for this entry; the session's report records the run numbers.
+
+### Still open, in order
+
+1. **M1 pilot SH-M1-B1 (founder's yes).** Ready to launch as frozen in the 2026-12-18 entry below: eight prompts, sixteen single-case runs (baseline and treatment per prompt), one masked reviewer, the candidate blob `dc8376b6`, which is the current `workshop/candidates/reverse-engineering/SKILL.md`. Rough estimate 150,000 to 250,000 tokens in all, on the founder's plan, no money. The prompts ZIP and reviewer JSON are in the founder's Library, which this session couldn't reach; the launching session verifies their SHA-256 values first. Nothing runs until she says yes for this batch (D-022).
+2. **M3 demonstration.** As below.
+3. **M4 load checks.** Load the Steward in Claude Code here and the plugin in ChatGPT (founder), then one routing check per mode.
+4. **M2 demonstrations.** The six in the contract, each with a bounded work order.
+
 ## 2026-12-19 — M3 learning and the M4 Steward, engineering complete; M1 pilot still waits
 
 The founder asked for the rest of the development to be completed, with every call made by the Steward and no questions. Main was green at d9064a0d (Validate 50364737966). The failing check her main chat mentioned was the clean-markdown failure on 699916bf, already fixed by b9547bf1 on 2026-12-18.

@@ -19,20 +19,20 @@ What to reach for in each mode. Paths are relative to the repository root. A pat
 ## Creation
 
 - **Role:** Architect.
-- **Method:** the Adaptive Skill Creator at `skills/adaptive-skill-creator/SKILL.md`. For a new capability or uncertain repair, start with the research workflow in `workshop/research/README.md`.
+- **Method:** the Adaptive Skill Creator, reached as `docs/blueprint/M2-integration-contract.md` describes. Use the canonical core from the Adaptive repository when you can read it. Otherwise use the held copy at `skills/adaptive-skill-creator/SKILL.md` and say it is the older version. For a new capability or uncertain repair, start with the research workflow in `workshop/research/README.md`.
 - **Packaging rule:** one folder per skill, one `SKILL.md`, folder name equals `name`. See AGENTS.md.
 - **Deliver:** a candidate in `skills/` or `workshop/candidates/`, an inventory entry with status `candidate`, pinned with `scripts/pin.py`, and a CHANGELOG line saying why.
 
 ## Synthesis
 
 - **Roles:** Anatomist to map what each source does well, then Architect.
-- **Method:** the Adaptive Skill Creator, preserving each source's essential behavior and the author's voice. Record what was dropped and why.
+- **Method:** the Adaptive Skill Creator under the same contract, preserving each source's essential behavior and the author's voice. Record what was dropped and why.
 - **Deliver:** one candidate plus a short map from each source mechanism to where it now lives.
 
 ## Evolution
 
 - **Roles:** Evaluator to reproduce the failure, Architect to repair, Evaluator to retest.
-- **Method:** reproduce first, change the smallest thing, check a neighboring behavior that must survive. A held skill needs a CHANGELOG reason, updated notes and a re-pin.
+- **Method:** reproduce first, change the smallest thing, check a neighboring behavior that must survive. A held skill needs a CHANGELOG reason, updated notes and a re-pin. A fix to how skills get made belongs in the Adaptive repository, not the held copy.
 - **Deliver:** the repair, the reproduction and the retest, with failures kept.
 
 ## Evaluation

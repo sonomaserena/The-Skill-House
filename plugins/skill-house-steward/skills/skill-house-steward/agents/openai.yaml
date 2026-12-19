@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill House Steward"
+  short_description: "Front door to The Skill House workshop"
+  default_prompt: "Use $skill-house-steward to take this skill request, pick the right mode, and tell me what you can reach here."
+policy:
+  allow_implicit_invocation: true

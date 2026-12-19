@@ -180,3 +180,14 @@ Rather than stall, the Steward took the next milestones whose engineering needs 
 2. **M4, Unified Conversational Access:** a Steward skill, `skills/skill-house-steward` 0.1.0, as the front door for all eight operating modes, with a routing map and an honest per-host access guide. A byte-identical copy in `.claude/skills/` makes Claude Code load it in this repository, and a test guards the copy (lesson L-009). AGENTS.md points Codex and other hosts to it.
 
 Both stay short of acceptance. M3 still needs a fresh session to retrieve and apply a lesson. M4 still needs the ChatGPT plugin edition, host load checks and a routing check. M2's integration contract with the canonical Adaptive Skill Creator, which lives in a private repository, is still to be written. All of this is reversible, and the milestone order in the work plan is unchanged: M1 closes on its own evidence.
+
+## D-031: The house uses the canonical Adaptive and keeps its own copy as a fallback
+
+**2026-12-19. Steward, under the same instruction as D-030.** The completion work plan asks M2 to integrate the canonical Adaptive Skill Creator and to reuse its core without duplication, and M0's reconciliation already said to reuse the canonical candidate. Two versions were in play: Adaptive 2.1 in the private Adaptive-Skill-Creator repository, and the house's held 1.1.1, which the Steward was routing to.
+
+1. **Instructions come from Adaptive's repository.** The house pins the exact version it integrates with, commit e6259645, and checks a checkout against it with `scripts/adaptive_pin.py`. Adopting a newer Adaptive means updating the pin with a CHANGELOG reason.
+2. **Engineering tools stay in the house.** `scripts/asc` and its manuals are the house's, and Adaptive's capability map already says so.
+3. **The held 1.1.1 becomes a fallback and a record.** It changes only to keep working as a fallback. Its inventory entry and evidence are untouched.
+4. **The Steward routes to the canonical core first** and says plainly when a session is using the older copy.
+
+The arrangement is in the [M2 integration contract](blueprint/M2-integration-contract.md). It is reversible, installs nothing and releases nothing. M2's six demonstrations are still to be run, each under its own work order.

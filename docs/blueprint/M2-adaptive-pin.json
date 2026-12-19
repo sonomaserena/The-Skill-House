@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "purpose": "Identity of the canonical Adaptive Skill Creator that the house integrates with under M2. A record of what was read, not a claim that anything is installed.",
+  "canonical": {
+    "repository": "sonomaserena/Adaptive-Skill-Creator",
+    "visibility": "private",
+    "path": "core/adaptive-skill-creator",
+    "commit": "e6259645e09770c58c181e2269ad925b2dcfe5e1",
+    "tree": "e312fd4e0f933a3b025981404f680de74fd8e6e6",
+    "commit_date": "2026-12-15",
+    "edition": "Adaptive 2.1",
+    "status": "development candidate; not installed, released or independently qualified",
+    "checked": "2026-12-19",
+    "files": {
+      "SKILL.md": "25129045d6e6024aad3212c089600f94da08066e885b2605654aab5017694a22",
+      "agents/openai.yaml": "a326f9c2bfb189a26816cb583c6f5db713b80e22215e1160286187a255f493d1",
+      "assets/icon-large.png": "783b7f408d1c494d91d4766048c65b6107b90cdc3075be1438bbe4c451e64ebf",
+      "assets/icon-small.png": "6e555f45efa19db5909eb28abaedc265b26bedf5caee81c219834f44dea4ad36",
+      "references/advanced-workflow.md": "734e06ce887f85a3798f80f88b2b22ef0b15880df969af7b6f60071b6feb7cb0",
+      "references/evaluation.md": "abcdef36494ce0f01ff8ff6be62bb022341284a214002e51c7d4f325c5580cc7",
+      "references/inference-and-preservation.md": "1d200a6f9230078811c3e7643c16f851d79c078057805e04096935da79a325f7",
+      "references/platform-and-delivery.md": "dbf4da4a31a5323703e75997bf8907d159f3706d0571ca7b57f813fea694ddfb",
+      "references/voice-and-creative-fidelity.md": "041cdc61325a93e0d6c70fa8159a26317b1b8d52e28fb52105064325e227d643",
+      "scripts/check_evidence.py": "35f53d421a266c0cfcf25af36cde4c575b7ab574f368790d900e9a53e6346f5f"
+    }
+  },
+  "house_held": {
+    "id": "adaptive-skill-creator",
+    "path": "skills/adaptive-skill-creator",
+    "role": "held fallback and historical lineage; not developed further in the house"
+  },
+  "engine": {
+    "owner": "The Skill House",
+    "path": "scripts/asc",
+    "manuals": "workshop/candidates/adaptive-skill-creator-2.0"
+  }
+}

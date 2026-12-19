@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-19: The Steward's ChatGPT edition and the M2 contract
+
+- **New plugin, `plugins/skill-house-steward` 0.1.0** (inventory id `skill-house-steward-chatgpt`). Why: institutional M4 asks for a ChatGPT edition of the front door. It follows the Intent Refinery edition's manifest convention: `plugin.json`, `.codex-plugin/plugin.json`, `agents/openai.yaml` and an original SVG icon. Its skill is a byte-identical copy of the Claude edition, and `tests/test_skill_house_steward.py` now fails if that copy drifts or the manifests, versions or openai.yaml limits disagree. Registered as a candidate and pinned. Not loaded in ChatGPT and not behaviour-tested.
+- **New [M2 integration contract](docs/blueprint/M2-integration-contract.md).** Why: institutional M2 asks for one. It settles who owns what between the house and the canonical Adaptive Skill Creator in its private repository, pins Adaptive 2.1 at e6259645 in `docs/blueprint/M2-adaptive-pin.json`, and makes the held `skills/adaptive-skill-creator` 1.1.1 a fallback rather than a second line of development. New script `scripts/adaptive_pin.py` checks a checkout against the pin. It matched the real core on December 19. New test `tests/test_adaptive_pin.py`. See [D-031](docs/decisions.md#d-031-the-house-uses-the-canonical-adaptive-and-keeps-its-own-copy-as-a-fallback).
+- **`skills/skill-house-steward` 0.1.0, routing.** Why: the Steward pointed Creation at the held 1.1.1 copy, which the contract retires as the default. Changed: `references/routing-map.md` and `references/access-and-fallbacks.md` now route to the canonical Adaptive first and say when the older copy is in use. Kept: SKILL.md and the version, since 0.1.0 has never been installed. All three copies updated together and both entries re-pinned.
+
 ## 2026-12-19: Institutional learning and the Steward
 
 - **New learning collection, `docs/learning/`.** Why: institutional M3 asks the house to keep what it learns where a later session can find it. Sixteen lessons, each tied to files in the repository, with a schema, a correction-and-retirement rule and a README. New script `scripts/lessons.py` finds, shows, lists and checks lessons, and a superseded lesson always gives way to its replacement. The validator now checks the collection. New test `tests/test_lessons.py`.
