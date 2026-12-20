@@ -497,6 +497,26 @@
       "limits": "None known.",
       "status": "active",
       "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-023",
+      "title": "A pipe hides the validator's failure",
+      "kind": "pitfall",
+      "lesson": "Retiring Character Naming Game, the Steward chained `python3 scripts/validate.py | tail -1 && ... git push`. The validator reported an error, but the pipe passed on tail's exit code, so the push went ahead and main went red at b21a2fb until ab4ed9f repaired it. Before any commit or push gate, run the validator without a pipe, or set `set -o pipefail` first.",
+      "applies_to": [
+        "maintenance",
+        "testing"
+      ],
+      "evidence": [
+        {
+          "path": "CHANGELOG.md",
+          "note": "2026-12-20, Character Naming Game retired"
+        }
+      ],
+      "how_known": "observed",
+      "limits": "None known.",
+      "status": "active",
+      "recorded": "2026-12-20"
     }
   ]
 }
