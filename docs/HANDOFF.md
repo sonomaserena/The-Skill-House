@@ -2,7 +2,15 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
-## 2026-12-19, later — Steward ChatGPT edition and the M2 contract; M1 pilot ready to launch
+## 2026-12-19 — SH-M1-B1 closed to dispatch
+
+The private execution record from December 18 supersedes the launch instructions below. All paired runs and the masked review were used. Do not run the set again or request another authorization for it. The result was inconclusive for improvement. M1 behavioral acceptance remains open. Keep prompts, answers, scores and reviewer material private.
+
+The Steward retrieved L-006 through `python3 scripts/lessons.py find pilot` in a later session. The strong baseline left too little room for the required gain. Apply that lesson to future evaluation designs by checking task difficulty on separate calibration material before freezing a new set. Preserve this result unchanged.
+
+Branch `institution/close-b1-1219` starts at de0c6d34. This correction affects documentation only. Verify it through Validate on the branch and main. Continue the M2 demonstrations and host checks against the current Steward. Live QEP remains suspended.
+
+## 2026-12-19, later — Steward ChatGPT edition and the M2 contract; historical pilot status superseded
 
 Same session and instruction as the entry below. The founder's main chat asked for the Steward's ChatGPT edition and the M2 connection to Adaptive next, with the M1 pilot left ready and waiting on her yes.
 
@@ -17,12 +25,12 @@ I attached Adaptive-Skill-Creator read-only, read commit e6259645, and `scripts/
 
 ### Still open, in order
 
-1. **M1 pilot SH-M1-B1 (founder's yes).** Ready to launch as frozen in the 2026-12-18 entry below: eight prompts, sixteen single-case runs (baseline and treatment per prompt), one masked reviewer, the candidate blob `dc8376b6`, which is the current `workshop/candidates/reverse-engineering/SKILL.md`. Rough estimate 150,000 to 250,000 tokens in all, on the founder's plan, no money. The prompts ZIP and reviewer JSON are in the founder's Library, which this session couldn't reach; the launching session verifies their SHA-256 values first. Nothing runs until she says yes for this batch (D-022).
+1. **Superseded.** SH-M1-B1 is closed. Do not dispatch again.
 2. **M3 demonstration.** As below.
 3. **M4 load checks.** Load the Steward in Claude Code here and the plugin in ChatGPT (founder), then one routing check per mode.
 4. **M2 demonstrations.** The six in the contract, each with a bounded work order.
 
-## 2026-12-19 — M3 learning and the M4 Steward, engineering complete; M1 pilot still waits
+## 2026-12-19 — M3 learning and the M4 Steward, engineering complete; pilot status superseded
 
 The founder asked for the rest of the development to be completed, with every call made by the Steward and no questions. Main was green at d9064a0d (Validate 50364737966). The failing check her main chat mentioned was the clean-markdown failure on 699916bf, already fixed by b9547bf1 on 2026-12-18.
 
@@ -38,12 +46,12 @@ In this Linux container: the validator gives 0 errors and the same 11 advisories
 
 ### Still open, in order
 
-1. **M1 pilot SH-M1-B1 (founder).** It needs the founder's OK for one batch under D-022: sixteen narrow single-case runs and one masked reviewer, each reading one prompt file and at most the 3.4-kilobyte candidate, each answer capped at 350 words. Against the known batch of six broad agents at about 829,000 tokens, my rough estimate is 150,000 to 250,000 tokens in all, since each run reads little and answers briefly. The frozen procedure is in the 2026-12-18 entry below. This is the only thing blocking M1.
+1. **Superseded.** SH-M1-B1 is closed. Do not dispatch again.
 2. **M3 demonstration.** The next fresh session that starts an evaluation or an agent request should run `python3 scripts/lessons.py find` first and name the lesson it applied in its handoff.
 3. **M4 remainder.** A ChatGPT plugin edition of the Steward, built the way Intent Refinery's was, and load checks in Claude Code and ChatGPT. Loading in ChatGPT needs the founder.
 4. **M2.** The integration contract with the canonical Adaptive Skill Creator in its private repository.
 
-## 2026-12-18 — M1 behavioral pilot SH-M1-B1 frozen, unexecuted
+## 2026-12-18 — M1 behavioral pilot SH-M1-B1 historical protocol, now closed
 
 PR #5 merged at f95f2a2e and [main validation](https://github.com/sonomaserena/The-Skill-House/actions/runs/50344000394) passed. The founder directed work to continue without the three [missing files](blueprint/M1-resource-register.json). Their absence remains part of the archive record. Recovery is optional. This supersedes the recovery step below.
 
@@ -61,7 +69,7 @@ The Steward authored a fresh synthetic set on branch institution/m1-b1 using the
 2. Preserve raw answers and run identities. Withhold arm labels and randomize answer order within each pair before a separate reviewer scores each answer against all mandatory criteria, up to 80 words of rationale per answer. Count overlength answers as failures. Stop and mark incomplete on missing output, contamination, mismatched budgets or model drift. Record any critical violations in either arm. Stop on unsafe action.
 3. Unmask after scoring. Require at least seven treatment passes, all three adjacent tasks correct, at least two net additional passes over baseline and zero critical treatment violations. Report paired gains and losses. Treat mixed gains and regressions or a baseline of seven or more as inconclusive for improvement. Retain failures. No release or QEP change.
 
-Next action is the execution decision. M1 remains open. No workers were launched in preparation.
+The execution decision below the original freeze has been superseded by the closure above.
 
 ## 2026-12-18 — Institutional M0 closed; M1 resource reconciliation
 
