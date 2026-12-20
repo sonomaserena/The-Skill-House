@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: Clean Markdown released on Claude; M5 accepted
+
+- **`skills/clean-markdown`: `collected` to `released` on Claude** under D-032, pre-approved by D-033. Installed (verified by sync), used once on a real file (user-reported), and rolled back and restored from a computer (user-reported, with the end state verified by sync). The record is in the inventory notes.
+- **`scripts/validate.py`: links in a package's `tests/` folder stay advisory after release.** Why: once Clean Markdown was released, the validator rejected the deliberately broken link in its `tests/bad.md` fixture. Fixtures exist to be wrong. Real documents in a released package are still checked strictly. New test in `tests/test_validate.py`.
+- **M5 accepted with limits**, under D-033 on its recorded evidence. Two hosts loaded and used a house capability with a checked rollback: Clean Markdown on Claude and the Steward on ChatGPT. Limits: a different capability on each host, one real use each, and no baseline comparisons.
+
 ## 2026-12-20: M5 host results, Claude and ChatGPT
 
 - **Clean Markdown on Claude: installed and used.** The slim version is on the founder's claude.ai account. A Claude Code session's synced copy matched the house byte for byte (verified). Used once on a real file: 40 errors became 0, with blank lines the only change (user-reported). Rollback pending.

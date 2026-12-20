@@ -176,6 +176,18 @@ class HouseTest(unittest.TestCase):
         self.write_inventory(data["entries"])
         self.assertIn("broken link", self.run_validator()[1])
 
+    def test_broken_link_in_test_fixture_stays_advisory_when_approved(self):
+        fixtures = self.tmp / "skills/demo-skill/tests"
+        fixtures.mkdir(parents=True, exist_ok=True)
+        (fixtures / "bad.md").write_text("# Bad\n\n![x](missing.png)\n")
+        self.quiet(pin.main, ["demo-skill"])
+        data = self.inventory()
+        data["entries"][0]["status"] = "approved"
+        self.write_inventory(data["entries"])
+        code, out = self.run_validator()
+        self.assertEqual(code, 0, out)
+        self.assertIn("advisory: demo-skill: broken link 'missing.png'", out)
+
     def test_schema_rejects_unknown_status(self):
         data = self.inventory()
         data["entries"][0]["status"] = "finished"

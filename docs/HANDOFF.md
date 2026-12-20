@@ -2,6 +2,22 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, night — M5 accepted; M6 is all that's left
+
+The founder did the Claude rollback from a computer. Synced state at 12:05: the `clean-markdown` plugin directory now holds the slim version, byte-identical to `skills/clean-markdown`, and the original went to the plugin trash. Clean Markdown is `released` on Claude, and M5 is accepted with limits (see CHANGELOG). Lesson for the record: plugin saves work only from the desktop app or a browser, not the phone. Main and CI are green as of this commit.
+
+### M6 work order, decided under D-033
+
+Start in a fresh conversation (L-016). Five real assignments on the founder's own material, each recorded with what it produced:
+
+- **A, discovery and reverse engineering:** take apart the Character Naming Game that ChatGPT made, which the founder exports or pastes in, and compare it with The Naming Room and Linguistics & Onomastics Expert. Recommend keep, merge or retire.
+- **B, original creation:** build the house's own version of whatever A recommends, packaged to standard, with one real use.
+- **C, improve a weakness:** a problem the founder has actually hit in a skill she uses. If she names none, the Steward picks the strongest candidate from her recent use and the validator advisories, and compares before and after.
+- **D, fresh-session recovery:** the session that starts M6, recovering from this handoff and the lessons alone. Name the lesson applied.
+- **E, plain-language request:** one ordinary request with no slash command or skill name, delivered as something she can use.
+
+Cover synthesis inside A and B. Then write the acceptance report and ask for the founder's final yes, which is hers and isn't pre-authorized.
+
 ## 2026-12-20, evening — M5 host results; one Claude rollback left
 
 The founder ran both host checks and pasted the outputs.

@@ -1273,7 +1273,7 @@
       "id": "clean-markdown",
       "name": "Clean Markdown",
       "kind": "skill",
-      "status": "collected",
+      "status": "released",
       "owner": "founder",
       "summary": "Writes, cleans and verifies Markdown so it renders correctly everywhere, with a bundled checker and fixer.",
       "path": "skills/clean-markdown",
@@ -1290,7 +1290,7 @@
       "deployments": [
         {
           "platform": "claude",
-          "locator": "claude.ai plugin 'clean-markdown', slim version saved 2026-12-20",
+          "locator": "claude.ai plugin 'clean-markdown' (My Uploads), slim version",
           "version": null,
           "observed": "2026-12-20",
           "evidence": "verified"
@@ -1308,7 +1308,7 @@
         "tests/good-frontmatter.md": "1edf5cc26f591201170eb8999726707e8edbebe71b87f5e1e15036cfe9036a26",
         "tests/good.md": "da22a246ebf1cef3d12cfa3234059fb8e4b2ef6e5aeac57dd52257e0761bb764"
       },
-      "notes": "Slimmed 2026-12-20 from about 1,100 lines to 190: the full validate_md.py source that sat in an appendix moved word for word to references/validate_md.md, where it still serves as the backup for hosts without scripts/. tests/test_slimmed_skills.py fails if the backup drifts from the script. The house uses its validate_md.py on house documentation. House repair 2026-12-13 (workshop/candidates/clean-markdown-plain-text-fixer.md): one paragraph after the fixer description says to rebuild headings, lists and tables by hand before running --fix on plain pasted text. The script is unchanged. Untested. The claude.ai plugin still holds the long version. Reinstalling it is a release step and needs the founder's OK. Verified 2026-12-20 from this session's synced plugin copy: the installed SKILL.md is byte-identical to the original collected one (sha256 10146599…, commit fc5a06f), and every other file matches the house's copy. M5 under D-032: the slim version was sent to the founder as clean-markdown.plugin (sha256 d9230cbb…) to save to her account; the rollback is the original collected version. Installed 2026-12-20: the founder saved clean-markdown.plugin, and a later Claude Code session's synced copy (generation clean-markdown~g2) matched the house's skills/clean-markdown and manifest byte for byte. Used once on a real file the same day (user-reported): the checker ran from scripts/, 40 errors became 0, markdownlint found 0 issues, and only blank lines changed. Rollback (save the original, then the slim one again) is pending, so status stays collected."
+      "notes": "Slimmed 2026-12-20 from about 1,100 lines to 190: the full validate_md.py source that sat in an appendix moved word for word to references/validate_md.md, where it still serves as the backup for hosts without scripts/. tests/test_slimmed_skills.py fails if the backup drifts from the script. The house uses its validate_md.py on house documentation. House repair 2026-12-13 (workshop/candidates/clean-markdown-plain-text-fixer.md): one paragraph after the fixer description says to rebuild headings, lists and tables by hand before running --fix on plain pasted text. The script is unchanged. Untested. The claude.ai plugin still holds the long version. Reinstalling it is a release step and needs the founder's OK. Verified 2026-12-20 from this session's synced plugin copy: the installed SKILL.md is byte-identical to the original collected one (sha256 10146599…, commit fc5a06f), and every other file matches the house's copy. M5 under D-032: the slim version was sent to the founder as clean-markdown.plugin (sha256 d9230cbb…) to save to her account; the rollback is the original collected version. Installed 2026-12-20: the founder saved clean-markdown.plugin, and a later Claude Code session's synced copy (generation clean-markdown~g2) matched the house's skills/clean-markdown and manifest byte for byte. Used once on a real file the same day (user-reported): the checker ran from scripts/, 40 errors became 0, markdownlint found 0 issues, and only blank lines changed. Released on Claude 2026-12-20 under D-032, pre-approved by D-033. Identity: files pinned here at a86d51b, plugin archive sha256 d9230cbb5384041961f62bb2af075dafbacdd2ba77c99c6a244a9800fdd91c32. Rollback: the founder uploaded the original (rebuilt from fc5a06f), then the slim version again, from a computer (user-reported). A later sync replaced the plugin directory with the slim version, byte-identical to this folder, and moved the original to trash (verified end state). The sync didn't capture the moment the original was back. Limits: one real use, no baseline comparison, not tested on other hosts."
     },
     {
       "id": "linguistics-onomastics-expert",

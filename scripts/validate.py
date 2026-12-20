@@ -181,7 +181,10 @@ def check_skill_md(label: str, directory: Path, base: Path, report: Report,
         flag(f"{label}: SKILL.md is {lines} lines (spec recommends under "
              f"{SKILL_LINES_ADVISORY}; move detail into references/)")
     for md in sorted(directory.rglob("*.md")):
-        check_relative_links(md, base, report, label, as_error=strict)
+        # Files under a package's tests/ folder may be deliberately broken
+        # fixtures, so their links stay advisory even once the package ships.
+        fixture = md.relative_to(directory).parts[0] == "tests"
+        check_relative_links(md, base, report, label, as_error=strict and not fixture)
 
 
 def check_skill(entry: dict, report: Report) -> None:
