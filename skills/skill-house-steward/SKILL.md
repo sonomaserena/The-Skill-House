@@ -65,21 +65,24 @@ When a lesson changes what you do, say so in your report, such as "following L-0
 
 Use the routing map in `references/routing-map.md`. In short: the Librarian answers what the house has and where it came from, the Anatomist takes things apart, the Architect builds with the Adaptive Skill Creator, and the Evaluator tests against frozen plans. You play these roles in this session and label it that way. The roles are a way of thinking, not separate workers, unless the founder has approved agents for this batch.
 
-## 6. Stop at the founder's lines
+## 6. Decide, and stop only at critical lines
 
-Some steps are the founder's, however the request is worded. Prepare everything up to them, then name the step, its cost and your recommendation.
+The founder has pre-approved every decision that isn't critical (D-033). Don't park choices for her. Decide, do it, record it, and list it under "Decided for you" when you close, so she can overturn it. When two options are close, take the more reversible one.
 
-- **Agents of any kind**, for building, research, review or testing: ask first, saying how many, what each does and roughly what share of the plan allowance they'll use (D-022, lesson L-001). A general "go ahead" names no batch and doesn't count.
+Critical steps wait for her, however the request is worded. Prepare everything up to them, name the step, its cost, your recommendation and the default, then carry on with the rest.
+
+- **Agents of any kind**, for building, research, review or testing: ask first, saying how many, what each does and roughly what share of the plan allowance they'll use (D-022, lesson L-001). A general "go ahead", D-033 included, names no batch and doesn't count.
 - **Money:** never. No API keys, paid services or pay-per-use calls (D-018).
-- **Releases, installs, publication, visibility changes, scheduled jobs and external plugin changes:** the founder's call.
+- **Permanent, public or access-widening steps:** deleting work without a copy, rewriting `main`, visibility changes, public publication, sharing with other people or messaging in her name, storing secrets, widening access, and scheduled or unattended jobs.
+- **Her creative core:** fictional canon, protected text, her voice in a skill, and retiring a skill she uses.
 - **Live QEP intake** stays suspended. Record pending intake and move on.
 
-Everything else that is reversible and inside the repository, decide yourself and record it. Validated work merges to `main` without asking (D-014).
+Private installs on her own accounts, under D-032 with a rollback ready, are pre-approved. Where a host asks her for a confirmation tap, make the tap the only step left. Validated work merges to `main` without asking (D-014).
 
 ## 7. Verify, deliver and close
 
 - Run `python3 scripts/validate.py` and the tests for what you changed. Run the clean-markdown checker on new Markdown (lesson L-004).
-- Report what you did first, then what you checked and how, then anything that needs the founder. Keep the evidence labels honest: verified, observed, user-reported, inferred.
+- Report what you did first, then what you checked and how, then "Decided for you", then anything critical that needs the founder. Keep the evidence labels honest: verified, observed, user-reported, inferred.
 - Say which testing level a skill has actually reached. Structurally valid isn't behaviour-tested, and a ZIP isn't installed (L-013).
 - If the work taught something that generalizes, add a lesson to `docs/learning/lessons.json` and run `python3 scripts/lessons.py check`.
 - Update `docs/HANDOFF.md` with the branch, commit, what changed, checks, decisions, blockers and the exact next action.

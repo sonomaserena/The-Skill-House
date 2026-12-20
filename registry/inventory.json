@@ -1985,7 +1985,7 @@
       ],
       "notes": "Engineering candidate. Structurally valid; a byte-identical Claude Code entry point lives in .claude/skills/skill-house-steward and a drift test guards it. Not behaviour-tested, routing-tested or host-activated. Its ChatGPT plugin edition is skill-house-steward-chatgpt.",
       "files": {
-        "SKILL.md": "e0029ccd6960a9e8ccf2f0d4b893987499f3d97bb880f30483e051628bcb1c75",
+        "SKILL.md": "a3b002f9fd412df919dac44cdcad8033d46cb1048bf63d7aea75cbf8eadaea40",
         "references/access-and-fallbacks.md": "787eff7386dfdea9293397ab278605b3db48149813a5f111575ab5791a3d31e6",
         "references/routing-map.md": "c6d0664d40e8413940fa1d2db3c71e6a7c453c63a6fdf790d0d38d845e9f889a"
       }
@@ -2018,7 +2018,7 @@
         ".codex-plugin/plugin.json": "5cd9728a42fb7f1c4782a413b4b9a6bd865ea7898cec5b3b173a2377f15506e7",
         "assets/skill-house-steward-icon.svg": "7a271336e16f395e1a492825231b96edf526eeb3682deb550f562fb8d3959c0a",
         "plugin.json": "8e472ee5b5f793946fa12cf8531fd8897382d8f42cdb2aa6baea737da8694ba4",
-        "skills/skill-house-steward/SKILL.md": "e0029ccd6960a9e8ccf2f0d4b893987499f3d97bb880f30483e051628bcb1c75",
+        "skills/skill-house-steward/SKILL.md": "a3b002f9fd412df919dac44cdcad8033d46cb1048bf63d7aea75cbf8eadaea40",
         "skills/skill-house-steward/agents/openai.yaml": "46a5097f43e7bf8b7493ed32ac00d82aa3fdc326a7a341fb8ad186752af71615",
         "skills/skill-house-steward/references/access-and-fallbacks.md": "787eff7386dfdea9293397ab278605b3db48149813a5f111575ab5791a3d31e6",
         "skills/skill-house-steward/references/routing-map.md": "c6d0664d40e8413940fa1d2db3c71e6a7c453c63a6fdf790d0d38d845e9f889a"

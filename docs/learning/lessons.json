@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "lessons": [
     {
       "id": "L-001",
       "title": "Ask before any agent batch, with a size estimate",
       "kind": "founder-guidance",
       "lesson": "No agent of any kind runs without the founder's OK for that batch. The ask says how many agents, what each one does and roughly what share of the plan allowance they'll use, measured against a known batch. A broad building agent has used 120,000 to 160,000 tokens, and a batch of six used about 829,000. A general instruction to carry on, or to take charge, is not that OK, because it names no batch and carries no estimate.",
-      "applies_to": ["evaluation", "creation", "investigation", "agents", "budget"],
+      "applies_to": [
+        "evaluation",
+        "creation",
+        "investigation",
+        "agents",
+        "budget"
+      ],
       "evidence": [
-        {"path": "docs/decisions.md", "note": "D-022, founder instruction"},
-        {"path": "AGENTS.md", "note": "Safety and custody"}
+        {
+          "path": "docs/decisions.md",
+          "note": "D-022, founder instruction"
+        },
+        {
+          "path": "AGENTS.md",
+          "note": "Safety and custody"
+        }
       ],
       "how_known": "user-reported",
       "limits": "The founder can widen or lift this at any time. Shared-session role play is not an agent and needs no OK.",
@@ -22,9 +34,16 @@
       "title": "Expensive comparison batches get declined, so offer a cheap route too",
       "kind": "founder-guidance",
       "lesson": "When Intent Refinery's qualification batch was estimated at 450,000 to 600,000 tokens, the founder declined it and closed the project on a recorded sign-off instead. When a consequential comparison is proposed, give its cost and a smaller alternative in the same breath, such as the founder judging blind, a narrower case set or mechanical checks only.",
-      "applies_to": ["evaluation", "distribution", "budget"],
+      "applies_to": [
+        "evaluation",
+        "distribution",
+        "budget"
+      ],
       "evidence": [
-        {"path": "docs/decisions.md", "note": "D-027"}
+        {
+          "path": "docs/decisions.md",
+          "note": "D-027"
+        }
       ],
       "how_known": "verified",
       "limits": "One decision on one project. It shows what the founder weighed then, not a fixed ceiling.",
@@ -36,11 +55,21 @@
       "title": "Two historical tests fail in a shallow clone",
       "kind": "pitfall",
       "lesson": "The ASC M0 and M1 preservation tests read old commits. In a shallow clone they error out, which looks like a broken house. Fetch more history before trusting a local test run: git fetch --depth=1000 origin main. CI checks out full history, so it never sees this.",
-      "applies_to": ["testing", "maintenance"],
+      "applies_to": [
+        "testing",
+        "maintenance"
+      ],
       "evidence": [
-        {"path": "docs/HANDOFF.md", "note": "ASC M8 calibration entry, 2026-12-15"},
-        {"path": "tests/test_asc_m0_contracts.py"},
-        {"path": "tests/test_asc_m1_construction.py"}
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "ASC M8 calibration entry, 2026-12-15"
+        },
+        {
+          "path": "tests/test_asc_m0_contracts.py"
+        },
+        {
+          "path": "tests/test_asc_m1_construction.py"
+        }
       ],
       "how_known": "observed",
       "limits": "Observed on 2026-12-15 and again on 2026-12-19 in Linux containers with a depth-50 clone.",
@@ -52,11 +81,24 @@
       "title": "Run the Markdown checker before pushing new docs",
       "kind": "pitfall",
       "lesson": "Two recent branches failed CI only on the clean-markdown step: one for an extra blank line at the end of a file, one for historical draft formatting. The structural validator and unit tests don't catch these. Run skills/clean-markdown/scripts/validate_md.py on every new or changed Markdown file under docs, agents, workshop, evaluations and registry before committing. Historical text that must stay byte-for-byte belongs in a .md.txt file so ordinary lint stays on.",
-      "applies_to": ["maintenance", "documentation", "testing"],
+      "applies_to": [
+        "maintenance",
+        "documentation",
+        "testing"
+      ],
       "evidence": [
-        {"path": ".github/workflows/validate.yml", "note": "the Markdown step"},
-        {"path": "docs/blueprint/originals/README.md", "note": "why the drafts are .md.txt"},
-        {"path": "docs/HANDOFF.md", "note": "Institutional M0 reconciliation entry, 2026-12-17"}
+        {
+          "path": ".github/workflows/validate.yml",
+          "note": "the Markdown step"
+        },
+        {
+          "path": "docs/blueprint/originals/README.md",
+          "note": "why the drafts are .md.txt"
+        },
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "Institutional M0 reconciliation entry, 2026-12-17"
+        }
       ],
       "how_known": "verified",
       "limits": "Covers the CI step as it stood on 2026-12-19.",
@@ -68,10 +110,17 @@
       "title": "Reasoning tokens count against the output cap",
       "kind": "method",
       "lesson": "In the M8 data pilot a 4,096-token cap was too small for the largest creator package, and the CLI quietly continued the answer in a second turn, which invalidated the capture. At 16,384 with reasoning counted inside it, the same package finished in one turn with about four-fifths of the cap unused. Size caps for the longest expected output plus thinking, and treat any continuation as invalid rather than stitching it.",
-      "applies_to": ["evaluation", "execution"],
+      "applies_to": [
+        "evaluation",
+        "execution"
+      ],
       "evidence": [
-        {"path": "evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md"},
-        {"path": "evaluations/adaptive-skill-creator/2.0-m8/calibration-report.md"}
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md"
+        },
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m8/calibration-report.md"
+        }
       ],
       "how_known": "observed",
       "limits": "Claude Code CLI 2.1.347 on 2026-12-15. Other hosts and versions may behave differently.",
@@ -83,10 +132,16 @@
       "title": "A brief the no-skill control already solves measures nothing",
       "kind": "method",
       "lesson": "Every downstream output in the M8 pilot, the no-skill control included, matched the expected answer exactly, so the stage could not tell creators apart. Before freezing a comparison, check that the baseline actually struggles with the task, for example with one calibration run of the control alone.",
-      "applies_to": ["evaluation"],
+      "applies_to": [
+        "evaluation"
+      ],
       "evidence": [
-        {"path": "evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md"},
-        {"path": "evaluations/adaptive-skill-creator/2.0-m8/benchmark-refinement.md"}
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m8/pilot-report.md"
+        },
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m8/benchmark-refinement.md"
+        }
       ],
       "how_known": "observed",
       "limits": "One pilot with one public seed per condition.",
@@ -98,9 +153,13 @@
       "title": "Strict-format checks fail on a code fence, so record content separately",
       "kind": "method",
       "lesson": "Asked for only a JSON object, the no-skill editor wrapped its JSON in a Markdown fence and failed all four mechanical checks, though the content inside would have passed. Keep the frozen score, and record a clearly labelled post-hoc reading of the content beside it so a format miss isn't mistaken for a content miss.",
-      "applies_to": ["evaluation"],
+      "applies_to": [
+        "evaluation"
+      ],
       "evidence": [
-        {"path": "evaluations/adaptive-skill-creator/2.0-m8/calibration-report.md"}
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m8/calibration-report.md"
+        }
       ],
       "how_known": "observed",
       "limits": "One run. Whether fences are common for this brief is unknown.",
@@ -112,9 +171,13 @@
       "title": "Byte-identical outputs across arms mean the arms didn't differ",
       "kind": "method",
       "lesson": "The ASC M2 fresh pilot produced byte-identical outputs on both sides of the ordinary case. Identical outputs are evidence that the treatment had no effect on that case, not a tie between two good answers. Report them as no difference and look for cases that leave room for the skill to matter.",
-      "applies_to": ["evaluation"],
+      "applies_to": [
+        "evaluation"
+      ],
       "evidence": [
-        {"path": "evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md"}
+        {
+          "path": "evaluations/adaptive-skill-creator/2.0-m2/fresh-pilot.md"
+        }
       ],
       "how_known": "observed",
       "limits": "Two matched pairs.",
@@ -126,11 +189,22 @@
       "title": "Guard every copied method or bundled engine with a drift test",
       "kind": "practice",
       "lesson": "When one method has to live in two places, such as a skill and its self-contained plugin edition, or an engine bundled from its own repository, copy it byte for byte and add a test that fails if the copies differ. Intent Refinery's editions and the Repository Compiler's engine both work this way, and the compiler test caught a planted one-line change.",
-      "applies_to": ["creation", "distribution", "maintenance"],
+      "applies_to": [
+        "creation",
+        "distribution",
+        "maintenance"
+      ],
       "evidence": [
-        {"path": "docs/decisions.md", "note": "D-026 and D-029"},
-        {"path": "tests/test_intent_refinery_editions.py"},
-        {"path": "tests/test_repository_compiler_plugin.py"}
+        {
+          "path": "docs/decisions.md",
+          "note": "D-026 and D-029"
+        },
+        {
+          "path": "tests/test_intent_refinery_editions.py"
+        },
+        {
+          "path": "tests/test_repository_compiler_plugin.py"
+        }
       ],
       "how_known": "verified",
       "limits": "The test catches drift. It doesn't decide which copy is right.",
@@ -142,10 +216,18 @@
       "title": "Whoever reads the test prompts must not build the thing tested",
       "kind": "practice",
       "lesson": "Once a session has read held-out cases, it is contaminated for building. Intent Refinery froze its prompts in one session and built in a fresh one told not to open the evaluation folder. Keep reviewer keys outside executor contexts too, as the M1 behavioral pilot does.",
-      "applies_to": ["evaluation", "creation"],
+      "applies_to": [
+        "evaluation",
+        "creation"
+      ],
       "evidence": [
-        {"path": "docs/HANDOFF.md", "note": "Intent Refinery M1 complete, 2026-12-14"},
-        {"path": "evaluations/reverse-engineering/m1/plan.md"}
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "Intent Refinery M1 complete, 2026-12-14"
+        },
+        {
+          "path": "evaluations/reverse-engineering/m1/plan.md"
+        }
       ],
       "how_known": "verified",
       "limits": "None known.",
@@ -157,10 +239,18 @@
       "title": "Same-session review is useful but not independent, so label it",
       "kind": "practice",
       "lesson": "Several trials were reviewed in the session that ran them. Blind packets and hashed pre-reveal drafts help, but in the ASC M3 R2 review every identity guess was still correct. Call such a review same-session in every report and never present it as independent.",
-      "applies_to": ["evaluation"],
+      "applies_to": [
+        "evaluation"
+      ],
       "evidence": [
-        {"path": "docs/evidence.md", "note": "How a trial was executed"},
-        {"path": "docs/HANDOFF.md", "note": "ASC M3 R2 executed, 2026-12-14"}
+        {
+          "path": "docs/evidence.md",
+          "note": "How a trial was executed"
+        },
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "ASC M3 R2 executed, 2026-12-14"
+        }
       ],
       "how_known": "verified",
       "limits": "None known.",
@@ -172,10 +262,19 @@
       "title": "When the original is missing, author fresh and claim no correspondence",
       "kind": "practice",
       "lesson": "Three foundational documents and the original held-out cases couldn't be found. The founder chose to continue without them, and the Steward wrote a new synthetic case set that makes no claim to match the lost originals. Record what is missing, keep looking optional, and label the replacement as new.",
-      "applies_to": ["investigation", "evaluation", "custody"],
+      "applies_to": [
+        "investigation",
+        "evaluation",
+        "custody"
+      ],
       "evidence": [
-        {"path": "docs/HANDOFF.md", "note": "M1 behavioral pilot SH-M1-B1 frozen, 2026-12-18"},
-        {"path": "docs/blueprint/M1-resource-reconciliation.md"}
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "M1 behavioral pilot SH-M1-B1 frozen, 2026-12-18"
+        },
+        {
+          "path": "docs/blueprint/M1-resource-reconciliation.md"
+        }
       ],
       "how_known": "verified",
       "limits": "The founder's direction covered this case. It isn't standing permission to replace any missing source.",
@@ -187,10 +286,19 @@
       "title": "Released means installed and rolled back on a named host",
       "kind": "practice",
       "lesson": "Package status moves to released only after an install, a use and a rollback are checked on a named host. A reproducible ZIP, a founder sign-off or a passing validator each stops short of that. Say which of the five testing levels a skill has actually reached.",
-      "applies_to": ["distribution", "evaluation"],
+      "applies_to": [
+        "distribution",
+        "evaluation"
+      ],
       "evidence": [
-        {"path": "docs/decisions.md", "note": "D-027, point 5"},
-        {"path": "docs/evidence.md", "note": "How far a skill has been tested"}
+        {
+          "path": "docs/decisions.md",
+          "note": "D-027, point 5"
+        },
+        {
+          "path": "docs/evidence.md",
+          "note": "How far a skill has been tested"
+        }
       ],
       "how_known": "verified",
       "limits": "None known.",
@@ -202,9 +310,16 @@
       "title": "Fetch sources per file when the archive host is refused",
       "kind": "pitfall",
       "lesson": "In the cloud container the archive download host was refused by the proxy, while per-file raw fetches worked. Verify each fetched file against its Git blob ID so the route doesn't weaken custody.",
-      "applies_to": ["investigation", "custody", "execution"],
+      "applies_to": [
+        "investigation",
+        "custody",
+        "execution"
+      ],
       "evidence": [
-        {"path": "docs/HANDOFF.md", "note": "ASC M8 data pilot executed, 2026-12-15"}
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "ASC M8 data pilot executed, 2026-12-15"
+        }
       ],
       "how_known": "observed",
       "limits": "One container on 2026-12-15. Proxy rules change.",
@@ -216,9 +331,17 @@
       "title": "Build or slim skills the founder uses before adding apparatus",
       "kind": "founder-guidance",
       "lesson": "The founder said the house mostly builds and spends tokens without producing much. Prefer work that produces or slims down skills in real use over new infrastructure, and park automated loops until a skill has a free answer key and a set budget.",
-      "applies_to": ["discovery", "creation", "portfolio-review", "budget"],
+      "applies_to": [
+        "discovery",
+        "creation",
+        "portfolio-review",
+        "budget"
+      ],
       "evidence": [
-        {"path": "docs/decisions.md", "note": "D-020"}
+        {
+          "path": "docs/decisions.md",
+          "note": "D-020"
+        }
       ],
       "how_known": "user-reported",
       "limits": "Said on 2026-12-13. The institutional blueprint of 2026-12-17 is the current program.",
@@ -230,15 +353,46 @@
       "title": "Start large work in a fresh conversation",
       "kind": "practice",
       "lesson": "A long conversation makes every step cost more of the allowance. When a milestone is big, hand off with an exact next action and start it fresh, rather than carrying a long context into it.",
-      "applies_to": ["budget", "continuity"],
+      "applies_to": [
+        "budget",
+        "continuity"
+      ],
       "evidence": [
-        {"path": "AGENTS.md", "note": "Safety and custody"},
-        {"path": "docs/HANDOFF.md", "note": "Earlier follow-ups"}
+        {
+          "path": "AGENTS.md",
+          "note": "Safety and custody"
+        },
+        {
+          "path": "docs/HANDOFF.md",
+          "note": "Earlier follow-ups"
+        }
       ],
       "how_known": "user-reported",
       "limits": "None known.",
       "status": "active",
       "recorded": "2026-12-19"
+    },
+    {
+      "id": "L-017",
+      "title": "Decide and record; don't leave choices waiting for the founder",
+      "kind": "founder-guidance",
+      "lesson": "The founder said decisions left waiting for her active approval are how work gets backlogged and messy. Make every non-critical call yourself, do it in the same session, record it, and list it under \"Decided for you\" so she can overturn it. Only money, permanent loss, going public, credentials and access, agent batches and unattended jobs, her canon and voice, and safety failures wait for her.",
+      "applies_to": [
+        "governance",
+        "continuity",
+        "distribution",
+        "budget"
+      ],
+      "evidence": [
+        {
+          "path": "docs/decisions.md",
+          "note": "D-033, founder instruction"
+        }
+      ],
+      "how_known": "user-reported",
+      "limits": "Agent batches still need a batch-specific OK (L-001). Host confirmation prompts still apply.",
+      "status": "active",
+      "recorded": "2026-12-20"
     }
   ]
 }

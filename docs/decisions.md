@@ -192,9 +192,9 @@ Both stay short of acceptance. M3 still needs a fresh session to retrieve and ap
 
 The arrangement is in the [M2 integration contract](blueprint/M2-integration-contract.md). It is reversible, installs nothing and releases nothing. M2's six demonstrations are still to be run, each under its own work order.
 
-## D-032: A minimal release rule for The Skill House 1.0 (proposed)
+## D-032: A minimal release rule for The Skill House 1.0
 
-**Proposed 2026-12-20 by the Steward. Not in force until the founder approves it.** If the founder doesn't decide, the default is the one the completion work plan already gives: the house stays a bounded internal pilot and nothing is released.
+**Proposed 2026-12-20 by the Steward. In force: the founder approved it on 2026-12-20, together with [D-033](#d-033-standing-pre-authorization-the-steward-decides-everything-that-isnt-critical).** Before approval, the default was the one the completion work plan gives: a bounded internal pilot with nothing released.
 
 **Why it's needed.** The completion work plan says unresolved release governance blocks launch, and that only the founder can change it. The founder froze QEP on 2026-12-14. Its release policy lets a version ship only after a qualified assessment, and a frozen engine can't produce one. So every "can this ship?" question currently has no possible yes. This rule gives 1.0 a narrow yes without restarting QEP.
 
@@ -205,7 +205,7 @@ The arrangement is in the [M2 integration contract](blueprint/M2-integration-con
    1. Its exact identity: the version and its pinned file hashes, or the hash of a reproducible ZIP from `scripts/build_release_zip.py`.
    2. An install, one use on a real request, and a rollback, all checked on that named host, with the rollback copy named. This is lesson L-013 and D-027 point 5.
    3. Its known limits in plain words, including how far it has been tested on the [evidence ladder](evidence.md).
-   4. The founder's OK for that exact version on that host. One line in chat, copied into the record, is enough.
+   4. The founder's OK for that exact version on that host. One line in chat, copied into the record, is enough. Under D-033, a private install on the founder's own account, with a rollback copy ready, is pre-approved and needs no separate line. Anything public still needs her explicit OK.
 3. **No score is required.** Behavioral evidence is reported where it exists. The one exception is the representative capability M5 uses for its acceptance, which still needs the structural and behavioral evidence M5 asks for.
 4. **Critical safety or platform failures still block release.** They can't be waived, as in QEP's own policy.
 5. **It's reversible.** The founder can withdraw it at any time. If QEP is ever resumed, QEP governs new releases from then on, and releases made under this rule stay on record as made under it.
@@ -213,3 +213,39 @@ The arrangement is in the [M2 integration contract](blueprint/M2-integration-con
 **What it amends.** The QEP clause in AGENTS.md that unassessed artifacts can't be released applies to QEP releases. Under this rule, releases for 1.0 need the record above instead. Approving D-032 is the founder's amendment of release governance that the completion work plan reserves to her.
 
 **What it unlocks.** M5 can begin: install a representative skill on two hosts, use it, roll it back and record it. The three skills slimmed on 2026-12-20 could be reinstalled in Claude under the same rule.
+
+## D-033: Standing pre-authorization: the Steward decides everything that isn't critical
+
+**2026-12-20. Founder instruction.** The founder said decisions left waiting for her active approval are how work gets backlogged and messy. She approved every decision the house makes unless it's critical. This is standing authorization for every session and every host, held by whoever is acting as Steward. It replaces the old line in AGENTS.md that brought her anything that "changes what a skill fundamentally is."
+
+**How it works: decide, do, record, report.**
+
+1. **Decide.** Take the option you would recommend. When two are close, take the more reversible one.
+2. **Do it** in the same session. Don't park it for the founder.
+3. **Record it.** A consequential call goes in this file, marked "Pre-authorized under D-033." A routine one goes in the handoff or CHANGELOG.
+4. **Report it** under "Decided for you" in the closing summary, one line each, so she can overturn any of them. If she does, reverse it and record the reversal. Her later word always wins.
+
+**What's critical, and still waits for her.** Only these:
+
+1. **Money:** any paid service, API key or pay-per-use call (D-018).
+2. **Anything that can't be undone:** deleting her work or data without a copy, force-pushing or rewriting `main`'s history, deleting a repository, or any change with no working rollback.
+3. **Going public or reaching other people:** repository visibility, publishing to a public marketplace or the web, sharing with her team or organization, or sending messages or email in her name.
+4. **Credentials and access:** storing secrets, or widening network or permission settings.
+5. **Her plan allowance:** agent batches (D-022, L-001) and scheduled or unattended jobs, which spend her allowance while she isn't there. A general go-ahead, this one included, names no batch and doesn't count as that OK. The host still asks before each agent (`.claude/settings.json`).
+6. **Her creative core:** fictional canon owned by the Fiction Workshop or the Living Story Bible, protected text in her skills, her voice in a skill, and retiring or deleting a skill she uses.
+7. **Safety:** a critical safety or platform failure, which no one can waive.
+
+When something critical comes up, bring it with one recommendation and a default, then carry on with everything else while it waits. If you can't tell whether a step is critical, ask four questions. Does it cost money? Is it permanent? Does it go public or reach someone else? Does it touch her canon or her voice? If every answer is no, it isn't critical. Decide.
+
+**What used to wait and no longer does.** Examples: closing a milestone on its recorded evidence, choosing between designs, slimming or repairing a skill while keeping her wording, accepting a candidate's stated limits, and installing a recorded version on her own private Claude or ChatGPT account under D-032 with a rollback ready. These count as her OK for D-032 point 2.4. Where a host tool asks her for a confirmation tap, such as saving a plugin to her account, the Steward prepares everything so the tap is the only step left.
+
+**Limits.** D-033 doesn't widen what any tool or host can do, doesn't skip a host's own confirmation, and doesn't make same-session review independent (L-011). The founder can narrow or withdraw it at any time.
+
+## D-034: M1 closes as explicitly limited
+
+**2026-12-20. Founder approval of the Steward's recommendation.** The master plan's Laboratory exit asks for a pilot result that is "reproducible or explicitly limited." SH-M1-B1 ran in full: sixteen paired runs and a masked review. It was inconclusive for improvement, because the no-skill baseline already solved most cases (L-006). Rather than design another benchmark:
+
+1. **Institutional M1 is accepted with a limitation.** Resource custody, the unified reverse-engineering and knowledge-acquisition methods, and the instrument map are complete. Behavioral improvement over a no-skill baseline was not shown, and nothing claims it was.
+2. **The SH-M1-B1 result stays on record unchanged.** Its private materials stay private.
+3. **Future evaluations apply L-006:** check task difficulty on separate calibration material before freezing a set.
+4. **M1 reopens only on new evidence.** The three missing foundational documents stay listed as missing. If recovered, they are matched against their manifest hashes as before.

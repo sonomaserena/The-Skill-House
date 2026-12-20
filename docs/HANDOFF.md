@@ -2,6 +2,16 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, later — Pre-authorization in force; D-032 in force; M1 closed
+
+The founder approved everything in the entry below and asked for a pre-authorization protocol so decisions stop waiting on her. [D-033](decisions.md#d-033-standing-pre-authorization-the-steward-decides-everything-that-isnt-critical) is it, and the Steward skill now carries it to every host. [D-032](decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10) is in force, and [D-034](decisions.md#d-034-m1-closes-as-explicitly-limited) closes M1 as explicitly limited. No agents were spawned. Agent batches still need a batch-specific OK (L-001).
+
+### Open, in order
+
+1. **M5, first host: Claude.** Pre-approved under D-032 and D-033. Build the Claude plugin folder for one slimmed skill (Clean Markdown is the simplest) from `registry/manifests/clean-markdown.claude-plugin.json` and `skills/clean-markdown/`. Save it to the founder's account with the SavePlugin tool, which asks her for one tap. Have her use it once on a real Markdown file. Roll back by saving the previous version from Git (`git show 1603f13:skills/clean-markdown/SKILL.md`), then restore the slim one. Record all four D-032 items in the inventory and CHANGELOG.
+2. **M5, second host: ChatGPT.** The founder loads the Steward plugin, tries one request per mode plus an unrelated one, and removes and re-adds it. About twenty minutes of her time. This is also the M4 host check.
+3. **M6:** five real assignments on the founder's own work, then her acceptance. Under D-033 the Steward picks the assignments. The final acceptance is hers.
+
 ## 2026-12-20 — Path to 1.0, three skills slimmed, release rule proposed
 
 The founder asked what production-ready needs and said the house feels stuck. The Steward's answer: the finish line is M6 of the [completion work plan](blueprint/05-completion-work-plan.md), and what remains is mostly founder decisions plus host checks, not new machinery. The Steward searched the lessons first. L-015 (build or slim skills in real use before adding apparatus) and L-013 (released means installed and rolled back) shaped both changes.
@@ -9,7 +19,7 @@ The founder asked what production-ready needs and said the house feels stuck. Th
 ### What changed
 
 - **Three skills slimmed, nothing cut.** Clean Markdown went from 1,111 lines to 190, Linguistics & Onomastics Expert from 541 to about 440, and Novel Building Templates from 626 to 392. Bulk moved word for word into reference files. The Steward checked byte identity for each move, and `tests/test_slimmed_skills.py` guards it. All three re-pinned and their inventory notes updated. The installed claude.ai plugins are unchanged.
-- **[D-032](decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10-proposed) proposed:** a minimal release rule for 1.0 that leaves QEP frozen. Not in force.
+- **[D-032](decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10) proposed:** a minimal release rule for 1.0 that leaves QEP frozen. Not in force.
 
 ### Checked
 
