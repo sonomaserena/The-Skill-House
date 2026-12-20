@@ -47,4 +47,4 @@ Ask the Steward, “Use Skill Research & Development to investigate a skill that
 
 ## Status
 
-Institutional reconciliation (M0) has consolidated the governing blueprint and preserved the full drafts. Foundational Expertise (M1) has a reverse-engineering candidate with mechanical verification and a frozen behavioral pilot waiting on the founder's OK to run. Institutional Learning (M3) and the Steward entry point for Unified Conversational Access (M4) are engineering complete as of 2026-12-19; their live demonstrations are still to come. The [handoff](docs/HANDOFF.md) records the exact next action. The historical Workshop and Laboratory milestones retain their evidence and separate meaning.
+The founder accepted The Skill House 1.0 on December 20, 2026 for day-to-day use. The [M6 report](docs/blueprint/M6-acceptance-report.md) records the evidence and limits, including the lack of independent evaluation. Live QEP remains suspended. See the [handoff](docs/HANDOFF.md) for current work.
