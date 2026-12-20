@@ -75,3 +75,9 @@ Label: proposed.
 - Whether she has ever played a full five rounds with it is unknown.
 - How it behaves in ChatGPT after the repair rests on ChatGPT's own report.
 - Neither neighbouring skill is behaviour-tested either, so the comparison is of instructions, not of results.
+
+## 9. Revised after first use
+
+On 2026-12-20 the house edition was used once in Claude Code, on a character the founder had written as a sample M6 test prompt. She had no real naming need. She rejected both rounds outright: round one read her single favorite as old and Welsh, and round two as long and sweeping. She then said she names by atmosphere, vibe and phonetics, and that this is why she built the Linguistics expert, The Stacks and The Naming Room. A new, light skill taking a crack at it isn't how she works (L-021).
+
+That overturns the recommendation in section 7. The finding that the game's loop is unique still stands, but a unique loop isn't worth much if it can't reach the atmosphere she names by. **Revised recommendation:** the game is not the house's route for real character naming. That route is The Naming Room, with The Stacks and the Linguistics expert behind it. At most the game is a quick warm-up for tossing names around. Whether to keep it, fold its voting line into The Naming Room, or retire it is the founder's call, since retiring a skill she has installed is hers under D-033. Until she decides, it stays `candidate` and nothing else changes.

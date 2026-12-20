@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: M6 B and E recorded; the naming recommendation revised
+
+- **Character Naming Game's one use missed.** The founder's sample request for assignment E was taken as a live naming job, and she rejected both rounds. The dossier gains a section 9: the game isn't the house's route for real naming, and keeping it is her call. Inventory notes updated. No skill files changed, so no re-pin.
+- **New lessons L-020 and L-021.** A sample request is a sample, so confirm before treating it as a real need. Light skills don't replace her deep craft skills.
+- **Acceptance report updated.** A's recommendation is revised, B and E are recorded as they happened, and the recommendation is to accept 1.0 now as a bounded internal pilot with these limits on record.
+
 ## 2026-12-20: M6 assignments A to D, and the acceptance report
 
 - **New dossier, `workshop/dossiers/character-naming-game.md` (assignment A).** It recommends keeping Character Naming Game as its own skill rather than merging it into the Linguistics expert or retiring it.

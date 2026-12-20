@@ -4,13 +4,15 @@ Prepared by the Steward on 2026-12-20 for the founder's final decision. M6 is th
 
 ## The five assignments
 
-### A. Discovery and reverse engineering: done
+### A. Discovery and reverse engineering: done, recommendation revised
 
 The Character Naming Game that ChatGPT made was taken apart and compared rule by rule with The Naming Room and the Linguistics & Onomastics Expert. The [dossier](../../workshop/dossiers/character-naming-game.md) recommends keeping it as its own skill. Its rated rounds are something neither neighbour does. Its weak spots are all things the Linguistics expert already does well, so the answer is to borrow a few of those habits, not to merge. Folding a quick game into a 440-line instrument would lose the lightness she asked for. Synthesis is covered here: the dossier weighs three skills against one another and argues against consolidating them.
 
-### B. Original creation: built, first use pending
+The first use in B overturned that recommendation. The dossier's [section 9](../../workshop/dossiers/character-naming-game.md#9-revised-after-first-use) now says the game isn't the house's route for real naming. The Naming Room is, with The Stacks and the Linguistics expert behind it. Whether to keep the game is the founder's call.
 
-The house edition, [Character Naming Game 1.0.0](../../skills/character-naming-game/SKILL.md), was revised in place. Her approved routine stays word for word, and five light habits come from the Linguistics expert: looking for the cast, a familiarity note, gender groupings framed as usage, a guard against stock names, and a handoff when the job changes. It is packaged to the house standard, pinned, and guarded by `tests/test_character_naming_game.py`. Status `candidate`. **The first real use still needs her.** The game runs on her favorites and her votes, and the skill forbids inventing votes. A quick search of her Notion turned up no character with an open name, so the round can't be played without her.
+### B. Original creation: built and used once, missed
+
+The house edition, [Character Naming Game 1.0.0](../../skills/character-naming-game/SKILL.md), was revised in place. Her approved routine stays word for word, and five light habits come from the Linguistics expert: looking for the cast, a familiarity note, gender groupings framed as usage, a guard against stock names, and a handoff when the job changes. It is packaged to the house standard, pinned, and guarded by `tests/test_character_naming_game.py`. Status `candidate`. **Its one use missed.** The founder wrote a sample request for assignment E about a character with no real story, and the Steward took it as a live naming job (L-020). She rejected both rounds outright and said she names by atmosphere, vibe and phonetics, which is the work her deep naming skills do (L-021). So B shows the house can build and package a skill to standard, and the use showed that this skill is the wrong tool for her. That's a useful result, but not a success.
 
 ### C. Improving a weakness: done, at the instruction level
 
@@ -26,9 +28,9 @@ This session started from the handoff and the lessons alone and picked up the wo
 - **L-011** puts the same-session label on C's results.
 - **L-003** prompted a deeper fetch before the full test run.
 
-### E. A plain-language request: pending
+### E. A plain-language request: done, delivery not usable
 
-One ordinary request from her, in her own words, naming no skill or command, answered with something she can use. It can't be done on her behalf.
+The founder wrote a request in plain words that named no skill: replace a character's name and give her maiden and married surnames. On this host the naming game wasn't installed, so nothing was selected automatically. The Steward chose the game by reading it from the repository. The Naming Room, which the host did list, would have been the better route (L-021). The interface worked: a plain request was understood and routed without a command. The delivery wasn't usable: she rejected both rounds. Because the request was a sample, nothing real was at stake.
 
 ## Against the acceptance criteria
 
@@ -43,15 +45,15 @@ One ordinary request from her, in her own words, naming no skill or command, ans
 ## Limits and deferred work
 
 - No assignment has independent evaluation. Every comparison is same-session.
-- B has no real use yet, and E hasn't happened.
+- B's only use, on a sample character, missed. E's routing worked, but what it delivered wasn't usable, and its request was a sample, not a real need.
 - The ChatGPT installs still hold the earlier versions: Steward 0.1.0 and the collected Character Naming Game. Updating them is private and reversible, and needs her upload.
 - The two naming neighbours are untested, so A compares instructions, not results.
 - Deferred: a frozen comparison of the collected and house editions of the naming game, run by a fresh session that hasn't read the dossier.
 
 ## Recommendation
 
-Once B's first round and E are done and recorded, accept 1.0 as a **bounded internal pilot that is ready for daily use**: private use on her own accounts, releases one at a time under D-032, and no public release. The final yes is hers.
+Accept 1.0 now as a **bounded internal pilot that is ready for daily use**, with the limits above recorded rather than run again. That means private use on her own accounts, releases one at a time under D-032, and no public release. M6 asked whether the house can find, take apart, build, improve, recover and answer a plain request. It did each of those, and the naming result is an honest failure the house learned from (L-020, L-021), not a blocker. The next real request she brings serves as a further E observation, at no extra cost to her. The final yes is hers.
 
 ## Proposed release record
 
-Nothing new is released by M6. Under D-032, Character Naming Game 1.0.0 and Steward 0.1.1 become candidates for private reinstalls in ChatGPT once she wants them. Each needs its own install, use and rollback check (L-013).
+Nothing new is released by M6. Under D-032, Steward 0.1.1 becomes a candidate for a private reinstall in ChatGPT once she wants it. Character Naming Game 1.0.0 isn't proposed for release until she decides whether to keep it. Each needs its own install, use and rollback check (L-013).

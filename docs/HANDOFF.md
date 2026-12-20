@@ -2,6 +2,24 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, after midnight — M6 complete; the founder's final yes is the only step left
+
+All five assignments are recorded in the [acceptance report](blueprint/M6-acceptance-report.md).
+
+- **E:** the founder wrote a sample request in plain words. The Steward took it as a live naming job and ran the house naming game for two rounds. She rejected both and then said the character doesn't exist (L-020). The routing worked, but the delivery wasn't usable.
+- **B:** that was the game's one use, and it missed. She said she names by atmosphere, vibe and phonetics, which is what her Linguistics, Stacks and Naming Room skills are for (L-021). The dossier's section 9 revises A: the game isn't the route for real naming.
+
+### Decided for you
+
+- Record B and E as they happened rather than asking you for another test. Your next real request counts as a further E observation.
+- Recommend accepting 1.0 now as a bounded internal pilot, with these limits on record.
+
+### Next
+
+1. **Founder: the final yes on M6 and 1.0 as a bounded internal pilot.** This is yours and isn't pre-authorized. On yes, mark M6 accepted in the CHANGELOG and here.
+2. **Founder, whenever:** keep, fold or retire Character Naming Game. Retiring an installed skill is yours. Until then it stays `candidate`.
+3. **Optional, private and reversible:** reinstall Steward 0.1.1 in ChatGPT.
+
 ## 2026-12-20, late night — M6 under way: A, C and D done, B built, acceptance report written
 
 This session started M6 from the handoff and the lessons alone (assignment D). Read the [acceptance report](blueprint/M6-acceptance-report.md) for the full account. No agents, model calls, installs or releases.

@@ -437,6 +437,46 @@
       "limits": "Depends on the founder's connectors in that ChatGPT account.",
       "status": "active",
       "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-020",
+      "title": "A sample request is a sample: confirm before treating it as a real need",
+      "kind": "pitfall",
+      "lesson": "For M6 assignment E the Steward listed example requests, and the founder wrote one about a character and asked \"How's this?\" She meant it as a draft test prompt. The Steward ran it as a live naming job for two rounds before she said the character doesn't exist. When the founder drafts a request for a test, answer the question she asked first, and ask in one line whether it's a real need before doing the work.",
+      "applies_to": [
+        "evaluation",
+        "testing"
+      ],
+      "evidence": [
+        {
+          "path": "docs/blueprint/M6-acceptance-report.md",
+          "note": "assignments B and E"
+        }
+      ],
+      "how_known": "user-reported",
+      "limits": "One occurrence.",
+      "status": "active",
+      "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-021",
+      "title": "Light skills don't replace her deep craft skills",
+      "kind": "founder-guidance",
+      "lesson": "The founder names by atmosphere, vibe and phonetics, which is why she built The Stacks, the Linguistics & Onomastics Expert and The Naming Room. A 40-line naming game working from one name missed twice, and she said a new skill taking a crack at it isn't how she works. For craft she cares about, route to her deep skills, and treat a light skill as a warm-up at most.",
+      "applies_to": [
+        "creation",
+        "portfolio-review"
+      ],
+      "evidence": [
+        {
+          "path": "workshop/dossiers/character-naming-game.md",
+          "note": "section 9, revised after first use"
+        }
+      ],
+      "how_known": "user-reported",
+      "limits": "Said about naming. Likely true of her other craft areas, but not yet confirmed.",
+      "status": "active",
+      "recorded": "2026-12-20"
     }
   ]
 }
