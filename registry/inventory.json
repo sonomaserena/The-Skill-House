@@ -2031,6 +2031,42 @@
         "skills/skill-house-steward/references/access-and-fallbacks.md": "787eff7386dfdea9293397ab278605b3db48149813a5f111575ab5791a3d31e6",
         "skills/skill-house-steward/references/routing-map.md": "c6d0664d40e8413940fa1d2db3c71e6a7c453c63a6fdf790d0d38d845e9f889a"
       }
+    },
+    {
+      "id": "character-naming-game",
+      "name": "Character Naming Game",
+      "kind": "skill",
+      "status": "collected",
+      "owner": "founder",
+      "summary": "Names a fictional character from names the writer loves: finds their sound and spelling patterns, offers ten options a round with pronunciations, and refines from ratings over up to five rounds.",
+      "path": "skills/character-naming-game",
+      "version": null,
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "upload",
+        "locator": "character-naming-game.zip, exported by the founder from her ChatGPT personal Skills",
+        "retrieved": "2026-12-20",
+        "sha256": "0dded40d38a89bc91816a518c9c960b89605ad70d416041cd040c06967a9de08",
+        "evidence": "verified",
+        "notes": "Collected byte-for-byte. The Skill House Steward created it in ChatGPT during the 2026-12-20 host check, from the founder's request to turn her three-step naming routine into a skill, then repaired it in Evolution mode so that surnames appear only when asked for."
+      },
+      "deployments": [
+        {
+          "platform": "chatgpt",
+          "locator": "ChatGPT personal Skills",
+          "version": null,
+          "observed": "2026-12-20",
+          "evidence": "user-reported"
+        }
+      ],
+      "depends_on": [],
+      "notes": "Subject of M6 assignment A: take it apart and compare it with the-naming-room and linguistics-onomastics-expert, then recommend keep, merge or retire. Not behaviour-tested by the house. ChatGPT reported eight in-session checks after the surname fix, which are not independent (L-011). Ships agents/openai.yaml and an icon for ChatGPT.",
+      "files": {
+        "SKILL.md": "7a062068367ea850c144fab8f48805aff03f5bce888210ed4b803d85ba8207c9",
+        "agents/openai.yaml": "8f86c202497943c985e42e191fc9278702b04a635cfffb5985eb99bf6ac5c5ea",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+      }
     }
   ]
 }

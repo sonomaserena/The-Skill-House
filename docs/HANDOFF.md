@@ -10,7 +10,7 @@ The founder did the Claude rollback from a computer. Synced state at 12:05: the 
 
 Start in a fresh conversation (L-016). Five real assignments on the founder's own material, each recorded with what it produced:
 
-- **A, discovery and reverse engineering:** take apart the Character Naming Game that ChatGPT made, which the founder exports or pastes in, and compare it with The Naming Room and Linguistics & Onomastics Expert. Recommend keep, merge or retire.
+- **A, discovery and reverse engineering:** take apart the Character Naming Game that ChatGPT made, now collected at `skills/character-naming-game`, and compare it with The Naming Room and Linguistics & Onomastics Expert. Recommend keep, merge or retire.
 - **B, original creation:** build the house's own version of whatever A recommends, packaged to standard, with one real use.
 - **C, improve a weakness:** a problem the founder has actually hit in a skill she uses. If she names none, the Steward picks the strongest candidate from her recent use and the validator advisories, and compares before and after.
 - **D, fresh-session recovery:** the session that starts M6, recovering from this handoff and the lessons alone. Name the lesson applied.

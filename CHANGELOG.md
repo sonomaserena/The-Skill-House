@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: Character Naming Game collected
+
+- **New held skill, `skills/character-naming-game`**, byte-for-byte from the founder's ChatGPT export (zip sha256 `0dded40d…`). Why: the Steward created it in ChatGPT during the M4 host check, and it is the subject of M6 assignment A. Registered as `collected` and pinned. Not behaviour-tested.
+
 ## 2026-12-20: Clean Markdown released on Claude; M5 accepted
 
 - **`skills/clean-markdown`: `collected` to `released` on Claude** under D-032, pre-approved by D-033. Installed (verified by sync), used once on a real file (user-reported), and rolled back and restored from a computer (user-reported, with the end state verified by sync). The record is in the inventory notes.
