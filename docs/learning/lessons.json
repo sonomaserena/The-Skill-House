@@ -477,6 +477,26 @@
       "limits": "Said about naming. Likely true of her other craft areas, but not yet confirmed.",
       "status": "active",
       "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-022",
+      "title": "Give the founder a verdict, not a string of questions",
+      "kind": "founder-guidance",
+      "lesson": "At the end of M6 the Steward asked the founder several times whether the house was ready, and defined terms like going public she had never needed. She said figuring out whether it was ready for her had been the Steward's job the whole time. When something needs her sign-off, judge it first, say the verdict and why in plain words, and ask once. Production ready means ready for her to use. Going public is her own call, skill by skill.",
+      "applies_to": [
+        "governance",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "path": "docs/decisions.md",
+          "note": "D-035"
+        }
+      ],
+      "how_known": "user-reported",
+      "limits": "None known.",
+      "status": "active",
+      "recorded": "2026-12-20"
     }
   ]
 }

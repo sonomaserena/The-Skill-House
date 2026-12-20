@@ -1,6 +1,6 @@
 # M6 acceptance report
 
-Prepared by the Steward on 2026-12-20 for the founder's final decision. M6 is the last milestone of the [completion work plan](05-completion-work-plan.md). The work order is in the handoff entry "M5 accepted; M6 is all that's left". Everything below was done in one main session with no agents, model calls, paid services or public releases.
+Prepared by the Steward on 2026-12-20. **Accepted by the founder the same night: "yes, mark it done"** ([D-035](../decisions.md#d-035-m6-accepted-the-skill-house-10-is-done)). The Skill House 1.0 is done. M6 is the last milestone of the [completion work plan](05-completion-work-plan.md). The work order is in the handoff entry "M5 accepted; M6 is all that's left". Everything below was done in one main session with no agents, model calls, paid services or public releases.
 
 ## The five assignments
 
@@ -52,7 +52,7 @@ The founder wrote a request in plain words that named no skill: replace a charac
 
 ## Recommendation
 
-Accept 1.0 now as a **bounded internal pilot that is ready for daily use**, with the limits above recorded rather than run again. That means private use on her own accounts, releases one at a time under D-032, and no public release. M6 asked whether the house can find, take apart, build, improve, recover and answer a plain request. It did each of those, and the naming result is an honest failure the house learned from (L-020, L-021), not a blocker. The next real request she brings serves as a further E observation, at no extra cost to her. The final yes is hers.
+The Steward's verdict: 1.0 is **ready for the founder to use**, with the limits above recorded rather than run again. That's what production ready means here. The house is for her use, and whether a skill goes public is her call, skill by skill (D-035). M6 asked whether the house can find, take apart, build, improve, recover and answer a plain request. It did each of those, and the naming result is an honest failure the house learned from (L-020, L-021), not a blocker. The next real request she brings serves as a further E observation, at no extra cost to her. She gave it.
 
 ## Proposed release record
 

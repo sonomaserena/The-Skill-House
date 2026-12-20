@@ -2,6 +2,12 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: M6 accepted; The Skill House 1.0 is done
+
+- **Founder decision, [D-035](docs/decisions.md#d-035-m6-accepted-the-skill-house-10-is-done):** "yes, mark it done." M6 is accepted with its limits on record, and 1.0 is done.
+- **Production ready is defined** as ready for the founder to use. Going public is her call, skill by skill. The acceptance report drops "bounded internal pilot" in favour of that definition.
+- **New lesson L-022:** judging readiness is the Steward's job, so give a verdict and ask for sign-off once.
+
 ## 2026-12-20: M6 B and E recorded; the naming recommendation revised
 
 - **Character Naming Game's one use missed.** The founder's sample request for assignment E was taken as a live naming job, and she rejected both rounds. The dossier gains a section 9: the game isn't the house's route for real naming, and keeping it is her call. Inventory notes updated. No skill files changed, so no re-pin.

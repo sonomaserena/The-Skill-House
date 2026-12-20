@@ -249,3 +249,12 @@ When something critical comes up, bring it with one recommendation and a default
 2. **The SH-M1-B1 result stays on record unchanged.** Its private materials stay private.
 3. **Future evaluations apply L-006:** check task difficulty on separate calibration material before freezing a set.
 4. **M1 reopens only on new evidence.** The three missing foundational documents stay listed as missing. If recovered, they are matched against their manifest hashes as before.
+
+## D-035: M6 accepted; The Skill House 1.0 is done
+
+**2026-12-20. Founder decision: "yes, mark it done."** The Steward judged the house ready for the founder's use and said so. The founder agreed.
+
+1. **M6 is accepted** on the record in [the acceptance report](blueprint/M6-acceptance-report.md), limits included: no independent evaluation, the naming game's miss (L-020, L-021), and the Steward 0.1.1 fixes not yet seen in live use.
+2. **The Skill House 1.0 is done.** All six milestones of the [completion work plan](blueprint/05-completion-work-plan.md) are closed.
+3. **What production ready means here:** ready for the founder to use. The house was always for her own use. Whether any skill goes public is her call, made skill by skill when she judges it has earned it. D-032 and D-033 stay in force for installs and for anything that reaches other people.
+4. **Judging readiness is the Steward's job.** Bring a verdict with the evidence, not a string of questions. The founder's sign-off on milestones stays hers, so ask for it once, after giving the verdict.

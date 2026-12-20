@@ -2,6 +2,21 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, final — The Skill House 1.0 is done
+
+The founder accepted M6 and 1.0: "yes, mark it done" ([D-035](decisions.md#d-035-m6-accepted-the-skill-house-10-is-done)). Every milestone in the completion work plan is closed. Production ready means ready for her to use. Whether any skill goes public is her call, skill by skill.
+
+### What the house is now
+
+Day-to-day work. She brings skill requests in plain words, and the Steward does the work, records it and keeps this handoff current. There is no milestone queue. D-032, D-033, D-014 and the agent and money rules stay in force.
+
+### Open, none blocking
+
+- Keep, fold or retire Character Naming Game. That's hers, whenever she likes. It stays `candidate` meanwhile.
+- If she wants the Steward in ChatGPT day to day, reinstall 0.1.1 there. It's private and reversible.
+- Watch the Steward 0.1.1 host-guidance fixes the first time a phone install or a ChatGPT status question comes up, and record what happens.
+- Her next real plain-language request is a further E observation.
+
 ## 2026-12-20, after midnight — M6 complete; the founder's final yes is the only step left
 
 All five assignments are recorded in the [acceptance report](blueprint/M6-acceptance-report.md).
