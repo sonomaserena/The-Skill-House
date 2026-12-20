@@ -9,6 +9,8 @@ Pre-approved under D-032 and D-033. The Steward checked the installed copy first
 - **Sent:** `clean-markdown.plugin`, sha256 `d9230cbb5384041961f62bb2af075dafbacdd2ba77c99c6a244a9800fdd91c32`. It holds the registry manifest (byte-identical to the installed one) plus `skills/clean-markdown/` at a86d51b. The backup route was checked first: the checker extracted from `references/validate_md.md` passed `tests/good.md` and failed `tests/bad.md`. Saving it needs the founder's tap on the file card. SavePlugin refuses direct saves from cloud sessions.
 - **Rollback copy:** the original collected version, rebuilt from fc5a06f's `skills/clean-markdown/` and `registry/manifests/clean-markdown.claude-plugin.json` into the same layout. This session's build had sha256 `2cd9f800fca3…`. Archive entries were written in sorted order with a fixed 2026-12-20 timestamp.
 
+Backup route, in case the Save plugin card fails: the founder got `clean-markdown-skill.zip` (sha256 `6f8d7a35…`, from `scripts/build_release_zip.py skill`) for regular Claude, and `skill-house-steward-chatgpt-0.1.0.zip` (sha256 `e85083bf…`, from `scripts/build_release_zip.py plugin`) for ChatGPT. Each came with a prompt that ends in a report to paste back. Decided under D-033: the ChatGPT check is trimmed to four requests (Creation, Evolution, status and an unrelated control) plus remove-and-confirm, rather than one request per mode. Record that as a limit of the M4 evidence.
+
 ### Next
 
 1. The founder confirms the save, then uses Clean Markdown once on a real Markdown file in a claude.ai chat.
