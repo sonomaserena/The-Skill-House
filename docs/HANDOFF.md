@@ -2,6 +2,17 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-19 — Steward engineering check and next host work
+
+Branch `institution/close-b1-1219`. Main at 9aa8cc03 passed [Validate](https://github.com/sonomaserena/The-Skill-House/actions/runs/50587396597). The benchmark is closed to dispatch. No retry is authorized. Historical launch instructions below are obsolete.
+
+- M2. See the [six demonstrations](blueprint/M2-integration-contract.md) at 44a172a1. The scoped offline candidate rejected a stale reopening, checked execution and review slots, and returned CLOSED for the reconciled summary. All checks were in-session. No independent qualification claim.
+- M3. In this subsequent session the Steward used the lesson search before evaluating the handoff. L-006 changed the next evaluation recommendation and L-011 limits how we describe the result.
+- M4. The current Steward instructions and both references matched on private package readback. In an isolated Codex registry the full Adaptive core remained enabled before, during and after temporary Steward registration. No native turn or automatic selection verified.
+- M5 and M6. No live QEP change, public release, or institutional signoff. Keep the pilot bounded.
+
+Next, test the current Steward on two real hosts. Record selection and output for each mode, an unrelated control, and a repeat after removal. Use isolated test installs. Preserve the private account copy. Verify the release policy separately before any release.
+
 ## 2026-12-19 — SH-M1-B1 closed to dispatch
 
 The private execution record from December 18 supersedes the launch instructions below. All paired runs and the masked review were used. Do not run the set again or request another authorization for it. The result was inconclusive for improvement. M1 behavioral acceptance remains open. Keep prompts, answers, scores and reviewer material private.
@@ -12,7 +23,7 @@ Branch `institution/close-b1-1219` starts at de0c6d34. This correction affects d
 
 ## 2026-12-19, later — Steward ChatGPT edition and the M2 contract; historical pilot status superseded
 
-Same session and instruction as the entry below. The founder's main chat asked for the Steward's ChatGPT edition and the M2 connection to Adaptive next, with the M1 pilot left ready and waiting on her yes.
+Same session and instruction as the entry below. The founder's main chat asked for the Steward's ChatGPT edition and the M2 connection to Adaptive next, before the private closure was reconciled.
 
 ### What changed
 
