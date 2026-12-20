@@ -2,6 +2,19 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, latest — M5 on Claude under way: Clean Markdown
+
+Pre-approved under D-032 and D-033. The Steward checked the installed copy first. This session's synced plugin, `clean-markdown`, holds the original collected SKILL.md byte for byte (sha256 `10146599da03…`, commit fc5a06f), so the account held no newer work. Every other file matches the house.
+
+- **Sent:** `clean-markdown.plugin`, sha256 `d9230cbb5384041961f62bb2af075dafbacdd2ba77c99c6a244a9800fdd91c32`. It holds the registry manifest (byte-identical to the installed one) plus `skills/clean-markdown/` at a86d51b. The backup route was checked first: the checker extracted from `references/validate_md.md` passed `tests/good.md` and failed `tests/bad.md`. Saving it needs the founder's tap on the file card. SavePlugin refuses direct saves from cloud sessions.
+- **Rollback copy:** the original collected version, rebuilt from fc5a06f's `skills/clean-markdown/` and `registry/manifests/clean-markdown.claude-plugin.json` into the same layout. This session's build had sha256 `2cd9f800fca3…`. Archive entries were written in sorted order with a fixed 2026-12-20 timestamp.
+
+### Next
+
+1. The founder confirms the save, then uses Clean Markdown once on a real Markdown file in a claude.ai chat.
+2. Send the rollback `.plugin`, have her save it and confirm the old version is back, then resend the slim one.
+3. Record all four D-032 items: identity, install-use-rollback, limits and pre-approval. Mark Clean Markdown `released` on Claude in the inventory. That completes M5's first host.
+
 ## 2026-12-20, later — Pre-authorization in force; D-032 in force; M1 closed
 
 The founder approved everything in the entry below and asked for a pre-authorization protocol so decisions stop waiting on her. [D-033](decisions.md#d-033-standing-pre-authorization-the-steward-decides-everything-that-isnt-critical) is it, and the Steward skill now carries it to every host. [D-032](decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10) is in force, and [D-034](decisions.md#d-034-m1-closes-as-explicitly-limited) closes M1 as explicitly limited. No agents were spawned. Agent batches still need a batch-specific OK (L-001).
