@@ -47,11 +47,22 @@ Reading a repository is not the same as running its tools. Never install depende
 
 The [Steward](../../skills/skill-house-steward/SKILL.md) routes Creation, Synthesis and Evolution to the Architect, who uses Adaptive under this contract. Research before a build goes through the [SR&D procedure](../../workshop/research/README.md) and `scripts/asc/knowledge.py`, including its opt-in `discover` command for A Common Place. Lessons from past work come from the [learning collection](../learning/README.md). Evaluation uses the house laboratory and the frozen-plan record format.
 
-## What M2 still needs
+## Six scoped M2 demonstrations, December 19
 
 The work plan asks for six demonstrations: a skill from an ordinary request, an adapted mechanism, a repaired weakness, a synthesis that keeps essential behavior, a structurally conforming package, and reuse of the core without duplication.
 
-This contract and its pin settle the last of these on paper. Adaptive's E3 stage built and packaged a skill through the house tools, and its E5 and E6 stages applied the core to real requests, but those checks were judged in the same session that did the work. None of the six has been demonstrated under this contract yet. Each needs a bounded work order, and any that uses agents or paid calls needs the founder's OK first (D-022, D-018).
+The Steward exercised all six in one private handoff-reconciliation case against the contract at de0c6d34. The design question was whether a later instruction to launch could override a completed batch. The result stays a candidate. Review was in-session, as L-011 requires us to disclose.
+
+| Work order | Method and check | Result |
+| --- | --- | --- |
+| Create | Turn an ordinary request to avoid repeating completed work into an offline checker. | A complete summary returned CLOSED. No action path can dispatch work. |
+| Adapt | Adapt the lesson successor rule to batch-specific records with explicit links. | Reordered records resolved identically. Cycles, disconnected histories and broken links returned HOLD. |
+| Repair | Compare a head-only reading with a guarded one on a stale reopening. | The old reading selected pending. The guarded reader held the conflict and preserved the valid closed case. No change to the lesson tool itself. |
+| Synthesize | Combine history resolution with exact run and review slot accounting. | Missing, duplicate, foreign and excess evidence stayed on hold. Sixteen local checks passed across these work orders. |
+| Package | Probe, build, validate and package through the existing construction module. | Both archive members matched the manifest, two builds of the archive matched, and a modified script failed validation. |
+| Reuse | Compare the ten canonical files with the pin and inspect the package. | All ten matched. Only the new instructions and checker shipped in the private archive. |
+
+The checker assumes the supplied summary is backed by verified records. It cannot authenticate those records. These checks exercise deterministic behavior on one case. They establish neither native model selection nor independent generalization. The private packet holds the work orders, source, tests and receipts. Keep live QEP suspended.
 
 ## Limits
 
