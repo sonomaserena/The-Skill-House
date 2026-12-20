@@ -49,4 +49,4 @@ The Librarian owns the collection. Anyone can propose a lesson. The Steward adds
 
 ## Where this stands
 
-Engineering complete on 2026-12-19: sixteen curated lessons, the schema, the retrieval script, validator integration and tests. The work plan's acceptance also asks for a fresh session to retrieve a relevant lesson and do better because of it. That demonstration hasn't happened yet. The next fresh session that starts an evaluation or an agent request is the natural place for it, and the handoff says so.
+The [M6 recovery record](../blueprint/M6-acceptance-report.md) describes how a fresh session retrieved prior lessons and applied them to its assignments. The [lesson collection](lessons.json) contains the current records.
