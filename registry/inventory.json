@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -1298,8 +1298,9 @@
       ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "1e7292a05ff90ade6ac4d7d14df3ec5b7d7c375e40f66e0f5034c29ce078e134",
+        "SKILL.md": "6472dc003ad46d2d1d6d91e505d74c6c1301fdd6824c90863e07725ac64c7680",
         "assets/markdownlint-cli2.jsonc": "d0c1631170a9a9e2a511a7db0696fda7c15825910900631758d6ef6488e5130c",
+        "references/validate_md.md": "d7e564bcb6bc220b9901bfbcf708641428b8254bc07df09ca3c0af69e16ff97f",
         "scripts/validate_md.py": "09630dec85b242e5656fc9a232d6fa6bd4d1a7fce085e6d6ceb96d9c2d8ac8c4",
         "tests/bad-encoding.md": "246f90834c03245f27803bc69a82fc24fe59c700242ea32547fd863cc969a283",
         "tests/bad.md": "f99672000b7f388b03e5ed0e039725e639c79f8eb209c5c6a52f59676c51e40a",
@@ -1307,7 +1308,7 @@
         "tests/good-frontmatter.md": "1edf5cc26f591201170eb8999726707e8edbebe71b87f5e1e15036cfe9036a26",
         "tests/good.md": "da22a246ebf1cef3d12cfa3234059fb8e4b2ef6e5aeac57dd52257e0761bb764"
       },
-      "notes": "SKILL.md is about 1,100 lines, over twice the spec's recommended ceiling. The house uses its validate_md.py on house documentation. House repair 2026-12-13 (workshop/candidates/clean-markdown-plain-text-fixer.md): one paragraph after the fixer description says to rebuild headings, lists and tables by hand before running --fix on plain pasted text. The script is unchanged. Untested. The claude.ai deployment is unchanged and now differs from this copy."
+      "notes": "Slimmed 2026-12-20 from about 1,100 lines to 190: the full validate_md.py source that sat in an appendix moved word for word to references/validate_md.md, where it still serves as the backup for hosts without scripts/. tests/test_slimmed_skills.py fails if the backup drifts from the script. The house uses its validate_md.py on house documentation. House repair 2026-12-13 (workshop/candidates/clean-markdown-plain-text-fixer.md): one paragraph after the fixer description says to rebuild headings, lists and tables by hand before running --fix on plain pasted text. The script is unchanged. Untested. The claude.ai plugin still holds the long version. Reinstalling it is a release step and needs the founder's OK."
     },
     {
       "id": "linguistics-onomastics-expert",
@@ -1338,19 +1339,21 @@
       ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "78ee1ff94496a9a902cdb6b47b8c7af6b43e8f16f71350c530c52e4d2ac44554",
+        "SKILL.md": "c61313d9ba5b073b89cc9e70154ee20c469969ea18136953d3e034b7fc827f0d",
         "references/borrowing.md": "445303c9b99b420c5a32ef97cba92b0c942a85899799ea6caf68e64a5e1b1171",
         "references/commercial-names.md": "778ce2b8b49e730527e212705aa0c3dd9de48fafc4a83ba085a0f80dba5b29f3",
         "references/evaluation.md": "1c1ac10e2fa9598c9b3b78e1c0e14d207358ef8c9b636e33aa6d0f4c70214f6d",
         "references/failure-modes.md": "cc973d93a05129fd006ca61256fd0214729029acafaac2c74685e387631f6f6c",
         "references/generation-methods.md": "ae5dd8ed928fe897b9e140311e4eb1b2d3ee6ed658499f4decaff5bcd48acd90",
         "references/sound-symbolism.md": "6708d46d077df369f8d4a40dfa87326a7da8ae383cda2c1ca6a45006297e126a",
+        "references/sources.md": "57894ad1aeefd766beaead3897f267f0e14e8dd03f86815a8ceac631ddda7d52",
+        "references/tools.md": "3b858b6d1181028469a03cf1d008935b6a66b4d66f54fb4bd478cf44e10cb93c",
         "scripts/cast_check.py": "a61f7806c64653afcb78d8a1b49888816eb38f2c9e8afa8ecac068a43454b7fd",
         "scripts/ling_lookup.py": "fbf30835aefe33f8d778d1548e8bf925016ebbbbe913b69e60558171b8f1f735",
         "scripts/name_audit.py": "d0aceb858ad4de7f84256355827b58335652b812657390bbd0cc6eab164378b6",
         "scripts/phonology_gen.py": "054ee468f8175612c1da98b13775042ae6372edd0ce94afabf8203076846d77b"
       },
-      "notes": "Mature, multi-phase lineage (dossier, spec, Phase 3 package, December 2026 upgrade). The natural subject for the first Laboratory pilot."
+      "notes": "Mature, multi-phase lineage (dossier, spec, Phase 3 package, December 2026 upgrade). The natural subject for the first Laboratory pilot. Slimmed 2026-12-20 from 541 lines to about 440: script and database instructions moved word for word to references/tools.md and the core sources to references/sources.md. Rules, known cases, calibration and credits stay in SKILL.md. Untested. The claude.ai plugin still holds the long version. Reinstalling it is a release step and needs the founder's OK."
     },
     {
       "id": "multi-file-synthesis",
@@ -1446,9 +1449,10 @@
       ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "c203c7dbb7d710b002df476eb0e1faac940901bbfbf9ec5147a52fe8cdd2b3f2"
+        "SKILL.md": "b9c187083c2fd134d5df52e65a2ec038e52e8666dd1f9a4c33d79ddbd8f468d3",
+        "references/protected-templates.md": "2dca953fa30ac1252336fa088c4dfecb34030d04411258d7e68fc8e848d5719b"
       },
-      "notes": "SKILL.md is about 625 lines."
+      "notes": "Slimmed 2026-12-20 from about 625 lines to 392: the protected templates moved word for word to references/protected-templates.md, and SKILL.md now tells the model to open that file every time. tests/test_slimmed_skills.py fails if the protected text changes. Untested. The claude.ai plugin still holds the long version. Reinstalling it is a release step and needs the founder's OK."
     },
     {
       "id": "organize-folders",

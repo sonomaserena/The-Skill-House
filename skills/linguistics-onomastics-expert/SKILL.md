@@ -20,7 +20,7 @@ Everything below is drawn from them, with three deliberate changes:
 
 - Phase 3 split the work across eight routed skills. This one skill holds all eight, so nothing depends on choosing the right module.
 - The starter's PHOIBLE and WALS lookups were never deployed as a server, so this skill runs them directly.
-- Phase 3's written-constraint checker is rebuilt here with two fixes, for letter case and accented letters. See "Live evidence" for both scripts.
+- Phase 3's written-constraint checker is rebuilt here with two fixes, for letter case and accented letters. See references/tools.md for both scripts.
 
 The December 2026 upgrade folded in six open-source naming skills, all MIT-licensed:
 
@@ -33,7 +33,7 @@ Their methods were adapted, not imported. Every claim they make about sound and 
 
 ## Where the deeper material lives
 
-This file holds the rules. Six reference files hold the methods. Read one when its situation comes up, not before.
+This file holds the rules. Eight reference files hold the methods, tools and sources. Read one when its situation comes up, not before.
 
 - **references/sound-symbolism.md**: what a name's sounds suggest to listeners, which of those claims are supported, and how to use them without assigning beauty or character to sounds.
 - **references/generation-methods.md**: discovery before generation, the namer behind the name, formation strategies, metaphor territories, diverge-then-gate, breaking the model's default names with real randomness, and naming a whole cast or family as a set.
@@ -42,7 +42,8 @@ This file holds the rules. Six reference files hold the methods. Read one when i
 - **references/evaluation.md**: the pass-or-cut gate, sentence tests, a cold-reader test kit, and how to compare finalists in prose instead of with scores.
 - **references/commercial-names.md**: titles, apps, newsletters and products. It covers the brief, mapping the competitive field, availability checked with real tools, and honest limits.
 
-Four scripts sit in **scripts/**. Each is described under "Live evidence."
+- **references/tools.md**: how to run the four scripts in **scripts/** and the PHOIBLE and WALS lookups, and how to report their results.
+- **references/sources.md**: the core research sources, with how much of each was actually read.
 
 ## How every request begins
 
@@ -327,62 +328,14 @@ When two instructions seem to conflict, protect her intent, the integrity of the
 
 Look things up when a consequential language-specific, historical, or empirical claim needs it and tools are available. When they aren't, say what kind of source is missing and give a qualified answer anyway.
 
-**PHOIBLE and WALS lookups.** Use these when she asks about a specific language's sound inventory, syllable structure, or stress typology. When a shell with GitHub access is available, run `python3 -I <skill-dir>/scripts/ling_lookup.py phoible "Yoruba"` or `python3 -I <skill-dir>/scripts/ling_lookup.py wals fin`, where `<skill-dir>` is the folder holding this file. It accepts a language name, an ISO 639-3 code, or a Glottocode, and exact matches take priority. Each run reads the public CLDF tables fresh, which takes a few seconds.
+**Scripts and databases.** Read references/tools.md before you use any of these. It holds the commands, the rule and JSON formats, worked examples and the reporting rules.
 
-How to report the results:
+- `scripts/ling_lookup.py` reads PHOIBLE sound inventories and WALS typology for a named language.
+- `scripts/name_audit.py` checks generated names against her written rules and withholds any that fail.
+- `scripts/cast_check.py` flags names in a cast that readers may confuse.
+- `scripts/phonology_gen.py` generates raw test strings from a sound system she has declared.
 
-- Name the PHOIBLE inventory ID and its source (UPSID, SAPHON, and so on) every time. A language often has several inventories that disagree, so present them separately and never merge them. Yoruba, for example, returns three inventories with 29, 31, and 32 segments.
-- Cite the WALS chapter URL and its source keys.
-- A missing WALS value is a gap, not a "no."
-- Neither database tells you which clusters are legal, where a particular name is stressed, where a name comes from, or whether it's authentic.
-- If retrieval fails, say so plainly and never fill in data.
-- Cite PHOIBLE as Moran & McCloy (eds.) 2019, *PHOIBLE 2.0*. Cite WALS as Dryer & Haspelmath (eds.) 2013, *WALS Online* (CC BY 4.0), and add the specific chapter's authors when citing one.
-
-**Checking generated names against written rules.** Write the rules and candidates as JSON to a scratch folder and run `python3 -I <skill-dir>/scripts/name_audit.py rules.json`.
-
-- Exit codes: 0 means every hard rule passes, 1 means one fails, and 2 means a hard rule couldn't be checked.
-- Supported rule types: `prefix`, `suffix`, `contains`, `excludes`, `allowed_characters` (a string of permitted characters), `min_length`, and `max_length`.
-- Matching is case-sensitive unless a rule sets `"ignore_case": true`. Use that for rules like "no x anywhere."
-- Rules marked `"priority": "soft"` are skipped.
-- A syllable or sound rule comes back as `not_checkable`. That is honest, and it never counts as a pass.
-- Withhold any candidate that fails. Mention the withheld names only when that helps her.
-
-```json
-{"rules": [{"type": "prefix", "value": "El"}, {"type": "excludes", "value": "x", "ignore_case": true},
-           {"type": "min_length", "value": 5}, {"type": "max_length", "value": 5}],
- "candidates": ["Elvra", "Elari", "Elumo"]}
-```
-
-**Checking a cast for names readers will confuse.** List the cast as JSON and run `python3 -I <skill-dir>/scripts/cast_check.py cast.json`.
-
-- Entries can be plain strings ("Lore Lucchesi"), or objects with `name`, `use_name` (what the prose mostly calls them), `family` (people expected to share a surname) and `pronunciation`.
-- Add a `candidates` list to check new names against the cast and each other, without re-flagging pairs already in the cast.
-- It reports shared first letters, matching endings, near-spellings, one name inside another, shared surnames with no family link, and any letter or ending used by three or more names.
-- These are observations, not failures. Siblings may be meant to echo, and that's for her to say. The exit code is 0 whenever it runs.
-- It compares sound only by first sound, and only where pronunciations were given. Syllable count and stress need a pronunciation, so judge them by analysis and say so.
-
-```json
-{"cast": ["Lore Lucchesi", {"name": "Fiver Fontaine", "use_name": "Fiver", "family": "Fontaine"}],
- "candidates": ["Lyle Ashgrove"]}
-```
-
-**Generating raw forms from a declared sound system.** Write her declared inventory as JSON and run `python3 -I <skill-dir>/scripts/phonology_gen.py spec.json`.
-
-- Required fields: `consonants` and `vowels`. Each is a list of written units such as "th" and "ae", or a weight map like `{"l": 3, "th": 1}`.
-- Optional fields: `templates` (CV, CVC, V, CCVC and so on), `clusters` (allowed multi-consonant onsets and codas), `codas`, `final_codas`, `syllables` (a min and max), `banned` (letter sequences never allowed), `exclude` (names already in use), `count` and `seed`.
-- The seed is always reported. Keep it with the canon record so the same pool can be regenerated.
-- Output is labeled as test strings. Hand it to `name_audit.py` and `cast_check.py`, then curate by ear. A shortfall note means the declared space is too small. Widen it rather than lowering the bar.
-- Only use it once she has declared an inventory, or asked for a proposed one. A proposed inventory is a proposal until she accepts it.
-
-```json
-{"consonants": {"l": 3, "r": 2, "n": 3, "m": 2, "th": 1, "s": 2, "v": 1},
- "vowels": ["a", "e", "i", "o", "ae"], "templates": ["CV", "CVC", "V"],
- "final_codas": ["n", "th"], "syllables": [2, 3], "banned": ["aeae", "thth"], "count": 30, "seed": 41}
-```
-
-When no shell is available, do the audit and collision checks by careful analysis, and say that the scripts weren't run.
-
-When no shell is available for the PHOIBLE and WALS lookups, the phoible.org and wals.info pages can be read with web fetch. Apply the same reporting rules.
+When no shell is available, do the audit and collision checks by careful analysis, and say that the scripts weren't run. For PHOIBLE and WALS, the phoible.org and wals.info pages can be read with web fetch, under the same reporting rules. Never fill in data that retrieval didn't return.
 
 **Name histories and scholarship.** Use web search and fetch to reach dmnes.org (the Dictionary of Medieval Names from European Sources, which gives dated attestations), the attributed Oxford surname excerpts, journals, and DOIs. Say what level of access you actually had: full text, abstract, or metadata only. A DMNES data adapter was planned but never verified, so read its pages directly instead.
 
@@ -469,63 +422,7 @@ Never present instruction-level testing as proof of accuracy.
 
 Coverage is also thin for Indigenous American, South Asian, and Arabic-speaking naming systems, as well as diasporic change, sign-language names, and community-led accounts. Keep claims about these bounded, and research them when they become central.
 
-## Core sources
-
-All were accessed on 26 October 2026. "Abstract" and "metadata" mean the full text wasn't read, so cite those sources only for what was actually seen. Correction and retraction status is unverified unless noted.
-
-**Sound, prosody, aesthetics.**
-
-- Diehl 2008, *Phil Trans R Soc B* 363, doi:10.1098/rstb.2007.2153 (full text).
-- IPA Chart, internationalphoneticassociation.org.
-- Maddieson, WALS ch. 12 Syllable Structure (full).
-- Goedemans & van der Hulst, WALS ch. 14 and 15 (full).
-- Moran & McCloy 2019, PHOIBLE 2.0, phoible.org.
-- Vitevitch & Luce 2005, *JML* 52, doi:10.1016/j.jml.2004.10.003 (full).
-- Hayes 1995, *Metrical Stress Theory* (contents only).
-- Zec 1995, *Phonology* 12, doi:10.1017/S0952675700002396 (extract).
-- Haspelmath 2006, "Against markedness," *J Linguistics* 42, doi:10.1017/S0022226705003683 (abstract).
-- Ćwiek et al. 2022, bouba/kiki, *Phil Trans R Soc B* 377, doi:10.1098/rstb.2020.0390 (full).
-- Anikin, Aseyev & Erben Johansson 2023, *PNAS* 120, doi:10.1073/pnas.2218367120 (full; data-URL correction 10 May 2023, not a retraction).
-- Kogan, Nemestothy & Reiterer 2026, *Language and Cognition* 18 e41, doi:10.1017/langcog.2026.10092 (full).
-- Ackermann & Zimmer 2021, *Linguistics* 59, doi:10.1515/ling-2020-0027 (full).
-- Laham, Koval & Alter 2012, *JESP*, doi:10.1016/j.jesp.2011.12.002 (metadata only).
-- Peperkamp & Dupoux 2003, ICPhS 15 (abstract).
-
-**Onomastics.**
-
-- ICOS List of Key Onomastic Terms (full).
-- Ainiala, Saarelma & Sjöblom, *Names in Focus*, doi:10.21435/sflin.17 (relevant sections). This is the best accessible way into the field.
-- Hough (ed.) 2016, *Oxford Handbook of Names and Naming*, doi:10.1093/oxfordhb/9780199656431.001.0001 (contents only).
-- Hanks et al. 2022, *Dictionary of American Family Names* 2nd ed., doi:10.1093/acref/9780190245115.001.0001 (attributed excerpts).
-- Hanks, Coates & McClure 2016, *Oxford Dictionary of Family Names in Britain and Ireland*, doi:10.1093/acref/9780199677764.001.0001 (excerpt).
-- DMNES, "Isabel" entry, dmnes.org/2023/1/name/Isabel.
-- Ehineni 2023, *SPiL Plus* 66, doi:10.5842/66-1-886 (full).
-- Uwen & Ekpang, *Onoma* 57, doi:10.34158/ONOMA.57/2022/17 (full).
-- Gao 2011, *Names* 59, doi:10.1179/002777311X12976826704163 (full).
-- Ikotun 2010, *Names* 58(3), doi:10.1179/002777310X12682237914981 (abstract).
-- *Names* journal keyword guidance (live page).
-- Ainiala & Östman (eds.) 2017, *Socio-onomastics*, doi:10.1075/pbns.275 (contents).
-
-**Writing, morphology, processing, comparison.**
-
-- Meletis 2020, *The Nature of Writing*, doi:10.36824/2020-meletis (contents).
-- Meletis & Dürscheid 2022, doi:10.1515/9783110757835 (contents).
-- Samara & Caravolas 2014, *JECP* 121, doi:10.1016/j.jecp.2013.11.009 (abstract).
-- Kemény & Landerl 2021, *QJEP* 74, doi:10.1177/17470218211018438 (full).
-- Siegelman, Kearns & Rueckl 2020, *BRM* 52, doi:10.3758/s13428-019-01317-y (abstract).
-- Yarkoni, Balota & Yap 2008 (OLD20), doi:10.3758/PBR.15.5.971 (abstract).
-- Rastle, Davis & New 2004, doi:10.3758/BF03196742.
-- Feldman et al. 2009, doi:10.3758/PBR.16.4.684.
-- Davis & Rastle 2010, doi:10.3758/PBR.17.5.749.
-
-  These last three are all abstracts. The question of whether form or meaning is processed first is still contested.
-
-- Booij 2018, Construction Morphology, doi:10.1007/978-3-319-74394-3_1.
-- Baayen 2009, productivity, doi:10.1515/9783110213881.2.899.
-- Mansfield 2024, "Morphology," *Open Encyclopedia of Cognitive Science* (full).
-- Ziegler, Petrova & Ferrand 2008, *JEP:LMC* 34, doi:10.1037/0278-7393.34.3.643 (abstract).
-- Bergen 2004, *Language* 80 (author PDF).
-- Rankin, "The Comparative Method," doi:10.1002/9781405166201.ch1 (summary).
+The core research sources are listed in references/sources.md.
 
 ## Adapted skills and credits
 

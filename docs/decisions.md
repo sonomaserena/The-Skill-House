@@ -191,3 +191,25 @@ Both stay short of acceptance. M3 still needs a fresh session to retrieve and ap
 4. **The Steward routes to the canonical core first** and says plainly when a session is using the older copy.
 
 The arrangement is in the [M2 integration contract](blueprint/M2-integration-contract.md). It is reversible, installs nothing and releases nothing. M2's six demonstrations are still to be run, each under its own work order.
+
+## D-032: A minimal release rule for The Skill House 1.0 (proposed)
+
+**Proposed 2026-12-20 by the Steward. Not in force until the founder approves it.** If the founder doesn't decide, the default is the one the completion work plan already gives: the house stays a bounded internal pilot and nothing is released.
+
+**Why it's needed.** The completion work plan says unresolved release governance blocks launch, and that only the founder can change it. The founder froze QEP on 2026-12-14. Its release policy lets a version ship only after a qualified assessment, and a frozen engine can't produce one. So every "can this ship?" question currently has no possible yes. This rule gives 1.0 a narrow yes without restarting QEP.
+
+**The rule.**
+
+1. **QEP stays frozen and preserved.** This rule doesn't restart intake, assessment, remediation or monitoring, and it doesn't relabel anything as QEP-qualified.
+2. **A version counts as released on a host when all four of these are recorded** in the inventory and CHANGELOG:
+   1. Its exact identity: the version and its pinned file hashes, or the hash of a reproducible ZIP from `scripts/build_release_zip.py`.
+   2. An install, one use on a real request, and a rollback, all checked on that named host, with the rollback copy named. This is lesson L-013 and D-027 point 5.
+   3. Its known limits in plain words, including how far it has been tested on the [evidence ladder](evidence.md).
+   4. The founder's OK for that exact version on that host. One line in chat, copied into the record, is enough.
+3. **No score is required.** Behavioral evidence is reported where it exists. The one exception is the representative capability M5 uses for its acceptance, which still needs the structural and behavioral evidence M5 asks for.
+4. **Critical safety or platform failures still block release.** They can't be waived, as in QEP's own policy.
+5. **It's reversible.** The founder can withdraw it at any time. If QEP is ever resumed, QEP governs new releases from then on, and releases made under this rule stay on record as made under it.
+
+**What it amends.** The QEP clause in AGENTS.md that unassessed artifacts can't be released applies to QEP releases. Under this rule, releases for 1.0 need the record above instead. Approving D-032 is the founder's amendment of release governance that the completion work plan reserves to her.
+
+**What it unlocks.** M5 can begin: install a representative skill on two hosts, use it, roll it back and record it. The three skills slimmed on 2026-12-20 could be reinstalled in Claude under the same rule.

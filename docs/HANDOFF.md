@@ -2,6 +2,27 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20 — Path to 1.0, three skills slimmed, release rule proposed
+
+The founder asked what production-ready needs and said the house feels stuck. The Steward's answer: the finish line is M6 of the [completion work plan](blueprint/05-completion-work-plan.md), and what remains is mostly founder decisions plus host checks, not new machinery. The Steward searched the lessons first. L-015 (build or slim skills in real use before adding apparatus) and L-013 (released means installed and rolled back) shaped both changes.
+
+### What changed
+
+- **Three skills slimmed, nothing cut.** Clean Markdown went from 1,111 lines to 190, Linguistics & Onomastics Expert from 541 to about 440, and Novel Building Templates from 626 to 392. Bulk moved word for word into reference files. The Steward checked byte identity for each move, and `tests/test_slimmed_skills.py` guards it. All three re-pinned and their inventory notes updated. The installed claude.ai plugins are unchanged.
+- **[D-032](decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10-proposed) proposed:** a minimal release rule for 1.0 that leaves QEP frozen. Not in force.
+
+### Checked
+
+The validator, the full unit suite and the Markdown checker on every new or changed file. Results are in the commit's Validate run. No agents, model calls, installs, releases or QEP writes. QEP: substantive updates to three founder-owned skills, so private intake stays pending and the Sentinel backstop applies.
+
+### Open, in order
+
+1. **Founder: approve, change or strike D-032.** Default: bounded internal pilot, nothing released.
+2. **Founder: close M1 as explicitly limited?** The Steward recommends yes, keeping the inconclusive SH-M1-B1 result on record rather than designing another benchmark.
+3. **Founder, about twenty minutes: load the Steward plugin in ChatGPT** and try one request per mode plus one unrelated request. The Claude Code side is partly observed: the Steward appeared in this session's skill list, so it loads from `.claude/skills/`. Routing is not yet checked.
+4. **Once D-032 is in force: M5.** Reinstall one slimmed skill in Claude, use it, roll it back and record it. Then do the same on a second host.
+5. **M6:** five real assignments on the founder's own work, then her acceptance.
+
 ## 2026-12-19 — Steward engineering check and next host work
 
 Branch `institution/close-b1-1219`. Main at 9aa8cc03 passed [Validate](https://github.com/sonomaserena/The-Skill-House/actions/runs/50587396597). The benchmark is closed to dispatch. No retry is authorized. Historical launch instructions below are obsolete.

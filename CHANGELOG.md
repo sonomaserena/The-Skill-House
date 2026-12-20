@@ -2,6 +2,16 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: Three long skills slimmed, and a proposed release rule
+
+- **`skills/clean-markdown`, slimmed from about 1,100 lines to 190.** Why: the founder asked for the over-long skills to be handled so they run smoothly. A SKILL.md loads in full every time its skill fires, while reference files load only when needed, and about 900 of these lines were a second copy of `scripts/validate_md.py`, kept as a backup for hosts that don't ship scripts. Changed: that copy moved word for word to `references/validate_md.md`, and the "Getting the Checker" steps now extract it from there. Kept: every rule, the workflow and the founder's wording. Re-pinned.
+- **`skills/linguistics-onomastics-expert`, slimmed from 541 lines to about 440.** Why: the same. Changed: the script and database instructions moved word for word to `references/tools.md`, with a short summary of each script left in SKILL.md, and the core sources moved to `references/sources.md`. Kept: red lines, known cases, calibration, the self-check and the MIT credits. Re-pinned.
+- **`skills/novel-building-templates`, slimmed from about 625 lines to 392.** Why: the same. Changed: the protected templates moved word for word to `references/protected-templates.md`, and SKILL.md now says to open that file every time and never rebuild them from memory. Kept: the protected text exactly, the catalog, the routine and the founder's instructions for AI. Re-pinned.
+- **New test, `tests/test_slimmed_skills.py`.** It fails if Clean Markdown's backup drifts from its script, a protected template changes, a SKILL.md stops pointing at its moved material, or any of the three grows past 500 lines again.
+- **Proposed [D-032](docs/decisions.md#d-032-a-minimal-release-rule-for-the-skill-house-10-proposed),** a minimal release rule for 1.0. Not in force until the founder approves it.
+
+None of the three slimmed skills is reinstalled. Each claude.ai plugin still holds its long version until the founder approves a reinstall. None is behaviour-tested.
+
 ## 2026-12-19: The Steward's ChatGPT edition and the M2 contract
 
 - **New plugin, `plugins/skill-house-steward` 0.1.0** (inventory id `skill-house-steward-chatgpt`). Why: institutional M4 asks for a ChatGPT edition of the front door. It follows the Intent Refinery edition's manifest convention: `plugin.json`, `.codex-plugin/plugin.json`, `agents/openai.yaml` and an original SVG icon. Its skill is a byte-identical copy of the Claude edition, and `tests/test_skill_house_steward.py` now fails if that copy drifts or the manifests, versions or openai.yaml limits disagree. Registered as a candidate and pinned. Not loaded in ChatGPT and not behaviour-tested.
