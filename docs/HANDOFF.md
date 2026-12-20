@@ -2,6 +2,20 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, evening — M5 host results; one Claude rollback left
+
+The founder ran both host checks and pasted the outputs.
+
+- **Claude, Clean Markdown: installed (verified) and used (user-reported).** After the session restarted, the synced plugin directory held a second generation, `clean-markdown~g2`. It matched `skills/clean-markdown` and the registry manifest byte for byte. In a claude.ai chat the founder ran it on her Voice Lab blueprint. The checker ran from `scripts/`, 40 errors became 0, markdownlint reported 0, and only blank lines changed.
+- **ChatGPT, Steward plugin: released.** Creation and Evolution routed correctly. The status answer was accurate because it read GitHub live. The haiku control got no skill work, but its prompt named the Steward (L-018). After removal the plugin was unavailable and the fallback was honest. Rollback for a first install is removal, so that is checked.
+- **Decided under D-033:** the Steward ChatGPT edition is marked `released`. M4 is accepted with limits. M5 counts different capabilities on the two hosts, Clean Markdown on Claude and the Steward on ChatGPT, and records that as a limit. The Character Naming Game skill ChatGPT made is noted for collection, not registered, since the house has no files for it.
+
+### Next
+
+1. **Claude rollback, two taps, no chats.** The founder saves `clean-markdown-original.plugin` (sha256 `2cd9f800…`, rebuilt from fc5a06f), then saves `clean-markdown.plugin` again. The next Claude Code session checks the synced generations: one should hash `10146599…` (original) and the newest `6472dc00…` (slim). Then mark Clean Markdown `released` on Claude, and M5 is accepted.
+2. **Optional:** the founder reinstalls the Steward in ChatGPT if she wants it there day to day.
+3. **M6:** five real assignments. The Steward picks them under D-033 from the founder's own work. Slimming Linguistics & Onomastics Expert further, or collecting Character Naming Game into the house, are good candidates for assignments B or C.
+
 ## 2026-12-20, latest — M5 on Claude under way: Clean Markdown
 
 Pre-approved under D-032 and D-033. The Steward checked the installed copy first. This session's synced plugin, `clean-markdown`, holds the original collected SKILL.md byte for byte (sha256 `10146599da03…`, commit fc5a06f), so the account held no newer work. Every other file matches the house.

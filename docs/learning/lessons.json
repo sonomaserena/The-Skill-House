@@ -393,6 +393,50 @@
       "limits": "Agent batches still need a batch-specific OK (L-001). Host confirmation prompts still apply.",
       "status": "active",
       "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-018",
+      "title": "A control prompt that names the skill tests restraint, not selection",
+      "kind": "method",
+      "lesson": "If a control or routing test @-mentions the skill, the host loads it because it was told to, so the result shows whether the skill holds back on an unrelated task, not whether the host would have picked it. Leave skill names out of selection and control prompts, and say in the record which prompts named the skill.",
+      "applies_to": [
+        "evaluation",
+        "distribution"
+      ],
+      "evidence": [
+        {
+          "path": "registry/inventory.json",
+          "note": "skill-house-steward-chatgpt notes, 2026-12-20 ChatGPT check"
+        }
+      ],
+      "how_known": "observed",
+      "limits": "One ChatGPT check. The restraint result is still useful evidence.",
+      "status": "active",
+      "recorded": "2026-12-20"
+    },
+    {
+      "id": "L-019",
+      "title": "ChatGPT with GitHub connected can read the house live",
+      "kind": "pitfall",
+      "lesson": "In the founder's ChatGPT, the Steward plugin read the house repository through the GitHub connector and gave an accurate status, down to the lesson count. Don't assume a ChatGPT session is cut off from the repository. Check what it can reach. It can also act: during testing it created and installed a new personal skill, so ask it to report what it installed.",
+      "applies_to": [
+        "distribution",
+        "continuity"
+      ],
+      "evidence": [
+        {
+          "path": "registry/inventory.json",
+          "note": "skill-house-steward-chatgpt notes"
+        },
+        {
+          "path": "skills/skill-house-steward/references/access-and-fallbacks.md",
+          "note": "says the repository is usually not reachable from ChatGPT"
+        }
+      ],
+      "how_known": "user-reported",
+      "limits": "Depends on the founder's connectors in that ChatGPT account.",
+      "status": "active",
+      "recorded": "2026-12-20"
     }
   ]
 }

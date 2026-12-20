@@ -2,6 +2,14 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: M5 host results, Claude and ChatGPT
+
+- **Clean Markdown on Claude: installed and used.** The slim version is on the founder's claude.ai account. A Claude Code session's synced copy matched the house byte for byte (verified). Used once on a real file: 40 errors became 0, with blank lines the only change (user-reported). Rollback pending.
+- **Skill House Steward on ChatGPT: `candidate` to `released` (0.1.0)** under D-032, pre-approved by D-033. Install, four requests and removal checked by the founder, user-reported. Limits are in the inventory notes.
+- **M4 accepted with limits**, under D-033 on its recorded evidence: natural-language routing, honest fallback after removal and accurate naming of the skills used were all observed in ChatGPT. Claude-side routing hasn't been tested separately.
+- **New lessons L-018 and L-019.** A control prompt that names the skill tests restraint, not selection. ChatGPT with GitHub connected can read the house live, and can install things.
+- **Not collected:** a ChatGPT personal skill, Character Naming Game, that the Steward created during testing. It lives only in the founder's ChatGPT account.
+
 ## 2026-12-20: Standing pre-authorization, the release rule in force, M1 closed
 
 - **New [D-033](docs/decisions.md#d-033-standing-pre-authorization-the-steward-decides-everything-that-isnt-critical), standing pre-authorization.** Why: the founder said decisions left waiting for her active approval are how work gets backlogged and messy, and approved every decision that isn't critical. The Steward decides, does, records and reports under "Decided for you". Only money, permanent loss, going public, credentials and access, agent batches and unattended jobs, her canon and voice, and safety failures wait for her.
