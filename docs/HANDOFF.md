@@ -2,6 +2,25 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, morning — Celestial Storybook English added
+
+A new candidate skill, `skills/celestial-storybook-english` 0.1.0, for writing and reviewing the words players read in Where Stars Hatch. It came from the founder's request for a keeper of the game's voice. Its other half is in the game repository: the accepted chapter at `design/celestial-storybook-english.md` and the mechanical check `game/test/voice.test.js` (D-064 there, main `8a37d07`).
+
+### What was checked and how
+
+- `python3 scripts/validate.py`: ok, 52 entries, the same 8 advisories as before. `tests/test_validate.py`: 21 pass. Both new Markdown files pass the clean-markdown checker.
+- No behaviour test, routing test or install. The frozen plan is `evaluations/celestial-storybook-english/plan.md`.
+
+### Decided for you
+
+- One thin skill that points to the chapter by section instead of copying it, so the two can't drift (L-009). The skill holds only the drifts the chapter was tested against.
+- Registered as `candidate`, not installed anywhere.
+
+### Next
+
+1. **Founder, whenever:** save it as a skill from the card in the chat where it was made, if you want it in Claude. That is a private, reversible install under D-033. Record it under `deployments` once it's confirmed.
+2. Run the frozen plan when agents are approved for it (D-022).
+
 ## 2026-12-20, final — The Skill House 1.0 is done
 
 The founder accepted M6 and 1.0: "yes, mark it done" ([D-035](decisions.md#d-035-m6-accepted-the-skill-house-10-is-done)). Every milestone in the completion work plan is closed. Production ready means ready for her to use. Whether any skill goes public is her call, skill by skill.

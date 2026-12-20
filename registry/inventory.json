@@ -1961,6 +1961,31 @@
       "notes": "Captures a procedure that worked once, end to end, for the hearth, accepted on the founder's phone on 2026-12-17. The skill itself is not behaviour-tested or host-activated. Its frozen plan is evaluations/sound-conservatory/plan.md."
     },
     {
+      "id": "celestial-storybook-english",
+      "name": "Celestial Storybook English",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Writes and reviews the words players read in Where Stars Hatch in its house voice, from the founder-accepted chapter, with the game's mechanical voice check.",
+      "path": "skills/celestial-storybook-english",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/where-stars-hatch:design/celestial-storybook-english.md",
+        "retrieved": "2026-12-20",
+        "evidence": "verified",
+        "notes": "Original house candidate written for Where Stars Hatch D-064. The chapter stays the authority; the skill points to it by section and holds only the drifts found when the chapter was tested against 715 lines of game text."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "ac588b5039ff019bec95dc08b891d3739298802d42be052a2185776ea88f6c8b"
+      },
+      "notes": "Thin by design (L-009): no copy of the chapter. The mechanical check is game/test/voice.test.js in the game repository. Not behaviour-tested or host-activated. Its frozen plan is evaluations/celestial-storybook-english/plan.md."
+    },
+    {
       "id": "skill-house-steward",
       "name": "Skill House Steward",
       "kind": "skill",

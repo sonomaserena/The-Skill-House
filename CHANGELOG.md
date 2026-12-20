@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: Celestial Storybook English
+
+- **New skill, `skills/celestial-storybook-english` 0.1.0.** Why: Where Stars Hatch's verbal identity is now in its repository (D-064 there), with a test for its hard rules, and every host writing game text needs the judgement a test can't give. The skill points to the chapter by section rather than copying it (L-009), and holds the drifts found when the chapter was checked against 715 lines of game text: the cozy genre voice, named feelings, charm in front of decisions, horoscope astrology, a pet-like hatchling, spelling and punctuation, and rewritten canon. It sends the hatching and Bond Book rewrites to the founder as drafts. Registered as a candidate and pinned. Not behaviour-tested or host-activated. The frozen plan is in `evaluations/celestial-storybook-english/plan.md`.
+
 ## 2026-12-20: Character Naming Game retired
 
 - **`character-naming-game`: `candidate` to `deprecated`, at the founder's request.** Why: she already has several skills and plugins for names, and doesn't want to keep it. Its folder and `tests/test_character_naming_game.py` were removed. Both editions survive in Git, at 3cd1692 and 47cccc3. The copy in her ChatGPT personal Skills is hers to remove there.
