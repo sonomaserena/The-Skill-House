@@ -73,3 +73,7 @@ Keep test runs proportionate. Run the validator and the tests for what you chang
 ## Handing off
 
 Before you stop, update [docs/HANDOFF.md](docs/HANDOFF.md): branch and commit, what changed, what was checked and how, decisions made, blockers, and the exact next action.
+
+## Maintenance feedback
+
+During founder-authorized work, quietly capture concrete project defects, repeated corrections and explicit improvement requests through the founder's private Observatory intake, if the current session has authorized access. Read `sonomaserena/the-observatory:INTAKE.md` and obey the registered-project and privacy boundaries. Skip venting and unrelated or sensitive content; preserve any deferred conditions. Deduplicate by project, component, symptom and stable source. If the intake is unavailable, continue the assignment and report missed capture briefly when relevant. This does not authorize target changes, public reporting, additional private access, scheduled runs, paid work or release approval.
