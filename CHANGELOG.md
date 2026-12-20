@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: Character Naming Game retired
+
+- **`character-naming-game`: `candidate` to `deprecated`, at the founder's request.** Why: she already has several skills and plugins for names, and doesn't want to keep it. Its folder and `tests/test_character_naming_game.py` were removed. Both editions survive in Git, at 3cd1692 and 47cccc3. The copy in her ChatGPT personal Skills is hers to remove there.
+
 ## 2026-12-20: M6 accepted; The Skill House 1.0 is done
 
 - **Founder decision, [D-035](docs/decisions.md#d-035-m6-accepted-the-skill-house-10-is-done):** "yes, mark it done." M6 is accepted with its limits on record, and 1.0 is done.

@@ -12,8 +12,8 @@ Day-to-day work. She brings skill requests in plain words, and the Steward does 
 
 ### Open, none blocking
 
-- Keep, fold or retire Character Naming Game. That's hers, whenever she likes. It stays `candidate` meanwhile.
-- If she wants the Steward in ChatGPT day to day, reinstall 0.1.1 there. It's private and reversible.
+- Character Naming Game is retired at her request, `deprecated` in the inventory, with its files in Git history. She may want to remove the copy from her ChatGPT personal Skills.
+- The Steward goes back into ChatGPT. She'll ask the Steward there to update itself to 0.1.1 from `plugins/skill-house-steward` on main. The next session should check what it reports installing (L-019) and record it in the inventory.
 - Watch the Steward 0.1.1 host-guidance fixes the first time a phone install or a ChatGPT status question comes up, and record what happens.
 - Her next real plain-language request is a further E observation.
 
