@@ -1968,7 +1968,7 @@
       "owner": "founder",
       "summary": "The house's front door: hears a plain-language skill-work request, picks the operating mode and depth, retrieves house records and lessons, routes to the right instrument and role, and states what the host can reach.",
       "path": "skills/skill-house-steward",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -1983,10 +1983,10 @@
         "adaptive-skill-creator",
         "skill-research-development"
       ],
-      "notes": "Engineering candidate. Structurally valid; a byte-identical Claude Code entry point lives in .claude/skills/skill-house-steward and a drift test guards it. Not behaviour-tested, routing-tested or host-activated. Its ChatGPT plugin edition is skill-house-steward-chatgpt.",
+      "notes": "Engineering candidate. Structurally valid; a byte-identical Claude Code entry point lives in .claude/skills/skill-house-steward and a drift test guards it. Not behaviour-tested, routing-tested or host-activated. Its ChatGPT plugin edition is skill-house-steward-chatgpt. 0.1.1, 2026-12-20, M6 assignment C: references/access-and-fallbacks.md corrected for three problems the founder hit (plugin saves need a computer, ChatGPT can read the house through GitHub, a skill made outside the repository is reported and handed back for collection). Comparison in evaluations/skill-house-steward/m6-host-guidance/.",
       "files": {
-        "SKILL.md": "a3b002f9fd412df919dac44cdcad8033d46cb1048bf63d7aea75cbf8eadaea40",
-        "references/access-and-fallbacks.md": "787eff7386dfdea9293397ab278605b3db48149813a5f111575ab5791a3d31e6",
+        "SKILL.md": "61d1dc98fcf9d4d58a4b0e8936fc61ef5b3a6b635ba30caa1305817657d88a30",
+        "references/access-and-fallbacks.md": "a348f9db449d9e28cec74c8921c429024eb0518fd15be0672218bca4f9d0ccb4",
         "references/routing-map.md": "c6d0664d40e8413940fa1d2db3c71e6a7c453c63a6fdf790d0d38d845e9f889a"
       }
     },
@@ -1998,7 +1998,7 @@
       "owner": "founder",
       "summary": "ChatGPT plugin edition of the Skill House Steward: the house's front door, which hears a plain skill-work request, picks the mode and depth, routes it, and says what the host can reach.",
       "path": "plugins/skill-house-steward",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -2021,14 +2021,14 @@
         "skill-house-steward"
       ],
       "depends_on": [],
-      "notes": "ChatGPT edition (D-023). plugin.json and .codex-plugin/plugin.json in the founder's current manifest convention, agents/openai.yaml, and an original SVG icon. Its skills/skill-house-steward is a byte-identical copy of the Claude edition plus agents/openai.yaml, enforced by tests/test_skill_house_steward.py. Released on ChatGPT 2026-12-20 under D-032, pre-approved by D-033. The founder installed the ZIP above and ran four requests. Creation and Evolution routed correctly. A status question got an accurate answer read live from GitHub. The haiku control was answered directly, with no skill work. After the plugin was removed, a new chat reported it unavailable and fell back honestly to GitHub, which checks the rollback for a first install. All of this is user-reported, from pasted outputs. Limits: the control prompt named the Steward, so it tested restraint, not selection (L-018). Same-session checks the Steward ran are not independent (L-011). During the test it created and installed a skill called Character Naming Game in the founder's ChatGPT, which the house hasn't collected. Whether the founder reinstalled the plugin after removal is unknown.",
+      "notes": "ChatGPT edition (D-023). plugin.json and .codex-plugin/plugin.json in the founder's current manifest convention, agents/openai.yaml, and an original SVG icon. Its skills/skill-house-steward is a byte-identical copy of the Claude edition plus agents/openai.yaml, enforced by tests/test_skill_house_steward.py. Released on ChatGPT 2026-12-20 under D-032, pre-approved by D-033. The founder installed the ZIP above and ran four requests. Creation and Evolution routed correctly. A status question got an accurate answer read live from GitHub. The haiku control was answered directly, with no skill work. After the plugin was removed, a new chat reported it unavailable and fell back honestly to GitHub, which checks the rollback for a first install. All of this is user-reported, from pasted outputs. Limits: the control prompt named the Steward, so it tested restraint, not selection (L-018). Same-session checks the Steward ran are not independent (L-011). During the test it created and installed a skill called Character Naming Game in the founder's ChatGPT, which the house hasn't collected. Whether the founder reinstalled the plugin after removal is unknown. 0.1.1, 2026-12-20, M6 assignment C: references/access-and-fallbacks.md corrected for three problems the founder hit (plugin saves need a computer, ChatGPT can read the house through GitHub, a skill made outside the repository is reported and handed back for collection). Comparison in evaluations/skill-house-steward/m6-host-guidance/. The released ChatGPT install is 0.1.0. Reinstalling 0.1.1 is a private, reversible step under D-032 and D-033 and needs her upload.",
       "files": {
-        ".codex-plugin/plugin.json": "5cd9728a42fb7f1c4782a413b4b9a6bd865ea7898cec5b3b173a2377f15506e7",
+        ".codex-plugin/plugin.json": "9f663d2c571f7da54b64653eda4cef43d8ccfa26ea80f196726c73a02e8afa89",
         "assets/skill-house-steward-icon.svg": "7a271336e16f395e1a492825231b96edf526eeb3682deb550f562fb8d3959c0a",
-        "plugin.json": "8e472ee5b5f793946fa12cf8531fd8897382d8f42cdb2aa6baea737da8694ba4",
-        "skills/skill-house-steward/SKILL.md": "a3b002f9fd412df919dac44cdcad8033d46cb1048bf63d7aea75cbf8eadaea40",
+        "plugin.json": "3c012d84aab6f0941431140fc4d95069ac231f0e839939a625d5bf7aa559b5d6",
+        "skills/skill-house-steward/SKILL.md": "61d1dc98fcf9d4d58a4b0e8936fc61ef5b3a6b635ba30caa1305817657d88a30",
         "skills/skill-house-steward/agents/openai.yaml": "46a5097f43e7bf8b7493ed32ac00d82aa3fdc326a7a341fb8ad186752af71615",
-        "skills/skill-house-steward/references/access-and-fallbacks.md": "787eff7386dfdea9293397ab278605b3db48149813a5f111575ab5791a3d31e6",
+        "skills/skill-house-steward/references/access-and-fallbacks.md": "a348f9db449d9e28cec74c8921c429024eb0518fd15be0672218bca4f9d0ccb4",
         "skills/skill-house-steward/references/routing-map.md": "c6d0664d40e8413940fa1d2db3c71e6a7c453c63a6fdf790d0d38d845e9f889a"
       }
     },

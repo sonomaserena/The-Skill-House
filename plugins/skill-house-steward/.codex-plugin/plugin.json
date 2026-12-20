@@ -1,6 +1,6 @@
 {
   "name": "skill-house-steward",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The front door to The Skill House, the founder's workshop for building AI skills. Bring any skill-work request in plain words, such as finding, taking apart, building, combining, fixing, testing, reviewing or packaging a skill, and the Steward picks the mode and depth, routes it to the right method and says plainly what this host can and can't reach.",
   "author": {
     "name": "Serena Sonoma"

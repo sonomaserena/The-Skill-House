@@ -3,7 +3,7 @@ name: skill-house-steward
 description: Front door to The Skill House. Use when the founder brings any skill-work request in plain words, such as finding, investigating, building, combining, improving, testing, reviewing or shipping a skill or plugin, or asks where house work stands. Picks the operating mode and depth, pulls up the house's records and lessons, routes to the right instrument and role, and says plainly what this host can and can't reach. Leave one-off writing, research or coding that isn't about a reusable skill to the relevant domain skill.
 license: Founder-owned; all rights reserved
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   house: "The Skill House"
 ---
 

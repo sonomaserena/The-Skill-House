@@ -22,8 +22,19 @@ What each host can usually reach, and what to do when it can't. "Usually" matter
 
 ## ChatGPT with a house plugin installed
 
-- **Reach:** the plugin's own bundled files. The house repository is usually not reachable.
-- **Fallback:** as for a chat with no repository access. A plugin carries a skill, not extra tools, memory or permissions.
+- **Reach:** the plugin's own bundled files, plus whatever the founder's connectors reach. With GitHub connected, ChatGPT has read the house repository live and given an accurate status (lesson L-019).
+- **Check first:** before saying the house can't be seen, try reading `docs/HANDOFF.md` through the GitHub connector, and say in one line which it is.
+- **Fallback:** if it can't be read, as for a chat with no repository access. A plugin carries a skill, not extra tools, memory or permissions.
+
+## Installing on Claude from a phone
+
+- **Plugin saves need a computer.** Saving a plugin to the founder's Claude account works from the Claude desktop app or claude.ai in a browser, where she taps save or uploads the file herself. It doesn't work from the phone. The Claude Code iPhone file card offers only View file, and a regular Claude chat has no tool that writes plugins. Don't suggest either route.
+- **Do:** build the file, give its hash, and write the exact save-and-check steps into the handoff for her next computer session. Carry on with everything else meanwhile. A pending save blocks nothing that doesn't need the installed copy.
+
+## A skill made or installed outside the repository
+
+- When the Steward creates, changes or installs a skill on a host the house can't write to, such as ChatGPT personal Skills, say in the reply exactly what was installed, where, and under what name.
+- Tell her how to export it, for ChatGPT a ZIP of the skill, and say that the next repository session will collect it byte for byte. Until it's collected, the house doesn't hold it.
 
 ## Which Adaptive Skill Creator you have
 

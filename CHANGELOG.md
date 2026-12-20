@@ -2,6 +2,13 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-20: M6 assignments A to D, and the acceptance report
+
+- **New dossier, `workshop/dossiers/character-naming-game.md` (assignment A).** It recommends keeping Character Naming Game as its own skill rather than merging it into the Linguistics expert or retiring it.
+- **`skills/character-naming-game`: house edition 1.0.0, `collected` to `candidate` (assignment B).** Why: the dossier found five gaps the Linguistics expert already covers. Changed: it now looks for the cast in reachable files, adds a one-line familiarity note, frames gender groupings as usage rather than sound, steers away from stock model names, and hands off to Linguistics or The Naming Room when the job changes. License and version frontmatter added. Kept: every rule of the routine as approved in ChatGPT, guarded by the new `tests/test_character_naming_game.py`. Re-pinned. The ChatGPT install still holds the collected original.
+- **`skills/skill-house-steward` 0.1.1, all three copies (assignment C).** Why: the founder hit three problems on 2026-12-20 that the host guide caused or ignored. Changed: `references/access-and-fallbacks.md` now says Claude plugin saves need a computer, tells ChatGPT sessions to check GitHub before saying the house can't be seen (L-019), and says to report and hand back any skill made outside the repository. Version bumped because 0.1.0 is installed in ChatGPT. Both entries re-pinned. The comparison plan was frozen before the change, and the results are in `evaluations/skill-house-steward/m6-host-guidance/`.
+- **New `docs/blueprint/M6-acceptance-report.md`.** A, C and D are done. B is built and its first real use waits on the founder. E waits on one plain request from her. The final yes is hers.
+
 ## 2026-12-20: Character Naming Game collected
 
 - **New held skill, `skills/character-naming-game`**, byte-for-byte from the founder's ChatGPT export (zip sha256 `0dded40d…`). Why: the Steward created it in ChatGPT during the M4 host check, and it is the subject of M6 assignment A. Registered as `collected` and pinned. Not behaviour-tested.

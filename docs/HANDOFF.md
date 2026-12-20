@@ -2,6 +2,31 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-20, late night — M6 under way: A, C and D done, B built, acceptance report written
+
+This session started M6 from the handoff and the lessons alone (assignment D). Read the [acceptance report](blueprint/M6-acceptance-report.md) for the full account. No agents, model calls, installs or releases.
+
+### What changed
+
+- **A:** [dossier](../workshop/dossiers/character-naming-game.md) on Character Naming Game against The Naming Room and the Linguistics expert. The recommendation is to keep it as its own skill.
+- **B:** Character Naming Game house edition 1.0.0, `candidate`, pinned, with a guard test. Her routine is kept word for word, plus five light habits borrowed from the Linguistics expert.
+- **C:** Steward 0.1.1. The host guide is corrected for phone plugin saves, ChatGPT's GitHub reach and skills made outside the repository. The plan was frozen first. Three of three cases fail before and pass after, same-session and at the instruction level.
+- **D:** lessons applied: L-019, L-015, L-010, L-011 and L-003, each with what it changed, in the report.
+
+### Decided for you
+
+- Keep Character Naming Game separate rather than merge or retire it, and revise it in place, keeping the original at 3cd1692.
+- C's weakness is the Steward's host guide, from three problems you hit that day.
+- Steward goes to 0.1.1, since 0.1.0 is installed in ChatGPT. The released ChatGPT install stays 0.1.0 until you reinstall.
+- The frozen comparison of the two naming editions is deferred to a fresh session (L-010).
+
+### Next, in order
+
+1. **Founder, B's first real use:** name a character and give a few names you love, in any session that has the house edition. The Steward plays round one, and your votes drive round two. Record it in the inventory notes.
+2. **Founder, assignment E:** one ordinary request in your own words, with no skill or command named. Record what it produced.
+3. Update the acceptance report with both, then ask for the founder's final yes. It is hers and not pre-authorized.
+4. **Optional, private and reversible:** reinstall Steward 0.1.1 and Character Naming Game 1.0.0 in ChatGPT, using ZIPs from `scripts/build_release_zip.py`.
+
 ## 2026-12-20, night — M5 accepted; M6 is all that's left
 
 The founder did the Claude rollback from a computer. Synced state at 12:05: the `clean-markdown` plugin directory now holds the slim version, byte-identical to `skills/clean-markdown`, and the original went to the plugin trash. Clean Markdown is `released` on Claude, and M5 is accepted with limits (see CHANGELOG). Lesson for the record: plugin saves work only from the desktop app or a browser, not the phone. Main and CI are green as of this commit.
