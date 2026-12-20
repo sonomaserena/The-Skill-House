@@ -2036,11 +2036,11 @@
       "id": "character-naming-game",
       "name": "Character Naming Game",
       "kind": "skill",
-      "status": "collected",
+      "status": "candidate",
       "owner": "founder",
       "summary": "Names a fictional character from names the writer loves: finds their sound and spelling patterns, offers ten options a round with pronunciations, and refines from ratings over up to five rounds.",
       "path": "skills/character-naming-game",
-      "version": null,
+      "version": "1.0.0",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -2061,9 +2061,9 @@
         }
       ],
       "depends_on": [],
-      "notes": "Subject of M6 assignment A: take it apart and compare it with the-naming-room and linguistics-onomastics-expert, then recommend keep, merge or retire. Not behaviour-tested by the house. ChatGPT reported eight in-session checks after the surname fix, which are not independent (L-011). Ships agents/openai.yaml and an icon for ChatGPT.",
+      "notes": "House edition 1.0.0, revised in place 2026-12-20 for M6 assignment B after the assignment A dossier (workshop/dossiers/character-naming-game.md) recommended keeping it as its own skill. Kept: the three steps, the given-names default and surname guard, ten names a round, the voting line, five rounds and the shortlist, in the wording the founder approved in ChatGPT. Added, borrowed lightly from linguistics-onomastics-expert: a look for the cast in reachable files, a one-line familiarity note, gender groupings described as usage rather than sound, a guard against stock model names, a handoff to linguistics-onomastics-expert or the-naming-room when the job changes, and license and version frontmatter. The collected original is at commit 3cd1692. The ChatGPT deployment still holds it and now differs from this copy. Not behaviour-tested: one real game with the founder is the pending first use. Guarded by tests/test_character_naming_game.py.",
       "files": {
-        "SKILL.md": "7a062068367ea850c144fab8f48805aff03f5bce888210ed4b803d85ba8207c9",
+        "SKILL.md": "3fcce0cf16494ed24827811e1b36e162a471a096ce588265fab9b5aa0e2aed15",
         "agents/openai.yaml": "8f86c202497943c985e42e191fc9278702b04a635cfffb5985eb99bf6ac5c5ea",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
       }
