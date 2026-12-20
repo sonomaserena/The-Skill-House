@@ -16,10 +16,13 @@ A new candidate skill, `skills/celestial-storybook-english` 0.1.0, for writing a
 - One thin skill that points to the chapter by section instead of copying it, so the two can't drift (L-009). The skill holds only the drifts the chapter was tested against.
 - Registered as `candidate`, not installed anywhere.
 
+### Later the same morning
+
+The founder saved 0.1.0 to her Claude account and said the house keeps handing her drafts, approvals and things to remember. 0.1.1 removes that: the skill finishes and ships the work and keeps only three decisions for her. Recorded under `deployments`. The update was offered on a card in that chat.
+
 ### Next
 
-1. **Founder, whenever:** save it as a skill from the card in the chat where it was made, if you want it in Claude. That is a private, reversible install under D-033. Record it under `deployments` once it's confirmed.
-2. Run the frozen plan when agents are approved for it (D-022).
+Nothing waits on the founder. The frozen plan can run when agents are approved for it (D-022).
 
 ## 2026-12-20, final — The Skill House 1.0 is done
 

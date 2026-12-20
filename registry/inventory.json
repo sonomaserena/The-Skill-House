@@ -1968,7 +1968,7 @@
       "owner": "founder",
       "summary": "Writes and reviews the words players read in Where Stars Hatch in its house voice, from the founder-accepted chapter, with the game's mechanical voice check.",
       "path": "skills/celestial-storybook-english",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -1978,12 +1978,20 @@
         "evidence": "verified",
         "notes": "Original house candidate written for Where Stars Hatch D-064. The chapter stays the authority; the skill points to it by section and holds only the drifts found when the chapter was tested against 715 lines of game text."
       },
-      "deployments": [],
+      "deployments": [
+        {
+          "platform": "claude",
+          "locator": "Claude personal skill 'celestial-storybook-english', saved by the founder from the proposal card",
+          "version": "0.1.0",
+          "observed": "2026-12-20",
+          "evidence": "observed"
+        }
+      ],
       "depends_on": [],
       "files": {
-        "SKILL.md": "ac588b5039ff019bec95dc08b891d3739298802d42be052a2185776ea88f6c8b"
+        "SKILL.md": "279923af33cdaf988860d313915e859651b53cf5517959c3a0b21ce8dcf8c0cb"
       },
-      "notes": "Thin by design (L-009): no copy of the chapter. The mechanical check is game/test/voice.test.js in the game repository. Not behaviour-tested or host-activated. Its frozen plan is evaluations/celestial-storybook-english/plan.md."
+      "notes": "Thin by design (L-009): no copy of the chapter. The mechanical check is game/test/voice.test.js in the game repository. Not behaviour-tested. 0.1.0 was saved to the founder's Claude account on 2026-12-20 and appeared in the session's skill list; 0.1.1 was offered as an update the same day. Its frozen plan is evaluations/celestial-storybook-english/plan.md."
     },
     {
       "id": "skill-house-steward",

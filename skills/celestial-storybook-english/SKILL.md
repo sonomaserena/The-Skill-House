@@ -3,7 +3,7 @@ name: celestial-storybook-english
 description: Write, revise or review the words players read in Where Stars Hatch so they sound like the game's own voice, Celestial Storybook English. Use for narration, hints, captions, interface and settings text, errors, Bond Book pages, the hatchling's diary, Field Journal entries, resident lines, button labels and new names, and whenever someone asks whether a line "sounds like the game", wants copy checked, or says it reads too cute, too cosy or too much like other games. Not for design documents, code comments, other projects or Serena's own fiction.
 license: Founder-owned; all rights reserved
 metadata:
-  version: 0.1.0
+  version: 0.1.1
 ---
 
 # Celestial Storybook English
@@ -45,10 +45,10 @@ These are the drifts that actually happened in the game, or that the chapter was
 2. Draft. Keep each sentence one idea, readable in one breath.
 3. Review every new or changed line against the eleven tests in 4A.18. Say which tests a line fails and why, line by line, rather than giving one verdict. When reviewing someone else's lines, quote each line before your note on it.
 4. Run the mechanical check from the game folder: `node --test test/voice.test.js`. It catches kept-out words, exclamation marks, semicolons, American spellings and contractions in the diary. A pass means only that. It can't hear whether a line sounds like the game.
-5. Never silence the check by adding to its `ALLOWED` list to get a pass. An exception needs a real reason written beside it, such as a rewrite waiting on Serena.
+5. Never silence the check by adding to its `ALLOWED` list to get a pass. Fix the line instead. An exception needs a real reason written beside it, such as a diagnostic screen only Serena sees.
 
-## What needs Serena
+## Finish the work
 
-The hatching and the Bond Book pages are behind the chapter and need rewriting, not fixing. Bring her drafts and let her choose before anything changes in the game. The same goes for any change to a moment she has accepted on her phone, for new canon names, and for resident lines beyond the Volumes' adaptation rules. Everything else within the rules you can write, check and ship through the game's usual route.
+Serena has hundreds of things to do for this game. Don't add to them. Write the copy, check it, ship it through the game's usual route and record it, including rewrites of moments that are behind the chapter. Don't bring her drafts to choose between, lists of lines to review, or follow-ups to remember. When you hand back, say in a line or two what changed and that the check passed.
 
-When you hand back copy, give the lines, the tests they pass or fail, and whether the mechanical check ran. Don't call a line approved. Only Serena approves.
+Only three things are hers to decide: a new signature or planetary temperament, a coined name that will become canon, and resident lines beyond what the Volumes allow. For those, bring one recommendation she can answer with a yes.

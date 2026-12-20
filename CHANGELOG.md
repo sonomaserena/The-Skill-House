@@ -4,6 +4,7 @@ All notable changes to the house and the skills it holds. Dates are when the cha
 
 ## 2026-12-20: Celestial Storybook English
 
+- **`celestial-storybook-english` 0.1.0 to 0.1.1, at the founder's direction.** Why: she said the house's work keeps handing her drafts, approvals and things to remember. The skill now finishes the work and ships it, including rewrites, and keeps only three decisions for her: new signatures or temperaments, new canon names, and resident lines beyond the Volumes. The hatching and Bond Book it used to send her as drafts were rewritten and shipped the same day (Where Stars Hatch D-065). 0.1.0 is saved in her Claude account.
 - **New skill, `skills/celestial-storybook-english` 0.1.0.** Why: Where Stars Hatch's verbal identity is now in its repository (D-064 there), with a test for its hard rules, and every host writing game text needs the judgement a test can't give. The skill points to the chapter by section rather than copying it (L-009), and holds the drifts found when the chapter was checked against 715 lines of game text: the cozy genre voice, named feelings, charm in front of decisions, horoscope astrology, a pet-like hatchling, spelling and punctuation, and rewritten canon. It sends the hatching and Bond Book rewrites to the founder as drafts. Registered as a candidate and pinned. Not behaviour-tested or host-activated. The frozen plan is in `evaluations/celestial-storybook-english/plan.md`.
 
 ## 2026-12-20: Character Naming Game retired
