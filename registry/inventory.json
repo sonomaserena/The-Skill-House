@@ -2001,7 +2001,7 @@
       "owner": "founder",
       "summary": "Writes, finishes and files Where Stars Hatch concept-sheet plans with their brief and Studio panel guide, using the game repository's plan kit and engine rules.",
       "path": "skills/concept-plan-writer",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "Founder-owned; all rights reserved",
       "mux_id": null,
       "source": {
@@ -2014,11 +2014,11 @@
       "deployments": [],
       "depends_on": [],
       "files": {
-        "SKILL.md": "5fa744830a755ff1b2856d25911a27a15d7765a355bbfa0e5bf47cdc63833456",
+        "SKILL.md": "e60e9e292077044fbeb7856b6d6e68581a212a50546f8fb261093fb3f48f72c0",
         "references/companion-genetics.md": "51ac9be7d285e797559cd4f80353015990e197f901e34d0d634db09c7c3eead8",
-        "references/plan-anatomy.md": "a84a86d55e5e22c88b727696349e9cc50d3d70bf5969f74b2ffbb1a290f6a564"
+        "references/plan-anatomy.md": "3b88a3e1d06cbc168ac8a73d89cbd0311b07056e20b3774977e58bb6c2de4242"
       },
-      "notes": "Thin by design (L-009). Its scripts live in the game repository: concept-planner/plan-kit/kit.mjs, whose tests rebuild all 36 bullet-format guides byte for byte. Frozen plan: evaluations/concept-plan-writer/plan.md."
+      "notes": "Thin by design (L-009). Its scripts live in the game repository: concept-planner/plan-kit/kit.mjs, whose tests rebuild all 36 bullet-format guides byte for byte. Behaviour-tested once on 0.1.0 (one fresh-context agent, CH-02 Mrs. Birdsong, 9 of 9 frozen conditions; evaluations/concept-plan-writer/2026-12-21-trial.md). 0.1.1 repairs the seven gaps that trial found and is not re-run. Not installed or host-activated."
     },
     {
       "id": "skill-house-steward",

@@ -2,6 +2,31 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-21 — Concept Plan Writer added and tried once
+
+The founder asked for the way Claude Code writes Where Stars Hatch concept plans to become a skill any chat or model can use. Two halves:
+
+- **Game repository** (`sonomaserena/where-stars-hatch`, main): the rough session scripts became one general command, `concept-planner/plan-kit/kit.mjs`, with `family`, `guide`, `check`, `register`, `finish` and `config-from-guide` (commit `88ce773`). Its tests rebuild all 36 committed guides that use panel bullets, across seven families, byte for byte. Register entries get only the plan's `.md`, following the founder's own normalization in `a9ee3df`.
+- **This house:** `skills/concept-plan-writer`, now 0.1.1, `candidate`, pinned. It points at the engine README and the plan kit, and holds what was written nowhere else, with references for plan anatomy and companion genetics (each family's accepted couple).
+
+### What was checked and how
+
+- `python3 scripts/validate.py`: ok, 53 entries, the usual 8 advisories. `tests/test_validate.py`: 21 pass. Plan-kit tests: 9 pass. The Studio layout test: 34 pass.
+- One fresh-context trial under a plan frozen first (`evaluations/concept-plan-writer/plan.md`). A single agent with only the skill planned CH-02 Mrs. Birdsong's turnaround and passed 9 of 9 conditions, using about 201,000 tokens. The plan was filed as where-stars-hatch `a522219`, verified with `git ls-remote`. The record is `evaluations/concept-plan-writer/2026-12-21-trial.md`.
+- The trial found seven gaps, all fixed in 0.1.1. 0.1.1 itself is not re-run. Not installed anywhere, and activation hasn't been observed.
+
+### Decided for you
+
+- The skill lives here and its scripts live in the game repository, like the Botanical Foundry.
+- The rough scripts and per-plan examples were deleted, since they're in Git history. The kit's CH-34 config reproduces that guide exactly.
+- The one trial agent was taken as approved by your request for a fresh-context test. No other agents ran.
+- CH-02's plan was filed as approved under D-066 and your 2026-12-21 direction, as the agent wrote it.
+- The status line cites "the founder's direction of 2026-12-21 that concept plans are pre-approved". That direction is recorded only in plan status lines, not in the game's decision log.
+
+### Next
+
+Nothing waits on the founder. When a plan is next requested, use 0.1.1 and note anything it misses. A routing check and an install are open whenever she wants them.
+
 ## 2026-12-20, morning — Celestial Storybook English added
 
 A new candidate skill, `skills/celestial-storybook-english` 0.1.0, for writing and reviewing the words players read in Where Stars Hatch. It came from the founder's request for a keeper of the game's voice. Its other half is in the game repository: the accepted chapter at `design/celestial-storybook-english.md` and the mechanical check `game/test/voice.test.js` (D-064 there, main `8a37d07`).

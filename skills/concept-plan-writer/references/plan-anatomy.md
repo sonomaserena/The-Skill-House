@@ -9,7 +9,7 @@ Read one plan of the same family before writing, and copy its manner, not its co
 | Kind of sheet | Family | Read |
 | --- | --- | --- |
 | Companion turnaround, with genetics | `character-turnaround@1` | `concept-art/engine/plans/CH-34-turnaround-r01.md` (Budling), `CH-04-hatchling-turnaround-r01.md` (Hatchling) |
-| Resident turnaround | `character-turnaround@1` | The companion turnarounds above for the shape. No resident turnaround plan existed when this skill was written |
+| Resident turnaround | `character-turnaround@1` | `CH-02-identity-turnaround-r01.md` (Mrs. Birdsong): written with this skill and checked against the accepted sheet |
 | Expressions | `expression-sheet@1` | `CH-06-hatchling-expressions-r01.md`. Its guide was cloned from an older guide rather than generated, so write your expression plan's section 4 as bullets anyway |
 | How a system works | `system-study@1` | `CH-09-genetics-r01.md`, `ARC-001-synastry-r01.md`, `PRP-024-starpost-system-r01.md` |
 | Light, time and seasons | `atmosphere-phases@1` | `ARC-001-atmosphere-r01.md` |
