@@ -1994,6 +1994,33 @@
       "notes": "Thin by design (L-009): no copy of the chapter. The mechanical check is game/test/voice.test.js in the game repository. Not behaviour-tested. 0.1.0 was saved to the founder's Claude account on 2026-12-20 and appeared in the session's skill list; 0.1.1 was offered as an update the same day. Its frozen plan is evaluations/celestial-storybook-english/plan.md."
     },
     {
+      "id": "concept-plan-writer",
+      "name": "Concept Plan Writer",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Writes, finishes and files Where Stars Hatch concept-sheet plans with their brief and Studio panel guide, using the game repository's plan kit and engine rules.",
+      "path": "skills/concept-plan-writer",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/where-stars-hatch:concept-art/engine/README.md",
+        "retrieved": "2026-12-21",
+        "evidence": "verified",
+        "notes": "Original house candidate, from the method Claude Code used to write the cottage and companion plans on 2026-12-20 and 2026-12-21. The engine README and the plan kit (concept-planner/plan-kit, where-stars-hatch 88ce773) stay the authority; the skill points at them."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        "SKILL.md": "5fa744830a755ff1b2856d25911a27a15d7765a355bbfa0e5bf47cdc63833456",
+        "references/companion-genetics.md": "51ac9be7d285e797559cd4f80353015990e197f901e34d0d634db09c7c3eead8",
+        "references/plan-anatomy.md": "a84a86d55e5e22c88b727696349e9cc50d3d70bf5969f74b2ffbb1a290f6a564"
+      },
+      "notes": "Thin by design (L-009). Its scripts live in the game repository: concept-planner/plan-kit/kit.mjs, whose tests rebuild all 36 bullet-format guides byte for byte. Frozen plan: evaluations/concept-plan-writer/plan.md."
+    },
+    {
       "id": "skill-house-steward",
       "name": "Skill House Steward",
       "kind": "skill",

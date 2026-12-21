@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-21: Concept Plan Writer
+
+- **New skill, `skills/concept-plan-writer` 0.1.0.** Why: the founder asked for the method Claude Code used to write the Where Stars Hatch cottage and companion concept plans to stop living in one long conversation, so any chat or model can write plans the same way. The skill points at the engine README and at a new general plan kit in the game repository (`concept-planner/plan-kit/kit.mjs`, where-stars-hatch `88ce773`), which replaced the session's hard-coded scripts and rebuilds all 36 bullet-format guides byte for byte. The skill holds what was written nowhere else: reading a sheet family, the arrangement grammar, the pre-approval status line, the companion couples, the finishing routine and how to report. Registered as a candidate and pinned. Its frozen plan is `evaluations/concept-plan-writer/plan.md`.
+
 ## 2026-12-20: Celestial Storybook English
 
 - **`celestial-storybook-english` 0.1.0 to 0.1.1, at the founder's direction.** Why: she said the house's work keeps handing her drafts, approvals and things to remember. The skill now finishes the work and ships it, including rewrites, and keeps only three decisions for her: new signatures or temperaments, new canon names, and resident lines beyond the Volumes. The hatching and Bond Book it used to send her as drafts were rewritten and shipped the same day (Where Stars Hatch D-065). 0.1.0 is saved in her Claude account.
