@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-22: Felt and Yarn Character
+
+- **New skill, `skills/felt-yarn-character` 0.1.0.** Why: the founder accepted Mrs. Birdsong's look in Where Stars Hatch and asked for the exact method to become a permanent skill for the other residents and the playable character. It holds the Blender and Python steps, the PlayCanvas materials, a test page and the checks. Two rules are hers: the surface numbers are locked, and nobody's hair is ever thickened or reshaped, so the twist is sized to each strand instead. It lives and runs in the game repository (D-082 there), with this copy kept the same by `tests/test_felt_yarn_character.py`. Registered as a candidate and pinned. Checks and gaps: `evaluations/felt-yarn-character/2026-12-22-build-checks.md`.
+
 ## 2026-12-21: Concept Plan Writer
 
 - **`concept-plan-writer` 0.1.0 to 0.1.1, after its trial.** Why: one fresh-context agent with only the skill planned CH-02 Mrs. Birdsong's turnaround and passed all nine frozen conditions (filed as where-stars-hatch `a522219`), but met seven gaps: reference-verification sheets missing from the eligible list, the resident plan name, `production.json` missing from the commit list, how to sample a palette, sidebar text, pre-approval superseding `awaiting-approval`, and what a resident's canon keeps off the sheet. All seven are fixed. 0.1.1 is not re-run. Record: `evaluations/concept-plan-writer/2026-12-21-trial.md`.

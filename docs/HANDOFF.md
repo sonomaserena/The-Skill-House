@@ -2,6 +2,24 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-22 — Felt and Yarn Character added
+
+The founder asked for Mrs. Birdsong's accepted surface in Where Stars Hatch to become a reusable skill, kept in the game repository and here. `skills/felt-yarn-character` 0.1.0 is a `candidate`, pinned, and matches `asset-foundry/felt-yarn-character` in `sonomaserena/where-stars-hatch` at `32bccaa`.
+
+### What was checked and how
+
+- `python3 scripts/validate.py`, `tests/test_validate.py` and the new `tests/test_felt_yarn_character.py`, which compares both copies when a game checkout sits beside this one. The clean-markdown checker passes on the new files.
+- The building session's own checks are in `evaluations/felt-yarn-character/2026-12-22-build-checks.md`. No agents ran, and no fresh session has tried it.
+
+### Decided for you
+
+- The scripts travel with the skill here, unlike Concept Plan Writer's, because you asked for the whole pipeline to be packaged.
+- The game repository's copy is the one that runs. Change it there first, then copy it here.
+
+### Next
+
+Nothing waits on the founder. Its first real use will be the next resident or the playable character. Record what it missed.
+
 ## 2026-12-21 — Concept Plan Writer added and tried once
 
 The founder asked for the way Claude Code writes Where Stars Hatch concept plans to become a skill any chat or model can use. Two halves:

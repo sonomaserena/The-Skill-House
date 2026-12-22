@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "brainstorming-system-chatgpt",
@@ -2019,6 +2019,53 @@
         "references/plan-anatomy.md": "3b88a3e1d06cbc168ac8a73d89cbd0311b07056e20b3774977e58bb6c2de4242"
       },
       "notes": "Thin by design (L-009). Its scripts live in the game repository: concept-planner/plan-kit/kit.mjs, whose tests rebuild all 36 bullet-format guides byte for byte. Behaviour-tested once on 0.1.0 (one fresh-context agent, CH-02 Mrs. Birdsong, 9 of 9 frozen conditions; evaluations/concept-plan-writer/2026-12-21-trial.md). 0.1.1 repairs the seven gaps that trial found and is not re-run. Not installed or host-activated."
+    },
+    {
+      "id": "felt-yarn-character",
+      "name": "Felt and Yarn Character",
+      "kind": "skill",
+      "status": "candidate",
+      "owner": "founder",
+      "summary": "Gives a Where Stars Hatch resident or the playable character the felt skin and soft spun yarn accepted on Mrs. Birdsong, from a rigged model to a phone-ready file and its PlayCanvas materials, without reshaping their hair.",
+      "path": "skills/felt-yarn-character",
+      "version": "0.1.0",
+      "license": "Founder-owned; all rights reserved",
+      "mux_id": null,
+      "source": {
+        "kind": "repository",
+        "locator": "sonomaserena/where-stars-hatch:asset-foundry/felt-yarn-character",
+        "retrieved": "2026-12-22",
+        "evidence": "verified",
+        "notes": "Built there on 2026-12-22 (D-082, commit 32bccaa) and copied here byte for byte. It runs from the game repository, which needs the character models and the game's own files. viewer/draco holds Google's Draco 1.5.9 decoder, Apache-2.0, unchanged, with its licence."
+      },
+      "deployments": [],
+      "depends_on": [],
+      "files": {
+        ".gitignore": "195e0d1a2194455565b4384aa388416310f8679abb4f20f2d84d6cfdf2c19c19",
+        "SKILL.md": "6773108f9562aba210b55535491bab8f83353fa86d98018aae251cdb8c63996f",
+        "characters/mrs-birdsong.json": "e581b662a2decd5b915aac7d7adcfd9bd146ab51253f5efa8468bda20e77f3b6",
+        "references/character-file.md": "52041587f6745bac990ea2015d6b3a139b9b522f00ff2a757fe14d72227bbc2f",
+        "references/in-the-game.md": "230fa1b64334e64b759ea1a6c9ae938d61f8d664487db60c85b3a2e0f6d94d07",
+        "references/numbers.md": "76588a77c70220f307a89e1bf73c69c4f12e2fce405215dca90b6423959cf952",
+        "scripts/bake_maps.py": "80562c9e7fd145e3c342ae16660d19a050ba78faf2ff9461a229ef71a55d5a5f",
+        "scripts/dress.py": "936f9ae262ceaee82291bac74b0932d499638a6f1fcece718fdcedf681281294",
+        "scripts/felt-yarn.js": "f9adbad9b649b15bb058a9138cec815b127b53784720d395d9bd655240cdccf4",
+        "scripts/fiber_pass.py": "9c875840a968a7489aacbeb0333f4746e2f7782164ec1ff433917923ce0eb0b2",
+        "scripts/make.py": "451b9b5d3b8a9eb12d8691adc456bb397ab02f78be00c7464079fcc038f012ea",
+        "scripts/package.json": "5d1d4058917cec234f9a1d87d5e0d69c202ef26d0b124d4a3f1f528f26e06945",
+        "scripts/slim.mjs": "e0a90c402282efcfd749e0a23c2273488d3cefcf50b79ce459911a3efd67a953",
+        "scripts/strand_width.py": "a7250c865ec53ea1c140741706963befccc65729c4f328ddbd099ddcba2c7cda",
+        "viewer/assemble.py": "ee31cf9514237a2f9be7aecdcf766da91ebf58000af6b1b95328cf91aa425582",
+        "viewer/draco/LICENSE": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+        "viewer/draco/README.md": "87d284ece46c6b9bca89a1baa7b75154117b731e2acc17a09bc487804c723d0b",
+        "viewer/draco/draco_decoder_gltf.js": "9927d2886d34906aec5258d091a162f3d9f59ab7e84fd6a81961987bca3c363f",
+        "viewer/draco/draco_decoder_gltf.wasm": "39b78cec9398af525d76f7eecf336ccf829891cec9524905e55fe686499834bf",
+        "viewer/felt-grain.webp": "769f903c5153e9e4dbc722943b787fa8185a1df7e2e65d3cf22413b65a5fb483",
+        "viewer/fit.py": "6c20f7818c0587dc14667d5c4000ed7e1b89ebb0dc7bd69069acf4de503c5a8c",
+        "viewer/index.html": "a90890dba7cf84ccefb7a6766200e09b82ff3f1e51649399f1a6ac2eb7b914c2",
+        "viewer/shot.py": "cb3f6c815904a2d4aa9ef63d9cc266f01b31412f0dfca3e502e1237ef1f4d008"
+      },
+      "notes": "Two copies on purpose, at the founder's request; tests/test_felt_yarn_character.py compares them when a game checkout is present (L-009). The surface numbers are the founder's and locked. Checked by the building session only: evaluations/felt-yarn-character/2026-12-22-build-checks.md. Not tried by a fresh session, not installed on an account. In Claude Code it loads from the game repository's .claude/skills."
     },
     {
       "id": "skill-house-steward",
