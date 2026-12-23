@@ -4,6 +4,7 @@ All notable changes to the house and the skills it holds. Dates are when the cha
 
 ## 2026-12-22: Felt and Yarn Character
 
+- **`felt-yarn-character`, reference `in-the-game.md` only.** Why: Mrs. Birdsong went into the hosted game (where-stars-hatch D-083), and what she needed there will be needed for the next person: a soft light only residents feel, no sky through the fibres, and a check of chair and hands. No surface number, script or instruction in `SKILL.md` changed.
 - **New skill, `skills/felt-yarn-character` 0.1.0.** Why: the founder accepted Mrs. Birdsong's look in Where Stars Hatch and asked for the exact method to become a permanent skill for the other residents and the playable character. It holds the Blender and Python steps, the PlayCanvas materials, a test page and the checks. Two rules are hers: the surface numbers are locked, and nobody's hair is ever thickened or reshaped, so the twist is sized to each strand instead. It lives and runs in the game repository (D-082 there), with this copy kept the same by `tests/test_felt_yarn_character.py`. Registered as a candidate and pinned. Checks and gaps: `evaluations/felt-yarn-character/2026-12-22-build-checks.md`.
 
 ## 2026-12-21: Concept Plan Writer

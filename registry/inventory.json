@@ -2045,7 +2045,7 @@
         "SKILL.md": "6773108f9562aba210b55535491bab8f83353fa86d98018aae251cdb8c63996f",
         "characters/mrs-birdsong.json": "e581b662a2decd5b915aac7d7adcfd9bd146ab51253f5efa8468bda20e77f3b6",
         "references/character-file.md": "52041587f6745bac990ea2015d6b3a139b9b522f00ff2a757fe14d72227bbc2f",
-        "references/in-the-game.md": "230fa1b64334e64b759ea1a6c9ae938d61f8d664487db60c85b3a2e0f6d94d07",
+        "references/in-the-game.md": "be68b50e3b01c274e638ff63b1b4ff3ee5be13588a2133ad2592ee7f549b5c4d",
         "references/numbers.md": "76588a77c70220f307a89e1bf73c69c4f12e2fce405215dca90b6423959cf952",
         "scripts/bake_maps.py": "80562c9e7fd145e3c342ae16660d19a050ba78faf2ff9461a229ef71a55d5a5f",
         "scripts/dress.py": "936f9ae262ceaee82291bac74b0932d499638a6f1fcece718fdcedf681281294",
@@ -2065,7 +2065,7 @@
         "viewer/index.html": "a90890dba7cf84ccefb7a6766200e09b82ff3f1e51649399f1a6ac2eb7b914c2",
         "viewer/shot.py": "cb3f6c815904a2d4aa9ef63d9cc266f01b31412f0dfca3e502e1237ef1f4d008"
       },
-      "notes": "Two copies on purpose, at the founder's request; tests/test_felt_yarn_character.py compares them when a game checkout is present (L-009). The surface numbers are the founder's and locked. Checked by the building session only: evaluations/felt-yarn-character/2026-12-22-build-checks.md. Not tried by a fresh session, not installed on an account. In Claude Code it loads from the game repository's .claude/skills."
+      "notes": "The in-the-game reference was updated December 22, 2026 after Mrs. Birdsong joined the hosted game (where-stars-hatch D-083). Two copies on purpose, at the founder's request; tests/test_felt_yarn_character.py compares them when a game checkout is present (L-009). The surface numbers are the founder's and locked. Checked by the building session only: evaluations/felt-yarn-character/2026-12-22-build-checks.md. Not tried by a fresh session, not installed on an account. In Claude Code it loads from the game repository's .claude/skills."
     },
     {
       "id": "skill-house-steward",
