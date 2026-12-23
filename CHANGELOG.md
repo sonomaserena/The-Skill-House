@@ -4,6 +4,7 @@ All notable changes to the house and the skills it holds. Dates are when the cha
 
 ## 2026-12-22: Felt and Yarn Character
 
+- **`felt-yarn-character`: broad hats and perches.** Why: Mrs. Birdsong's beret (where-stars-hatch D-086) is flat where the winter hat is domed, and the founder wanted to know Button would fit on it. `act.py` can follow a drawn outline, end columns partway and make a stalk. A hat can list places to stand. No surface number changed.
 - **`felt-yarn-character`: hats.** Why: the founder said yes to Mrs. Birdsong's winter hat (where-stars-hatch D-085), and every resident's hat has to fit over hair that never moves. `act.py` knits one from `hats` in the character file. No surface number changed.
 - **`felt-yarn-character`, reference `in-the-game.md`.** Why: the founder's screenshots showed the speech card covering a gesture, so the checklist now says to look with the card up. Her acceptance is recorded.
 - **`felt-yarn-character`: characters can act.** Why: the founder asked for Mrs. Birdsong's expressions, raised finger and mended cuff (where-stars-hatch D-084), and other residents will need the same. New `scripts/act.py` and `scripts/weld.py`, a `--act` step in `make.py`, and an `acting` part in her character file. No surface number changed, and `--act` writes a separate file, so the locked character isn't written over.
