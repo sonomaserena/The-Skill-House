@@ -4,7 +4,7 @@ The current state of the house and the exact next step. Update it before ending 
 
 ## 2026-12-23 — Felt and Yarn Character 0.2.0
 
-At the founder's request, the skill now holds the felt skin and sewn face she accepted on Mrs. Birdsong. It matches `asset-foundry/felt-yarn-character` in `sonomaserena/where-stars-hatch` at `7ad508b` (D-094 there), is pinned, and stays a `candidate`.
+At the founder's request, the skill now holds the felt skin and sewn face she accepted on Mrs. Birdsong. It matches `asset-foundry/felt-yarn-character` in `sonomaserena/where-stars-hatch` at `77ea237` (D-094 there, and the Angler's settings from D-100), is pinned, and stays a `candidate`.
 
 - **Checked:** `python3 scripts/validate.py`, `tests/test_validate.py` and `tests/test_felt_yarn_character.py`. The building session's own checks are in `evaluations/felt-yarn-character/2026-12-23-skin-checks.md`. No agents ran.
 - **Decided for you:** one skill, not two, because nobody would ever use the skin without the rest.
