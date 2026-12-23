@@ -2,6 +2,10 @@
 
 All notable changes to the house and the skills it holds. Dates are when the change was made.
 
+## 2026-12-23: Felt and Yarn Character
+
+- **`felt-yarn-character` 0.1.0 to 0.2.0: felt skin and a sewn face.** Why: the founder accepted Mrs. Birdsong's new skin (where-stars-hatch D-091) and asked for it to go into this skill or its own. It's the next step for the same people, so it went in here. New `scripts/skin.py`, `viewer/skin.js` and `references/skin.md`. Trying it on a second head with dark skin and a painted face found faults that are now fixed. No yarn, felt or hair number changed. Checks: `evaluations/felt-yarn-character/2026-12-23-skin-checks.md`.
+
 ## 2026-12-22: Felt and Yarn Character
 
 - **`felt-yarn-character`: broad hats and perches.** Why: Mrs. Birdsong's beret (where-stars-hatch D-086) is flat where the winter hat is domed, and the founder wanted to know Button would fit on it. `act.py` can follow a drawn outline, end columns partway and make a stalk. A hat can list places to stand. No surface number changed.
