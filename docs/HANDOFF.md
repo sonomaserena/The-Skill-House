@@ -2,6 +2,14 @@
 
 The current state of the house and the exact next step. Update it before ending any session.
 
+## 2026-12-23 — Felt and Yarn Character, settings for a second body
+
+The skill's copy matches `asset-foundry/felt-yarn-character` in `sonomaserena/where-stars-hatch` at `6298b45` (D-103 there). New optional settings: `ask`, `grooves`, `melt`, `fuzz.outer` and `fistSize`. No surface number changed, and it stays a `candidate`.
+
+- **Checked:** `python3 scripts/validate.py` and `tests/test_felt_yarn_character.py`. One character was built with the settings. `skin.py --fit` was changed and hasn't been run since. No agents ran.
+- **Pending:** the qualification registry hasn't been told, because its private connector isn't available here.
+- **Next:** nothing waits on the founder here.
+
 ## 2026-12-23 — Felt and Yarn Character 0.2.0
 
 At the founder's request, the skill now holds the felt skin and sewn face she accepted on Mrs. Birdsong. It matches `asset-foundry/felt-yarn-character` in `sonomaserena/where-stars-hatch` at `77ea237` (D-094 there, and the Angler's settings from D-100), is pinned, and stays a `candidate`.
